@@ -5885,7 +5885,6 @@
       "https://github.com/containerd/containerd/commit/05f951a3781f4f2c1911b05e61c160e9c30eaa8e",
       "https://github.com/8-cm/kube-dump",
       "https://github.com/adavarski/HomeLab-k8s-DevSecOps-playground",
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md",
       "https://github.com/joemcmanus/threatstackReport"
     ]
   },
@@ -10244,6 +10243,7 @@
   },
   {
     "cve": "CVE-2021-22954",
+    "desc": "一款针对Vcenter的综合利用工具，包含目前最主流的CVE-2021-21972、CVE-2021-21985以及CVE-2021-22005、One Access的CVE-2022-22954、CVE-2022-22972/31656以及log4j，提供一键上传webshell，命令执行或者上传公钥使用SSH免密连接",
     "poc": [
       "https://github.com/kloutkake/CVE-2021-22954-PoC",
       "https://github.com/MacareuxDigital/md_security_header_extended",
@@ -11903,7 +11903,6 @@
   },
   {
     "cve": "CVE-2021-23463",
-    "desc": "根据已知样本反编译代码",
     "poc": [
       "https://github.com/h2database/h2database/commit/d83285fd2e48fb075780ee95badee6f5a15ea7f8%23diff-008c2e4462609982199cd83e7cf6f1d6b41296b516783f6752c44b9f15dc7bc3",
       "https://github.com/h2database/h2database/issues/3195",
@@ -25195,6 +25194,7 @@
   },
   {
     "cve": "CVE-2021-26865",
+    "desc": "A PowerShell script to identify indicators of exploitation of CVE-2021-26855, CVE-2021-26857, CVE-2021-26858, and CVE-2021-26865",
     "poc": [
       "https://github.com/34zY/APT-Backpack",
       "https://github.com/soteria-security/HAFNIUM-IOC",
@@ -28172,6 +28172,7 @@
   },
   {
     "cve": "CVE-2021-27928",
+    "desc": "Local Privilege Escalation in polkit's pkexec (CVE-2021-4034)",
     "poc": [
       "http://packetstormsecurity.com/files/162177/MariaDB-10.2-Command-Execution.html",
       "https://www.exploit-db.com/exploits/49765",
@@ -31102,7 +31103,7 @@
       "https://github.com/andraxsnakesecurity/CVE-PoC-in-GitHub",
       "https://github.com/CsEnox/CVE-2021-29440",
       "https://github.com/cyllective/CVEs",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp",
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174",
       "https://github.com/Live-Hack-CVE/CVE-2021-29440",
       "https://github.com/n0-traces/cve_monitor",
       "https://github.com/NaInSec/CVE-PoC-in-GitHub",
@@ -33981,7 +33982,6 @@
   },
   {
     "cve": "CVE-2021-30327",
-    "desc": "Unlock the bootloader of any exploitable device vulnerable to CVE-2021-30327",
     "poc": [
       "https://github.com/Daniel224455/echidna",
       "https://github.com/Daniel224455/katana"
@@ -34089,7 +34089,7 @@
       "https://github.com/Metarget/awesome-cloud-native-security",
       "https://github.com/Metarget/metarget",
       "https://github.com/n0-traces/cve_monitor",
-      "https://github.com/opencontainers/runc/security/advisories/GHSA-g2c3-j8g3-7gpw",
+      "https://github.com/opencontainers/runc",
       "https://github.com/reni2study/Cloud-Native-Security2",
       "https://github.com/rosyrut/K8S-Security",
       "https://github.com/Srylax/safe-path",
@@ -40908,7 +40908,6 @@
     "poc": [
       "https://github.com/8-cm/kube-dump",
       "https://github.com/adavarski/HomeLab-k8s-DevSecOps-playground",
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md",
       "https://github.com/k1LoW/oshka",
       "https://github.com/Live-Hack-CVE/CVE-2021-32760"
     ]
@@ -61182,6 +61181,7 @@
   },
   {
     "cve": "CVE-2021-4032",
+    "desc": "CVE-2021-4034简单优化，以应对没有安装gcc和make的目标环境",
     "poc": [
       "https://github.com/EstamelGG/CVE-2021-4034-NoGCC"
     ]
@@ -61780,6 +61780,7 @@
       "https://github.com/makoto56/penetration-suite-toolkit",
       "https://github.com/manas3c/CVE-POC",
       "https://github.com/manoj3768/OSCP",
+      "https://github.com/MarcelloMorettoni/CVE-2021-4034",
       "https://github.com/marcosChoucino/CVE-2021-4034",
       "https://github.com/maxgfr/awesome-stars",
       "https://github.com/mebeim/CVE-2021-4034",
@@ -61858,6 +61859,7 @@
       "https://github.com/phprogrammer86/CEH---NOTES",
       "https://github.com/phvilasboas/CVE-2021-4034",
       "https://github.com/Pinkish-Warrior/local",
+      "https://github.com/Pinkish-Warrior/pwnkit-privesc-writeup",
       "https://github.com/Pixailz/CVE-2021-4034",
       "https://github.com/Plethore/CVE-2021-4034",
       "https://github.com/plzheheplztrying/cve_monitor",
@@ -62377,6 +62379,7 @@
   },
   {
     "cve": "CVE-2021-4043",
+    "desc": "CVE-2021-4034",
     "poc": [
       "https://github.com/gpac/gpac/commit/64a2e1b799352ac7d7aad1989bc06e7b0f2b01db",
       "https://packetstorm.news/files/id/180051",
@@ -62490,7 +62493,6 @@
   },
   {
     "cve": "CVE-2021-4044",
-    "desc": "This repo contain builders of cab file, html file, and docx file for CVE-2021-40444 exploit",
     "poc": [
       "https://github.com/Alexcot25051999/CVE-2021-40444",
       "https://github.com/aslitsecurity/CVE-2021-40444_builders",
@@ -62773,7 +62775,6 @@
   },
   {
     "cve": "CVE-2021-4045",
-    "desc": "🔐 \"PWNTAPO: Unveiling Command Injection in TP-Link Tapo C200 Cameras (\u003c= v1.1.16 Build 211209)\" 🔓",
     "poc": [
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/37979.txt",
       "http://packetstormsecurity.com/files/168472/TP-Link-Tapo-c200-1.1.15-Remote-Code-Execution.html",
@@ -65211,8 +65212,7 @@
     "poc": [
       "https://github.com/containerd/containerd/commit/5b46e404f6b9f661a205e28d59c982d3634148f8",
       "https://github.com/8-cm/kube-dump",
-      "https://github.com/adavarski/HomeLab-k8s-DevSecOps-playground",
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md"
+      "https://github.com/adavarski/HomeLab-k8s-DevSecOps-playground"
     ]
   },
   {
@@ -76316,7 +76316,7 @@
       "https://github.com/atesemre/awesome-cloud-native-security",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/Metarget/awesome-cloud-native-security",
-      "https://github.com/opencontainers/runc/security/advisories/GHSA-g2c3-j8g3-7gpw"
+      "https://github.com/opencontainers/runc"
     ]
   },
   {
@@ -76900,8 +76900,7 @@
       "https://github.com/containerd/containerd/commit/a731039238c62be081eb8c31525b988415745eea",
       "https://github.com/dweomer/containerd/commit/f7f08f0e34fb97392b0d382e58916d6865100299",
       "https://github.com/containerd/containerd/issues/6194",
-      "https://github.com/adavarski/HomeLab-k8s-DevSecOps-playground",
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md"
+      "https://github.com/adavarski/HomeLab-k8s-DevSecOps-playground"
     ]
   },
   {
@@ -78577,6 +78576,7 @@
       "https://github.com/0xAll3nC/Automating-Log4j-Exploitation-using-Python",
       "https://github.com/0xAll3nC/Exploiting-the-Log4j-Vulnerability-A-Step-by-Step-Guide",
       "https://github.com/0xalwayslucky/log4j-polkit-poc",
+      "https://github.com/0xBlackash/CVE-2021-44228",
       "https://github.com/0xCyberY/CVE-T4PDF",
       "https://github.com/0xDexter0us/Log4J-Scanner",
       "https://github.com/0xfoysal/Tools",

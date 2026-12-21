@@ -25507,7 +25507,6 @@
     "poc": [
       "https://github.com/containerd/containerd/commit/0c314901076a74a7b797a545d2f462285fdbb8c4",
       "https://github.com/8-cm/kube-dump",
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md",
       "https://github.com/Live-Hack-CVE/CVE-2023-25153"
     ]
   },
@@ -25732,7 +25731,6 @@
       "https://github.com/advisories/GHSA-4wjj-jwc9-2x96",
       "https://github.com/advisories/GHSA-fjm8-m7m6-2fjp",
       "https://github.com/advisories/GHSA-phjr-8j92-w5v7",
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md",
       "https://github.com/Live-Hack-CVE/CVE-2023-25173",
       "https://github.com/moby/moby/blob/v26.0.2/daemon/images/image_history.go#L48"
     ]
@@ -27829,7 +27827,7 @@
     "poc": [
       "https://github.com/opencontainers/runc/commit/0d62b950e60f6980b54fe3bafd9a9c608dc1df17",
       "https://github.com/8-cm/kube-dump",
-      "https://github.com/opencontainers/runc/security/advisories/GHSA-g2c3-j8g3-7gpw"
+      "https://github.com/opencontainers/runc"
     ]
   },
   {
@@ -28416,7 +28414,6 @@
   },
   {
     "cve": "CVE-2023-2598",
-    "desc": "A data-only attack based on CVE-2024-0582",
     "poc": [
       "https://github.com/0xor0ne/awesome-list",
       "https://github.com/101010zyl/CVE-2024-0582",
@@ -37933,7 +37930,7 @@
       "https://github.com/8-cm/kube-dump",
       "https://github.com/ctrsploit/ctrsploit",
       "https://github.com/docker-library/faq",
-      "https://github.com/opencontainers/runc/security/advisories/GHSA-g2c3-j8g3-7gpw",
+      "https://github.com/opencontainers/runc",
       "https://github.com/ssst0n3/my_vulnerabilities",
       "https://github.com/ssst0n3/ssst0n3"
     ]
@@ -55291,14 +55288,14 @@
     "cve": "CVE-2023-34251",
     "poc": [
       "https://github.com/getgrav/grav/commit/9d01140a63c77075ef09b26ef57cf186138151a5",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2023-34252",
     "poc": [
       "https://github.com/getgrav/grav/commit/244758d4383034fe4cd292d41e477177870b65ec",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -55306,7 +55303,7 @@
     "poc": [
       "https://github.com/getgrav/grav/commit/71bbed12f950de8335006d7f91112263d8504f1b",
       "https://github.com/getgrav/grav/commit/9d6a2dba09fd4e56f5cdfb9a399caea355bfeb83",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -55716,7 +55713,7 @@
     "poc": [
       "https://github.com/getgrav/grav/commit/8c2c1cb72611a399f13423fc6d0e1d998c03e5c8",
       "https://github.com/getgrav/grav/commit/9d6a2dba09fd4e56f5cdfb9a399caea355bfeb83",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp",
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174",
       "https://github.com/twigphp/Twig/blob/2.x/CHANGELOG"
     ]
   },
@@ -55755,7 +55752,7 @@
     "cve": "CVE-2023-34452",
     "poc": [
       "https://github.com/cyb3r-w0lf/nuclei-template-collection",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -61619,6 +61616,7 @@
   },
   {
     "cve": "CVE-2023-36884",
+    "desc": "Recent Campaign abusing CVE-2023-36884",
     "poc": [
       "http://seclists.org/fulldisclosure/2023/Jul/43",
       "https://github.com/aleff-github/aleff-github",
@@ -64170,7 +64168,7 @@
     "poc": [
       "https://github.com/getgrav/grav/commit/71bbed12f950de8335006d7f91112263d8504f1b",
       "https://github.com/getgrav/grav/commit/b4c62101a43051fc7f5349c7d0a5b6085375c1d7",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -67012,6 +67010,7 @@
   },
   {
     "cve": "CVE-2023-3881",
+    "desc": "CVE-2017-0144 (Eternal Blue) | CVE-2023-3881 | CVE-2011-2523",
     "poc": [
       "https://github.com/AnugiArrawwala/CVE-Research",
       "https://github.com/E1CHO/cve_hub/blob/main/clinics%20patient%20management%20system/clinics-patient-management-system%20vlun2.pdf",
@@ -82507,6 +82506,7 @@
   },
   {
     "cve": "CVE-2023-44604",
+    "desc": "Exploitation of CVE-2023-44604. Using a Kali Linux VM (attacker) and a Debian 11 server VM (victim)",
     "poc": [
       "https://github.com/KlaasStessens/CVE-2023-46604"
     ]
@@ -85669,7 +85669,6 @@
   },
   {
     "cve": "CVE-2023-45866",
-    "desc": "Exploits Tested in Mi A2 Lite and Realme 2 pro",
     "poc": [
       "http://seclists.org/fulldisclosure/2023/Dec/9",
       "http://seclists.org/fulldisclosure/2023/Dec/7",
@@ -88843,6 +88842,7 @@
       "https://github.com/mranv/honeypot.rs",
       "https://github.com/mrpentst/CVE-2023-46604",
       "https://github.com/Mudoleto/Broker_ApacheMQ",
+      "https://github.com/Muhkhoirisma/openwire-writeup",
       "https://github.com/muneebaashiq/MBProjects",
       "https://github.com/myonggyu/whs",
       "https://github.com/Navya240/intel471-threat-hunting-cve-2023-46604",
@@ -97215,6 +97215,7 @@
       "https://github.com/Ostorlab/KEV",
       "https://github.com/Ostorlab/known_exploited_vulnerbilities_detectors",
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
+      "https://github.com/Sead-code/cloudy-owncloud-cve-2023-49103",
       "https://github.com/Szwendacz99/Securing-Linux-Containers",
       "https://github.com/tanjiti/sec_profile",
       "https://github.com/xchg-rax-rax/CVE-2023-49103_scanner",

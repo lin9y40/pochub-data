@@ -93,6 +93,7 @@
     "desc": "An automated exploit for CVE-2026-0073 (Android ADB TLS Auth Bypass). Features a built-in mDNS/Zeroconf scanner to instantly discover randomized Wireless Debugging ports on Android 13+ and establishes a fully interactive raw PTY shell.",
     "poc": [
       "https://github.com/0xbinder/CVE-2026-0073",
+      "https://github.com/0xBlackash/CVE-2026-0073",
       "https://github.com/achrafzaryouh/CVE-2026-0073",
       "https://github.com/adityatelange/poc-CVE-2026-0073",
       "https://github.com/aye468448-eng/CVE-2026-0073-Android-adbd-authentication-bypass",
@@ -154,6 +155,7 @@
     "cve": "CVE-2026-0257",
     "desc": "Palo Alto Networks PAN-OS contains an authentication bypass caused by flaws in the GlobalProtect portal and gateway, letting attackers establish unauthorized VPN connections, exploit requires network access to the portal or gateway.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-0257",
       "https://github.com/achrafzaryouh/CVE-2026-0257",
       "https://github.com/akashsingh0454/CVE-2026-0257-PoC",
       "https://github.com/Ez4rd1x1/CVE-2026-0257",
@@ -196,6 +198,7 @@
     "cve": "CVE-2026-0300",
     "desc": "CVE-2026-0300",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-0300",
       "https://github.com/achrafzaryouh/CVE-2026-0300",
       "https://github.com/lu4m575/CVE-2026-0300",
       "https://github.com/matad0r-maghribi/CVE-2026-0300-PANOS",
@@ -1209,6 +1212,7 @@
     "cve": "CVE-2026-0770",
     "desc": "Langflow versions up to and including 1.7.3 contain a remote code\n          execution vulnerability in the `validate` endpoint where unsanitized\n          values in `exec_globals`/`code` allow an attacker to execute arbitrary\n          Python code. This module abuses the `/api/v1/auto_login` (or\n          `/api/v1/login`) and `/api/v1/validate/code` endpoints to execute an\n          arbitrary Metasploit command payload.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-0770",
       "https://github.com/0xgh057r3c0n/CVE-2026-0770",
       "https://github.com/achrafzaryouh/CVE-2026-0770",
       "https://github.com/affix/CVE-2026-0770-PoC",
@@ -3900,25 +3904,25 @@
   {
     "cve": "CVE-2026-100667",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-100668",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-100669",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-100670",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-100670/poc.py"
@@ -3928,7 +3932,7 @@
     "cve": "CVE-2026-100671",
     "poc": [
       "https://github.com/canhieu/cve-2026-100671-poc",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-100671/poc.py"
@@ -3937,13 +3941,13 @@
   {
     "cve": "CVE-2026-100672",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-100673",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-100673/poc.py"
@@ -6566,6 +6570,7 @@
     "cve": "CVE-2026-101767",
     "desc": "CVE-2026-101767",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-101767",
       "https://github.com/achrafzaryouh/CVE-2026-101767",
       "https://github.com/seck19/CVE-2026-101767-POC",
       "https://github.com/shivrajem/ebs-cve-2026-101767-check",
@@ -6766,7 +6771,7 @@
   {
     "cve": "CVE-2026-101861",
     "poc": [
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ]
   },
   {
@@ -18155,6 +18160,7 @@
     "desc": "An OS Command Injection vulnerability in Ivanti Sentry before the R10.5.2, R10.6.2 and R10.7.1 versions allows a remote unauthenticated user to achieve root-level remote code execution",
     "poc": [
       "https://github.com/01xJB/CVE-2026-10520-POC",
+      "https://github.com/0xBlackash/CVE-2026-10520",
       "https://github.com/achrafzaryouh/CVE-2026-10520",
       "https://github.com/emilliewatson96/spryCVE-2026-10520",
       "https://github.com/error-inside/CVE-2026-10520",
@@ -19273,6 +19279,7 @@
       "https://github.com/hasankokk/NemesIISGuard",
       "https://github.com/hashgraph-online/cve-2026-105519-iis-forms-auth-bypass",
       "https://github.com/hazartaspinar/IIS-Exploit-Pack",
+      "https://github.com/kayabaguette/cve-2026-105519",
       "https://github.com/kediadz/IIS-Shield",
       "https://github.com/leetnooblet/iis-oob-pdq",
       "https://github.com/litobro/CVE-2026-105519_check",
@@ -19839,7 +19846,7 @@
       "https://github.com/langflow-ai/langflow/pull/12290",
       "https://github.com/langflow-ai/langflow/pull/14036",
       "https://github.com/Iceman2050/mcp-patch-gap-scanner",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4",
+      "https://github.com/langflow-ai/langflow",
       "https://github.com/PersiaF04/hacktheheck-cve-2026-105697"
     ]
   },
@@ -19848,7 +19855,7 @@
     "poc": [
       "https://github.com/langflow-ai/langflow/commit/fb3d6ec90b1e4d52eaa40915a64b1f86b6542f55",
       "https://github.com/langflow-ai/langflow/pull/13153",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ]
   },
   {
@@ -19857,7 +19864,7 @@
       "https://github.com/langflow-ai/langflow/commit/b8fe970493fd5fb2e1fc71dfccc79f90b76058fa",
       "https://github.com/langflow-ai/langflow/commit/f0fd436fe9829192ee550e6cb46961a01dd37032",
       "https://github.com/langflow-ai/langflow/pull/12818",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ]
   },
   {
@@ -19928,7 +19935,7 @@
     "poc": [
       "https://github.com/langflow-ai/langflow/commit/efbc4a16e639409d938a4883463d27ef0bc637a0",
       "https://github.com/langflow-ai/langflow/pull/12290",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-105740.yaml"
@@ -19940,7 +19947,7 @@
       "https://github.com/langflow-ai/langflow/commit/1f39a4b9d62c9dfa1b21fa7f85e23a180c351b72",
       "https://github.com/langflow-ai/langflow/commit/94859df33acd70b2a1f816e26d68f5e89a7e5639",
       "https://github.com/langflow-ai/langflow/pull/13915",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ]
   },
   {
@@ -21806,6 +21813,7 @@
     "cve": "CVE-2026-106173",
     "desc": "CVE-2026-106173",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-106173",
       "https://github.com/achrafzaryouh/CVE-2026-106173",
       "https://github.com/Ghost-Bx1/fortinet-exploits",
       "https://github.com/horizon3ai/CVE-2026-106173",
@@ -23433,6 +23441,7 @@
     "cve": "CVE-2026-10701",
     "desc": "CVE-2026-10701",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-10701",
       "https://github.com/achrafzaryouh/CVE-2026-10701",
       "https://github.com/t3chnorv/CVE-2026-10701"
     ]
@@ -32335,91 +32344,91 @@
   {
     "cve": "CVE-2026-109312",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-109313",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-109314",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-109315",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-109316",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-109317",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-109318",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-109319",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-109320",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-109321",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-109322",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-109323",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-109324",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-109325",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-109326",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -33593,6 +33602,7 @@
       "https://github.com/0k1dok1/CVE-2026-109618-CHECK",
       "https://github.com/0ldbaby/php2shell",
       "https://github.com/0x4148/CVE-2026-109618-php2shell-lab",
+      "https://github.com/0xBlackash/CVE-2026-109618",
       "https://github.com/0xgeoo/PHP2SHELL-TRYHACKME-WALKTHROUGH",
       "https://github.com/0xgh057r3c0n/PHP2shell",
       "https://github.com/0xgitpushpray/php2shell",
@@ -41666,6 +41676,7 @@
     "desc": "A buffer overflow vulnerability in the Brotli decoder (c/dec/decode.c) in Google Brotli versions 1.0.3 through 1.2.0 on all platforms allows a remote unauthenticated attacker to corrupt adjacent decoder state memory, disclose sensitive memory contents, cause a denial of service, or potentially execute arbitrary code using a crafted Brotli-compressed stream. Users need to update any Brotli libraries or binaries between 1.0.3 through 1.2.0 to the latest available version: 1.0.10 or 1.1.1 or 1.2.1.",
     "poc": [
       "https://github.com/dotnet/announcements/issues/494",
+      "https://github.com/0xBlackash/CVE-2026-111497",
       "https://github.com/achrafzaryouh/CVE-2026-111497",
       "https://github.com/adachis/pillow-patched-brotli",
       "https://github.com/AdapptOnAzure/CVE-2026-111497-DotNetBrotliScan",
@@ -46017,25 +46028,25 @@
   {
     "cve": "CVE-2026-112779",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-112780",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-112781",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-112782",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -48888,6 +48899,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-114015",
+    "desc": "Backport of the CVE-2026-114015 BoringSSL leaf certificate validation fix to older iOS versions",
+    "poc": [
+      "https://github.com/iCrazeiOS/BoringSSLCertFix"
+    ]
+  },
+  {
     "cve": "CVE-2026-11402",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/0761a805906f82851ce908bb5ca4b3bec9bdccaa/nuclei-templates/2026/CVE-2026-11402-services_section-8e796458-acd4-4334-af1c-29c82f0791ac.yaml"
@@ -50102,7 +50120,7 @@
     "cve": "CVE-2026-11430",
     "poc": [
       "https://github.com/getgrav/grav/commit/694f1dae06d9061bbf0669c4291e3b206f998d71",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -50895,6 +50913,7 @@
     "cve": "CVE-2026-114595",
     "desc": "CVE-2026-114595",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-114595",
       "https://github.com/achrafzaryouh/CVE-2026-114595",
       "https://github.com/carneirofc/epics-base-vulnerability-detection-study",
       "https://github.com/t3chnorv/CVE-2026-114595"
@@ -51313,19 +51332,19 @@
   {
     "cve": "CVE-2026-114657",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-114658",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-114659",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -51339,7 +51358,7 @@
   {
     "cve": "CVE-2026-114660",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -51940,6 +51959,7 @@
     "poc": [
       "https://github.com/Azure/azure-functions-java-worker/issues/909",
       "https://github.com/chainguard-dev/cg-skills/pull/17",
+      "https://github.com/0xBlackash/CVE-2026-114938",
       "https://github.com/achrafzaryouh/CVE-2026-114938",
       "https://github.com/AdeelAhmedKhan/spring-boot-corretto-patched",
       "https://github.com/Ademking/java4shell",
@@ -52061,6 +52081,7 @@
     "cve": "CVE-2026-11499",
     "desc": "CVE-2026-11499",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-11499",
       "https://github.com/achrafzaryouh/CVE-2026-11499",
       "https://github.com/ssaaaa1234/Tenda-HG10-formDOMAINBLK-stack-overflow-2",
       "https://github.com/t3chnorv/CVE-2026-11499"
@@ -53469,7 +53490,7 @@
     "poc": [
       "https://github.com/checkpoint-restore/criu/security/advisories/GHSA-7ww7-53q2-wrwx",
       "https://github.com/containers/crun/security/advisories/GHSA-2mxx-58qc-p466",
-      "https://github.com/opencontainers/runc/security/advisories/GHSA-g2c3-j8g3-7gpw"
+      "https://github.com/opencontainers/runc"
     ]
   },
   {
@@ -55471,7 +55492,7 @@
     "cve": "CVE-2026-116019",
     "poc": [
       "https://github.com/getgrav/grav/commit/4d9e3935f6b79cc1a157914554ccca6066a16f87",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -57202,6 +57223,7 @@
     "cve": "CVE-2026-11645",
     "desc": "CVE-2026-11645",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-11645",
       "https://github.com/achrafzaryouh/CVE-2026-11645",
       "https://github.com/emlinhax/CVE-2026-11645-poc",
       "https://github.com/fevar54/CVE-2026-11645-Out-of-bounds-Read-Write",
@@ -58739,6 +58761,7 @@
     "poc": [
       "https://github.com/signalwire/freeswitch/commit/7015f6a73ab3d67fed5fbfc277ecfb88a74c2a86",
       "https://github.com/signalwire/freeswitch/pull/3135",
+      "https://github.com/0xBlackash/CVE-2026-116779",
       "https://github.com/achrafzaryouh/CVE-2026-116779",
       "https://github.com/al4n4n/CVE-2026-116779",
       "https://github.com/DeathShotXD/SIP2Shell",
@@ -60342,7 +60365,7 @@
     "cve": "CVE-2026-117604",
     "poc": [
       "https://github.com/getgrav/grav/commit/4d9fca043f990a818d65cea61c928203b9e19641",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -63803,7 +63826,7 @@
   {
     "cve": "CVE-2026-119101",
     "poc": [
-      "https://github.com/opencontainers/runc/security/advisories/GHSA-g2c3-j8g3-7gpw"
+      "https://github.com/opencontainers/runc"
     ]
   },
   {
@@ -66912,7 +66935,7 @@
     "cve": "CVE-2026-11982",
     "poc": [
       "https://github.com/getgrav/grav-plugin-api/commit/b8ca62eddb7dbea92075a78b1c0a507f03d66d4a",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp",
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174",
       "https://github.com/getgrav/grav-plugin-api"
     ]
   },
@@ -71514,6 +71537,7 @@
     "cve": "CVE-2026-121529",
     "desc": "CVE-2026-121529",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-121529",
       "https://github.com/achrafzaryouh/CVE-2026-121529",
       "https://github.com/Ghost-Bx1/fortinet-exploits",
       "https://github.com/googlesky/CVE-2026-121529",
@@ -74942,13 +74966,14 @@
   },
   {
     "cve": "CVE-2026-123007",
-    "desc": " Docker-based reproduction of CVE-2026-123007",
+    "desc": "CVE-2026-123007",
     "poc": [
       "https://github.com/nginx/nginx/commit/b89c4100bf6762a45e4a6463eaf4b70368277c94",
       "https://github.com/Azure/aks-app-routing-operator/issues/623",
       "https://github.com/nginx/nginx/issues/2002",
       "https://github.com/openresty/openresty/issues/1165",
       "https://github.com/chainguard-forks/ingress-nginx/pull/69",
+      "https://github.com/0xBlackash/CVE-2026-123007",
       "https://github.com/0xcypher110/nginx2root_lab",
       "https://github.com/0xnrg/CVE-2026-123007",
       "https://github.com/0xsaju/nginx-exploits",
@@ -75417,6 +75442,7 @@
       "https://github.com/openssh/openssh-portable/commit/4353fdc43ef646c43a8dda7025cc1a898caf1482",
       "https://github.com/panubo/docker-sshd/issues/93",
       "https://github.com/google/goonami-scanner/pull/277",
+      "https://github.com/0xBlackash/CVE-2026-123158",
       "https://github.com/0xsyr0/CVE-2026-123158-POC",
       "https://github.com/achrafzaryouh/CVE-2026-123158",
       "https://github.com/aciddust/CVE-2026-123158-LAB",
@@ -76214,6 +76240,7 @@
     "cve": "CVE-2026-123488",
     "desc": "Craft CMS \u003c 4.18.9, \u003c 5.11.2 contain an unauthenticated SQL injection caused by unsanitized concatenation of the attribute parameter in the element search endpoint, letting remote attackers read and write the database to gain administrator access, exploit requires no authentication.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-123488",
       "https://github.com/achrafzaryouh/CVE-2026-123488",
       "https://github.com/craftcms/cms/blob/master/CHANGELOG-v3.md",
       "https://github.com/dinosn/CVE-2026-123488-CraftCMS-Lab",
@@ -78797,6 +78824,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-124096",
+    "desc": "Free read-only checks for SharePoint Server CVE-2026-124096 (KB5002953): on-server PowerShell + remote version check. By Raiko IT.",
+    "poc": [
+      "https://github.com/raikoit/CVE-2026-124096-sharepoint-check"
+    ]
+  },
+  {
     "cve": "CVE-2026-12411",
     "poc": [
       "https://github.com/canonical/lxd/pull/18585",
@@ -79512,7 +79546,7 @@
   {
     "cve": "CVE-2026-124434",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -80559,6 +80593,7 @@
       "https://github.com/django/django/commit/6b5d29eae050ac7cf72cc5a407d2094ad8e83789",
       "https://github.com/django/django/commit/a3934abd4c0d43430efec34d6ae933794df2c2f5",
       "https://github.com/django/django/commit/b70d098878ae1a65fa2377be776610500ff44336",
+      "https://github.com/0xBlackash/CVE-2026-124827",
       "https://github.com/achrafzaryouh/CVE-2026-124827",
       "https://github.com/Christbowel/CVE-2026-124827-POC",
       "https://github.com/flexEST/django4shell-checker",
@@ -80603,6 +80638,7 @@
     "cve": "CVE-2026-12485",
     "desc": "CVE-2026-12485",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-12485",
       "https://github.com/achrafzaryouh/CVE-2026-12485",
       "https://github.com/t3chnorv/CVE-2026-12485"
     ]
@@ -82514,6 +82550,7 @@
     "cve": "CVE-2026-125350",
     "desc": "CVE-2026-125350",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-125350",
       "https://github.com/achrafzaryouh/CVE-2026-125350",
       "https://github.com/al4n4n/CVE-2026-125350",
       "https://github.com/carlosmenezes0209-rgb/CVE-2026-125350-poc",
@@ -82861,9 +82898,10 @@
   },
   {
     "cve": "CVE-2026-125396",
-    "desc": "CVE-2026-125396(upload2shell) bomb fuzz exploit",
+    "desc": "CVE-2026-125396",
     "poc": [
       "https://github.com/ArtifexSoftware/ghostpdl/commit/1484854e0c8ddfda1baa4ad4cd965b8a9790aa81",
+      "https://github.com/0xBlackash/CVE-2026-125396",
       "https://github.com/9bie/CVE-2026-125396-bomb",
       "https://github.com/achrafzaryouh/CVE-2026-125396",
       "https://github.com/ArtifexSoftware/ghostpdl/blob/master/doc/News.html",
@@ -83262,6 +83300,12 @@
     "cve": "CVE-2026-12563",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/0761a805906f82851ce908bb5ca4b3bec9bdccaa/nuclei-templates/2026/CVE-2026-12563-educavo-f4fd8613-d24e-4d45-9d4c-a802b4c7a8ca.yaml"
+    ]
+  },
+  {
+    "cve": "CVE-2026-125632",
+    "poc": [
+      "https://github.com/Dannners/CVE-2026-125632_POC"
     ]
   },
   {
@@ -85585,7 +85629,7 @@
   {
     "cve": "CVE-2026-126294",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -87322,6 +87366,7 @@
     "desc": "CVE-2026-126714",
     "poc": [
       "https://github.com/semgrep/detection-scripts/pull/14",
+      "https://github.com/0xBlackash/CVE-2026-126714",
       "https://github.com/achrafzaryouh/CVE-2026-126714",
       "https://github.com/alvm/php2shell-eol-backport",
       "https://github.com/bimajunestifa/phpAfterShell",
@@ -88764,6 +88809,7 @@
     "cve": "CVE-2026-127148",
     "desc": "CVE-2026-127148",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-127148",
       "https://github.com/achrafzaryouh/CVE-2026-127148",
       "https://github.com/Christbowel/CVE-2026-127148-POC",
       "https://github.com/dinosn/cve-2026-127148-poc",
@@ -89324,6 +89370,7 @@
     "cve": "CVE-2026-127507",
     "desc": "Oracle Database 19.3-19.32, 21.3-21.24 and 23.4.0-23.26.3 contains a memory corruption in the XML DB AWS authorization parser caused by an unchecked username length, letting unauthenticated attackers reach the flaw over TNS (PRESENTATION=HTTP) or the XDB HTTP port.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-127507",
       "https://github.com/achrafzaryouh/CVE-2026-127507",
       "https://github.com/al4n4n/achilles-heel",
       "https://github.com/bdziyi/CVE-2026-127507",
@@ -91347,6 +91394,7 @@
     "cve": "CVE-2026-128988",
     "desc": "CVE-2026-128988",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-128988",
       "https://github.com/achrafzaryouh/CVE-2026-128988",
       "https://github.com/centillex-labs/phpdec2026scan",
       "https://github.com/CyberTuz/CVE-2026-128988",
@@ -97401,19 +97449,19 @@
   {
     "cve": "CVE-2026-130733",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-130734",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-130735",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-130735/poc.py"
@@ -97422,7 +97470,7 @@
   {
     "cve": "CVE-2026-130736",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-130736/poc.py"
@@ -97431,19 +97479,19 @@
   {
     "cve": "CVE-2026-130737",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-130738",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-130739",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-130739/poc.py"
@@ -97452,13 +97500,13 @@
   {
     "cve": "CVE-2026-130740",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-130741",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-130741/poc.py"
@@ -97467,7 +97515,7 @@
   {
     "cve": "CVE-2026-130742",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-130742/poc.py"
@@ -97476,7 +97524,7 @@
   {
     "cve": "CVE-2026-130743",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-130743/poc.py"
@@ -97485,7 +97533,7 @@
   {
     "cve": "CVE-2026-130744",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-130744/poc.py"
@@ -97494,19 +97542,19 @@
   {
     "cve": "CVE-2026-130745",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-130746",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-130747",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-130747/poc.py"
@@ -97515,13 +97563,13 @@
   {
     "cve": "CVE-2026-130748",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-130749",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -100200,6 +100248,12 @@
     ]
   },
   {
+    "cve": "CVE-2026-132058",
+    "poc": [
+      "https://github.com/YongSheng109/CVE-2026-132058"
+    ]
+  },
+  {
     "cve": "CVE-2026-13206",
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-13206/poc.py"
@@ -100536,6 +100590,7 @@
     "cve": "CVE-2026-132165",
     "desc": "Drupal core versions at or below 10.6.21, from 11.0.0 through 11.3.21, and from 11.4.0 through 11.4.12 contain a missing authentication for critical function caused by incorrectly swallowing database exceptions in install_verify_database_ready(), letting remote unauthenticated attackers re-open the installer on live sites and achieve full system compromise.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-132165",
       "https://github.com/abraxas/drupal-install-takeover",
       "https://github.com/achrafzaryouh/CVE-2026-132165",
       "https://github.com/foxcornlab/drupal-installer-scanner",
@@ -101733,6 +101788,7 @@
     "desc": "CVE-2026-132825",
     "poc": [
       "https://github.com/semgrep/detection-scripts/pull/16",
+      "https://github.com/0xBlackash/CVE-2026-132825",
       "https://github.com/achrafzaryouh/CVE-2026-132825",
       "https://github.com/evenomn/CVE-2026-132825",
       "https://github.com/genaforvena/mishe-tauftauf2shell",
@@ -105382,7 +105438,7 @@
     "desc": "PoC for CVE-2026-134250 — Grav CMS Form Plugin Stored XSS Admin Panel (CVSS 8.0)",
     "poc": [
       "https://github.com/cveForge/CVE-2026-134250",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-134250/poc.py"
@@ -105391,13 +105447,13 @@
   {
     "cve": "CVE-2026-134251",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-134253",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-134253/poc.py"
@@ -112052,6 +112108,7 @@
     "cve": "CVE-2026-1357",
     "desc": "WPvivid Backup \u0026 Migration plugin for WordPress \u003c= 0.9.123 contains an unauthenticated arbitrary file upload vulnerability caused by improper error handling in RSA decryption and lack of path sanitization, letting unauthenticated attackers upload arbitrary PHP files and achieve remote code execution via wpvivid_action=send_to_site parameter.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-1357",
       "https://github.com/achrafzaryouh/CVE-2026-1357",
       "https://github.com/CVEs-Labs/CVE-2026-1357",
       "https://github.com/cybertechajju/CVE-2026-1357-POC",
@@ -117826,7 +117883,7 @@
     "desc": "Grav Form before 9.2.4: file upload destination could point into Twig template folders — uploaded Twig rendered as trusted code. Verbatim guard from 3daa9cb: accepted on vuln, refused on fixed",
     "poc": [
       "https://github.com/getgrav/grav-plugin-form/commit/3daa9cb66c43b6d472473dcbf0c312c8e66b1769",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp",
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174",
       "https://github.com/googlesky/CVE-2026-137305"
     ],
     "collections": [
@@ -117838,7 +117895,7 @@
     "desc": "Grav Admin before 1.10.65: forgot-password link built from request Host ignoring require_trusted_host — attacker captures admin reset token. Verbatim guard from 4d09bd8: poisoned on vuln, refused on fixed",
     "poc": [
       "https://github.com/getgrav/grav-plugin-admin/commit/4d09bd84ed1f7871e4a1a07a14eb11c33cafd5b9",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp",
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174",
       "https://github.com/googlesky/CVE-2026-137306"
     ]
   },
@@ -119582,6 +119639,7 @@
     "cve": "CVE-2026-137827",
     "desc": "CVE-2026-137827",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-137827",
       "https://github.com/achrafzaryouh/CVE-2026-137827",
       "https://github.com/basesixtythree/B63-POC-CVE-2026-137827",
       "https://github.com/dexteon/cve-2026-137827-apache-http2-poc",
@@ -123967,6 +124025,7 @@
       "https://github.com/vitejs/vite/commit/e5f23b60f0c46a906a60986faad88a5bd7611a15",
       "https://github.com/vitejs/vite/pull/24043",
       "https://github.com/vitejs/vite/pull/24044",
+      "https://github.com/0xBlackash/CVE-2026-140097",
       "https://github.com/achrafzaryouh/CVE-2026-140097",
       "https://github.com/al4n4n/achilles-heel",
       "https://github.com/foxcornlab/vite-scanner",
@@ -128622,6 +128681,7 @@
     "cve": "CVE-2026-142383",
     "desc": "Fortinet FortiWeb 7.2.12, 7.4.10 through 7.4.13, 7.6.5 through 7.6.9, and 8.0.2 through 8.0.5 allow an unauthenticated client to bypass the GUI API authentication guard through path confusion and forged request headers.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-142383",
       "https://github.com/achrafzaryouh/CVE-2026-142383",
       "https://github.com/ansonhsu-ai/fortiweb-cve-2026-142383-ste",
       "https://github.com/gagaltotal/CVE-2026-142383-poc",
@@ -129730,6 +129790,7 @@
       "https://github.com/0x0asif/CVE-2026-142748",
       "https://github.com/0x45dd/CVE-2026-142748",
       "https://github.com/0xahmetcan/nemesiis-wazuh-detection-lab",
+      "https://github.com/0xBlackash/CVE-2026-142748",
       "https://github.com/0xG10D/CVE-2026-142748",
       "https://github.com/0xgh057r3c0n/CVE-2026-142748",
       "https://github.com/0xh7ml/CVE-2026-142748",
@@ -134659,7 +134720,7 @@
   {
     "cve": "CVE-2026-145025",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-145025/poc.py"
@@ -134722,7 +134783,7 @@
   {
     "cve": "CVE-2026-145033",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -136847,8 +136908,9 @@
   },
   {
     "cve": "CVE-2026-145705",
-    "desc": "Offline, read-only IIS compromise triage for NemesIIS (CVE-2026-142748) and iis2bleed (CVE-2026-145705)",
+    "desc": "CVE-2026-145705",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-145705",
       "https://github.com/abcssm/iis-triage",
       "https://github.com/achrafzaryouh/CVE-2026-145705",
       "https://github.com/adilalperenciftci/nemesiis-census",
@@ -137305,8 +137367,9 @@
   },
   {
     "cve": "CVE-2026-145930",
-    "desc": "Page cache corruption in the Linux kTLS (tls) module: unprivileged LPE PoC (CVE-2026-145930), validated across 7 distro targets. Research use only.",
+    "desc": "CVE-2026-145930",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-145930",
       "https://github.com/34zY/DirtyWrap",
       "https://github.com/achrafzaryouh/CVE-2026-145930",
       "https://github.com/Anhydrite/dirtywrap",
@@ -144394,7 +144457,7 @@
   {
     "cve": "CVE-2026-150724",
     "poc": [
-      "https://github.com/vuln-1/vuln/blob/main/TOTOLINK/N600R_V4.3.0cu.7866_B20220506/report-2.md"
+      "https://github.com/vuln-1/vuln/blob/main/Tenda/i24v3.0_V3.0.0.8/report-1.md"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-150724/poc.py"
@@ -145160,7 +145223,8 @@
     "poc": [
       "https://github.com/0xVyper/CVE-2026-151070-PoC",
       "https://github.com/an00byss/php-CVE-2026-151070-checker",
-      "https://github.com/centillex-labs/phpdec2026scan"
+      "https://github.com/centillex-labs/phpdec2026scan",
+      "https://github.com/h0p3sf4ll/CVE-2026-151070-Remote-Check"
     ]
   },
   {
@@ -147791,6 +147855,7 @@
     "cve": "CVE-2026-15409",
     "desc": "This module exploits a Server-Side Request Forgery (SSRF)\n          vulnerability in the SonicWall SMA1000 WorkPlace wsproxy service to\n          access the internal Erlang distribution service.\n\n          After authenticating using the known Erlang distribution cookie, the\n          module invokes os:cmd/1 through Erlang RPC to execute arbitrary Unix\n          commands in the context of the vulnerable SMA service.\n\n          The check method performs a benign Erlang node RPC rather than\n          executing an operating system command.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-15409",
       "https://github.com/achrafzaryouh/CVE-2026-15409",
       "https://github.com/Ch4120N/CVE-2026-15409",
       "https://github.com/HORKimhab/CVE-2026-15409",
@@ -149838,7 +149903,7 @@
   {
     "cve": "CVE-2026-156090",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -149987,7 +150052,7 @@
   {
     "cve": "CVE-2026-156197",
     "poc": [
-      "https://github.com/vuln-1/vuln/blob/main/TOTOLINK/N600R_V4.3.0cu.7866_B20220506/report-2.md"
+      "https://github.com/vuln-1/vuln/blob/main/Tenda/i24v3.0_V3.0.0.8/report-1.md"
     ]
   },
   {
@@ -150071,13 +150136,13 @@
   {
     "cve": "CVE-2026-156231",
     "poc": [
-      "https://github.com/w0rkd4tt/Totolink/blob/main/2026/A3700R/01-unauthenticated-custom-cgi-install.md"
+      "https://github.com/w0rkd4tt/Totolink/blob/main/CVE-2025-52046/CVE-2025-52046.md"
     ]
   },
   {
     "cve": "CVE-2026-156232",
     "poc": [
-      "https://github.com/w0rkd4tt/Totolink/blob/main/2026/A3700R/01-unauthenticated-custom-cgi-install.md"
+      "https://github.com/w0rkd4tt/Totolink/blob/main/CVE-2025-52046/CVE-2025-52046.md"
     ]
   },
   {
@@ -150146,6 +150211,13 @@
     "cve": "CVE-2026-15631",
     "poc": [
       "https://github.com/fastify/fastify-http-proxy/security/advisories/GHSA-qv33-689p-2xq5"
+    ]
+  },
+  {
+    "cve": "CVE-2026-156317",
+    "desc": "Floci host filesystem access (CVE-2026-156317, CRITICAL): Lambda hot-reload S3Key accepts arbitrary host path. Differential: vuln mounts, fixed rejects. Includes lab, PoC, exploit.",
+    "poc": [
+      "https://github.com/googlesky/CVE-2026-156317"
     ]
   },
   {
@@ -163989,6 +164061,7 @@
     "desc": "This module exploits CVE-2026-20079, an authentication bypass in the\n          web interface of Cisco Secure Firewall Management Center (FMC). It\n          upgrades a boot-created machine session, obtains its session-specific\n          action token, writes a Makeself-compatible shell script, and executes\n          the selected command payload as root.\n\n          Exploitation requires the transient csm_processes startup session to\n          still exist. Normal authenticated activity or session cleanup may\n          remove that session, so an affected appliance may not be exploitable\n          at the time of testing. The underlying request sequence and\n          FIFO/netcat payload were tested against Cisco Secure FMC 10.0.1-1.",
     "poc": [
       "http://seclists.org/fulldisclosure/2026/Aug/80",
+      "https://github.com/0xBlackash/CVE-2026-20079",
       "https://github.com/achrafzaryouh/CVE-2026-20079",
       "https://github.com/CyberAuth/CVE-2026-20079",
       "https://github.com/DiegoArias008/CVE-2026-20079-checker",
@@ -164053,6 +164126,7 @@
     "cve": "CVE-2026-20127",
     "desc": "This module exploits an authentication bypass vulnerability (CVE-2026-20127)\n          in the Cisco Catalyst SD-WAN Controller (vSmart). The vdaemon DTLS control-plane\n          service fails to properly validate the verify_status byte in CHALLENGE_ACK_ACK\n          (msg_type=10) messages. The vbond_proc_challenge_ack_ack() handler reads an\n          attacker-controlled verify_status byte from the message body and, if non-zero,\n          sets the peer's authenticated flag to 1. Furthermore, the authentication gate in\n          vbond_proc_msg() exempts msg_type=10 from authentication checks, allowing an\n          unauthenticated peer to send this message.\n\n          An attacker can connect via DTLS 1.2 using a self-signed certificate (the server\n          performs no certificate validation at the handshake stage), skip the CHALLENGE_ACK\n          step, and send a forged CHALLENGE_ACK_ACK with verify_status=1 to become a trusted\n          peer without any legitimate credentials.\n\n          This module leverages the auth bypass to inject an SSH public key into the\n          vmanage-admin authorized_keys file via a VMANAGE_TO_PEER message, providing\n          persistent SSH access to the controller.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-20127",
       "https://github.com/abrahamsurf/sdwan-scanner-CVE-2026-20127",
       "https://github.com/achrafzaryouh/CVE-2026-20127",
       "https://github.com/anuththara2007-W/CVE-2026-20127-Exploit-Extension",
@@ -164078,6 +164152,7 @@
     "cve": "CVE-2026-20131",
     "desc": "An insecure deserialization flaw (CWE-502) in the web-based management interface lets attackers run arbitrary Java code by submitting crafted Java byte streams. Exploitation requires access to the management interface.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-20131",
       "https://github.com/achrafzaryouh/CVE-2026-20131",
       "https://github.com/basesixtythree/B63-POC-CVE-2026-20131",
       "https://github.com/Hassan-Pouladi/Cisco-FMC-honeypot",
@@ -164272,6 +164347,7 @@
     "cve": "CVE-2026-20245",
     "desc": "CVE-2026-20245",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-20245",
       "https://github.com/achrafzaryouh/CVE-2026-20245",
       "https://github.com/fevar54/CVE-2026-20245---Cisco-SD-WAN-Privilege-Escalation-Exploit",
       "https://github.com/HORKimhab/CVE-2026-20245",
@@ -164299,6 +164375,7 @@
     "cve": "CVE-2026-20253",
     "desc": "In Splunk Enterprise versions below 10.2.4 and 10.0.7, and Splunk Cloud Platform versions below 10.4.2604.3 and 10.2.2510.14, an unauthenticated user could create or truncate arbitrary files through a PostgreSQL sidecar service endpoint.\u003cbr\u003e\u003cbr\u003eThe vulnerability exists because the PostgreSQL sidecar service endpoint lacks authentication controls, allowing any network-reachable user to invoke file operations without credentials.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-20253",
       "https://github.com/achrafzaryouh/CVE-2026-20253",
       "https://github.com/fevar54/CVE-2026-20253-Splunk-Enterprise-Pre-Auth-RCE-",
       "https://github.com/Het-Kalariya/CVE-2026-20253",
@@ -165036,6 +165113,7 @@
     "cve": "CVE-2026-20841",
     "desc": "CVE-2026-20841",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-20841",
       "https://github.com/achrafzaryouh/CVE-2026-20841",
       "https://github.com/atiilla/CVE-2026-20841",
       "https://github.com/BTtea/CVE-2026-20841-PoC",
@@ -165786,7 +165864,7 @@
     "desc": "Langflow is a tool for building and deploying AI-powered agents and workflows. Prior to version 1.7.0.dev45, multiple critical API endpoints in Langflow are missing authentication controls. The issue allows any unauthenticated user to access sensitive user conversation data, transaction histories, and perform destructive operations including message deletion. This affects endpoints handling personal data and system operations that should require proper authorization.",
     "poc": [
       "https://github.com/langflow-ai/langflow/commit/3fed9fe1b5658f2c8656dbd73508e113a96e486a",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-21445.yaml"
@@ -166107,8 +166185,11 @@
   },
   {
     "cve": "CVE-2026-21509",
-    "desc": "POC for the Office vulnerability",
+    "desc": "CVE-2026-21509 is a critical bypass in the Microsoft Office OLE (Object Linking and Embedding) validation engine. While standard \"laminar\" exploits attempt to manipulate static COM objects, this repository utilizes Theorem 4.2 to achieve a speculative race-condition bypass of the Object Definition Rule (ODR).",
     "poc": [
+      "https://github.com/cyperdev/CTT-MICROSOFT-OFFICE-OLE-MANIFOLD-BYPASS-CVE-2026-21509",
+      "https://github.com/cyperdev/CTT-NFS-Vortex-RCE",
+      "https://github.com/cyperdev/SCTT-2026-33-0007-The-OLE-Vortex-Laminar-Bypass-",
       "https://github.com/DameDode/CVE-2026-21509-POC",
       "https://github.com/decalage2/detect_CVE-2026-21509",
       "https://github.com/gavz/CVE-2026-21509-PoC",
@@ -166182,6 +166263,7 @@
     "cve": "CVE-2026-21589",
     "desc": "This module exploits an unauthenticated path traversal in the web resource\n          component used by Jira, Confluence, and Bitbucket Data Center. The check\n          safely reads a protected application file to confirm CVE-2026-21589.\n\n          Jira Software fixes are 9.12.40, 10.3.26, and 11.3.12. Jira Service\n          Management fixes are 5.12.40, 10.3.26, and 11.3.12. Confluence fixes\n          are 9.2.26 and 10.2.19. Bitbucket fixes are 9.4.26, 10.2.8, and 10.5.1.\n\n          The default action reads an operator-selected file within the application\n          root. Jira and Confluence can also use disclosed Crowd settings to create\n          or select a user and add target access and administrator memberships.\n          Crowd must be reachable from Metasploit. The Crowd application must allow\n          user creation, membership changes, and optional group creation.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-21589",
       "https://github.com/achrafzaryouh/CVE-2026-21589",
       "https://github.com/BimBoxH4/CVE-2026-21589",
       "https://github.com/CompleteTech-Security/atlassian-cve-2026-21589-check",
@@ -166335,7 +166417,7 @@
     "cve": "CVE-2026-21643",
     "desc": "Fortinet FortiClientEMS version 7.4.4 and earlier contains an unauthenticated SQL injection vulnerability in the /api/v1/init_consts endpoint. The 'Site' HTTP header value is passed directly into the PostgreSQL search_path without sanitization, allowing remote unauthenticated attackers to inject arbitrary SQL commands. This can lead to information disclosure, database manipulation, or OS command execution when chained with PostgreSQL functions.",
     "poc": [
-      "https://github.com/0xBlackash/CVE-2026-21643/blob/main/cve-2026-21643.py",
+      "https://github.com/0xBlackash/CVE-2026-21643",
       "https://github.com/achrafzaryouh/CVE-2026-21643",
       "https://github.com/alirezac0/CVE-2026-21643",
       "https://github.com/t3chnorv/CVE-2026-21643"
@@ -166725,6 +166807,7 @@
     "cve": "CVE-2026-21858",
     "desc": "This module exploits CVE-2026-21858, a critical unauthenticated remote code execution vulnerability in n8n workflow automation platform versions 1.65.0 through 1.120.x. The vulnerability, dubbed \"Ni8mare\", is a content-type confusion flaw in webhook request handling that allows attackers to achieve arbitrary file read.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-21858",
       "https://github.com/achrafzaryouh/CVE-2026-21858",
       "https://github.com/Alhakim88/CVE-2026-21858",
       "https://github.com/Bannt08/Research-CVE-2026-21858",
@@ -167135,6 +167218,7 @@
     "desc": "CVE-2026-21962",
     "poc": [
       "https://github.com/Ashwesker/Ashwesker-CVE-2026-21962/issues/1",
+      "https://github.com/0xBlackash/CVE-2026-21962",
       "https://github.com/achrafzaryouh/CVE-2026-21962",
       "https://github.com/boroeurnprach/Ashwesker-CVE-2026-21962",
       "https://github.com/George0Papasotiriou/CVE-2026-21962-Oracle-HTTP-Server-WebLogic-Proxy-Plug-in-Critical-",
@@ -167861,6 +167945,7 @@
     "desc": "CVE-2026-22241",
     "poc": [
       "https://github.com/gunet/openeclass/commit/3f9d267b79812a4dd708bb1302339e6a5abe67d9",
+      "https://github.com/0xBlackash/CVE-2026-22241",
       "https://github.com/achrafzaryouh/CVE-2026-22241",
       "https://github.com/Ashifcoder/CVE-2026-22241",
       "https://github.com/CVEs-Labs/CVE-2026-22241",
@@ -169419,6 +169504,7 @@
     "cve": "CVE-2026-22557",
     "desc": "UniFi Network Application contains a path traversal vulnerability allowing a network attacker to access and manipulate files on the underlying system, potentially leading to account access, exploit requires network access.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-22557",
       "https://github.com/achrafzaryouh/CVE-2026-22557",
       "https://github.com/BishopFox/CVE-2026-22557-check",
       "https://github.com/gagaltotal/CVE-2026-22557-Path-Traversal-Ubiquti-UniFi",
@@ -170495,6 +170581,7 @@
     "cve": "CVE-2026-22812",
     "desc": "OpenCode versions prior to 1.0.216 contain an unauthenticated remote code execution vulnerability. The application exposes session and shell execution endpoints without proper authentication, allowing remote attackers to create sessions and execute arbitrary shell commands on the underlying server.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-22812",
       "https://github.com/0xgh057r3c0n/CVE-2026-22812",
       "https://github.com/achrafzaryouh/CVE-2026-22812",
       "https://github.com/anomalyco/opencode/security/advisories/GHSA-c83v-7274-4vgp",
@@ -170982,6 +171069,7 @@
     "cve": "CVE-2026-23111",
     "desc": "CVE-2026-23111",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-23111",
       "https://github.com/achrafzaryouh/CVE-2026-23111",
       "https://github.com/Baba01hacker666/CVE-2026-23111",
       "https://github.com/bakano98/cve-2026-23111-poc",
@@ -173408,6 +173496,7 @@
     "poc": [
       "https://github.com/0p5cur/CVE-2026-24061-POC",
       "https://github.com/0x7556/CVE-2026-24061",
+      "https://github.com/0xBlackash/CVE-2026-24061",
       "https://github.com/achrafzaryouh/CVE-2026-24061",
       "https://github.com/ahmadsadeeq/TelnetdBypass-",
       "https://github.com/akpmarcelin/CVE-2026-24061-lab",
@@ -177716,6 +177805,7 @@
     "poc": [
       "https://github.com/n8n-io/n8n/commit/7860896909b3d42993a36297f053d2b0e633235d",
       "https://github.com/n8n-io/n8n/commit/936c06cfc1ad269a89e8ef7f8ac79c104436d54b",
+      "https://github.com/0xBlackash/CVE-2026-25049",
       "https://github.com/achrafzaryouh/CVE-2026-25049",
       "https://github.com/n8n-io/n8n/security/advisories/GHSA-hvrx-jc5j-pg3w",
       "https://github.com/otakuliu/Expression-Sandbox-Escape-Simulation-Lab",
@@ -177882,6 +177972,7 @@
     "cve": "CVE-2026-25089",
     "desc": "CVE-2026-25089",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-25089",
       "https://github.com/achrafzaryouh/CVE-2026-25089",
       "https://github.com/HORKimhab/CVE-2026-25089",
       "https://github.com/t3chnorv/CVE-2026-25089"
@@ -180959,6 +181050,7 @@
   },
   {
     "cve": "CVE-2026-25676",
+    "desc": "Research and PoC for DLL search path hijacking (CWE-427) in the M-Track Duo HD 1.0.0 installer.",
     "poc": [
       "https://github.com/Nexxus67/cve-2026-25676"
     ]
@@ -181395,6 +181487,7 @@
     "cve": "CVE-2026-25769",
     "desc": "CVE-2026-25769",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-25769",
       "https://github.com/achrafzaryouh/CVE-2026-25769",
       "https://github.com/hakaioffsec/CVE-2026-25769",
       "https://github.com/Samres27/CVE-2026-25769---CVE-2026-25770",
@@ -184896,6 +184989,7 @@
     "cve": "CVE-2026-2699",
     "desc": "Customer Managed ShareFile Storage Zones Controller (SZC) contains an authentication bypass (Execution After Redirect) that allows unauthenticated attackers to access restricted configuration pages. This leads to changing system configuration and potential remote code execution.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-2699",
       "https://github.com/achrafzaryouh/CVE-2026-2699",
       "https://github.com/t3chnorv/CVE-2026-2699",
       "https://github.com/watchtowrlabs/watchTowr-vs-Progress-ShareFile-CVE-2026-2699"
@@ -188736,6 +188830,7 @@
     "cve": "CVE-2026-27876",
     "desc": "CVE-2026-27876",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-27876",
       "https://github.com/achrafzaryouh/CVE-2026-27876",
       "https://github.com/atiilla/CVE-2026-27876",
       "https://github.com/t3chnorv/CVE-2026-27876"
@@ -189193,7 +189288,7 @@
     "poc": [
       "https://github.com/langflow-ai/langflow/commit/d8c6480daa17b2f2af0b5470cdf5c3d28dc9e508",
       "https://github.com/Anon-Cyber-Team/CVE-2026-27966--RCE-in-Langflow",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4",
+      "https://github.com/langflow-ai/langflow",
       "https://github.com/shinthink/CVE-2026-27966"
     ],
     "msf": [
@@ -190987,6 +191082,7 @@
     "desc": "This module exploits an unauthenticated remote code execution vulnerability\n          in FreeScout \u003c= 1.8.206 (CVE-2026-28289). The sanitizeUploadedFileName()\n          function checks for dot-prefixed filenames before stripping Unicode format\n          characters (ZWSP U+200B), allowing .htaccess upload via email attachment.\n\n          A crafted email is sent via SMTP to a FreeScout mailbox. When fetched by\n          the IMAP/POP3 cron (typically every 60s), the ZWSP is stripped and the\n          attachment is stored as .htaccess. The file uses SetHandler to make itself\n          executable as PHP, achieving code execution when requested via HTTP.\n\n          Requires a valid mailbox email address and web-accessible attachment\n          storage (storage:link pointing to storage/app/).",
     "poc": [
       "https://github.com/freescout-help-desk/freescout/commit/f7bc16c56a6b13c06da52ad51fd666546b40818f",
+      "https://github.com/0xBlackash/CVE-2026-28289",
       "https://github.com/achrafzaryouh/CVE-2026-28289",
       "https://github.com/freescout-help-desk/freescout/security/advisories/GHSA-v8vc-cmf9-gg2c",
       "https://github.com/t3chnorv/CVE-2026-28289"
@@ -194939,7 +195035,7 @@
   {
     "cve": "CVE-2026-29924",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -196069,6 +196165,7 @@
     "cve": "CVE-2026-3055",
     "desc": "This module scans for a vulnerability that allows a remote, unauthenticated attacker to leak memory from a\n          target Citrix ADC server configured as a SAML IdP. The leaked memory is then scanned for session cookies\n          which can be hijacked if found.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-3055",
       "https://github.com/achrafzaryouh/CVE-2026-3055",
       "https://github.com/fevar54/CVE-2026-3055---Citrix-NetScaler-Memory-Overread-PoC",
       "https://github.com/fevar54/CVE-2026-3055-Scanner---Herramienta-de-Detecci-n",
@@ -198468,6 +198565,7 @@
     "cve": "CVE-2026-31402",
     "desc": "CVE-2026-31402",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-31402",
       "https://github.com/achrafzaryouh/CVE-2026-31402",
       "https://github.com/t3chnorv/CVE-2026-31402"
     ]
@@ -198516,6 +198614,7 @@
     "cve": "CVE-2026-31431",
     "desc": "CVE-2026-31431 is a logic flaw in the Linux kernel's authencesn AEAD template that, when reached via the\n          AF_ALG socket interface combined with splice(), allows an unprivileged local user to perform a controlled\n          4-byte write into the page cache of any readable file. Because the corrupted pages are never marked dirty, the\n          on-disk file is unchanged but the in-memory version is immediately visible system-wide, enabling local\n          privilege escalation by injecting shellcode into the page cache of a setuid-root binary such as /usr/bin/su.\n          The vulnerability was introduced by an in-place optimization in algif_aead.c (commit 72548b093ee3, 2017) and\n          affects essentially all major Linux distributions shipped since then until the fix in commit a664bf3d603d.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-31431",
       "https://github.com/0xer0/CVE-2026-31431-Copy-Fail-add-arm64",
       "https://github.com/0xFuffM3/CVE-2026-31431-CopyFail",
       "https://github.com/0xN7y/CVE-2026-31431",
@@ -198955,6 +199054,7 @@
     "cve": "CVE-2026-31635",
     "desc": "CVE-2026-31635",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-31635",
       "https://github.com/0xFuffM3/CVE-2026-31635-DirtyDecrypt",
       "https://github.com/achrafzaryouh/CVE-2026-31635",
       "https://github.com/Koshmare-Blossom/DirtyDecrypt-go",
@@ -202841,6 +202941,7 @@
     "cve": "CVE-2026-32475",
     "desc": "Elementor Pro plugin for WordPress in versions \u003c=4.2.1 is vulnerable to unauthenticated arbitrary file upload in the Forms module File Upload field. The validation() and process_field() methods iterate over submitted file entries with different early-exit logic for UPLOAD_ERR_NO_FILE entries. When an attacker submits two file parts for the same upload field — an empty first entry (blank filename triggering UPLOAD_ERR_NO_FILE) followed by a payload — validation() returns early after the empty entry without ever type-checking the payload, while process_field() only skips (continue) the empty entry and moves the payload to wp-content/uploads/elementor/forms/. The AJAX action elementor_pro_forms_send_form requires no authentication or nonce.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-32475",
       "https://github.com/4minx/CVE-2026-32475",
       "https://github.com/absholi7ly/Elementor-Pro-Unauthenticated-Arbitrary-File-Upload-to-RCE",
       "https://github.com/achrafzaryouh/CVE-2026-32475",
@@ -205802,6 +205903,7 @@
     "desc": "Langflow versions prior to 1.9.0 are susceptible to unauthenticated remote code execution through the\n          /api/v1/build_public_tmp/\u003cflow_id\u003e/flow endpoint. A remote and unauthenticated attacker can send crafted\n          HTTP requests to execute arbitrary code.",
     "poc": [
       "https://github.com/langflow-ai/langflow/commit/73b6612e3ef25fdae0a752d75b0fabd47328d4f0",
+      "https://github.com/0xBlackash/CVE-2026-33017",
       "https://github.com/1337or420/CVE-2026-33017-Langflow-RCE",
       "https://github.com/achrafzaryouh/CVE-2026-33017",
       "https://github.com/advisories/GHSA-rvqx-wpfh-mfx7",
@@ -205816,7 +205918,7 @@
       "https://github.com/Industri4l-H3ll-Xpl0it3rs/CVE-2026-33017-Langflow-RCE",
       "https://github.com/Jorrit-VM/CVE-2026-33017",
       "https://github.com/K3ysTr0K3R/CVE-2026-33017",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4",
+      "https://github.com/langflow-ai/langflow",
       "https://github.com/lxxexxbxx/CVE-2026-33017",
       "https://github.com/masterwok/PoC-CVE-2026-33017",
       "https://github.com/MaximilianoMeyer/CVE-2026-33017",
@@ -206091,7 +206193,7 @@
   {
     "cve": "CVE-2026-33053",
     "poc": [
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ]
   },
   {
@@ -207408,7 +207510,7 @@
     "cve": "CVE-2026-33309",
     "desc": "Langflow 1.2.0 through 1.8.1 contains an arbitrary file write vulnerability caused by bypass of filename validation in LocalStorageService, letting authenticated attackers write files anywhere on the host, leading to remote code execution.",
     "poc": [
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-33309.yaml"
@@ -208251,7 +208353,7 @@
     "cve": "CVE-2026-33475",
     "desc": "Security-research lab: reproduction of CVE-2026-33475 (GitHub Actions script injection via PR branch name in deploy-docs-draft.yml), snapshot of langflow-ai/langflow",
     "poc": [
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4",
+      "https://github.com/langflow-ai/langflow",
       "https://github.com/pvharmo2/gha-lab-9b5e3ccfbe"
     ]
   },
@@ -208325,7 +208427,7 @@
   {
     "cve": "CVE-2026-33484",
     "poc": [
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ]
   },
   {
@@ -208418,7 +208520,7 @@
     "cve": "CVE-2026-33497",
     "desc": "Langflow \u003c 1.7.1 contains a path traversal caused by insufficient filtering of folder_name and file_name parameters in download_profile_picture endpoint, letting attackers read secret_key across directories, exploit requires crafted request.",
     "poc": [
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-33497.yaml"
@@ -210020,7 +210122,7 @@
   {
     "cve": "CVE-2026-33760",
     "poc": [
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ]
   },
   {
@@ -210196,6 +210298,7 @@
     "cve": "CVE-2026-33825",
     "desc": "CVE-2026-33825",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-33825",
       "https://github.com/achrafzaryouh/CVE-2026-33825",
       "https://github.com/anasabugaddara-ux/defender-bluehammer-audit",
       "https://github.com/Bilal3755/Detecting_blue_hammer_vuln",
@@ -210405,7 +210508,7 @@
       "https://github.com/langflow-ai/langflow/blob/f7f4d1e70ba5eecd18162ec96f3571c2cfbcd1fc/src/backend/base/langflow/services/auth/utils.py#L39-L53",
       "https://github.com/langflow-ai/langflow/blob/f7f4d1e70ba5eecd18162ec96f3571c2cfbcd1fc/src/lfx/src/lfx/custom/validate.py#L441-L443",
       "https://github.com/langflow-ai/langflow/blob/f7f4d1e70ba5eecd18162ec96f3571c2cfbcd1fc/src/lfx/src/lfx/services/settings/auth.py#L71-L87",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ]
   },
   {
@@ -211240,7 +211343,7 @@
     "cve": "CVE-2026-34046",
     "poc": [
       "https://github.com/langflow-ai/langflow/pull/8956",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ]
   },
   {
@@ -211738,6 +211841,7 @@
     "desc": "NocoBase Workflow Script Node executes user-supplied JavaScript inside a Node.js vm sandbox with a custom require allowlist controlled by WORKFLOW_SCRIPT_MODULES env var. The console object passed into the sandbox context exposes host-realm WritableWorkerStdio stream objects via console._stdout and console._stderr. An authenticated attacker can traverse the prototype chain (console._stdout.constructor.constructor to Function to process to child_process) to escape the sandbox and achieve Remote Code Execution as root.",
     "poc": [
       "https://github.com/nocobase/nocobase/pull/8967",
+      "https://github.com/0xBlackash/CVE-2026-34156",
       "https://github.com/achrafzaryouh/CVE-2026-34156",
       "https://github.com/Dhananjayasj/CVE-2026-34156-NocoBase-Sandbox-Escape-via-Workflow-Execution-Vulnerability-",
       "https://github.com/nocobase/nocobase/blob/v2.2.5/packages/core/client/src/schema-component/antd/input/ReadPretty.tsx",
@@ -211943,6 +212047,7 @@
     "cve": "CVE-2026-34197",
     "desc": "Apache ActiveMQ exposes a Jolokia JMX-over-HTTP API at /api/jolokia/.\n          An authenticated attacker can invoke the addNetworkConnector() MBean\n          operation with a crafted URI that causes the broker to fetch a remote\n          Spring XML configuration over HTTP. The Spring XML instantiates a\n          ProcessBuilder bean that executes attacker-supplied OS commands.\n\n          Default credentials (admin:admin) are accepted by many installations.\n\n          Verified on docker image",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-34197",
       "https://github.com/achrafzaryouh/CVE-2026-34197",
       "https://github.com/asdasddqwdq29-a11y/CVE-2026-34197",
       "https://github.com/AtoposX-J/CVE-2026-34197-Apache-ActiveMQ-RCE",
@@ -214044,6 +214149,7 @@
     "cve": "CVE-2026-34724",
     "desc": "CVE-2026-34724",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-34724",
       "https://github.com/achrafzaryouh/CVE-2026-34724",
       "https://github.com/t3chnorv/CVE-2026-34724",
       "https://github.com/zammad/zammad/security/advisories/GHSA-m9ff-hjr3-93h4"
@@ -214827,6 +214933,7 @@
     "cve": "CVE-2026-34908",
     "desc": "UniFi OS devices contain an improper access control vulnerability caused by insufficient authorization checks, letting network attackers make unauthorized system changes, exploit requires network access.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-34908",
       "https://github.com/achrafzaryouh/CVE-2026-34908",
       "https://github.com/BishopFox/CVE-2026-34908-check",
       "https://github.com/t3chnorv/CVE-2026-34908"
@@ -216073,6 +216180,7 @@
     "cve": "CVE-2026-35273",
     "desc": "Oracle PeopleSoft PeopleTools 8.61 and 8.62 contain a remote code execution vulnerability in Updates Environment Management, letting unauthenticated network attackers fully compromise the system, exploit requires network access via HTTP.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-35273",
       "https://github.com/12hrformat/CVE-2026-35273-POC",
       "https://github.com/achrafzaryouh/CVE-2026-35273",
       "https://github.com/hashgraph-online/cve-2026-35273-fbijobs-peoplesoft-restore",
@@ -217485,6 +217593,7 @@
     "cve": "CVE-2026-35616",
     "desc": "Detects whether Fortinet hotfix FG-IR-26-099 for CVE-2026-35616 is missing by comparing behavioral responses from a certificate-authenticated endpoint. The template sends X-SSL-CLIENT-VERIFY: SUCCESS without certificate material and checks whether this spoofed header changes server behavior.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-35616",
       "https://github.com/achrafzaryouh/CVE-2026-35616",
       "https://github.com/Alaatk/CVE-2026-35616",
       "https://github.com/BishopFox/CVE-2026-35616-check",
@@ -225785,6 +225894,7 @@
     "cve": "CVE-2026-39808",
     "desc": "Fortinet FortiSandbox 4.4.0 through 4.4.8 contains a command injection caused by improper neutralization of special elements in OS commands, letting attackers execute unauthorized code or commands, exploit requires crafted input.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-39808",
       "https://github.com/achrafzaryouh/CVE-2026-39808",
       "https://github.com/error-inside/CVE-2026-39808",
       "https://github.com/Ghost-Bx1/fortinet-exploits",
@@ -225809,6 +225919,7 @@
     "cve": "CVE-2026-39813",
     "desc": "A path traversal vulnerability (CWE-24) in the FortiSandbox JRPC API is_valid_session() function allows an unauthenticated attacker to bypass authentication. The user-supplied session value is passed to os.path.join() without validation. A session of \"../../tmp/\" resolves to /tmp/, which always exists and has a recent mtime, so the session check succeeds. This grants unauthenticated access to read-only JRPC methods such as sys/status (version, hostname, serial number, and resource usage). Affects FortiSandbox 4.4.0 through 4.4.8 and 5.0.0 through 5.0.5. Fixed in 4.4.9 and 5.0.6 (FG-IR-26-112). The patched is_valid_session() accepts only 32-character hexadecimal session IDs.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-39813",
       "https://github.com/achrafzaryouh/CVE-2026-39813",
       "https://github.com/HORKimhab/CVE-2026-39813",
       "https://github.com/t3chnorv/CVE-2026-39813"
@@ -226640,6 +226751,7 @@
     "poc": [
       "https://github.com/marimo-team/marimo/commit/c24d4806398f30be6b12acd6c60d1d7c68cfd12a",
       "https://github.com/marimo-team/marimo/pull/9098",
+      "https://github.com/0xBlackash/CVE-2026-39987",
       "https://github.com/0xdeadroot/CVE-2026-39987-marimo-rce",
       "https://github.com/0xv01d/CVE-2026-39987",
       "https://github.com/1nt1m4cy/HTB-Cohort",
@@ -227433,6 +227545,7 @@
     "poc": [
       "https://github.com/axios/axios/commit/363185461b90b1b78845dc8a99a1f103d9b122a1",
       "https://github.com/axios/axios/pull/10660#issuecomment-4224168081",
+      "https://github.com/0xBlackash/CVE-2026-40175",
       "https://github.com/achrafzaryouh/CVE-2026-40175",
       "https://github.com/axios/axios/security/advisories/GHSA-hcpx-6fm6-wx23",
       "https://github.com/LeeKangHyun/axios-security-guide",
@@ -228409,6 +228522,7 @@
     "cve": "CVE-2026-40369",
     "desc": "CVE-2026-40369",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-40369",
       "https://github.com/achrafzaryouh/CVE-2026-40369",
       "https://github.com/CCELEND/CVE-2026-40369",
       "https://github.com/dbgbgtf1/cve-2026-40369-exploit",
@@ -228667,6 +228781,7 @@
     "cve": "CVE-2026-40487",
     "desc": "CVE-2026-40487",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-42208",
       "https://github.com/achrafzaryouh/CVE-2026-42208",
       "https://github.com/Astaruf/CVE-2026-40487",
       "https://github.com/gitroomhq/postiz-app",
@@ -231004,6 +231119,7 @@
     "desc": "Netlogon and CLDAP vulnerability research with a proof of concept.",
     "poc": [
       "https://github.com/0xABCD01/CVE-2026-41089",
+      "https://github.com/0xBlackash/CVE-2026-41089",
       "https://github.com/1posix/CVE-2026-41089-PoC",
       "https://github.com/achrafzaryouh/CVE-2026-41089",
       "https://github.com/ADScanPro/CVE-2026-41089-LongLogon",
@@ -231020,6 +231136,7 @@
     "cve": "CVE-2026-41091",
     "desc": "CVE-2026-41091",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-41091",
       "https://github.com/achrafzaryouh/CVE-2026-41091",
       "https://github.com/ridhinva/defender-privilege-escalation-scanner",
       "https://github.com/s4m98/RedSun-",
@@ -233141,6 +233258,7 @@
     "cve": "CVE-2026-41462",
     "desc": "CVE-2026-41462",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-41462",
       "https://github.com/achrafzaryouh/CVE-2026-41462",
       "https://github.com/t3chnorv/CVE-2026-41462"
     ]
@@ -233689,7 +233807,7 @@
     "cve": "CVE-2026-41579",
     "poc": [
       "https://github.com/opencontainers/runc/commit/864db8042dbb",
-      "https://github.com/opencontainers/runc/security/advisories/GHSA-g2c3-j8g3-7gpw"
+      "https://github.com/opencontainers/runc"
     ]
   },
   {
@@ -233901,9 +234019,10 @@
   },
   {
     "cve": "CVE-2026-41651",
-    "desc": "CVE-2026-41651 (Pack2TheRoot) - PackageKit D-Bus TOCTOU local privilege escalation, affected versions 1.0.2-1.3.4",
+    "desc": "CVE-2026-41651",
     "poc": [
       "https://github.com/PackageKit/PackageKit/blob/04057883189efa225a7c785591aa87cb299782f8/src/pk-transaction.c#L873-L882",
+      "https://github.com/0xBlackash/CVE-2026-41651",
       "https://github.com/0xDVRK/CVE-2026-41651",
       "https://github.com/0xv01d/CVE-2026-41651",
       "https://github.com/1nt1m4cy/HTB-Cohort",
@@ -234702,6 +234821,7 @@
     "poc": [
       "https://github.com/0dev1337/cpanelscanner",
       "https://github.com/0xabdoulaye/CPANEL-CVE-2026-41940",
+      "https://github.com/0xBlackash/CVE-2026-41940",
       "https://github.com/0xgh057r3c0n/CVE-2026-41940",
       "https://github.com/0xYuR1/CVE-2026-41940",
       "https://github.com/3tternp/CVE-2026-41940---cPanel-WHM-check",
@@ -235039,7 +235159,7 @@
     "desc": "Langflow Arbitrary Directory Deletion",
     "poc": [
       "https://github.com/EQSTLab/CVE-2026-42048",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ]
   },
   {
@@ -235722,6 +235842,7 @@
     "cve": "CVE-2026-42208",
     "desc": "This module detects BerriAI LiteLLM proxy servers affected by\n          CVE-2026-42208, an unauthenticated SQL injection. During API-key\n          verification the proxy interpolates the raw Authorization bearer value\n          into a PostgreSQL query (WHERE v.token = '\u003ctoken\u003e') without\n          parameterization. Because LiteLLM only hashes tokens that begin with\n          \"sk-\", a bearer value that does not start with \"sk-\" reaches the query\n          verbatim and is injectable. The failure path that performs the lookup is\n          reachable before authentication. Affected versions are 1.81.16 through\n          1.83.6 (fixed in 1.83.7).\n\n          The module confirms the flaw with a benign time-based check built on the\n          framework's PostgreSQL time-based blind SQL injection library. It issues a\n          request whose injected predicate sleeps only when a tautology is true and a\n          second request whose predicate never sleeps, and reports the target\n          vulnerable only when the first is delayed while the second returns promptly.\n          A server that is merely slow delays both requests and is not flagged. The\n          module does not read or exfiltrate data.\n\n          Detection requires the target to have provisioned at least one virtual\n          key. The injectable predicate sits in a WHERE clause that PostgreSQL\n          evaluates only against matching rows, so when the token table is empty\n          the pg_sleep never executes and the proxy appears (falsely) safe. Any\n          LiteLLM proxy in real use has issued keys; a freshly initialized proxy\n          with an empty token table may not respond to the time-based probe.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-42208",
       "https://github.com/achrafzaryouh/CVE-2026-42208",
       "https://github.com/BerriAI/litellm/security/advisories/GHSA-3cv6-jpf6-8222",
       "https://github.com/imjdl/CVE-2026-42208_lab",
@@ -237298,6 +237419,7 @@
     "cve": "CVE-2026-42530",
     "desc": "CVE-2026-42530",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-42530",
       "https://github.com/achrafzaryouh/CVE-2026-42530",
       "https://github.com/HORKimhab/CVE-2026-42530",
       "https://github.com/t3chnorv/CVE-2026-42530",
@@ -237558,6 +237680,7 @@
     "desc": "phpVMS \u003c 7.0.6 contains an authentication bypass caused by unauthenticated access to a legacy import feature, letting unauthenticated attackers access restricted functionality, exploit requires no special privileges.",
     "poc": [
       "https://github.com/phpvms/phpvms/commit/f59ba8e0e8fc25c60c3faf14e526cfd49df3f7dc",
+      "https://github.com/0xBlackash/CVE-2026-42569",
       "https://github.com/achrafzaryouh/CVE-2026-42569",
       "https://github.com/phpvms/phpvms/security/advisories/GHSA-fv26-4939-62fh",
       "https://github.com/t3chnorv/CVE-2026-42569"
@@ -237852,7 +237975,7 @@
     "cve": "CVE-2026-42607",
     "poc": [
       "https://github.com/getgrav/grav/commit/5a12f9be8314682c8713e569e330f11805d0a663",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/52578"
@@ -237862,7 +237985,7 @@
     "cve": "CVE-2026-42608",
     "desc": "Grav \u003c 1.7.53.4 contains a path traversal caused by manipulation of session_id (__form-flash-id) in FormFlash core component, letting unauthenticated attackers create directories and write files, exploit requires no authentication.",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-42608.yaml"
@@ -237874,7 +237997,7 @@
       "https://github.com/getgrav/grav/commit/5a12f9be8314682c8713e569e330f11805d0a663",
       "https://github.com/getgrav/grav/commit/c66dfeb5ff679a1667678c6335eb9ff3255dfc47",
       "https://github.com/getgrav/grav/commit/d904efc33e03ebb597afde8d3368b28cf0423632",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -237887,28 +238010,28 @@
     "cve": "CVE-2026-42610",
     "poc": [
       "https://github.com/getgrav/grav/commit/c66dfeb5ff679a1667678c6335eb9ff3255dfc47",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-42611",
     "poc": [
       "https://github.com/getgrav/grav/commit/5a12f9be8314682c8713e569e330f11805d0a663",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-42612",
     "poc": [
       "https://github.com/getgrav/grav/commit/5a12f9be8314682c8713e569e330f11805d0a663",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-42613",
     "poc": [
       "https://github.com/getgrav/grav-plugin-login/commit/3d419a0dabd70aed1fd49afcd5919004a4141da1",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp",
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174",
       "https://github.com/ivanesk315/CVE-2026-42613"
     ]
   },
@@ -239037,33 +239160,33 @@
     "cve": "CVE-2026-42841",
     "poc": [
       "https://github.com/getgrav/grav/commit/5a12f9be8314682c8713e569e330f11805d0a663",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-42842",
     "poc": [
       "https://github.com/getgrav/grav-plugin-form/commit/6bffb4c98be468a155d1656544ec45bb4a443957",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-42843",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-42844",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-42845",
     "poc": [
       "https://github.com/getgrav/grav-plugin-form/commit/48bacc4187e1cff815000e526d5ca2878484867f",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -239189,7 +239312,7 @@
     "cve": "CVE-2026-42867",
     "poc": [
       "https://github.com/langflow-ai/langflow/pull/12337",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ]
   },
   {
@@ -239432,6 +239555,7 @@
     "cve": "CVE-2026-42945",
     "desc": "CVE-2026-42945",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-42945",
       "https://github.com/achrafzaryouh/CVE-2026-42945",
       "https://github.com/aratane/CVE-2026-42945",
       "https://github.com/azilRababe/CVE-2026-42945",
@@ -239663,6 +239787,7 @@
     "cve": "CVE-2026-43284",
     "desc": "CVE-2026-43284 is a Linux kernel page-cache write vulnerability in the IPsec/xfrm\n          subsystem affecting ESP (Encapsulating Security Payload) fragmentation. Dubbed\n          \"DirtyFrag\", the bug allows a local unprivileged user to gain write access to read-only\n          page-cache pages by triggering a race condition in how the kernel handles shared fragments\n          when processing ESP-encapsulated UDP packets. The exploit overwrites a SUID binary on disk\n          to execute an arbitrary payload as root.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-43284",
       "https://github.com/1neptune/DirtyFrag",
       "https://github.com/6abc/Copy-Fail-CVE-2026-31431-dirty-frag-CVE-2026-43284",
       "https://github.com/a2333c/DFRoot",
@@ -239830,6 +239955,7 @@
     "cve": "CVE-2026-43494",
     "desc": "CVE-2026-43494",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-43494",
       "https://github.com/achrafzaryouh/CVE-2026-43494",
       "https://github.com/jayhutajulu1/CVE-2026-43494-PinTheft-PoC",
       "https://github.com/Kagantua/PinTheft-go",
@@ -239846,8 +239972,9 @@
   },
   {
     "cve": "CVE-2026-43499",
-    "desc": "CVE-2026-43499: Linux 4.19.157-perf+ (SM8250) local privilege escalation POC - rtmutex PI chain dangling + perf_event_open KASLR bypass",
+    "desc": "CVE-2026-43499",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-43499",
       "https://github.com/173808933/cve-2026-43499-419-poc",
       "https://github.com/1ndevelopment/ghostlock-s26",
       "https://github.com/233laoliu/mt6985-CVE-2026-43499",
@@ -240165,6 +240292,7 @@
     "cve": "CVE-2026-43503",
     "desc": "This module exploits CVE-2026-43503 (DirtyClone), a Linux kernel\n          local privilege escalation vulnerability. Refer to the module's\n          references for vulnerability details and affected configurations.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-43503",
       "https://github.com/achrafzaryouh/CVE-2026-43503",
       "https://github.com/bluekachina2/Shark-CVE-2026-43503",
       "https://github.com/douglasmun/pagecache-lpe-containment-kit",
@@ -240771,6 +240899,7 @@
     "cve": "CVE-2026-43786",
     "desc": "CVE-2026-43786",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-43786",
       "https://github.com/achrafzaryouh/CVE-2026-43786",
       "https://github.com/Malwation/CVE-2026-43786",
       "https://github.com/t3chnorv/CVE-2026-43786"
@@ -242749,6 +242878,7 @@
     "cve": "CVE-2026-44277",
     "desc": "CVE-2026-44277",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-44277",
       "https://github.com/achrafzaryouh/CVE-2026-44277",
       "https://github.com/t3chnorv/CVE-2026-44277"
     ]
@@ -244295,6 +244425,7 @@
     "cve": "CVE-2026-44578",
     "desc": "Next.js 13.4.13 to before 15.5.16 and 16.2.5 contains a server-side request forgery caused by crafted WebSocket upgrade requests in the built-in Node.js server, letting attackers proxy requests to arbitrary destinations, exploit requires self-hosted deployment.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-44578",
       "https://github.com/achrafzaryouh/CVE-2026-44578",
       "https://github.com/dinosn/CVE-2026-44578",
       "https://github.com/dwisiswant0/next-16.2.4-pocs",
@@ -245119,13 +245250,13 @@
     "cve": "CVE-2026-44737",
     "poc": [
       "https://github.com/getgrav/grav-plugin-admin/commit/f67cc18e81d8767bb43d29ee6422c55ed0427803",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-44738",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -245354,6 +245485,7 @@
     "cve": "CVE-2026-4480",
     "desc": "A flaw was found in the Samba printing subsystem. Samba passes the client-controlled job description string to the command configured with the \"print command\" setting via the \"%J\" substitution character without escaping shell meta characters. A remote attacker could exploit this vulnerability by sending a specially crafted print job description that contains unescaped shell characters. This could lead to remote code execution on the affected system.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-4480",
       "https://github.com/achrafzaryouh/CVE-2026-4480",
       "https://github.com/AlanNewberry/CVE-2026-4480-samba-print-command-injection-rce",
       "https://github.com/ClearLotus-git/CVE-2026-4480-PoC",
@@ -248709,6 +248841,7 @@
       "https://github.com/openssl/openssl/commit/9dfd688ad2290fc5075cacbc9bf0c9a93eefed54",
       "https://github.com/openssl/openssl/commit/a541ae8bfe849a30cc885e8780715c0f488e496c",
       "https://github.com/openssl/openssl/commit/c505d7559da5d5f9f2c3913c6883a5562ce7273e",
+      "https://github.com/0xBlackash/CVE-2026-45447",
       "https://github.com/achrafzaryouh/CVE-2026-45447",
       "https://github.com/HORKimhab/CVE-2026-45447",
       "https://github.com/t3chnorv/CVE-2026-45447"
@@ -249142,6 +249275,7 @@
     "cve": "CVE-2026-45585",
     "desc": "CVE-2026-45585",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-45585",
       "https://github.com/achrafzaryouh/CVE-2026-45585",
       "https://github.com/andrei-majer/bitlocker-hardening",
       "https://github.com/bjbakker1984/Yellowkey-mitigation",
@@ -250518,6 +250652,7 @@
     "desc": "CVE-2026-45829",
     "poc": [
       "https://github.com/chroma-core/chroma/issues/6717",
+      "https://github.com/0xBlackash/CVE-2026-45829",
       "https://github.com/achrafzaryouh/CVE-2026-45829",
       "https://github.com/fevar54/FULL-ANALYSIS---CVE-2026-45829-ChromaDB-",
       "https://github.com/t3chnorv/CVE-2026-45829"
@@ -250702,6 +250837,7 @@
     "cve": "CVE-2026-46242",
     "desc": "CVE-2026-46242",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-46242",
       "https://github.com/achrafzaryouh/CVE-2026-46242",
       "https://github.com/Baba01hacker666/CVE-2026-46242",
       "https://github.com/BinaryMasc/CVE-2026-46242",
@@ -250714,6 +250850,7 @@
     "cve": "CVE-2026-46243",
     "desc": "CVE-2026-46243",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-46243",
       "https://github.com/achrafzaryouh/CVE-2026-46243",
       "https://github.com/Koshmare-Blossom/CIFSwitch-go",
       "https://github.com/liamromanis101/cifswitch-check",
@@ -250742,6 +250879,7 @@
     "cve": "CVE-2026-46300",
     "desc": "This module exploits CVE-2026-46300, a Linux kernel local privilege\n          escalation vulnerability introduced in version 4.10. The flaw resides in the kernel's IPsec\n          ESP-in-TCP handling: when an ESP-encapsulated TCP segment containing a\n          shared fragment (SKBFL_SHARED_FRAG) is received and decrypted, the AES-GCM keystream\n          is applied to page cache pages of the target file without enforcing\n          write permissions. This allows an unprivileged attacker to overwrite\n          arbitrary bytes of a read-only file backed by the page cache. Upstream fix is ported\n          independently by different vendors, so there's release version from which each kernel is\n          not vulnerable anymore.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-46300",
       "https://github.com/1neptune/Fragnesia",
       "https://github.com/achrafzaryouh/CVE-2026-46300",
       "https://github.com/AzDevops143/FRAGNESIA-Charan-cve-2026-46300",
@@ -250803,6 +250941,7 @@
     "cve": "CVE-2026-46331",
     "desc": "CVE-2026-46331",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-46331",
       "https://github.com/achrafzaryouh/CVE-2026-46331",
       "https://github.com/cherrycherrymay/PoC-CVE-2026-46331",
       "https://github.com/douglasmun/pagecache-lpe-containment-kit",
@@ -250830,6 +250969,7 @@
     "cve": "CVE-2026-46333",
     "desc": "This module exploits a race condition in the Linux kernel\n          do_exit() teardown path affecting __ptrace_may_access().\n\n          During process termination, privileged file descriptors may\n          remain accessible through pidfd_getfd() after task-\u003emm becomes\n          NULL, allowing sensitive file disclosure from privileged SUID\n          binaries such as chage.\n\n          This module targets chage to disclose /etc/shadow.\n\n          This module performs information disclosure only and does not\n          create a new session.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-46333",
       "https://github.com/0xdeadbeefnetwork/ssh-keysign-pwn/",
       "https://github.com/achrafzaryouh/CVE-2026-46333",
       "https://github.com/dr4mohamed/CVE-2026-46333",
@@ -252661,7 +252801,6 @@
     "cve": "CVE-2026-46680",
     "desc": "CVE-2026-46680 exploit",
     "poc": [
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md",
       "https://github.com/r0binak/CVE-2026-46680"
     ]
   },
@@ -252970,6 +253109,7 @@
     "cve": "CVE-2026-46817",
     "desc": "CVE-2026-46817",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-46817",
       "https://github.com/achrafzaryouh/CVE-2026-46817",
       "https://github.com/HORKimhab/CVE-2026-46817",
       "https://github.com/t3chnorv/CVE-2026-46817"
@@ -254206,10 +254346,7 @@
     ]
   },
   {
-    "cve": "CVE-2026-47262",
-    "poc": [
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md"
-    ]
+    "cve": "CVE-2026-47262"
   },
   {
     "cve": "CVE-2026-47263",
@@ -256435,6 +256572,7 @@
       "https://github.com/squid-cache/squid/commit/865a131c7d557e68c965043d98c2eccae26deef8",
       "https://github.com/squid-cache/squid/pull/2408",
       "https://github.com/squid-cache/squid/pull/2409",
+      "https://github.com/0xBlackash/CVE-2026-47729",
       "https://github.com/achrafzaryouh/CVE-2026-47729",
       "https://github.com/squid-cache/squid/security/advisories/GHSA-537g-4gfh-w7m6",
       "https://github.com/t3chnorv/CVE-2026-47729"
@@ -259079,7 +259217,7 @@
     "cve": "CVE-2026-48519",
     "desc": "CVE-2026-48519 pre-auth rce poc in IBM langflow \u003c= 1.9.1",
     "poc": [
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4",
+      "https://github.com/langflow-ai/langflow",
       "https://github.com/lukehebe/IBM-Langflow-CVE-2026-48519-poc"
     ]
   },
@@ -259092,7 +259230,7 @@
   {
     "cve": "CVE-2026-48520",
     "poc": [
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ]
   },
   {
@@ -260498,7 +260636,8 @@
       "https://github.com/roundcube/roundcubemail/commit/87124cc7136a48b5fa9d2b40dfead6e9dcaeaf4b",
       "https://github.com/4minx/CVE-2026-48842",
       "https://github.com/murrez/CVE-2026-48842",
-      "https://github.com/XsanFlip/POC-CVE-2026-48842"
+      "https://github.com/XsanFlip/POC-CVE-2026-48842",
+      "https://github.com/ywChen-NTUST/CVE-2026-48842-Explanation"
     ]
   },
   {
@@ -260824,6 +260963,7 @@
     "cve": "CVE-2026-48907",
     "desc": "This module exploits an unauthenticated arbitrary profile creation vulnerability in the JCE\n          (Joomla Content Editor) extension for Joomla! (CVE-2026-48907). The profiles.import task fails to enforce\n          authentication, allowing the import of a crafted profile that is directly written to disk as a PHP web shell.\n          This results in remote code execution, provided that the tmp/ directory is not explicitly restricted.\n\n          JCE versions up to and including 2.9.99.4 are affected.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-48907",
       "https://github.com/0xgh057r3c0n/CVE-2026-48907",
       "https://github.com/87achrafg-stack/CVE-2026-48907",
       "https://github.com/achrafzaryouh/CVE-2026-48907",
@@ -260864,6 +261004,7 @@
     "cve": "CVE-2026-48908",
     "desc": "SP Page Builder for Joomla contains an unrestricted file upload vulnerability allowing unauthenticated users to upload and execute arbitrary PHP code, exploit requires no authentication.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-48908",
       "https://github.com/achrafzaryouh/CVE-2026-48908",
       "https://github.com/ayiezola/CVE-2026-48908",
       "https://github.com/bayu06802/CVE-2026-48908",
@@ -265199,10 +265340,7 @@
     ]
   },
   {
-    "cve": "CVE-2026-50195",
-    "poc": [
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md"
-    ]
+    "cve": "CVE-2026-50195"
   },
   {
     "cve": "CVE-2026-50196",
@@ -265371,6 +265509,7 @@
     "cve": "CVE-2026-5027",
     "desc": "The application contains a path traversal vulnerability caused by unsanitized 'filename' parameter in the 'POST /api/v2/files' multipart form data, letting attackers write files to arbitrary filesystem locations, exploit requires crafted request.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-5027",
       "https://github.com/achrafzaryouh/CVE-2026-5027",
       "https://github.com/EQSTLab/CVE-2026-5027",
       "https://github.com/HORKimhab/CVE-2026-5027",
@@ -266196,6 +266335,7 @@
     "cve": "CVE-2026-50656",
     "desc": "CVE-2026-50656",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-50656",
       "https://github.com/achrafzaryouh/CVE-2026-50656",
       "https://github.com/eh-amish/Windows-Defender-Security-Auditor-CVE-2026-50656-",
       "https://github.com/g0thamRabb1t/CVE-2026-50656-rogueplanet-validation",
@@ -266413,6 +266553,7 @@
     "cve": "CVE-2026-50751",
     "desc": "IKEv1 key exchange contains a broken authentication caused by logic flow weakness in Remote Access and Mobile Access certificate validation, letting unauthenticated remote attackers bypass user authentication and establish VPN connections without valid passwords, exploit requires use of deprecated IKEv1.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-50751",
       "https://github.com/achrafzaryouh/CVE-2026-50751",
       "https://github.com/e4zyy/Project-CVE-2026-50751",
       "https://github.com/fernstedt/CVE-2026-50751",
@@ -268311,6 +268452,7 @@
     "cve": "CVE-2026-5173",
     "desc": "CVE-2026-5173",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-5173",
       "https://github.com/achrafzaryouh/CVE-2026-5173",
       "https://github.com/t3chnorv/CVE-2026-5173"
     ]
@@ -271431,6 +271573,7 @@
     "cve": "CVE-2026-53359",
     "desc": "CVE-2026-53359",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-53359",
       "https://github.com/achrafzaryouh/CVE-2026-53359",
       "https://github.com/Aoripus-LTD/Januscape-Hotfix",
       "https://github.com/chuzhongyun/CVE-2026-53359-Kernel-Fix",
@@ -271917,16 +272060,10 @@
     ]
   },
   {
-    "cve": "CVE-2026-53488",
-    "poc": [
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md"
-    ]
+    "cve": "CVE-2026-53488"
   },
   {
-    "cve": "CVE-2026-53489",
-    "poc": [
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md"
-    ]
+    "cve": "CVE-2026-53489"
   },
   {
     "cve": "CVE-2026-5349",
@@ -271935,16 +272072,10 @@
     ]
   },
   {
-    "cve": "CVE-2026-53492",
-    "poc": [
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md"
-    ]
+    "cve": "CVE-2026-53492"
   },
   {
-    "cve": "CVE-2026-53493",
-    "poc": [
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md"
-    ]
+    "cve": "CVE-2026-53493"
   },
   {
     "cve": "CVE-2026-53495",
@@ -271953,8 +272084,7 @@
       "https://github.com/containerd/containerd/commit/5a2a3a759b0d2ad8c821b33c3afc20890daf6d81",
       "https://github.com/containerd/containerd/commit/9ec55f024041d0641f6d79841e45c8781141ddaa",
       "https://github.com/containerd/containerd/commit/eebea8c4c912f44b656c8295c9e6607a19b76650",
-      "https://github.com/containerd/containerd/commit/ff39a972369e2f12fae561a58d658bbf8f2bc318",
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md"
+      "https://github.com/containerd/containerd/commit/ff39a972369e2f12fae561a58d658bbf8f2bc318"
     ]
   },
   {
@@ -273077,14 +273207,14 @@
     "poc": [
       "https://github.com/getgrav/grav/commit/d9f9f0369a07ae5c96cde700c7949e1237b29cf6",
       "https://github.com/getgrav/grav/commit/f4c0f42eea755cedad6f626b342c88d4cba72174",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-53654",
     "poc": [
       "https://github.com/getgrav/grav-plugin-login/commit/1535e51d2a9cbc3f1bb1e262e791c142a06ce959",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -274329,6 +274459,7 @@
       "https://github.com/openwrt/odhcpd/commit/6634b7a3c79c41a27687925c98c35c8aea2f2b5a",
       "https://github.com/openwrt/odhcpd/commit/d168c27fb6a55a07ac4c888e09ff2f41e263d7b7",
       "https://github.com/openwrt/odhcpd/commit/d329a15413387027453644cd363dca06ade28328",
+      "https://github.com/0xBlackash/CVE-2026-53921",
       "https://github.com/achrafzaryouh/CVE-2026-53921",
       "https://github.com/openwrt/odhcpd/security/advisories/GHSA-x8x4-7gvf-gp45",
       "https://github.com/t3chnorv/CVE-2026-53921",
@@ -275537,6 +275668,7 @@
     "cve": "CVE-2026-54121",
     "desc": "CVE-2026-54121",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-54121",
       "https://github.com/achrafzaryouh/CVE-2026-54121",
       "https://github.com/aniqfakhrul/CVE-2026-54121",
       "https://github.com/anubis-update/CVE-2026-54121-Certighost",
@@ -281579,6 +281711,7 @@
     "poc": [
       "https://github.com/libssh2/libssh2/commit/97acf3dfda80c91c3a8c9f2372546301d4a1a7a8",
       "https://github.com/libssh2/libssh2/pull/2052",
+      "https://github.com/0xBlackash/CVE-2026-55200",
       "https://github.com/achrafzaryouh/CVE-2026-55200",
       "https://github.com/kaleth4/CVE-2026-55200",
       "https://github.com/t3chnorv/CVE-2026-55200",
@@ -282038,7 +282171,7 @@
     "poc": [
       "https://github.com/langflow-ai/langflow/commit/2c9f498d664a3c32698b57d7c5e752625291060e",
       "https://github.com/langflow-ai/langflow/pull/12832",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4",
+      "https://github.com/langflow-ai/langflow",
       "https://github.com/rootdirective-sec/CVE-2026-55255-Lab"
     ],
     "nuclei": [
@@ -282506,7 +282639,7 @@
     "poc": [
       "https://github.com/langflow-ai/langflow/pull/10527",
       "https://github.com/langflow-ai/langflow/pull/10528",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ]
   },
   {
@@ -282690,14 +282823,14 @@
     "cve": "CVE-2026-55446",
     "poc": [
       "https://github.com/langflow-ai/langflow/pull/3923",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ]
   },
   {
     "cve": "CVE-2026-55447",
     "poc": [
       "https://github.com/langflow-ai/langflow/pull/12945",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4"
+      "https://github.com/langflow-ai/langflow"
     ]
   },
   {
@@ -282719,8 +282852,9 @@
     "desc": "Langflow \u003c 1.9.1 contains an unrestricted file upload caused by lack of upload limitations, letting unauthenticated attackers exhaust server space and leak absolute file paths, exploit requires network access.",
     "poc": [
       "https://github.com/langflow-ai/langflow/pull/12831",
+      "https://github.com/0xBlackash/CVE-2026-55450",
       "https://github.com/achrafzaryouh/CVE-2026-55450",
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4",
+      "https://github.com/langflow-ai/langflow",
       "https://github.com/t3chnorv/CVE-2026-55450"
     ],
     "nuclei": [
@@ -285828,7 +285962,7 @@
   {
     "cve": "CVE-2026-55885",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -285868,7 +286002,7 @@
     "cve": "CVE-2026-55890",
     "poc": [
       "https://github.com/getgrav/grav/commit/24fd6cbc438e12310b126d1176e7d7601203a6f2",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -288796,13 +288930,13 @@
   {
     "cve": "CVE-2026-56700",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-56701",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -288847,19 +288981,19 @@
   {
     "cve": "CVE-2026-56707",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-56708",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-56709",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -288872,7 +289006,7 @@
   {
     "cve": "CVE-2026-56710",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-56710/poc.py"
@@ -293818,7 +293952,7 @@
   {
     "cve": "CVE-2026-57852",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -294591,6 +294725,7 @@
     "poc": [
       "https://github.com/conductor-oss/conductor/commit/87a7d96aabbb706d6e84f812b93da5165028d18f",
       "https://github.com/conductor-oss/conductor/commit/c691e35e768caeb802c9f06ecdd9674c80081af1",
+      "https://github.com/0xBlackash/CVE-2026-58138",
       "https://github.com/0xgh057r3c0n/CVE-2026-58138",
       "https://github.com/achrafzaryouh/CVE-2026-58138",
       "https://github.com/BiiTts/CVE-2026-58138-Conductor-Unauth-RCE",
@@ -296120,14 +296255,14 @@
     "cve": "CVE-2026-58492",
     "poc": [
       "https://github.com/getgrav/grav-plugin-database/commit/f6d058785c9e23df7efc5ea7556f8746fef286df",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-58493",
     "poc": [
       "https://github.com/getgrav/grav-plugin-database/commit/f6d058785c9e23df7efc5ea7556f8746fef286df",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -296471,13 +296606,13 @@
   {
     "cve": "CVE-2026-58654",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-58655",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-58655/poc.py"
@@ -296486,7 +296621,7 @@
   {
     "cve": "CVE-2026-58656",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -296494,7 +296629,7 @@
     "poc": [
       "https://github.com/getgrav/grav/commit/6582166173bb8eb5869d96aea384e0e73777c94c",
       "https://github.com/getgrav/grav/commit/e03d29aa0d3ece16d73c1ffccfa78df8bf5f28b8",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -297001,7 +297136,7 @@
     "cve": "CVE-2026-59190",
     "poc": [
       "https://github.com/getgrav/grav-plugin-admin/commit/88f7ce8e50324472f492965caa42fb709a4f791a",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -297025,7 +297160,7 @@
     "cve": "CVE-2026-59193",
     "poc": [
       "https://github.com/getgrav/grav/commit/23d6f2adf4ce11889c088ac8557c8314baeef781",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -300588,6 +300723,7 @@
     "cve": "CVE-2026-60206",
     "desc": "CVE-2026-60206",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-60206",
       "https://github.com/achrafzaryouh/CVE-2026-60206",
       "https://github.com/Debajyoti0-0/CVE-2026-60206",
       "https://github.com/imbas007/POC-CVE-2026-60206",
@@ -302098,7 +302234,7 @@
   {
     "cve": "CVE-2026-61449",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -302114,13 +302250,13 @@
   {
     "cve": "CVE-2026-61450",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-61451",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-61451/poc.py"
@@ -302129,37 +302265,37 @@
   {
     "cve": "CVE-2026-61452",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-61453",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-61454",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-61455",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-61456",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-61457",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-61457/poc.py"
@@ -302894,7 +303030,7 @@
     "cve": "CVE-2026-61607",
     "poc": [
       "https://github.com/getgrav/grav-plugin-api/commit/d25eedb84a387f2c71b12a374f2a4b3d74339a7e",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -303446,7 +303582,7 @@
     "cve": "CVE-2026-61690",
     "poc": [
       "https://github.com/getgrav/grav/commit/1c1003cfcab5344203d6fde1aaa1f9a4ee3413ff",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -304502,7 +304638,7 @@
     "cve": "CVE-2026-61842",
     "poc": [
       "https://github.com/getgrav/grav/commit/7efe70574e4cf01a251318478c13673029e93eb6",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -304701,7 +304837,7 @@
   {
     "cve": "CVE-2026-61873",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -306565,13 +306701,13 @@
   {
     "cve": "CVE-2026-62230",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-62231",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-62231/poc.py"
@@ -306580,13 +306716,13 @@
   {
     "cve": "CVE-2026-62232",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-62233",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-62233/poc.py"
@@ -306595,7 +306731,7 @@
   {
     "cve": "CVE-2026-62234",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-62234/poc.py"
@@ -306604,19 +306740,19 @@
   {
     "cve": "CVE-2026-62235",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-62236",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-62237",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -307655,13 +307791,13 @@
   {
     "cve": "CVE-2026-62386",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-62387",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -308227,7 +308363,7 @@
     "cve": "CVE-2026-62666",
     "poc": [
       "https://github.com/getgrav/grav-plugin-api/commit/dfcc947f0d6758772caac290c68fe8d4c4a4874e",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-62666/poc.py"
@@ -308237,7 +308373,7 @@
     "cve": "CVE-2026-62667",
     "poc": [
       "https://github.com/getgrav/grav-plugin-api/commit/dfcc947f0d6758772caac290c68fe8d4c4a4874e",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-62667/poc.py"
@@ -308247,14 +308383,14 @@
     "cve": "CVE-2026-62668",
     "poc": [
       "https://github.com/getgrav/grav-plugin-api/commit/dfcc947f0d6758772caac290c68fe8d4c4a4874e",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-62669",
     "poc": [
       "https://github.com/getgrav/grav-plugin-login/commit/5d1b722298cb947d8f434025d121b99152a2c630",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -308267,28 +308403,28 @@
     "cve": "CVE-2026-62670",
     "poc": [
       "https://github.com/trilbymedia/grav-plugin-flex-objects/commit/198d1a0eb7b94777a026ed0001d9a369d94c3002",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-62671",
     "poc": [
       "https://github.com/getgrav/grav-plugin-login/commit/5d1b722298cb947d8f434025d121b99152a2c630",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-62672",
     "poc": [
       "https://github.com/getgrav/grav/commit/907116268ad4f48be7472c57f64981918578599a",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-62673",
     "poc": [
       "https://github.com/getgrav/grav/commit/8c9d1e7b6fd66ecea80a4bc3783fd41d36e22fb1",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -309296,6 +309432,7 @@
     "cve": "CVE-2026-63030",
     "desc": "WordPress core 6.9.0 - 6.9.4 and 7.0.0 - 7.0.1 are affected by an unauthenticated\n          SQL injection reachable through the REST API batch endpoint (/batch/v1).\n\n          The batch controller builds parallel $matches (the matched handler per sub-request)\n          and $validation (the validation result per sub-request) arrays, then indexes both by\n          the same offset when dispatching. A sub-request whose path fails wp_parse_url() is\n          appended to $validation but not to $matches, desynchronising the two arrays so a\n          sub-request is dispatched under a different sub-request's handler (CVE-2026-63030).\n\n          Nesting the primitive twice lets a GET on the single-post item route\n          /wp/v2/posts/999999, carrying the collection-only parameter author_exclude, be\n          dispatched under the posts collection get_items() handler, where author_exclude maps\n          to the WP_Query author__not_in query var. The vulnerable builds interpolate that value\n          into SQL as a string (CVE-2026-60137), producing a pre-authentication boolean- and\n          time-based blind SQL injection in the post_author NOT IN (...) clause.\n\n          This module confirms the route-confusion primitive with a benign marker probe, then\n          uses a time-based blind injection to dump WordPress user logins and password hashes.\n          It is read-only and does not create posts, users, or other content.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-63030",
       "https://github.com/0xh7ml/CVE-2026-63030",
       "https://github.com/0xIIDe231/wp2shell2026",
       "https://github.com/0xjessie21/wp2shell-checker",
@@ -309437,6 +309574,7 @@
       "https://github.com/openssl/openssl/commit/9530a5fd1aacaeccdced4478ea2340a480613335",
       "https://github.com/openssl/openssl/commit/9ec2f6d2ae2bcad907cf7ee38584855bafe4979a",
       "https://github.com/openssl/openssl/commit/a0c8ec557d9cac078f032d76cdf684fe743eb382",
+      "https://github.com/0xBlackash/CVE-2026-63072",
       "https://github.com/achrafzaryouh/CVE-2026-63072",
       "https://github.com/t3chnorv/CVE-2026-63072"
     ]
@@ -310323,6 +310461,7 @@
     "cve": "CVE-2026-63292",
     "desc": "CVE-2026-63292",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-63292",
       "https://github.com/achrafzaryouh/CVE-2026-63292",
       "https://github.com/t3chnorv/CVE-2026-63292"
     ]
@@ -310930,7 +311069,7 @@
     "cve": "CVE-2026-63407",
     "poc": [
       "https://github.com/getgrav/grav-plugin-api/commit/56ae2ca3bf36c8299a4b3d376c6a20e8c0ed5ba9",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-63407/poc.py"
@@ -310940,7 +311079,7 @@
     "cve": "CVE-2026-63408",
     "poc": [
       "https://github.com/getgrav/grav-plugin-api/commit/56ae2ca3bf36c8299a4b3d376c6a20e8c0ed5ba9",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -312821,6 +312960,7 @@
     "cve": "CVE-2026-64531",
     "desc": "CVE-2026-64531",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-64531",
       "https://github.com/achrafzaryouh/CVE-2026-64531",
       "https://github.com/HackSpeak/CVE-2026-64531",
       "https://github.com/mahfuzreham/OVSwrap-CVE-2026-64531-Mitigation-Tool",
@@ -312943,8 +313083,9 @@
   },
   {
     "cve": "CVE-2026-64600",
-    "desc": "PoC for RefluXFS",
+    "desc": "CVE-2026-64600",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-64600",
       "https://github.com/0xSec1/CVE-2026-64600-RefluXFS-PoC",
       "https://github.com/achrafzaryouh/CVE-2026-64600",
       "https://github.com/bha-vin/CVE-2026-64600-Exploit",
@@ -313037,7 +313178,7 @@
   {
     "cve": "CVE-2026-64628",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -313056,6 +313197,7 @@
     "cve": "CVE-2026-64638",
     "desc": "Pre-authentication reflected XSS in WordPress wp-login.php (CVE-2026-64638).\nThe flaw exploits a parser differential between PHP strip_tags() and\nWordPress KSES. Tags with whitespace after \u003c (e.g. \"\u003c area\") survive\nstrip_tags() but are normalized to valid HTML by KSES, leading to\nattacker-controlled DOM elements that trigger automatic JavaScript\nexecution via user-profile.js. No user interaction required.\nAffects all WordPress versions \u003c 7.0.3.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-64638",
       "https://github.com/0xlipon/xss2shell",
       "https://github.com/4minx/CVE-2026-64638",
       "https://github.com/5yu4n/CVE-2026-64638",
@@ -313402,6 +313544,7 @@
     "cve": "CVE-2026-6471",
     "desc": "CVE-2026-6471",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-6471",
       "https://github.com/achrafzaryouh/CVE-2026-6471",
       "https://github.com/goldendivider/cve-2026-6471-postgres-logical-decoding-dlopen",
       "https://github.com/Mahgal/pg-patch-check",
@@ -313691,21 +313834,21 @@
     "cve": "CVE-2026-64850",
     "poc": [
       "https://github.com/getgrav/grav/commit/acffa34cbb0787fee87c609e0d6289e904fee33c",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-64851",
     "poc": [
       "https://github.com/getgrav/grav-plugin-shortcode-core/commit/2a55eac8a2cc7f6c2d4923ab2fa7991039620597",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-64852",
     "poc": [
       "https://github.com/getgrav/grav-plugin-api/commit/ed16f0aaa9b398c6f179fb8f51e0fa53e4ed8a30",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -313938,14 +314081,14 @@
   {
     "cve": "CVE-2026-65007",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-65008",
     "desc": " CVE-2026-65008",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp",
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174",
       "https://github.com/zer0dayf/CVE-2026-65008"
     ],
     "edb": [
@@ -315858,7 +316001,7 @@
   {
     "cve": "CVE-2026-65603",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -315901,7 +316044,7 @@
     "cve": "CVE-2026-65608",
     "poc": [
       "https://github.com/getgrav/grav/commit/fae9e1bf2c40ce0b50d0dfce647aaa1d22f98969",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-65608/poc.py"
@@ -316663,7 +316806,7 @@
     "cve": "CVE-2026-65895",
     "poc": [
       "https://github.com/getgrav/grav-plugin-api/commit/f9438d4e71389b1041ac60b69b0b5714ecfa3bdd",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-65895/poc.py"
@@ -316673,7 +316816,7 @@
     "cve": "CVE-2026-65896",
     "poc": [
       "https://github.com/getgrav/grav-plugin-api/commit/f9438d4e71389b1041ac60b69b0b5714ecfa3bdd",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -316681,7 +316824,7 @@
     "poc": [
       "https://github.com/getgrav/grav-plugin-api/commit/f9438d4e71389b1041ac60b69b0b5714ecfa3bdd",
       "https://github.com/getgrav/grav/commit/345e79e3abf8c15f80e612a09f6643300071324b",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-65897/poc.py"
@@ -317450,6 +317593,7 @@
       "https://github.com/rails/rails/commit/1c01bb587206ee6eb0e1179c2cef96a6a47acb1e",
       "https://github.com/rails/rails/commit/349e7a5d5b4b715af1e416db824f3c078a7d59e5",
       "https://github.com/rails/rails/commit/d79b7f4aa17dec8ce4960fef05733c8c0c7ef49a",
+      "https://github.com/0xBlackash/CVE-2026-66066",
       "https://github.com/0xsha/KindaRails2Shell",
       "https://github.com/achrafzaryouh/CVE-2026-66066",
       "https://github.com/HackSpeak/CVE-2026-66066",
@@ -318034,7 +318178,7 @@
   {
     "cve": "CVE-2026-66400",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -322588,6 +322732,7 @@
     "cve": "CVE-2026-68121",
     "desc": "CVE-2026-68121",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-68121",
       "https://github.com/achrafzaryouh/CVE-2026-68121",
       "https://github.com/HORKimhab/CVE-2026-68121",
       "https://github.com/suominen/pppoeject",
@@ -323886,13 +324031,13 @@
   {
     "cve": "CVE-2026-69087",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-69088",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-69088/poc.py"
@@ -323904,7 +324049,7 @@
       "https://github.com/getgrav/grav/commit/b282200a65ce979377963180629babd2335212ba",
       "https://github.com/getgrav/grav/commit/c569a53304cd7d95ff21bffa6fc590adcf0be83d",
       "https://github.com/getgrav/grav/commit/db8c1fcd63aaaf6d6b244bc6b4cfa5f7b96bbc7f",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -330972,6 +331117,7 @@
     "cve": "CVE-2026-72018",
     "desc": "CVE-2026-72018",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-72018",
       "https://github.com/achrafzaryouh/CVE-2026-72018",
       "https://github.com/t3chnorv/CVE-2026-72018"
     ]
@@ -331943,7 +332089,7 @@
   {
     "cve": "CVE-2026-72695",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-72695/poc.py"
@@ -331952,7 +332098,7 @@
   {
     "cve": "CVE-2026-72696",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-72696/poc.py"
@@ -331961,19 +332107,19 @@
   {
     "cve": "CVE-2026-72697",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-72698",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-72699",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -331986,19 +332132,19 @@
   {
     "cve": "CVE-2026-72700",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-72701",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-72702",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -332840,7 +332986,7 @@
   {
     "cve": "CVE-2026-72819",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-72819/poc.py"
@@ -332856,19 +333002,19 @@
     "cve": "CVE-2026-72820",
     "poc": [
       "https://github.com/getgrav/grav/commit/ad9709f865b09b68798fb1ac375b484a8cc1d892",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-72821",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-72822",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-72822/poc.py"
@@ -332877,13 +333023,13 @@
   {
     "cve": "CVE-2026-72823",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-72824",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-72824/poc.py"
@@ -332892,13 +333038,13 @@
   {
     "cve": "CVE-2026-72825",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-72826",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-72826/poc.py"
@@ -332907,7 +333053,7 @@
   {
     "cve": "CVE-2026-72827",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-72827/poc.py"
@@ -332916,13 +333062,13 @@
   {
     "cve": "CVE-2026-72828",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-72829",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-72829/poc.py"
@@ -332937,7 +333083,7 @@
   {
     "cve": "CVE-2026-72830",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-72830/poc.py"
@@ -332950,7 +333096,7 @@
       "https://github.com/getgrav/grav-plugin-api/commit/8071c10bc3a4743a4b8cf003dfb1644d6680c2ea",
       "https://github.com/getgrav/grav/commit/ad9709f865b09b68798fb1ac375b484a8cc1d892",
       "https://github.com/trilbymedia/grav-plugin-flex-objects/commit/0b384f5b0e73b1ad9dd29c70185407895ea3b09f",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-72831/poc.py"
@@ -332960,13 +333106,13 @@
     "cve": "CVE-2026-72832",
     "poc": [
       "https://github.com/getgrav/grav/commit/ad9709f865b09b68798fb1ac375b484a8cc1d892",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-72833",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-72833/poc.py"
@@ -333491,6 +333637,7 @@
     "cve": "CVE-2026-72898",
     "desc": "Metabase contains a sql injection caused by improper sanitization of input in the '/reset_password' database endpoint, letting remote unauthenticated attackers gain administrator access, exploit requires no special privileges.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-72898",
       "https://github.com/34zY/CVE-2026-72898",
       "https://github.com/4minx/CVE-2026-72898",
       "https://github.com/achrafzaryouh/CVE-2026-72898",
@@ -334475,7 +334622,7 @@
     "poc": [
       "https://github.com/getgrav/grav/commit/c66dfeb5f",
       "https://github.com/devsamuelsantiago/grav-cms-filecache-object-injection",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -335141,6 +335288,7 @@
     "desc": "CVE-2026-73296",
     "poc": [
       "https://github.com/microsoft/UFO/commit/e562d10060b077dedae93e0fd58c1ee379558962",
+      "https://github.com/0xBlackash/CVE-2026-73296",
       "https://github.com/achrafzaryouh/CVE-2026-73296",
       "https://github.com/microsoft/UFO/security/advisories/GHSA-7hrg-r8xr-p8gr",
       "https://github.com/t3chnorv/CVE-2026-73296"
@@ -336580,6 +336728,7 @@
     "cve": "CVE-2026-73570",
     "desc": "Zimbra Collaboration Suite (ZCS) before version 10.1.20 is vulnerable to OS command injection in the SNMP notification processing due to improper input sanitization. According to the NVD, when SNMP notifications are enabled and the zimbra-snmp package is installed, an unauthenticated attacker can inject arbitrary commands using crafted SMTP requests that result in malicious log entries. The swatchdog service monitors the log, and upon matching a pattern, passes the log content to zmsnmptrapd, which unsafely uses the Perl backtick operator to execute commands. This can ultimately allow remote attackers to execute arbitrary operating system commands as the zimbra user. Active exploitation of this vulnerability has been observed in the wild, as confirmed by CERT Polska and CISA.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-73570",
       "https://github.com/achrafzaryouh/CVE-2026-73570",
       "https://github.com/BiuTrap/CVE-2026-73570",
       "https://github.com/dahnutz/zimbra-cve-2026-73570-ir",
@@ -338465,6 +338614,7 @@
     "cve": "CVE-2026-74469",
     "desc": "CVE-2026-74469",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-74469",
       "https://github.com/achrafzaryouh/CVE-2026-74469",
       "https://github.com/HORKimhab/CVE-2026-74469",
       "https://github.com/suominen/diagspill",
@@ -339137,13 +339287,13 @@
   {
     "cve": "CVE-2026-74907",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-74908",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -339659,7 +339809,7 @@
   {
     "cve": "CVE-2026-75107",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -340747,7 +340897,7 @@
   {
     "cve": "CVE-2026-75574",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-75574/poc.py"
@@ -341059,6 +341209,7 @@
     "cve": "CVE-2026-7574",
     "desc": "CVE-2026-7574",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-7574",
       "https://github.com/achrafzaryouh/CVE-2026-7574",
       "https://github.com/t3chnorv/CVE-2026-7574"
     ]
@@ -341297,19 +341448,19 @@
     "desc": "CVE-2026-75827 - getgrav - High 8.8 - Unauthenticated GET /poc-form - Arbitrary File Write",
     "poc": [
       "https://github.com/abraxas/CVE-2026-75827",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-75828",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-75829",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -341322,50 +341473,50 @@
   {
     "cve": "CVE-2026-75830",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-75831",
     "poc": [
       "https://github.com/getgrav/grav/commit/aba291a59cab29ddce491175791888d8d0b65e20",
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-75832",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-75833",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-75834",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-75835",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-75836",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-75837",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -343434,6 +343585,7 @@
     "cve": "CVE-2026-76461",
     "desc": "This module exploits an unauthenticated SQL injection in the Cisco\n          Secure Email Gateway (SEG) Email Cloud Scanner (ECS) URL-retrospective\n          message database. A sender-controlled Message-ID is placed inside a fixed\n          PostgreSQL dollar-quoted string without escaping. The module sends one\n          email whose quoted Message-ID terminates that string, stacks COPY TO\n          PROGRAM, and executes a Unix command payload as root through AsyncOS\n          runas.\n\n          The check identifies the product through Cisco SEG's hidden SMTP\n          queue-status command. AsyncOS does not expose a version through a\n          benign SMTP command, so the check can only identify the product but not\n          if it is explicitly vulnerable.\n\n          URL Filtering and URL Retrospective Service must both be enabled.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-76461",
       "https://github.com/achrafzaryouh/CVE-2026-76461",
       "https://github.com/fevar54/CVE-2026-76461-Detection-Kit-",
       "https://github.com/HORKimhab/CVE-2026-76461",
@@ -344508,7 +344660,7 @@
   {
     "cve": "CVE-2026-76839",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -344568,7 +344720,7 @@
   {
     "cve": "CVE-2026-76846",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -345075,7 +345227,7 @@
     "cve": "CVE-2026-7700",
     "desc": "一个伪装成ollama的程序用于利用CVE-2026-7700",
     "poc": [
-      "https://github.com/langflow-ai/langflow/security/advisories/GHSA-9fpm-3445-2vx4",
+      "https://github.com/langflow-ai/langflow",
       "https://github.com/pdx34/evil-ollama"
     ]
   },
@@ -351189,7 +351341,7 @@
   {
     "cve": "CVE-2026-78851",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp",
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174",
       "https://github.com/SLO-CYBER-SEC/CVE-2026-78851"
     ]
   },
@@ -353007,7 +353159,7 @@
   {
     "cve": "CVE-2026-80203",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-80203/poc.py"
@@ -353016,7 +353168,7 @@
   {
     "cve": "CVE-2026-80204",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -353684,6 +353836,7 @@
     "cve": "CVE-2026-80844",
     "desc": "CVE-2026-80844",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-80844",
       "https://github.com/achrafzaryouh/CVE-2026-80844",
       "https://github.com/HORKimhab/CVE-2026-80844",
       "https://github.com/suominen/dirtyah6",
@@ -353768,6 +353921,7 @@
     "cve": "CVE-2026-81000",
     "desc": "CVE-2026-81000",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-81000",
       "https://github.com/achrafzaryouh/CVE-2026-81000",
       "https://github.com/HORKimhab/CVE-2026-81000",
       "https://github.com/suominen/tunderflow",
@@ -361736,6 +361890,7 @@
     "cve": "CVE-2026-83844",
     "desc": "CVE-2026-83844",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-83844",
       "https://github.com/achrafzaryouh/CVE-2026-83844",
       "https://github.com/blkph0x/CVE-2026-83844_POC",
       "https://github.com/Cobrastrike62/CVE-2026-83844-Detection",
@@ -363409,6 +363564,7 @@
     "cve": "CVE-2026-8451",
     "desc": "CVE-2026-8451",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-8451",
       "https://github.com/achrafzaryouh/CVE-2026-8451",
       "https://github.com/attarwahyup/Netscaler-CVE-2026-8451",
       "https://github.com/derekpreston81/CVE_ADC_IOC_2026",
@@ -363495,6 +363651,7 @@
     "cve": "CVE-2026-8461",
     "desc": "CVE-2026-8461",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-8461",
       "https://github.com/achrafzaryouh/CVE-2026-8461",
       "https://github.com/anyanything/CVE-2026-8461-PoC",
       "https://github.com/HORKimhab/CVE-2026-8461",
@@ -364851,7 +365008,6 @@
   },
   {
     "cve": "CVE-2026-8501",
-    "desc": "BYOVD research use cases featuring vulnerable driver discovery and reverse engineering methodology.  (CVE-2025-52915,  CVE-2025-1055, CVE-2026-3609, CVE-2026-8501).",
     "poc": [
       "https://github.com/BlackSnufkin/BYOVD"
     ]
@@ -367387,43 +367543,43 @@
   {
     "cve": "CVE-2026-85598",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-85599",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-85600",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-85601",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-85602",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-85603",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-85604",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-85604/poc.py"
@@ -369598,31 +369754,31 @@
   {
     "cve": "CVE-2026-86193",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-86194",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-86195",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-86196",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-86197",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -372334,10 +372490,11 @@
   },
   {
     "cve": "CVE-2026-86950",
-    "desc": "CoreGraphics integer overflow (CVE-2026-86950): exploitation study, patched in iOS/macOS 26.7.1",
+    "desc": "CVE-2026-86950",
     "poc": [
       "http://seclists.org/fulldisclosure/2026/Sep/91",
       "http://seclists.org/fulldisclosure/2026/Sep/90",
+      "https://github.com/0xBlackash/CVE-2026-86950",
       "https://github.com/34zY/CVE-2026-86950",
       "https://github.com/achrafzaryouh/CVE-2026-86950",
       "https://github.com/decalage2/detect_CVE-2026-86950",
@@ -378007,6 +378164,7 @@
     "cve": "CVE-2026-8932",
     "desc": "CVE-2026-8932",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-8932",
       "https://github.com/achrafzaryouh/CVE-2026-8932",
       "https://github.com/nimaarek/CVE-2026-8932-PoC",
       "https://github.com/t3chnorv/CVE-2026-8932"
@@ -380026,6 +380184,7 @@
     "cve": "CVE-2026-9082",
     "desc": "This module detects CVE-2026-9082, an unauthenticated SQL injection in\n          Drupal core's PostgreSQL EntityQuery condition handler. It uses a crafted\n          JSON:API filter array key to confirm the vulnerability with time-based\n          blind SQL injection. MySQL, MariaDB, and SQLite are not affected.\n\n          The configured JSON:API resource must be anonymously readable and expose\n          at least one entity with a case-insensitive string field.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-9082",
       "https://github.com/11romain/CVE-2026-9082",
       "https://github.com/7h30th3r0n3/CVE-2026-9082-Drupal-PoC",
       "https://github.com/achrafzaryouh/CVE-2026-9082",
@@ -386121,13 +386280,13 @@
   {
     "cve": "CVE-2026-92916",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
     "cve": "CVE-2026-92917",
     "poc": [
-      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
+      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
   },
   {
@@ -387552,6 +387711,7 @@
     "cve": "CVE-2026-93485",
     "desc": "WordPress core before 7.1.1 is vulnerable to unauthenticated stored XSS via crafted blockquote comments. wp_kses_post accepts a \u003cblockquote\u003e with a literal newline in the cite attribute, wpautop's non-quote-aware regex injects a \u003cp\u003e inside the cite value, and wptexturize leaves the attribute open so onfocus/autofocus land on \u003ccode\u003e as real HTML attributes, giving zero-click stored XSS. Only triggers when comments are open and auto-approved.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-93485",
       "https://github.com/686f6c61/POC-WP-CORE-CVE-2026-93485",
       "https://github.com/achrafzaryouh/CVE-2026-93485",
       "https://github.com/DeathShotXD/Comment2Shell",
@@ -393632,15 +393792,13 @@
     "cve": "CVE-2026-95837",
     "poc": [
       "https://github.com/containerd/containerd/commit/928c03c6898cad95f795300281fdff0dbc55a32f",
-      "https://github.com/containerd/containerd/pull/13913",
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md"
+      "https://github.com/containerd/containerd/pull/13913"
     ]
   },
   {
     "cve": "CVE-2026-95838",
     "poc": [
-      "https://github.com/containerd/containerd/commit/e6ca378dcfa610d06589a3ac96aa992de866e4f0",
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md"
+      "https://github.com/containerd/containerd/commit/e6ca378dcfa610d06589a3ac96aa992de866e4f0"
     ]
   },
   {
@@ -393651,7 +393809,6 @@
       "https://github.com/containerd/containerd/commit/2181d7baa2a303ea2082e5c0f1a7697787b61ef2",
       "https://github.com/containerd/containerd/commit/2455fec2f7bfa63adb1f993c63ba0cea9cdedb8c",
       "https://github.com/containerd/containerd/commit/a2eb01f667b320b00ec218216f26f7b79197d4cd",
-      "https://github.com/containerd/containerd/blob/main/docs/rootless.md",
       "https://github.com/googlesky/CVE-2026-95839"
     ]
   },
@@ -398069,6 +398226,7 @@
     "cve": "CVE-2026-97798",
     "desc": "CVE-2026-97798",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-97798",
       "https://github.com/achrafzaryouh/CVE-2026-97798",
       "https://github.com/G4sp4rCS/CVE-2026-97798-exploit",
       "https://github.com/j0wii/CVE-2026-97798_LPE_Windows",
@@ -398362,6 +398520,7 @@
     "cve": "CVE-2026-98232",
     "desc": "CVE-2026-98232",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-98232",
       "https://github.com/3tternp/usb2shell-cve-2026-98232-check",
       "https://github.com/achrafzaryouh/CVE-2026-98232",
       "https://github.com/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook",
@@ -398601,6 +398760,7 @@
     "cve": "CVE-2026-98432",
     "desc": "CVE-2026-98432",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-98432",
       "https://github.com/achrafzaryouh/CVE-2026-98432",
       "https://github.com/Agency-Tool-Company/jetson-cve-2026-98432",
       "https://github.com/akaihigurashi/kernel98scan",
@@ -398901,6 +399061,7 @@
     "cve": "CVE-2026-99362",
     "desc": "Linux nfsd can copy a client-chosen NFSv4.1 SEQUENCE reply into a zero-length slot cache after the client negotiates a minimal cached response size, causing an out-of-bounds kernel write; replay may disclose adjacent memory. This template sends the triggering COMPOUND and checks for its marker in the replayed response.",
     "poc": [
+      "https://github.com/0xBlackash/CVE-2026-99362",
       "https://github.com/achrafzaryouh/CVE-2026-99362",
       "https://github.com/al00000000al/nfs2root_demo",
       "https://github.com/Anhydrite/nfs2root",
@@ -398981,6 +399142,7 @@
       "https://github.com/woshigenm/CVE-2026-99491",
       "https://github.com/wsztdd-ui/StepX-Neo-CVE-2026-99491",
       "https://github.com/xiaoyuyu6420/GTPro-TempRoot",
+      "https://github.com/xorpix/Root-My-Galaxy-Ultra",
       "https://github.com/YOUIMARK/cve-2026-99491-vivo-x100s-temproot",
       "https://github.com/Yukaneko520/RootMyZ9Turbo",
       "https://github.com/Yunnijian/CVE-2026-99491"
