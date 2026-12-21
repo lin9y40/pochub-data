@@ -21840,6 +21840,7 @@
   },
   {
     "cve": "CVE-2025-14177",
+    "desc": "Automated detection \u0026 exploitation of critical PHP vulnerabilities (CVE-2024-4577 bypass, CVE-2025-14177, CVE-2025-14180, CVE-2025-14178)",
     "poc": [
       "https://github.com/34zY/CVE-2025-14177",
       "https://github.com/gl1tch0x1/PHP_8.1.x_Exploit",
@@ -21848,6 +21849,7 @@
   },
   {
     "cve": "CVE-2025-14178",
+    "desc": "Automated detection \u0026 exploitation of critical PHP vulnerabilities (CVE-2024-4577 bypass, CVE-2025-14177, CVE-2025-14180, CVE-2025-14178)",
     "poc": [
       "https://github.com/gl1tch0x1/PHP_8.1.x_Exploit",
       "https://github.com/php/php-src/blob/master/ext/libxml/tests/bug61367-write.phpt"
@@ -21861,6 +21863,7 @@
   },
   {
     "cve": "CVE-2025-14180",
+    "desc": "Automated detection \u0026 exploitation of critical PHP vulnerabilities (CVE-2024-4577 bypass, CVE-2025-14177, CVE-2025-14180, CVE-2025-14178)",
     "poc": [
       "https://github.com/gl1tch0x1/PHP_8.1.x_Exploit",
       "https://github.com/php/php-src/blob/master/ext/libxml/tests/bug61367-write.phpt"
@@ -25268,11 +25271,15 @@
   },
   {
     "cve": "CVE-2025-15030",
+    "desc": "User Profile Builder WordPress plugin \u003c 3.15.2 contains a broken authentication caused by improper password reset process, letting unauthenticated attackers reset any user's password by knowing their username, exploit requires no authentication.",
     "poc": [
       "https://wpscan.com/vulnerability/344cb1b1-342e-44b2-ae4a-3bb31be56b22/",
       "https://github.com/BastianXploited/CVE-2025-15030",
       "https://github.com/haxorsecv1-netizen/CVE-2025-15030",
       "https://github.com/Nxploited/CVE-2025-15030"
+    ],
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-15030.yaml"
     ],
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/0761a805906f82851ce908bb5ca4b3bec9bdccaa/nuclei-templates/2025/CVE-2025-15030-profile_builder-49cac6e5-c224-49f3-9f3d-07b07fc5e4cc.yaml"
@@ -32213,6 +32220,7 @@
   },
   {
     "cve": "CVE-2025-21479",
+    "desc": "Support OriginOS 4~ OriginOS 6(Some firmware requires manual, individual adaptation), using CVE-2025-21479，CVE-2026-43499",
     "poc": [
       "https://vulncheck.com/xdb/5b9d22c7580d",
       "https://vulncheck.com/xdb/eb7564623d6b",
@@ -67749,6 +67757,7 @@
   },
   {
     "cve": "CVE-2025-31710",
+    "desc": "A method for CVE-2025-31710 and to connect to cmd_skt to obtain a root shell on unisoc unpatched models",
     "poc": [
       "https://github.com/CrackerCat/feed",
       "https://github.com/nomi-sec/PoC-in-GitHub",
@@ -71164,6 +71173,7 @@
   },
   {
     "cve": "CVE-2025-3243",
+    "desc": "AI修复生成的CVE-2025-32432的poc",
     "poc": [
       "https://github.com/0xPThree/cve-2025-32433",
       "https://github.com/abrewer251/CVE-2025-32433_Erlang-OTP_PoC",
@@ -71265,6 +71275,7 @@
       "https://github.com/apostolovd/PoCs",
       "https://github.com/B1ack4sh/Blackash-CVE-2025-32432",
       "https://github.com/bambooqj/CVE-2025-32432",
+      "https://github.com/batj44/CVE-2025-32432-CraftCMS-5.6.16",
       "https://github.com/c0gnit00/CVE-2025-32432",
       "https://github.com/cd-ratel/CVE-2025-32432",
       "https://github.com/Chocapikk/CVE-2025-32432",
@@ -137911,6 +137922,7 @@
   },
   {
     "cve": "CVE-2025-61591",
+    "desc": "Layer-2 supply-chain hardening for MCP servers — Ed25519-signed tool manifests, runtime spawn-attestation, default-deny argument sanitizer. Defends against marketplace-poisoning + CVE-2025-69256 + CVE-2025-61591.",
     "poc": [
       "https://github.com/cursor/cursor/security/advisories/GHSA-v4xv-rqh3-w9mc",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
@@ -155087,6 +155099,7 @@
   },
   {
     "cve": "CVE-2025-67264",
+    "desc": "A method for CVE-2025-31710 and to connect to cmd_skt to obtain a root shell on unisoc unpatched models",
     "poc": [
       "https://github.com/Skorpion96/unisoc-su"
     ]
@@ -163153,6 +163166,7 @@
   },
   {
     "cve": "CVE-2025-69256",
+    "desc": "Serverless Framework MCP Server (CVE-2025-69256) Base Score: 9.4/10 → CTT Enhanced Score: 9.9/10  A critical command injection vulnerability in Serverless Framework's MCP (Model Context Protocol) server enhanced with CTT temporal resonance for unprecedented exploitation reliability and evasion.",
     "poc": [
       "https://github.com/serverless/serverless/commit/681ca039550c7169369f98780c6301a00f2dc4c4",
       "https://github.com/serverless/serverless/blob/6213453da7df375aaf12fb3522ab8870488fc59a/packages/mcp/src/tools/list-projects.js#L68",

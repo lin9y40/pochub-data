@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-X692-Q9X7-8C3F",
-  "content_hash": "7864b0f7711b1bba349138041a6512f0614474b718120d22d4583816243eb87d",
+  "content_hash": "1743be186d09dc281c327da52f40634f7fef78d53ceb17cc02c65ee79a38cfa3",
   "ids": {
     "ghsa": [
       "GHSA-X692-Q9X7-8C3F"
@@ -11,10 +11,10 @@
   "poc_observed": "2026-08-12",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "unknown",
-    "maturity_level": -1,
+    "max_maturity": "poc",
+    "maturity_level": 3,
     "counts": {
-      "unknown": 1
+      "poc": 1
     },
     "buckets": {
       "poc": 1
@@ -22,7 +22,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": false,
+      "has_poc": true,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -52,7 +52,7 @@
       "aid": "repo:github.com/boreas37/cve-2026-17544-poc",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/Boreas37/CVE-2026-17544-PoC",
       "title": "CVE-2026-17544-PoC",
@@ -60,7 +60,7 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"

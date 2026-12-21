@@ -28665,8 +28665,7 @@
   {
     "cve": "CVE-2026-108572",
     "poc": [
-      "https://github.com/casdoor/casdoor/commit/03c6c9aaa2eda5b085ce128ce0d60b34094efbd9",
-      "https://github.com/casdoor/casdoor/blob/v1.577.0/routers/cors_filter.go#L45"
+      "https://github.com/casdoor/casdoor/commit/03c6c9aaa2eda5b085ce128ce0d60b34094efbd9"
     ]
   },
   {
@@ -69798,6 +69797,9 @@
       "https://github.com/geoserver/geoserver/security/advisories/GHSA-rv5g-g2r9-58rj",
       "https://github.com/googlesky/CVE-2026-120705"
     ],
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-120705.yaml"
+    ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/geoserver_wfs_hsqldb_unauth_rce.rb"
     ]
@@ -75818,8 +75820,12 @@
   },
   {
     "cve": "CVE-2026-123349",
+    "desc": "Kestra \u003c= 1.3.38 and 2.0.0 contains an information disclosure vulnerability caused by the unauthenticated webhook execution endpoint /api/v1/{tenant}/executions/webhook/ returning different errors for missing and existing flows, letting remote attackers enumerate namespaces and flow IDs, exploit requires no authentication.",
     "poc": [
       "https://github.com/kestra-io/kestra/security/advisories/GHSA-r56g-q4p6-m3p6"
+    ],
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-123349.yaml"
     ]
   },
   {
@@ -108467,7 +108473,6 @@
     "desc": "Casdoor \u003c4.27.1: decodeSamlMessage inflates DEFLATE SAML messages with io.ReadAll and no limit — small compressed request exhausts memory. Verbatim Go decoder from 70b103a^ vs 1 MiB LimitReader fix: 21 KB -\u003e 16 MiB on vuln, rejected on fixed",
     "poc": [
       "https://github.com/casdoor/casdoor/commit/70b103a26f1d523d81470f26ead9a4eff3393c36",
-      "https://github.com/casdoor/casdoor/blob/v1.577.0/routers/cors_filter.go#L45",
       "https://github.com/googlesky/CVE-2026-134830"
     ]
   },
@@ -122995,6 +123000,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-139234",
+    "desc": "CVE exploits and PoCs for OpenSSH vulnerabilities",
+    "poc": [
+      "https://github.com/Ghost-Bx1/openssh-exploits"
+    ]
+  },
+  {
     "cve": "CVE-2026-139281",
     "desc": "CVE-2026-139281 (CVSS 9.1) Linux Kernel IPv6 nf_conntrack firewall bypass — RFC 8200 byte-level PoC, CERT-C INT31-C hardened C, and #![forbid(unsafe_code)] Safe Rust immunity proof",
     "poc": [
@@ -130683,13 +130695,16 @@
   },
   {
     "cve": "CVE-2026-143945",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716",
+    "desc": "Node.js 26.x contains a use-after-free vulnerability in the V8 JSON parser. Improper handling of deeply nested malformed JSON in JsonParser::ParseJsonValue() leaves the continuation stack in an inconsistent state. A remote attacker who can send JSON input could execute arbitrary code.",
     "poc": [
       "https://github.com/al4n4n/achilles-heel",
       "https://github.com/badrelhouari/cve-2026-143945",
       "https://github.com/dringrayson/cve-2026-143945",
       "https://github.com/olise-j/CVE-2026-143945-poc",
       "https://github.com/scriptssniper/CVE-2026-143945"
+    ],
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-143945.yaml"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-143945/poc.py"
@@ -137654,6 +137669,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-146477",
+    "desc": "Research \u0026 technical write-up for CVE-2026-146477 (GhostCert): unauthenticated certificate issuance in Check Point Internal CA (cpca, TCP/18264).",
+    "poc": [
+      "https://github.com/sadshade/CheckPoint-Unauthenticated-Certificate-Issuance-CVE-2026-146477"
+    ]
+  },
+  {
     "cve": "CVE-2026-14648",
     "poc": [
       "https://gist.github.com/c4ttr4ck/ed954dc2e3da968eb460a18385146f4c"
@@ -138309,6 +138331,10 @@
   },
   {
     "cve": "CVE-2026-146868",
+    "desc": "Detection-only triage for Mitel MiCollab CVE-2026-146868 (MISA-2026-0015, CVSS 9.9, CISA KEV due 2026-12-21) + November MISA-2026-0012 - per-CVE grading of all 20 flaws against 10.3 HF1 (10.3.0.105), MiVB SVI grading, campaign hunts. No payloads, no POSTs.",
+    "poc": [
+      "https://github.com/foxcornlab/mitel-micollab-scanner"
+    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-146868/poc.py"
     ]
@@ -148514,6 +148540,13 @@
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-15481/poc.py"
+    ]
+  },
+  {
+    "cve": "CVE-2026-154815",
+    "desc": "Servidor MCP de consulta somente leitura por construção: parser que aceita só SELECT, WITH e VALUES e nega INTO, DDL e DML em qualquer posição, banco mode=ro com authorizer, auditoria sem SQL em claro (CVE-2026-154815).",
+    "poc": [
+      "https://github.com/ManoelVictorD/somente-leitura-mcp"
     ]
   },
   {
@@ -239616,6 +239649,7 @@
       "https://github.com/mumaosong/cve-2026-43499-CyberMeowfia",
       "https://github.com/NanoTurtle1145/root-my-s24",
       "https://github.com/newazbenalam/Root-My-Galaxy-Payloads",
+      "https://github.com/ngiokweng/Root_shiba-BP4A.260105.004.E1",
       "https://github.com/Nixbones/ghostlock-rmx5085",
       "https://github.com/nnka3/root-my-s24-on-oneui6.1",
       "https://github.com/No-22-Github/UnPlus",
@@ -243927,6 +243961,7 @@
       "https://github.com/love07oj/nextjs-cve-2026-44578",
       "https://github.com/lxxexxbxx/CVE-2026-44578",
       "https://github.com/panchocosil/verify-ghsa-c4j6-fc7j-m34r",
+      "https://github.com/silver-zzZ/EchoLab",
       "https://github.com/tocong282/CVE-2026-44578-PoC",
       "https://github.com/vercel/next.js/security/advisories/GHSA-vcvr-r3jv-pc5j",
       "https://github.com/ynsmroztas/nextssrf"
@@ -270981,7 +271016,7 @@
   },
   {
     "cve": "CVE-2026-53266",
-    "desc": "Tracking CVE-2026-53266, the Linux kernel ebtables SNAT ARP-rewrite page-cache write",
+    "desc": "Emergency Zero-Downtime Linux Kernel Defense \u0026 Attack-Surface Disarmer. Active hotpatching for CVE-2026-143466 (Use-After-Rebirth), CVE-2026-98432 (MPTCP RCE), CVE-2024-1086, CVE-2026-53266 \u0026 Seccomp sandboxing.",
     "poc": [
       "https://github.com/mc493/kshield",
       "https://github.com/suominen/CVE-2026-53266"
@@ -280362,6 +280397,7 @@
     "desc": "Microsoft SharePoint Server is vulnerable to an authentication bypass (CVE-2026-55040) in its JWT token validation pipeline (SPJsonWebSecurityTokenHandlerV2). The chain disables signature requirements (RequireSignedTokens=false, accepting alg:none tokens), resolves the actor token x5t thumbprint against the server's own STS signing certificate (freely retrievable from /_layouts/15/metadata/json/1) without verifying the signature, accepts unregistered certificate issuers, and only checks the actor token signature is non-empty. An unauthenticated remote attacker can forge a JWT and authenticate as any SharePoint user, including a site administrator. This template forges such a token and confirms the bypass by obtaining a SharePoint form digest.",
     "poc": [
       "https://github.com/l0ggg/CVE-2026-55040",
+      "https://github.com/maxprog-svg/CVE-2026-55040",
       "https://github.com/maxprog-svg/CVE-2026-55040-Mass-Exploit",
       "https://github.com/sfewer-r7/CVE-2026-55040",
       "https://github.com/virologi-info/mssharepoint-scanner",
@@ -323027,6 +323063,7 @@
     "poc": [
       "https://github.com/fevar54/CVE-2026-68820-Mitigation-PoC-",
       "https://github.com/HORKimhab/CVE-2026-68820",
+      "https://github.com/maxprog-svg/CVE-2026-68820",
       "https://github.com/maxprog-svg/CVE-2026-68820_Mass_Exploit",
       "https://github.com/ubitquity/Windows-WinSock-UAF-Mitigation"
     ]
@@ -327966,10 +328003,13 @@
   },
   {
     "cve": "CVE-2026-71203",
-    "desc": "PoC: changedetection.io unauthenticated OpenAPI schema disclosure (CVE-2026-71203, Medium 5.3)",
+    "desc": "changedetection.io contains an information disclosure vulnerability caused by missing authentication on the /api/v1/full-spec endpoint, letting unauthenticated clients retrieve the full OpenAPI schema, exploit requires no authentication.",
     "poc": [
       "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19",
       "https://github.com/Nel-droid/CVE-2026-71203-PoC"
+    ],
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-71203.yaml"
     ]
   },
   {
@@ -353215,8 +353255,9 @@
   },
   {
     "cve": "CVE-2026-80775",
-    "desc": "Android/ARM64 port",
+    "desc": "Clean-room CVE-2026-80775 harness for Android arm64: futex private-hash initial reference race",
     "poc": [
+      "https://github.com/AwesomeHyper/CVE-2026-80775",
       "https://github.com/ylh440104/InfinityCore-Android-CVE-2026-80775"
     ],
     "collections": [
@@ -362615,7 +362656,6 @@
     "cve": "CVE-2026-84423",
     "poc": [
       "https://github.com/casdoor/casdoor/issues/5617",
-      "https://github.com/casdoor/casdoor/blob/v1.577.0/routers/cors_filter.go#L45",
       "https://github.com/geo-chen/oss/blob/main/ComfyUI.md"
     ]
   },
@@ -380083,7 +380123,6 @@
   {
     "cve": "CVE-2026-90942",
     "poc": [
-      "https://github.com/casdoor/casdoor/blob/v1.577.0/routers/cors_filter.go#L45",
       "https://github.com/geo-chen/oss/blob/main/ComfyUI.md"
     ]
   },
@@ -382865,7 +382904,6 @@
   {
     "cve": "CVE-2026-91998",
     "poc": [
-      "https://github.com/casdoor/casdoor/blob/v1.577.0/routers/cors_filter.go#L45",
       "https://github.com/geo-chen/oss/blob/main/ComfyUI.md"
     ]
   },
@@ -397928,6 +397966,7 @@
     "poc": [
       "https://github.com/3tternp/usb2shell-cve-2026-98232-check",
       "https://github.com/achrafzaryouh/CVE-2026-98232",
+      "https://github.com/donxud/USB2Shell-CVE-2026-98232-Defensive-Playbook",
       "https://github.com/Pauloxc6/usb2shell-check",
       "https://github.com/Quaerendir/cve-2026-98232-usb2shell-audit",
       "https://github.com/SanWRoot/USB2Shell-POC",
@@ -398035,10 +398074,12 @@
       "https://github.com/molanp/CVE-2026-98260-vivo-s60-poc",
       "https://github.com/mrlihx/galaxy-s24-e1q-dzj3-temp-root",
       "https://github.com/mumaosong/cve-2026-98260-app",
+      "https://github.com/murordev/MuraByte-pixel",
       "https://github.com/NanoTurtle1145/cve-2026-98260-uaf",
       "https://github.com/NanoTurtle1145/root-my-s24",
       "https://github.com/nemoiwkryang/CVE-2026-98260-pkt110-kernelsu",
       "https://github.com/nestchao/redmi-pad-se-87-root",
+      "https://github.com/ohitsahmad/dzl1-gate-checker",
       "https://github.com/okk30721-cell/cve-2026-98260-ksu",
       "https://github.com/orumanayurpanjayat-ux/SamTimer",
       "https://github.com/osamaassolimany-ui/TimerRoot",

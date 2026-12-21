@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-RRMM-9V76-H3P4",
-  "content_hash": "90be7b69ff9e744c70e338895df532eb7943913cfe3c4cbaec53b8889db1f680",
+  "content_hash": "7dda6223cbee07ada9121ff3cf8e6be0d1cd09e50dd934334456a6bfbac76663",
   "ids": {
     "ghsa": [
       "GHSA-RRMM-9V76-H3P4"
@@ -11,10 +11,10 @@
   "poc_observed": "2026-08-18",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "unknown",
-    "maturity_level": -1,
+    "max_maturity": "poc",
+    "maturity_level": 3,
     "counts": {
-      "unknown": 1
+      "poc": 1
     },
     "buckets": {
       "poc": 1
@@ -22,7 +22,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": false,
+      "has_poc": true,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -52,7 +52,7 @@
       "aid": "repo:github.com/boreas37/cve-2026-44848-poc",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/Boreas37/CVE-2026-44848-PoC",
       "title": "CVE-2026-44848-PoC",
@@ -60,7 +60,7 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"

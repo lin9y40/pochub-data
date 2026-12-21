@@ -1,9 +1,10 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-39MW-5CHV-JH47",
-  "content_hash": "2c228b85f0a3ddd86765e79940c20e8fa26bcff5984da4426547ac3933adc19d",
+  "content_hash": "8da1109615d3fdc7c316e0f93671b2f5f2224c874df8dd334eb5396f1353c049",
   "ids": {
     "ghsa": [
+      "GHSA-39MW-5CHV-JH47",
       "GHSA-39MW-5CHV-JH47"
     ]
   },
@@ -14,13 +15,15 @@
     "max_maturity": "weaponized",
     "maturity_level": 5,
     "counts": {
+      "detection": 1,
       "weaponized": 1
     },
     "buckets": {
-      "msf": 1
+      "msf": 1,
+      "nuclei": 1
     },
     "flags": {
-      "has_detection": false,
+      "has_detection": true,
       "has_exploit": true,
       "has_poc": false,
       "has_repro_env": false,
@@ -28,20 +31,27 @@
     },
     "derived": {
       "danger": false,
-      "detection_ready": false,
+      "detection_ready": true,
       "exploit_ready": true,
       "fix_available": false,
       "repro_ready": false,
-      "scanner_rule": false,
+      "scanner_rule": true,
       "suspicious": false,
       "weaponized_ready": true
     },
-    "risk": {},
+    "risk": {
+      "safe-to-run": 1
+    },
     "sources": [
-      "metasploit"
+      "metasploit",
+      "nuclei"
     ],
-    "scanners": [],
-    "scanner_counts": {},
+    "scanners": [
+      "nuclei"
+    ],
+    "scanner_counts": {
+      "nuclei": 1
+    },
     "timeline": {
       "first_public_exploit_at": "2026-11-23"
     },
@@ -81,10 +91,50 @@
       ]
     }
   ],
+  "detections": [
+    {
+      "aid": "nuclei:CVE-2026-120705",
+      "kind": "template",
+      "artifact_level": "file",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-120705.yaml",
+      "title": "GeoServer - XML External Entity Injection",
+      "source": "nuclei",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "scanner": [
+          "nuclei"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "evidence": "info.name / info.description / info.reference 正则命中",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    }
+  ],
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 2
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

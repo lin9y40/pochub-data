@@ -569,6 +569,9 @@
   {
     "cve": "GHSA-39MW-5CHV-JH47",
     "desc": "This module chains five vulnerabilities in GeoServer to execute an\n          arbitrary command without authentication. An overlong WFS stored-query\n          identifier discloses the GeoServer data-directory path. A prefixed WFS\n          service name then bypasses operation security and creates a stored query\n          whose deferred XInclude directives disclose the active remember-me key\n          and the enabled default administrator's password digest. Those values\n          forge an administrator remember-me cookie. The resulting session uploads\n          a crafted HSQLDB database, registers it as a JDBC user-group service, and\n          triggers Java deserialization from an OTHER column.\n\n          The payload invokes /bin/sh, so the target must be Linux. The default\n          administrator must be enabled in the default file user service, and the\n          encoded command is limited to printable ASCII. GeoServer 2.27.6 and\n          earlier, 2.28.0 through 2.28.5, and 3.0.0 through 3.0.1 are affected.\n          Versions 2.27.7, 2.28.6, and 3.0.2 contain the coordinated fixes. The\n          complete chain is supported on GeoServer 3.0.0 and 3.0.1. In the\n          official 2.27.6 and 2.28.5 images, GeoTools rejects the expanded stored\n          query while encoding the disclosure response, so this module stops\n          before session forgery or command execution on those default images.",
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-120705.yaml"
+    ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/geoserver_wfs_hsqldb_unauth_rce.rb"
     ]
@@ -1904,6 +1907,13 @@
     ]
   },
   {
+    "cve": "GHSA-6WCQ-4VX6-RX53",
+    "desc": "Kestra \u003c= 1.3.38 and 2.0.0 contains an information disclosure vulnerability caused by the unauthenticated webhook execution endpoint /api/v1/{tenant}/executions/webhook/ returning different errors for missing and existing flows, letting remote attackers enumerate namespaces and flow IDs, exploit requires no authentication.",
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-123349.yaml"
+    ]
+  },
+  {
     "cve": "GHSA-6WJP-V33H-5CVQ",
     "desc": "The AgentOS server in the PraisonAI TypeScript package (npm praisonai) before 1.7.3 binds to 0.0.0.0 with an empty API key by default, and the API key middleware is only registered when a key is configured. A server started with the documented quickstart exposes GET /api/agents, which discloses agent names, roles and instructions (system prompts), and POST /api/chat, which invokes agents, to any unauthenticated network client.",
     "nuclei": [
@@ -2586,6 +2596,13 @@
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/52128"
+    ]
+  },
+  {
+    "cve": "GHSA-8J8R-V4VW-X43Q",
+    "desc": "Corteza before 2026.9.1 is vulnerable to unauthenticated SQL injection via the pageCursor parameter. The base64 JSON cursor's K array names the columns used in the keyset WHERE clause, and keys not present in the sortable column list are interpolated into the query unchanged. Since the sort parameter only validates the cursor prefix, extra keys bypass the whitelist and allow arbitrary subqueries.",
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/vulnerabilities/corteza/corteza-pagecursor-sqli.yaml"
     ]
   },
   {

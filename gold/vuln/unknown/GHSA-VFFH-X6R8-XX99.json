@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-VFFH-X6R8-XX99",
-  "content_hash": "53dee3fc880f6628a62ff776c1e8b4f1864da3cdf3d93916e4fc106a04554720",
+  "content_hash": "e96353fbb19584c00fcc559408423296eb219dd5eab2cedd28d852c389ac6a5a",
   "ids": {
     "ghsa": [
       "GHSA-VFFH-X6R8-XX99"
@@ -11,10 +11,10 @@
   "poc_observed": "2026-08-19",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "unknown",
-    "maturity_level": -1,
+    "max_maturity": "poc",
+    "maturity_level": 3,
     "counts": {
-      "unknown": 1
+      "poc": 1
     },
     "buckets": {
       "poc": 1
@@ -22,7 +22,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": false,
+      "has_poc": true,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -52,7 +52,7 @@
       "aid": "repo:github.com/bsdrip/cve-2026-40179-poc",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/bsdrip/CVE-2026-40179-PoC",
       "title": "CVE-2026-40179-PoC",
@@ -60,7 +60,7 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"

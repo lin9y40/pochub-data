@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-673Q-MJM6-R5XR",
-  "content_hash": "32f3860f8fcd6d63ab564e7bd08ec10732f2dcec1c4bf61ef08c563a2bdb6b45",
+  "content_hash": "48e08bdb0e132ff906584d5ce97cc056fb83645e82b09f8e851548768e5c66cd",
   "ids": {
     "ghsa": [
       "GHSA-673Q-MJM6-R5XR",
@@ -12,10 +12,11 @@
   "poc_observed": "2026-11-08",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "unknown",
-    "maturity_level": -1,
+    "max_maturity": "poc",
+    "maturity_level": 3,
     "counts": {
-      "unknown": 2
+      "poc": 1,
+      "unknown": 1
     },
     "buckets": {
       "poc": 2
@@ -23,7 +24,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": false,
+      "has_poc": true,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -53,7 +54,7 @@
       "aid": "repo:github.com/briskets/cve-2026-126187-poc",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/briskets/CVE-2026-126187-poc",
       "title": "CVE-2026-126187-poc",
@@ -61,7 +62,7 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"

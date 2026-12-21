@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2020-1048",
-  "content_hash": "5a198cc85ebf6a1b2cf6a7c11414aa8e14df3992bca7875e9c2562abb456c407",
+  "content_hash": "a62887d8df10765977ddd202acc8fc43897f989d15e49b2876156e8859f5de2a",
   "ids": {
     "cnvd": [
       "CNVD-2020-1048"
@@ -55,7 +55,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/doggycheng/CNVD-2020-10487",
-      "title": "doggycheng/CNVD-2020-10487 exploit repository",
+      "title": "CNVD-2020-10487",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -68,11 +68,12 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2020-03-27T00:00:00Z",
+      "released": "2020-03-27T08:33:28Z",
+      "pushed": "2020-03-31T07:17:04Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -84,7 +85,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 0
+    "artifacts_with_usage_doc": 1
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
