@@ -1,14 +1,14 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2025-16450",
-  "content_hash": "c40ca6c6df66fb4be9c13b90fc08909bc1216a69b10cb4e5692ed99a4ddf4e83",
+  "content_hash": "6475b24bc7608dd1c52f702e18fd216870ed20b87832cc44db71d791301105fe",
   "ids": {
     "cnvd": [
       "CNVD-2025-16450"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2025-09-05",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "poc",
@@ -43,7 +43,7 @@
     "scanners": [],
     "scanner_counts": {},
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2025-09-05"
     },
     "code_audited": false
   },
@@ -55,7 +55,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/IHK-ONE/CVE-2025-2502",
-      "title": "CVE-2025-2502",
+      "title": "IHK-ONE/CVE-2025-2502 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -72,6 +72,7 @@
         }
       },
       "confidence": "unverified",
+      "released": "2025-09-05T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",

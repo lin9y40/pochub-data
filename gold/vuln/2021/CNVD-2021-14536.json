@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2021-14536",
-  "content_hash": "7bd69861ddef3c3b6268b3837cb197f122d2e144fe0a01d3aee844ee138c12f0",
+  "content_hash": "308c465f25cd7dfd1d167d84e3bdb9192285f40c49ec55d9a692f929dd0ccdba",
   "ids": {
     "cnvd": [
       "CNVD-2021-14536",
@@ -12,7 +12,7 @@
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2021-03-11",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "poc",
@@ -58,7 +58,7 @@
       "nuclei": 1
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2021-03-11"
     },
     "code_audited": false
   },
@@ -103,7 +103,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/1n7erface/PocList",
-      "title": "PocList",
+      "title": "1n7erface/PocList exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -120,6 +120,7 @@
         }
       },
       "confidence": "unverified",
+      "released": "2021-03-11T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",

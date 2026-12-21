@@ -231,7 +231,6 @@
   },
   {
     "cve": "GHSA-2M67-WJPJ-XHG9",
-    "desc": "This repository provides a comprehensive security remediation of denial-of-service and allocation of resources without limits or throttling security vulnerabilities reported in CVE-2025-52999, GHSA-2m67-wjpj-xhg9 and sonatype-2022-6438 while maintaining full compatibility with jackson‑core 2.13.5.",
     "poc": [
       "https://github.com/sassoftware/jackson"
     ]
@@ -518,7 +517,6 @@
   },
   {
     "cve": "GHSA-3796-3F93-CFVX",
-    "desc": "Security-research lab reproducing CVE-2021-4281 (GHSA-3796-3f93-cfvx): shell command injection via PR head-branch name in .github/workflows/combine-prs.yml (snapshot of BraveUX/for-the-badge @ 409c1fda). Do not use; authorized reproduction only.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-232af4821f"
     ]
@@ -527,7 +525,7 @@
     "cve": "GHSA-37CP-FGQ5-7WC2",
     "desc": "Erlang/OTP is a set of libraries for the Erlang programming language. Prior to versions OTP-27.3.3, OTP-26.2.5.11, and OTP-25.3.2.20, a SSH server may allow an attacker to perform unauthenticated remote code execution (RCE). By exploiting a flaw in SSH protocol message handling, a malicious actor could gain unauthorized access to affected systems and execute arbitrary commands without valid credentials.",
     "poc": [
-      "https://github.com/ProDefense/CVE-2025-32433/blob/main/CVE-2025-32433.py"
+      "https://github.com/ProDefense/CVE-2025-32433"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/code/cves/2025/CVE-2025-32433.yaml"
@@ -756,7 +754,6 @@
   },
   {
     "cve": "GHSA-432R-9455-7F9X",
-    "desc": "Security-research lab reproducing CVE-2025-53104 (GHSA-432r-9455-7f9x): command injection in discussion-to-slack.yml of gluestack/gluestack-ui",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-3b0a828a69"
     ]
@@ -804,7 +801,6 @@
   },
   {
     "cve": "GHSA-45GQ-V5WM-82WG",
-    "desc": "Authorized security-research lab reproducing CVE-2024-39700 / GHSA-45gq-v5wm-82wg (JupyterLab extension-template update-integration-tests pwn request)",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-0ba60e6456"
     ]
@@ -957,7 +953,6 @@
   },
   {
     "cve": "GHSA-4HQ2-RPGC-R8R7",
-    "desc": "Authorized security-research lab: reproduction of CVE-2024-42370 / GHSA-4hq2-rpgc-r8r7 (env injection in docs-preview.yml) — snapshot of litestar-org/litestar@18d84d84",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-ba8e0c4217"
     ]
@@ -1237,7 +1232,6 @@
   },
   {
     "cve": "GHSA-588G-38P4-GR6X",
-    "desc": "Authorized security-research reproduction of CVE-2025-54594 (GHSA-588g-38p4-gr6x): privileged issue_comment-triggered canary release workflow checking out untrusted fork code and running its npm scripts with GITHUB_TOKEN/NPM_TOKEN in env. Snapshot of callstackincubator/react-native-bottom-tabs @ d765b1f695762490327dcb8f6a2f17542cf0abdb.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-aa1cbc9bcf"
     ]
@@ -1977,7 +1971,6 @@
   },
   {
     "cve": "GHSA-6XQR-4Q5G-XC7X",
-    "desc": "Authorized security-research reproduction of CVE-2025-15617 (GHSA-6xqr-4q5g-xc7x): artipacked GITHUB_TOKEN leak in wazuh FIM Windows integration workflow artifacts",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-becf103a54"
     ]
@@ -2553,7 +2546,6 @@
   },
   {
     "cve": "GHSA-8C7V-VCCV-CX4Q",
-    "desc": "Authorized security-research lab: reproduction of CVE-2025-32958 (GHSA-8c7v-vccv-cx4q) — GITHUB_TOKEN leaked into workflow artifacts by Adept's remoteBuild.yml (snapshot of AdeptLanguage/Adept @ 6a64554)",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-b1fe4918c0"
     ]
@@ -2867,7 +2859,6 @@
   },
   {
     "cve": "GHSA-9G7X-737F-5XPC",
-    "desc": "Security-research lab: reproduction of CVE-2025-61584 (GHSA-9g7x-737f-5xpc) — command injection via github.head_ref in pull_request_target workflow (.github/workflows/pr.yml)",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-6904b2ccbe"
     ]
@@ -3350,7 +3341,6 @@
   },
   {
     "cve": "GHSA-CWJ7-6V67-2CM4",
-    "desc": "Authorized security-research lab reproducing CVE-2025-46820 (GHSA-cwj7-6v67-2cm4): GITHUB_TOKEN persisted into publicly downloadable CI artifacts in phpgt/Dom. Snapshot of phpgt/Dom @ b73d7e8.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-fb6df3d456"
     ]
@@ -3762,7 +3752,6 @@
   },
   {
     "cve": "GHSA-G5HX-XV45-9WHG",
-    "desc": "Authorized security-research reproduction lab for CVE-2025-54415 (GHSA-g5hx-xv45-9whg): astronomer/dag-factory snapshot at 464c75a — pull_request_target head-SHA checkout executes attacker-controlled hatch scripts in base-repo context",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-f894926966"
     ]
@@ -3859,7 +3848,6 @@
   },
   {
     "cve": "GHSA-GG2G-M5WC-VCCQ",
-    "desc": "Authorized security-research lab reproducing CVE-2021-21423 (GHSA-gg2g-m5wc-vccq): projen rebuild-bot pwn request via issue_comment",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-b9842b12c0"
     ]
@@ -3949,7 +3937,6 @@
   },
   {
     "cve": "GHSA-GQVF-3HGP-5HXV",
-    "desc": "Security-research lab reproducing CVE-2023-6572 (GHSA-gqvf-3hgp-5hxv): command injection in gradio-app/gradio's workflow_run handling of generate-changeset.yml",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-6255f5fc33"
     ]
@@ -4075,7 +4062,6 @@
   },
   {
     "cve": "GHSA-H52Q-XHG2-6JW8",
-    "desc": "Controlled security-research lab reproducing CVE-2024-45798 (GHSA-h52q-xhg2-6jw8) in espressif/arduino-esp32 — poisoned-artifact pwn request via tests_results.yml workflow_run",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-6ab39df295"
     ]
@@ -4139,7 +4125,6 @@
   },
   {
     "cve": "GHSA-H87R-5W74-QFM4",
-    "desc": "Security research lab reproducing CVE-2025-53546 (GHSA-h87r-5w74-qfm4): pull_request_target arbitrary code execution in RSSNext/Folo's auto-fix lint workflow — authorized, isolated reproduction",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-6926364d94"
     ]
@@ -4153,7 +4138,6 @@
   },
   {
     "cve": "GHSA-H9GR-83JQ-F3XC",
-    "desc": "Security-research lab reproducing CVE-2020-36762 (GHSA-h9gr-83jq-f3xc): bash command injection via github.event.comment.body in the comment workflow of ONSdigital/ras-collection-instrument",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-e4a85583c3"
     ]
@@ -5913,7 +5897,6 @@
   },
   {
     "cve": "GHSA-R897-WRPM-H4VW",
-    "desc": "Authorized security-research lab reproducing CVE-2024-4253 (GHSA-r897-wrpm-h4vw): workflow_run command injection in gradio-app/gradio's test-functional.yml",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-ee08e207a8"
     ]
@@ -6680,7 +6663,6 @@
   },
   {
     "cve": "GHSA-WCJF-5464-4WQ9",
-    "desc": "Authorized security-research lab reproducing CVE-2024-41127 (GHSA-wcjf-5464-4wq9): poisoned pipeline execution via artifact-controlled code injection in ci-failure-comment.yml. Snapshot of monkeytypegame/monkeytype @ deeea0f.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-83342297e0"
     ]
@@ -6856,7 +6838,6 @@
   },
   {
     "cve": "GHSA-WRG3-XQW8-M85P",
-    "desc": "Security-research lab reproducing CVE-2025-54430 (GHSA-wrg3-xqw8-m85p): secrets exfiltration via issue_comment-triggered Benchmark Bot in dedupeio/dedupe. Snapshot of dedupeio/dedupe@54ecfe77d41390da66899596834a2bde3712c966.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-ba981941f0"
     ]
@@ -7025,7 +7006,6 @@
   },
   {
     "cve": "GHSA-X9P2-77V6-6VHF",
-    "desc": "GHSA-x9p2-77v6-6vhf PoC: a FrankenPHP image baked on a stale base snapshot ships libcrypto3 3.3.5, exposed to CVE-2025-15467 (pre-auth stack overflow in CMS parsing); the refreshed base ships 3.3.6 and rejects the same crafted CMS blob. ASan differential lab with registry-staleness evidence.",
     "poc": [
       "https://github.com/googlesky/CVE-2026-128027"
     ]

@@ -1,14 +1,14 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2024-30128",
-  "content_hash": "154b2576a682e6cd164f8997ea9ee3146094a34ceec5dbd383d41992befaf74f",
+  "content_hash": "4043bb64c47e5a60de2362185196dbdf55a4de661c84540d4bbda576fed35186",
   "ids": {
     "cnvd": [
       "CNVD-2024-30128"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2024-06-15",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "poc",
@@ -43,7 +43,7 @@
     "scanners": [],
     "scanner_counts": {},
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2024-06-15"
     },
     "code_audited": false
   },
@@ -55,7 +55,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/phtcloud-dev/CVE-2024-36837",
-      "title": "CVE-2024-36837",
+      "title": "phtcloud-dev/CVE-2024-36837 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -72,6 +72,7 @@
         }
       },
       "confidence": "unverified",
+      "released": "2024-06-15T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",

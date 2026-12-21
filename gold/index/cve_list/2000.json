@@ -865,7 +865,6 @@
   },
   {
     "cve": "CVE-2000-0168",
-    "desc": "Researched and executed real-world CVE exploits in a controlled sandbox: CVE-2000-0168 DoS on Windows 95, ARP Spoofing with NTLMv2 credential interception on Windows XP, and Shellshock RCE via Burp Suite. All activities performed legally for educational purposes.",
     "poc": [
       "https://www.exploit-db.com/exploits/19799",
       "https://github.com/adk86/CVE-Vulnerability-Research-Exploit-Analysis"
@@ -1345,7 +1344,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/19879",
       "https://www.exploit-db.com/exploits/16858",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/piranha_passwd_exec.rb"
@@ -1515,7 +1514,7 @@
       "https://www.exploit-db.com/exploits/397",
       "https://www.exploit-db.com/exploits/19849",
       "https://www.exploit-db.com/exploits/19847",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/imap/imap_uw_lsub.rb"
@@ -1638,7 +1637,7 @@
     "desc": "This module abuses two flaws - a metacharacter injection vulnerability in the\n          HTTP management server of RedHat 6.2 systems running the Piranha\n          LVS cluster service and GUI (rpm packages: piranha and piranha-gui).\n          The vulnerability allows an authenticated attacker to execute arbitrary\n          commands as the Apache user account (nobody) within the\n          /piranha/secure/passwd.php3 script. The package installs with a default\n          user and password of piranha:q which was exploited in the wild.",
     "poc": [
       "https://www.exploit-db.com/exploits/16858",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/piranha_passwd_exec.rb"
@@ -1854,7 +1853,7 @@
     "desc": "This module triggers a Denial of Service condition in the Cisco IOS\n          HTTP server. By sending a GET request for \"/%%\", the device becomes\n          unresponsive. IOS 11.1 -\u003e 12.1 are reportedly vulnerable. This module\n          tested successfully against a Cisco 1600 Router IOS v11.2(18)P.",
     "poc": [
       "https://www.exploit-db.com/exploits/19882",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/cisco/ios_http_percentpercent.rb"
@@ -1962,7 +1961,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16394",
       "https://www.exploit-db.com/exploits/16395",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/mssql/mssql_payload.rb",
@@ -2739,7 +2738,7 @@
       "https://www.exploit-db.com/exploits/201",
       "https://www.exploit-db.com/exploits/20030",
       "https://github.com/AtokTajuddin/BOAR_Project",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/ftp/wuftpd_site_exec_format.rb"
@@ -3088,7 +3087,7 @@
       "https://github.com/kaif9711/Comprehensive-Penetration-Testing-on-Publisher-Linux-System-",
       "https://github.com/NVDRx1/win-iisadmin",
       "https://github.com/rafaelh/CVE-2000-0649",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/stevenvegar/cve-2000-0649"
     ],
     "msf": [
@@ -3159,7 +3158,7 @@
     "desc": "This module exploits a username sprintf stack buffer overflow in GAMSoft TelSrv 1.5.\n          Other versions may also be affected. The service terminates after exploitation,\n          so you only get one chance!",
     "poc": [
       "https://www.exploit-db.com/exploits/16816",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/telnet/gamsoft_telsrv_username.rb"
@@ -4075,7 +4074,7 @@
       "https://www.exploit-db.com/exploits/227",
       "https://www.exploit-db.com/exploits/226",
       "https://www.exploit-db.com/exploits/230",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/zer0duck/oinkmaster"
     ],
     "msf": [
@@ -4235,7 +4234,7 @@
     "poc": [
       "https://packetstorm.news/files/id/181149",
       "https://www.exploit-db.com/exploits/20330",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/cisco_device_manager.rb"
@@ -4374,7 +4373,7 @@
       "https://github.com/Cruxer8Mech/Idk",
       "https://github.com/CVEDB/awesome-cve-repo",
       "https://github.com/CVEDB/PoC-List",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/ycdxsb/WindowsPrivilegeEscalation",
       "https://github.com/Z6543/CVE-2000-0979"
     ],
@@ -4783,7 +4782,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16357",
       "https://www.exploit-db.com/exploits/20460",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/isapi/ms00_094_pbserver.rb"
@@ -5160,7 +5159,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16394",
       "https://www.exploit-db.com/exploits/16395",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/mssql/mssql_payload.rb",

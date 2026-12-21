@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-6XQR-4Q5G-XC7X",
-  "content_hash": "488a7abed370227c3d888a72e5847a6b423f888882be283add03d669b069237a",
+  "content_hash": "20a81b27557e402cc19e313c004616b7a58db77c614f0d231a07f8eb70b52097",
   "ids": {
     "ghsa": [
       "GHSA-6XQR-4Q5G-XC7X"
@@ -55,7 +55,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/pvharmo2/gha-lab-becf103a54",
-      "title": "gha-lab-becf103a54",
+      "title": "pvharmo2/gha-lab-becf103a54 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -68,12 +68,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-09-03T00:03:27Z",
-      "pushed": "2026-09-03T00:08:42Z",
+      "released": "2026-09-03T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -85,7 +84,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

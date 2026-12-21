@@ -28,7 +28,7 @@
     "desc": "This module exploits a denial of service flaw in the Microsoft\n          Windows SMB client on Windows 7 and Windows Server 2008 R2. To trigger\n          this bug, run this module as a service and forces a vulnerable client\n          to access the IP of this system as an SMB server. This can be accomplished\n          by embedding a UNC path (\\HOST\\share\\something) into a web page if the\n          target is using Internet Explorer, or a Word document otherwise.",
     "poc": [
       "https://www.exploit-db.com/exploits/12258",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/windows/smb/ms10_006_negotiate_response_loop.rb"
@@ -78,7 +78,7 @@
     "desc": "This module exploits a stack buffer overflow vulnerability in the handling of\n          the TextBytesAtom records by Microsoft PowerPoint Viewer. According to Microsoft,\n          the PowerPoint Viewer distributed with Office 2003 SP3 and earlier, as well as\n          Office 2004 for Mac, are vulnerable.\n\n          NOTE: The vulnerable code path is not reachable on versions of Windows prior to\n          Windows Vista.",
     "poc": [
       "https://www.exploit-db.com/exploits/16665",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/ms10_004_textbytesatom.rb"
@@ -120,7 +120,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16305",
       "https://github.com/PalindromeLabs/Java-Deserialization-CVEs",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/SteinsGatep001/Binary"
     ],
     "msf": [
@@ -141,7 +141,7 @@
     "desc": "Detect instances of the Energizer DUO trojan horse software on port 7777.",
     "poc": [
       "https://www.exploit-db.com/exploits/16390",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/backdoor/energizer_duo_detect.rb",
@@ -174,7 +174,7 @@
     "cve": "CVE-2010-0111",
     "desc": "Symantec System Center Alert Management System is prone to a\n          remote command-injection vulnerability because the application fails\n          to properly sanitize user-supplied input.  This is part of Symantec\n          AntiVirus Corporate Edition 8.0 - 10.1.7.",
     "poc": [
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/antivirus/ams_hndlrsvc.rb"
@@ -276,7 +276,7 @@
       "https://github.com/Diamond192/Command.test",
       "https://github.com/Ostorlab/KEV",
       "https://github.com/Ostorlab/known_exploited_vulnerbilities_detectors",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/adobe_libtiff.rb"
@@ -320,7 +320,7 @@
       "https://github.com/HimmelAward/Goby_POC",
       "https://github.com/NyxAzrael/Goby_POC",
       "https://github.com/ranhn/Goby-Poc",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/ugurilgin/MoocFiProject-2",
       "https://github.com/veritas-rt/CVE-2010-0219",
       "https://github.com/vinal-2/metasploitable3",
@@ -371,7 +371,7 @@
       "https://github.com/nitishbadole/oscp-note-2",
       "https://github.com/Ostorlab/KEV",
       "https://github.com/Ostorlab/known_exploited_vulnerbilities_detectors",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rmsbpro/rmsbpro",
       "https://github.com/sphinxs329/OSCP-PWK-Notes-Public",
       "https://github.com/ste777V6/OSCP",
@@ -411,7 +411,7 @@
     "desc": "This module exploits a vulnerability found in Internet Explorer's\n          mshtml component.  Due to the way IE handles objects in memory, it is\n          possible to cause a pointer in CTableRowCellsCollectionCacheItem::GetNext\n          to be used even after it gets freed, therefore allowing remote code\n          execution under the context of the user.\n\n          This particular vulnerability was also one of 2012's Pwn2Own\n          challenges, and was later explained by Peter Vreugdenhil with exploitation\n          details.  Instead of Peter's method, this module uses heap spraying like\n          the 99% to store a specially crafted memory layout before re-using the\n          freed memory.",
     "poc": [
       "https://www.exploit-db.com/exploits/18642",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ms10_002_ie_object.rb"
@@ -429,7 +429,7 @@
       "http://www.exploit-db.com/exploits/11167",
       "https://github.com/ahmedobied/python-exploits",
       "https://github.com/ankh2054/python-exploits",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/tanjiti/sec_profile"
     ],
     "msf": [
@@ -455,7 +455,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16699",
       "https://www.exploit-db.com/exploits/16700",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/email/ms10_045_outlook_ref_only.rb",
@@ -565,7 +565,7 @@
       "https://www.exploit-db.com/exploits/11288",
       "https://www.exploit-db.com/exploits/16292",
       "https://www.exploit-db.com/exploits/16289",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/misc/wireshark_lwres_getaddrbyname.rb",
@@ -657,7 +657,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/12320",
       "https://www.exploit-db.com/exploits/18134",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/viscom_movieplayer_drawtext.rb"
@@ -683,7 +683,7 @@
       "https://www.exploit-db.com/exploits/14287",
       "https://www.exploit-db.com/exploits/16314",
       "https://www.exploit-db.com/exploits/14194",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/sun_jsws_dav_options.rb"
@@ -941,7 +941,7 @@
       "https://github.com/kasem545/vulnsearch",
       "https://github.com/matoweb/Enumeration-Script",
       "https://github.com/pedr0alencar/vlab-metasploitable2",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/RoliSoft/ReconScan",
       "https://github.com/xxehacker/strike"
     ],
@@ -1170,7 +1170,7 @@
     "desc": "This module exploits a stack buffer overflow in the Windows Media\n          Unicast Service version 4.1.0.3930 (NUMS.exe). By sending a specially\n          crafted FunnelConnect request, an attacker can execute arbitrary code\n          under the \"NetShowServices\" user account. Windows Media Services 4.1 ships\n          with Windows 2000 Server, but is not installed by default.\n\n          NOTE: This service does NOT restart automatically. Successful, as well as\n          unsuccessful exploitation attempts will kill the service which prevents\n          additional attempts.",
     "poc": [
       "https://www.exploit-db.com/exploits/16333",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/mmsp/ms10_025_wmss_connect_funnel.rb"
@@ -1186,7 +1186,7 @@
       "https://www.exploit-db.com/exploits/14895",
       "https://www.exploit-db.com/exploits/15096",
       "https://www.exploit-db.com/exploits/17659",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ms10_026_avi_nsamplespersec.rb"
@@ -1203,7 +1203,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16541",
       "https://www.exploit-db.com/exploits/11615",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ms10_022_ie_vbscript_winhlp32.rb"
@@ -1267,7 +1267,7 @@
       "https://github.com/danyk20/pentest",
       "https://github.com/Joshua-Security-Project/Cybersecurity-practice-projects",
       "https://github.com/m3n0sd0n4ld/uCVE",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/tomcat_mgr_login.rb",
@@ -1506,7 +1506,7 @@
       "http://www.exploit-db.com/exploits/11422",
       "https://www.exploit-db.com/exploits/11422",
       "https://www.exploit-db.com/exploits/16500",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/hyleos_chemviewx_activex.rb"
@@ -1556,7 +1556,7 @@
       "http://www.exploit-db.com/exploits/13940",
       "https://www.exploit-db.com/exploits/11581",
       "https://www.exploit-db.com/exploits/13940",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/orbital_viewer_orb.rb"
@@ -1877,7 +1877,7 @@
       "https://github.com/pen4uin/vulnerability-research",
       "https://github.com/pen4uin/vulnerability-research-list",
       "https://github.com/qashqao/clusterd",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/SexyBeast233/SecBooks",
       "https://github.com/tranphuc2005/Privilege-Escalation-Linux-with-JBoss",
       "https://github.com/trganda/dockerv",
@@ -2156,7 +2156,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16567",
       "https://www.exploit-db.com/exploits/12032",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ms10_018_ie_tabular_activex.rb"
@@ -2172,7 +2172,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/11683",
       "https://www.exploit-db.com/exploits/16590",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ms10_018_ie_behaviors.rb"
@@ -2218,7 +2218,7 @@
       "https://www.exploit-db.com/exploits/14361",
       "https://www.exploit-db.com/exploits/18143",
       "https://www.exploit-db.com/exploits/15094",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/ms10_038_excel_obj_bof.rb"
@@ -2240,7 +2240,6 @@
   },
   {
     "cve": "CVE-2010-0832",
-    "desc": "Popcorn HTB write-up covering advanced directory fuzzing, file upload bypass via magic numbers/extension spoofing using Burp Suite, and privilege escalation via CVE-2010-0832 (PAM MOTD File Tampering).",
     "poc": [
       "https://www.exploit-db.com/exploits/14339",
       "http://www.exploit-db.com/exploits/14273",
@@ -2270,7 +2269,7 @@
       "https://github.com/olivier-heen/lost-in-cvss-translation",
       "https://github.com/Ostorlab/KEV",
       "https://github.com/Ostorlab/known_exploited_vulnerbilities_detectors",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/browser/java_trusted_chain.rb"
@@ -2287,7 +2286,7 @@
     "desc": "This module exploits a flaw within the handling of MixerSequencer objects\n          in Java 6u18 and before.\n\n          Exploitation id done by supplying a specially crafted MIDI file within an RMF\n          File. When the MixerSequencer objects is used to play the file, the GM_Song\n          structure is populated with a function pointer provided by a SONG block in the\n          RMF. A Midi block that contains a MIDI with a specially crafted controller event\n          is used to trigger the vulnerability.\n\n          When triggering the vulnerability \"ebx\" points to a fake event in the MIDI file\n          which stores the shellcode. A \"jmp ebx\" from msvcr71.dll is used to make the\n          exploit reliable over java updates.",
     "poc": [
       "https://www.exploit-db.com/exploits/18485",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/java_mixer_sequencer.rb"
@@ -2300,7 +2299,7 @@
     "cve": "CVE-2010-0866",
     "desc": "This module exploits a flaw (0 day) in DBMS_JVM_EXP_PERMS package that allows\n          any user with create session privilege to grant themselves java IO privileges.\n          Identified by David Litchfield. Works on 10g R2, 11g R1 and R2 (Windows only)",
     "poc": [
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/sqli/oracle/jvm_os_code_10g.rb",
@@ -2311,7 +2310,7 @@
     "cve": "CVE-2010-0870",
     "desc": "The module exploits an sql injection flaw in the DROP_CHANGE_SOURCE\n          procedure of the PL/SQL package DBMS_CDC_PUBLISH. Any user with execute privilege\n          on the vulnerable package can exploit this vulnerability. By default, users granted\n          EXECUTE_CATALOG_ROLE have the required privilege.",
     "poc": [
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/sqli/oracle/dbms_cdc_publish2.rb"
@@ -2325,7 +2324,7 @@
       "https://www.exploit-db.com/exploits/12122",
       "https://www.exploit-db.com/exploits/12117",
       "https://www.exploit-db.com/exploits/41700",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/java_ws_arginject_altjvm.rb"
@@ -2342,7 +2341,7 @@
     "desc": "This module exploits an authentication bypass vulnerability\n          in login.php in order to execute arbitrary code via a command injection\n          vulnerability in property_box.php. This module was tested\n          against Oracle Secure Backup version 10.3.0.1.0 (Win32).",
     "poc": [
       "https://www.exploit-db.com/exploits/17698",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/oracle/osb_execqr3.rb",
@@ -2369,7 +2368,7 @@
       "https://www.exploit-db.com/exploits/33599",
       "https://github.com/kezzyhko/vulnsamba",
       "https://github.com/paf-triarii/oscp",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/smb/samba_symlink_traversal.rb"
@@ -2856,7 +2855,7 @@
       "https://www.exploit-db.com/exploits/15861",
       "https://www.exploit-db.com/exploits/15861",
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/auxiliary/scanner/http/httpdasm_directory_traversal.rb",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/httpdasm_directory_traversal.rb"
@@ -2873,7 +2872,7 @@
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/multi/http/ajaxplorer_checkinstall_exec.rb",
       "https://www.exploit-db.com/exploits/21993",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/ajaxplorer_checkinstall_exec.rb"
@@ -2890,7 +2889,7 @@
       "https://web.archive.org/web/20111016194057/https://www.corelan.be/index.php/2010/10/12/death-of-an-ftp-client/",
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/ftp/odin_list_reply.rb",
       "https://www.exploit-db.com/exploits/16716",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/odin_list_reply.rb"
@@ -2910,7 +2909,7 @@
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/fileformat/aol_phobos_bof.rb",
       "https://web.archive.org/web/20100804162117/http://www.rec-sec.com/2010/01/25/aol-playlist-class-buffer-overflow/",
       "https://www.exploit-db.com/exploits/11204",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/aol_phobos_bof.rb"
@@ -2929,7 +2928,7 @@
       "https://www.exploit-db.com/exploits/18375",
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/fileformat/bsplayer_m3u.rb",
       "https://www.exploit-db.com/exploits/15934",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/bsplayer_m3u.rb"
@@ -2948,7 +2947,7 @@
       "https://www.exploit-db.com/exploits/14497",
       "https://www.exploit-db.com/exploits/16642",
       "https://www.exploit-db.com/exploits/16642",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/wm_downloader_m3u.rb"
@@ -3850,7 +3849,7 @@
       "https://github.com/NS-Projects-Unina/Phishing_1",
       "https://github.com/ocfagb/hacktivity-vulns-exploits-lab",
       "https://github.com/omarothmann/Embedded-Backdoor-Connection",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/adobe_pdf_embedded_exe.rb",
@@ -4031,7 +4030,7 @@
       "https://www.exploit-db.com/exploits/16614",
       "https://github.com/Ostorlab/KEV",
       "https://github.com/Ostorlab/known_exploited_vulnerbilities_detectors",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/adobe_flashplayer_newfunction.rb",
@@ -4268,7 +4267,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16452",
       "https://www.exploit-db.com/exploits/12274",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/misc/agentxpp_receive_agentx.rb"
@@ -4599,7 +4598,6 @@
   },
   {
     "cve": "CVE-2010-1411",
-    "desc": "Dumb Fuzzer used to find CVE-2010-1411 ",
     "poc": [
       "https://github.com/MAVProxyUser/httpfuzz-robomiller"
     ]
@@ -4609,7 +4607,7 @@
     "desc": "This module exploits a flaw in the Web Start plugin component of Sun Java\n          Web Start. The arguments passed to Java Web Start are not properly validated.\n          By passing the lesser known -J option, an attacker can pass arbitrary options\n          directly to the Java runtime. By utilizing the -XXaltjvm option, as discussed\n          by Ruben Santamarta, an attacker can execute arbitrary code in the context of\n          an unsuspecting browser user.\n\n          This vulnerability was originally discovered independently by both Ruben\n          Santamarta and Tavis Ormandy. Tavis reported that all versions since version\n          6 Update 10 \"are believed to be affected by this vulnerability.\"\n\n          In order for this module to work, it must be ran as root on a server that\n          does not serve SMB. Additionally, the target host must have the WebClient\n          service (WebDAV Mini-Redirector) enabled.",
     "poc": [
       "https://www.exploit-db.com/exploits/41700",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/java_ws_arginject_altjvm.rb"
@@ -4626,7 +4624,7 @@
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/Ostorlab/KEV",
       "https://github.com/Ostorlab/known_exploited_vulnerbilities_detectors",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/tranphuc2005/Privilege-Escalation-Linux-with-JBoss"
     ],
     "nuclei": [
@@ -4651,7 +4649,7 @@
       "https://packetstorm.news/files/id/181026",
       "https://github.com/ARPSyndicate/kenzer-templates",
       "https://github.com/JameelNabbo/Jboss4.2XPOC",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2010/CVE-2010-1429.yaml"
@@ -4755,7 +4753,7 @@
       "https://www.exploit-db.com/exploits/12152",
       "http://www.exploit-db.com/exploits/12152",
       "https://www.exploit-db.com/exploits/16710",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/trellian_client_pasv.rb"
@@ -5091,7 +5089,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/15042",
       "https://www.exploit-db.com/exploits/15072",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/novelliprint_callbackurl.rb"
@@ -5254,7 +5252,7 @@
       "https://www.exploit-db.com/exploits/43411/",
       "http://seclists.org/bugtraq/2010/May/69",
       "https://www.exploit-db.com/exploits/43411",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/misc/hp_loadrunner_magentproc_cmdexec.rb"
@@ -5268,7 +5266,7 @@
     "desc": "This module exploits a stack buffer overflow in HP OpenView Network Node Manager 7.53\n          prior to NNM_01203. By making a specially crafted HTTP request to the \"snmpviewer.exe\"\n          CGI program, an attacker can cause a stack-based buffer overflow and execute arbitrary\n          code.\n\n          The vulnerable code lies within a function within \"snmpviewer.exe\" with a\n          timestamp prior to April 7th, 2010. This vulnerability is triggerable via either a GET\n          or POST request. The request must contain 'act' and 'app' parameters which, when\n          combined, total more than the 1024 byte stack buffer can hold.\n\n          It is important to note that this vulnerability must be exploited by overwriting SEH.\n          While the saved return address can be smashed, a function call that occurs before\n          the function returns calls \"exit\".",
     "poc": [
       "https://www.exploit-db.com/exploits/17039",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/hp_nnm_snmpviewer_actapp.rb"
@@ -5283,7 +5281,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/17042",
       "https://www.exploit-db.com/exploits/14180",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/hp_nnm_getnnmdata_maxage.rb"
@@ -5300,7 +5298,7 @@
       "http://www.exploit-db.com/exploits/14181",
       "https://www.exploit-db.com/exploits/17040",
       "https://www.exploit-db.com/exploits/14181",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/hp_nnm_getnnmdata_icount.rb"
@@ -5316,7 +5314,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/14182",
       "https://www.exploit-db.com/exploits/17047",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/hp_nnm_getnnmdata_hostname.rb"
@@ -5366,7 +5364,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/33868",
       "https://github.com/Farrhouq/Inpt-report",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/apache_activemq_source_disclosure.rb",
@@ -5517,7 +5515,6 @@
   },
   {
     "cve": "CVE-2010-1622",
-    "desc": "Threat Intelligence on Zero-Day for Spring4Shell (CVE-2010-1622)",
     "poc": [
       "http://www.exploit-db.com/exploits/13918",
       "https://www.exploit-db.com/exploits/13918",
@@ -5726,7 +5723,7 @@
       "https://www.exploit-db.com/exploits/17451",
       "http://www.exploit-db.com/exploits/14944",
       "https://www.exploit-db.com/exploits/14944",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/visio_dxf_bof.rb"
@@ -6204,7 +6201,7 @@
     "desc": "This module exploits a buffer overflow in Apple QuickTime\n          7.6.6. When processing a malformed SMIL uri, a stack-based buffer\n          overflow can occur when logging an error message.",
     "poc": [
       "https://www.exploit-db.com/exploits/16558",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/apple_quicktime_smil_debug.rb"
@@ -6239,7 +6236,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/14843",
       "https://www.exploit-db.com/exploits/16589",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/apple_quicktime_marshaled_punk.rb"
@@ -6366,7 +6363,7 @@
       "https://github.com/HimmelAward/Goby_POC",
       "https://github.com/ice0bear14h/struts2scan",
       "https://github.com/NyxAzrael/Goby_POC",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/SexyBeast233/SecBooks",
       "https://github.com/superlink996/chunqiuyunjingbachang",
       "https://github.com/Z0fhack/Goby_POC",
@@ -6407,7 +6404,7 @@
       "https://github.com/pen4uin/awesome-vulnerability-research",
       "https://github.com/pen4uin/vulnerability-research",
       "https://github.com/pen4uin/vulnerability-research-list",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/Spid3rm4n/CTF-WEB-Challenges",
       "https://github.com/t3hp0rP/hitconDockerfile",
       "https://github.com/therebelbeta/My-CTF-Web-Challenges"
@@ -6521,7 +6518,7 @@
       "https://www.exploit-db.com/exploits/13808",
       "https://www.exploit-db.com/exploits/16545",
       "http://www.exploit-db.com/exploits/13808",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ms10_042_helpctr_xss_cmd_exec.rb"
@@ -6605,7 +6602,7 @@
       "https://github.com/dominicporter/shodan-playing",
       "https://github.com/erickrr-bd/PoC-CVE",
       "https://github.com/fei9747/WindowsElevation",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/Romulus968/copycat",
       "https://github.com/Ships2024/copycat"
     ],
@@ -7011,7 +7008,7 @@
     "desc": "This module exploits a stack buffer overflow in HP OpenView Network Node Manager 7.53\n          prior to NNM_01203. By specifying a long 'arg' parameter when executing the 'jovgraph.exe'\n          CGI program, an attacker can cause a stack-based buffer overflow and execute arbitrary code.\n          The vulnerable code is within the option parsing function within \"ovwebsnmpsrv.exe\" with a\n          timestamp prior to April 7th, 2010.\n\n          Reaching the vulnerable code requires a 'POST' request with an 'arg' parameter that, when combined\n          with some static text, exceeds 10240 bytes. The parameter must begin with a dash. It is\n          important to note that this vulnerability must be exploited by overwriting SEH. This is since\n          overflowing the buffer with controllable data always triggers an access violation when\n          attempting to write static text beyond the end of the stack.\n\n          Exploiting this issue is a bit tricky due to a restrictive character set. In order to accomplish\n          arbitrary code execution, a double-backward jump is used in combination with the Alpha2\n          encoder.",
     "poc": [
       "https://www.exploit-db.com/exploits/17043",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/hp_nnm_ovwebsnmpsrv_uro.rb"
@@ -7025,7 +7022,7 @@
     "desc": "This module exploits a stack buffer overflow in HP OpenView Network Node Manager 7.53\n          prior to NNM_01203. By specifying a long 'arg' parameter when executing the 'jovgraph.exe'\n          CGI program, an attacker can cause a stack-based buffer overflow and execute arbitrary code.\n\n          This vulnerability is triggerable via either a GET or POST request. The buffer being\n          written to is 1024 bytes in size. It is important to note that this vulnerability must\n          be exploited by overwriting SEH. Otherwise, CVE-2010-1961 is triggered!\n\n          The vulnerable code is within the \"main\" function within \"ovwebsnmpsrv.exe\" with a\n          timestamp prior to April 7th, 2010. There are no stack cookies, so exploitation is\n          easily achieved by overwriting SEH structures.\n\n          There exists some unreliability when running this exploit. It is not completely clear why\n          at this time, but may be related to OVWDB or session management. Also, on some attempts\n          OV NNM may report invalid characters in the URL. It is not clear what is causing this\n          either.",
     "poc": [
       "https://www.exploit-db.com/exploits/17044",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/hp_nnm_ovwebsnmpsrv_main.rb",
@@ -7042,7 +7039,7 @@
       "https://www.exploit-db.com/exploits/17041",
       "https://www.exploit-db.com/exploits/14256",
       "http://seclists.org/bugtraq/2010/Jun/152",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/hp_nnm_ovwebsnmpsrv_main.rb",
@@ -7215,7 +7212,7 @@
       "https://www.exploit-db.com/exploits/16705",
       "https://web.archive.org/web/20111016194057/https://www.corelan.be/index.php/2010/10/12/death-of-an-ftp-client/",
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/ftp/seagull_list_reply.rb",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/seagull_list_reply.rb"
@@ -7235,7 +7232,7 @@
       "https://www.exploit-db.com/exploits/15514/",
       "https://www.exploit-db.com/exploits/16621",
       "https://www.exploit-db.com/exploits/15532",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/foxit_title_bof.rb"
@@ -7263,7 +7260,7 @@
       "https://web.archive.org/web/20111016194057/https://www.corelan.be/index.php/2010/10/12/death-of-an-ftp-client/",
       "https://www.exploit-db.com/exploits/16728",
       "https://www.exploit-db.com/exploits/16728",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/gekkomgr_list_reply.rb"
@@ -7297,7 +7294,7 @@
       "https://www.exploit-db.com/exploits/16653",
       "https://www.exploit-db.com/exploits/14633",
       "https://www.exploit-db.com/exploits/14517",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/xion_m3u_sehbof.rb"
@@ -7317,7 +7314,7 @@
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/ftp/filewrangler_list_reply.rb",
       "https://www.exploit-db.com/exploits/16721",
       "https://www.exploit-db.com/exploits/16721",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/filewrangler_list_reply.rb"
@@ -7334,7 +7331,7 @@
       "https://www.exploit-db.com/exploits/16704",
       "https://web.archive.org/web/20111016194057/https://www.corelan.be/index.php/2010/10/12/death-of-an-ftp-client/",
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/ftp/leapftp_list_reply.rb",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/leapftp_list_reply.rb"
@@ -7366,7 +7363,7 @@
       "https://www.exploit-db.com/exploits/16313",
       "https://www.exploit-db.com/exploits/16313",
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/multi/http/freenas_exec_raw.rb",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/freenas_exec_raw.rb"
@@ -7490,7 +7487,7 @@
       "https://github.com/shorebirdtech/website/pull/412",
       "https://github.com/advisories/GHSA-xm7r-423x-5463",
       "https://github.com/proftpd/proftpd/blob/master/RELEASE_NOTES",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/ftp/proftpd_133c_backdoor.rb"
@@ -7508,7 +7505,7 @@
       "https://www.exploit-db.com/exploits/16720",
       "https://web.archive.org/web/20111016194057/https://www.corelan.be/index.php/2010/10/12/death-of-an-ftp-client/",
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/ftp/ftpsynch_list_reply.rb",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/ftpsynch_list_reply.rb"
@@ -7525,7 +7522,7 @@
       "https://www.exploit-db.com/exploits/16726",
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/ftp/ftppad_list_reply.rb",
       "https://www.exploit-db.com/exploits/16726",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/ftppad_list_reply.rb"
@@ -7541,7 +7538,7 @@
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/auxiliary/scanner/http/barracuda_directory_traversal.rb",
       "https://www.exploit-db.com/exploits/15130",
       "https://www.exploit-db.com/exploits/15130",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/barracuda_directory_traversal.rb"
@@ -7557,7 +7554,7 @@
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/fileformat/digital_music_pad_pls.rb",
       "https://www.exploit-db.com/exploits/15134",
       "https://www.exploit-db.com/exploits/15134",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/digital_music_pad_pls.rb"
@@ -7573,7 +7570,7 @@
       "https://www.exploit-db.com/exploits/16793",
       "https://www.exploit-db.com/exploits/16793",
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/http/amlibweb_webquerydll_app.rb",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/amlibweb_webquerydll_app.rb"
@@ -7589,7 +7586,7 @@
       "https://www.exploit-db.com/exploits/11500",
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/http/easyftp_list.rb",
       "https://www.exploit-db.com/exploits/11500",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/easyftp_list.rb"
@@ -7605,7 +7602,7 @@
       "https://www.exploit-db.com/exploits/11789",
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/fileformat/varicad_dwb.rb",
       "https://www.exploit-db.com/exploits/11789",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/varicad_dwb.rb"
@@ -7622,7 +7619,7 @@
       "https://www.exploit-db.com/exploits/11293",
       "https://web.archive.org/web/20100416140657/http://www.global-evolution.info/news/files/vftpd/vftpd.txt",
       "https://www.exploit-db.com/exploits/11293",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/vermillion_ftpd_port.rb"
@@ -7638,7 +7635,7 @@
       "https://www.exploit-db.com/exploits/12663",
       "https://www.exploit-db.com/exploits/12663",
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/browser/communicrypt_mail_activex.rb",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/communicrypt_mail_activex.rb"
@@ -7654,7 +7651,7 @@
       "https://www.exploit-db.com/exploits/16308",
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/multi/fileformat/maple_maplet.rb",
       "https://www.exploit-db.com/exploits/16308",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/fileformat/maple_maplet.rb"
@@ -7727,7 +7724,7 @@
       "https://github.com/rapid7/metasploit-framework/pull/13846",
       "https://github.com/super-linter/super-linter/pull/7925",
       "https://github.com/advisories/GHSA-p9m6-qf43-qh47",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/easyftp_cwd_fixret.rb"
@@ -7748,7 +7745,7 @@
       "https://www.exploit-db.com/exploits/12332",
       "https://www.exploit-db.com/exploits/12332",
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/ftp/xftp_client_pwd.rb",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/xftp_client_pwd.rb"
@@ -7769,7 +7766,7 @@
       "https://www.exploit-db.com/exploits/14581",
       "https://www.exploit-db.com/exploits/11791",
       "https://www.exploit-db.com/exploits/16633",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/mymp3player_m3u.rb"
@@ -7784,7 +7781,7 @@
     "cve": "CVE-2010-20125",
     "poc": [
       "https://github.com/dedecms/DedeCMS/blob/v5.8.1/include/common.func.php",
-      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/vulnerabilities/arangodb/arangodb-auth-bypass.yaml"
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/vulnerabilities/other/voyager-lfi.yaml"
     ]
   },
   {
@@ -7792,7 +7789,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/34814",
       "https://seclists.org/bugtraq/2010/Oct/140",
-      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/vulnerabilities/arangodb/arangodb-auth-bypass.yaml"
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/vulnerabilities/other/voyager-lfi.yaml"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/34814"
@@ -7974,7 +7971,6 @@
   },
   {
     "cve": "CVE-2010-2039",
-    "desc": "CSRF (Cross-Site Request Forgery) vulnerability in gpEasy 1.5-16.3",
     "poc": [
       "http://www.exploit-db.com/exploits/12441",
       "https://www.exploit-db.com/exploits/12441",
@@ -8077,7 +8073,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16860",
       "https://github.com/Live-Hack-CVE/CVE-2010-2063",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/samba/chain_reply.rb"
@@ -8139,7 +8135,7 @@
       "https://github.com/owenkerrisk/Penetration-Testing-using-Kali-Metasploit-",
       "https://github.com/pedr0alencar/vlab-metasploitable2",
       "https://github.com/PyTHoNsnake2004/Network-Scanning-with-Nmap",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/RedTeamShanks/Local-Network-Vulnerability-Assessment",
       "https://github.com/rhimavanth32-max/Metasploitable2-Reconnaissance-and-UnrealIRCd-Backdoor-Exploitation",
       "https://github.com/rushikesh-a-bhujbal/CVE-2010-2075",
@@ -8229,7 +8225,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/12683",
       "http://www.exploit-db.com/exploits/12683",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/windows/tftp/solarwinds.rb"
@@ -8466,7 +8462,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/14185",
       "http://www.exploit-db.com/exploits/14185",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/dhcp/isc_dhcpd_clientid.rb"
@@ -8542,7 +8538,7 @@
       "https://packetstorm.news/files/id/114139",
       "https://packetstorm.news/files/id/93149",
       "https://github.com/marcocastro100/Intrusion_Detection_System-Python",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/http/apache_tomcat_transfer_encoding.rb",
@@ -8648,7 +8644,7 @@
       "https://www.exploit-db.com/exploits/13818",
       "http://www.exploit-db.com/exploits/13822",
       "https://www.exploit-db.com/exploits/13822",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/nginx_source_disclosure.rb"
@@ -8748,7 +8744,7 @@
       "https://www.exploit-db.com/exploits/16864",
       "https://www.exploit-db.com/exploits/16874",
       "http://www.exploit-db.com/exploits/13735",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/osx/http/evocam_webserver.rb"
@@ -8885,7 +8881,7 @@
     "poc": [
       "http://www.exploit-db.com/exploits/13903",
       "https://www.exploit-db.com/exploits/13903",
-      "https://github.com/0xhuesca/CVE-2019-18655/blob/main/filesharing_wizard_get_bof.rb",
+      "https://github.com/0xhuesca/CVE-2019-18655",
       "https://github.com/developer3000S/PoC-in-GitHub",
       "https://github.com/GihanJ/Structured-Exception-Handling-SEH-Buffer-Overflow"
     ],
@@ -8914,7 +8910,7 @@
       "https://github.com/noahwilliamshaffer/Target-IP-159.45.104.135",
       "https://github.com/PradhapGH/Vulner-Reports",
       "https://github.com/PradhapRam/Vulner-Reports",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/litespeed_source_disclosure.rb"
@@ -9007,7 +9003,7 @@
       "https://www.exploit-db.com/exploits/31643",
       "https://www.exploit-db.com/exploits/13763",
       "http://www.exploit-db.com/exploits/13760",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/easycdda_pls_bof.rb"
@@ -9164,7 +9160,7 @@
     "cve": "CVE-2010-2415",
     "desc": "The module exploits an sql injection flaw in the CREATE_CHANGE_SET\n          procedure of the PL/SQL package DBMS_CDC_PUBLISH. Any user with execute privilege\n          on the vulnerable package can exploit this vulnerability. By default, users granted\n          EXECUTE_CATALOG_ROLE have the required privilege.",
     "poc": [
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/sqli/oracle/dbms_cdc_publish3.rb"
@@ -9174,7 +9170,7 @@
     "cve": "CVE-2010-2426",
     "desc": "This module exploits a directory traversal vulnerability in the XCRC command\n        implemented in versions of Titan FTP up to and including 8.10.1125. By making\n        sending multiple XCRC command, it is possible to disclose the contents of any\n        file on the drive with a simple CRC \"brute force\" attack.\n\n        Although the daemon runs with SYSTEM privileges, access is limited to files\n        that reside on the same drive as the FTP server's root directory.",
     "poc": [
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/ftp/titanftp_xcrc_traversal.rb"
@@ -9507,7 +9503,7 @@
     "desc": "This module exploits a denial of service flaw in the Microsoft\n          Windows SMB service on versions of Windows prior to the August 2010 Patch\n          Tuesday. To trigger this bug, you must be able to access a share with\n          at least read privileges. That generally means you will need authentication.\n          However, if a system has a guest accessible share, you can trigger it\n          without any authentication.",
     "poc": [
       "https://www.exploit-db.com/exploits/14607",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/uroboros-security/SMB-CVE"
     ],
     "msf": [
@@ -9573,7 +9569,7 @@
       "https://github.com/Ostorlab/KEV",
       "https://github.com/Ostorlab/known_exploited_vulnerbilities_detectors",
       "https://github.com/ProjectZeroDays/AI-Driven-Zero-Click-Exploit-Deployment-Framework",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/Reakt0rPhantom/Stuxnet-Rootkit",
       "https://github.com/rmsbpro/rmsbpro",
       "https://github.com/stop666two/stop666-virus-database",
@@ -9702,7 +9698,7 @@
       "http://www.exploit-db.com/exploits/15733",
       "https://www.exploit-db.com/exploits/15733",
       "https://www.exploit-db.com/exploits/23472",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/crystal_reports_printcontrol.rb"
@@ -9804,7 +9800,7 @@
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/21103.txt",
       "https://www.exploit-db.com/exploits/27401",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/21078.txt",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/open_ftpd_wbem.rb"
@@ -10236,7 +10232,7 @@
       "https://www.exploit-db.com/exploits/17030",
       "https://www.exploit-db.com/exploits/14916",
       "http://www.exploit-db.com/exploits/14916",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/hp_nnm_webappmon_execvp.rb"
@@ -10254,7 +10250,7 @@
       "https://www.exploit-db.com/exploits/14547",
       "https://www.exploit-db.com/exploits/17029",
       "http://www.exploit-db.com/exploits/14547",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/hp_nnm_webappmon_ovjavalocale.rb"
@@ -10339,9 +10335,9 @@
       "https://github.com/Farrhouq/Inpt-report",
       "https://github.com/kh4sh3i/Stuxnet",
       "https://github.com/Kuromesi/Py4CSKG",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/Reakt0rPhantom/Stuxnet-Rootkit",
-      "https://github.com/thalpius/Microsoft-PrintDemon-Vulnerability",
+      "https://github.com/thalpius/microsoft-printdemon-vulnerability",
       "https://github.com/whoami-a51/stuxnet-info",
       "https://github.com/x86byte/Stuxnet-Rootkit"
     ],
@@ -10357,7 +10353,7 @@
     "desc": "This module bypasses basic authentication for Internet Information Services (IIS).\n          By appending the NTFS stream name to the directory name in a request, it is\n          possible to bypass authentication.",
     "poc": [
       "https://www.exploit-db.com/exploits/14179",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/http/iis_auth_bypass.rb"
@@ -10392,7 +10388,7 @@
       "https://www.exploit-db.com/exploits/15985",
       "https://github.com/kh4sh3i/Stuxnet",
       "https://github.com/Kuromesi/Py4CSKG",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/Reakt0rPhantom/Stuxnet-Rootkit",
       "https://github.com/whoami-a51/stuxnet-info",
       "https://github.com/x86byte/Stuxnet-Rootkit"
@@ -10648,7 +10644,7 @@
       "https://github.com/QWERTSKIHACK/Pentest-BookmarkS",
       "https://github.com/QWERTSKIHACK/Pentest-Bookmarkz",
       "https://github.com/ranhn/Goby-Poc",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/samidunimsara/resources-to-learn-hacking",
       "https://github.com/SexyBeast233/SecBooks",
       "https://github.com/SofianeHamlaoui/Pentest-Bookmarkz",
@@ -10712,7 +10708,7 @@
       "https://github.com/int0/pdfexplorer",
       "https://github.com/Ostorlab/KEV",
       "https://github.com/Ostorlab/known_exploited_vulnerbilities_detectors",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/season-lab/rop-collection",
       "https://github.com/ThunderJie/CVE",
       "https://github.com/xinali/articles",
@@ -11219,7 +11215,7 @@
     "desc": "This module exploits a stack buffer overflow in HP Data Protector 4.0 SP1. The\n          overflow occurs during the login process, in the DtbClsLogin function provided by\n          the dpwindtb.dll component, where the Utf8Cpy (strcpy like function) is used in an\n          insecure way with the username. A successful exploitation will lead to code execution\n          with the privileges of the \"dpwinsdr.exe\" (HP Data Protector Express Domain Server\n          Service) process, which runs as SYSTEM by default.",
     "poc": [
       "https://www.exploit-db.com/exploits/23290",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/misc/hp_dataprotector_dtbclslogin.rb"
@@ -11426,7 +11422,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16492",
       "https://www.exploit-db.com/exploits/15073",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/novelliprint_executerequest_dbg.rb"
@@ -11438,7 +11434,6 @@
   },
   {
     "cve": "CVE-2010-3124",
-    "desc": "DLL Injection and CVE-2010-3124",
     "poc": [
       "https://www.exploit-db.com/exploits/14750",
       "http://www.exploit-db.com/exploits/14750",
@@ -11508,7 +11503,7 @@
     "poc": [
       "http://www.exploit-db.com/exploits/14764",
       "https://www.exploit-db.com/exploits/14764",
-      "https://github.com/GitHubAssessments/CVE_Assessment_04_2019/blob/master/Snagit_Report.pdf"
+      "https://github.com/GitHubAssessments/CVE_Assessment_04_2019"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/14764"
@@ -11831,7 +11826,7 @@
     "desc": "This module exploits a remote code execution vulnerability in Trend Micro\n          Internet Security Pro 2010 ActiveX.\n          When sending an invalid pointer to the extSetOwner() function of UfPBCtrl.dll\n          an attacker may be able to execute arbitrary code.",
     "poc": [
       "https://www.exploit-db.com/exploits/15168",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/trendmicro_extsetowner.rb"
@@ -12040,7 +12035,7 @@
       "http://www.exploit-db.com/exploits/17048",
       "https://www.exploit-db.com/exploits/17048",
       "https://github.com/JohnSomanza/Qualys-Vulnerability-Management",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/vlc_amv.rb"
@@ -12204,7 +12199,6 @@
   },
   {
     "cve": "CVE-2010-3332",
-    "desc": "CVE-2010-3332 Oracle Padding Vulnerability in Microsoft ASP.NET",
     "poc": [
       "https://www.exploit-db.com/exploits/15213",
       "https://www.exploit-db.com/exploits/15265",
@@ -12230,7 +12224,7 @@
       "https://github.com/actions-marketplace-validations/doshyt_cve-monitor",
       "https://github.com/Av9647/sentryhawk",
       "https://github.com/CERT-hr/modified_cve-search",
-      "https://github.com/cve-search/cve-search/compare/v4.0...v4.1.0",
+      "https://github.com/cve-search/cve-search",
       "https://github.com/cve-search/cve-search-ng",
       "https://github.com/CVEDB/awesome-cve-repo",
       "https://github.com/CVEDB/cvedb",
@@ -12246,7 +12240,7 @@
       "https://github.com/Ostorlab/known_exploited_vulnerbilities_detectors",
       "https://github.com/pandazheng/Threat-Intelligence-Analyst",
       "https://github.com/r3p3r/cve-search",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/riusksk/vul_war_error",
       "https://github.com/Sunqiz/CVE-2010-3333-reproduction",
       "https://github.com/swastik99/cve-search",
@@ -12278,7 +12272,7 @@
       "https://github.com/Cruxer8Mech/Idk",
       "https://github.com/fei9747/WindowsElevation",
       "https://github.com/lyshark/Windows-exploits",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/whoami-a51/stuxnet-info",
       "https://github.com/ycdxsb/WindowsPrivilegeEscalation"
     ],
@@ -12323,7 +12317,7 @@
       "https://www.exploit-db.com/exploits/15005",
       "https://www.exploit-db.com/exploits/17151",
       "http://www.exploit-db.com/exploits/15005",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/lotus/domino_icalendar_organizer.rb"
@@ -12690,7 +12684,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16587",
       "https://www.exploit-db.com/exploits/15241",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/java_docbase_bof.rb"
@@ -12705,7 +12699,7 @@
     "desc": "This module exploits a vulnerability in Java Runtime Environment\n          that allows an attacker to escape the Java Sandbox. By injecting\n          a parameter into a javaws call within the BasicServiceImpl class\n          the default java sandbox policy file can be therefore overwritten.\n          The vulnerability affects version 6 prior to update 22.\n\n          NOTE: Exploiting this vulnerability causes several sinister-looking\n          popup windows saying that Java is \"Downloading application.\"",
     "poc": [
       "https://www.exploit-db.com/exploits/16495",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/java_basicservice_impl.rb"
@@ -12737,7 +12731,7 @@
     "desc": "This module exploits a command injection flaw within Oracle\\'s VM Server\n          Virtual Server Agent (ovs-agent) service.\n\n          By including shell meta characters within the second parameter to the 'utl_test_url'\n          XML-RPC methodCall, an attacker can execute arbitrary commands. The service\n          typically runs with root privileges.\n\n          NOTE: Valid credentials are required to trigger this vulnerable. The username\n          appears to be hardcoded as 'oracle', but the password is set by the administrator\n          at installation time.",
     "poc": [
       "https://www.exploit-db.com/exploits/16915",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/oracle_vm_agent_utl.rb"
@@ -12785,7 +12779,7 @@
       "https://github.com/CVEDB/awesome-cve-repo",
       "https://github.com/CVEDB/PoC-List",
       "https://github.com/LAITRUNGMINHDUC/CVE-2010-3600-PythonHackOracle11gR2",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/oracle/client_system_analyzer_upload.rb"
@@ -12875,7 +12869,7 @@
       "https://www.exploit-db.com/exploits/15296",
       "http://www.exploit-db.com/exploits/15296",
       "https://www.exploit-db.com/exploits/16594",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/adobe_shockwave_rcsl_corruption.rb"
@@ -12891,7 +12885,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16667",
       "https://www.exploit-db.com/exploits/17187",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/adobe_flashplayer_button.rb"
@@ -13019,7 +13013,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/15856",
       "http://www.exploit-db.com/exploits/15856",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/http/typo3_sa_2010_020.rb"
@@ -13049,7 +13043,7 @@
     "desc": "This module exploits an initialization flaw within RealPlayer 11/11.1 and\n          RealPlayer SP 1.0 - 1.1.4. An abnormally long CDDA URI causes an object\n          initialization failure. However, this failure is improperly handled and\n          uninitialized memory executed.",
     "poc": [
       "https://www.exploit-db.com/exploits/16998",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/realplayer_cdda_uri.rb"
@@ -13081,7 +13075,7 @@
       "http://www.exploit-db.com/exploits/15341",
       "https://github.com/CryptoGenNepal/CVE-KEV-RSS",
       "https://github.com/DevGreick/devgreick",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/mozilla_interleaved_write.rb"
@@ -13193,7 +13187,7 @@
       "https://github.com/CVEDB/PoC-List",
       "https://github.com/grzegorzblaszczyk/CVE-2010-4476-check",
       "https://github.com/magisterquis/cve-2010-3847",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/local/glibc_ld_audit_dso_load_priv_esc.rb",
@@ -13268,7 +13262,7 @@
       "http://packetstormsecurity.com/files/173661/OpenSSH-Forwarded-SSH-Agent-Remote-Code-Execution.html",
       "https://github.com/0xdea/exploits",
       "https://github.com/packetforger/localroot",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/local/glibc_ld_audit_dso_load_priv_esc.rb"
@@ -13291,7 +13285,6 @@
   },
   {
     "cve": "CVE-2010-3863",
-    "desc": "shiro 路径穿越",
     "poc": [
       "https://www.exploit-db.com/exploits/34952",
       "https://github.com/12442RF/Learn",
@@ -13533,7 +13526,7 @@
       "https://github.com/Raavan353/Pentest-notes",
       "https://github.com/rahmanovmajid/OSCP",
       "https://github.com/rakjong/LinuxElevation",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/redhatkaty/-cve-2010-3904-report",
       "https://github.com/redteampa1/my-learning",
       "https://github.com/reybango/The-Security-Handbook",
@@ -13595,7 +13588,7 @@
       "https://www.exploit-db.com/exploits/16551",
       "https://github.com/CryptoGenNepal/CVE-KEV-RSS",
       "https://github.com/DevGreick/devgreick",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ms10_090_ie_css_clip.rb"
@@ -13615,7 +13608,7 @@
     "desc": "This module exploits a vulnerability found in SharePoint Server 2007 SP2. The\n        software contains a directory traversal, that allows a remote attacker to write\n        arbitrary files to the filesystem, sending a specially crafted SOAP ConvertFile\n        request to the Office Document Conversions Launcher Service, which results in code\n        execution under the context of 'SYSTEM'.\n\n        The module uses the Windows Management Instrumentation service to execute an\n        arbitrary payload on vulnerable installations of SharePoint on Windows 2003 Servers.\n        It has been successfully tested on Office SharePoint Server 2007 SP2 over Windows\n        2003 SP2.",
     "poc": [
       "https://www.exploit-db.com/exploits/20122",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/misc/ms10_104_sharepoint.rb"
@@ -13639,7 +13632,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16660",
       "https://github.com/nitishbadole/oscp-note-2",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rmsbpro/rmsbpro"
     ],
     "msf": [
@@ -13663,7 +13656,7 @@
       "https://github.com/CVEDB/PoC-List",
       "https://github.com/dark-pool/Web-Security",
       "https://github.com/nektra/CVE-2010-3971-hotpatch",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ms11_003_ie_css_import.rb"
@@ -13682,7 +13675,7 @@
       "http://www.exploit-db.com/exploits/15803",
       "https://github.com/bioly230/THM_Alfred",
       "https://github.com/dominicporter/shodan-playing",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/Romulus968/copycat",
       "https://github.com/Ships2024/copycat"
     ],
@@ -13700,7 +13693,7 @@
       "https://www.exploit-db.com/exploits/16516",
       "http://www.exploit-db.com/exploits/15809",
       "https://www.exploit-db.com/exploits/15809",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/wmi_admintools.rb"
@@ -13888,7 +13881,7 @@
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/21853.txt",
       "https://github.com/danyk20/pentest",
       "https://github.com/Joshua-Security-Project/Cybersecurity-practice-projects",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/tomcat_mgr_login.rb",
@@ -13978,7 +13971,7 @@
       "https://www.exploit-db.com/exploits/15337",
       "https://www.exploit-db.com/exploits/16384",
       "http://www.exploit-db.com/exploits/15259",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/scada/realwin_scpc_initialize.rb",
@@ -14089,7 +14082,7 @@
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/32571.txt",
       "http://packetstormsecurity.com/files/152569/SystemTap-1.3-MODPROBE_OPTIONS-Privilege-Escalation.html",
       "http://packetstormsecurity.com/files/152569/SystemTap-1.3-MODPROBE_OPTIONS-Privilege-Escalation.html",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/local/systemtap_modprobe_options_priv_esc.rb"
@@ -14181,7 +14174,7 @@
       "https://github.com/mudongliang/LinuxFlaw",
       "https://github.com/oneoy/cve-",
       "https://github.com/pedr0alencar/vlab-metasploitable2",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/Sreenivas-147/internal-penetration-testing",
       "https://github.com/TeamCyberHawkz/Security-Testing-",
       "https://github.com/vasanth-tamil/ctf-writeups"
@@ -14547,7 +14540,7 @@
       "http://packetstormsecurity.com/files/129830/Pandora-3.1-Auth-Bypass-Arbitrary-File-Upload.html",
       "https://www.exploit-db.com/exploits/35731",
       "http://packetstormsecurity.com/files/129830/Pandora-3.1-Auth-Bypass-Arbitrary-File-Upload.html",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/pandora_upload_exec.rb"
@@ -14683,7 +14676,7 @@
       "https://www.exploit-db.com/exploits/16956",
       "http://www.exploit-db.com/exploits/16014",
       "https://www.exploit-db.com/exploits/16014",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/novelliprint_getdriversettings_2.rb"
@@ -14759,7 +14752,7 @@
       "http://www.exploit-db.com/exploits/16011",
       "https://www.exploit-db.com/exploits/16011",
       "https://www.exploit-db.com/exploits/16902",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/cakephp_cache_corruption.rb"
@@ -14782,7 +14775,7 @@
       "https://github.com/oneplus-x/jok3r",
       "https://github.com/Ostorlab/KEV",
       "https://github.com/Ostorlab/known_exploited_vulnerbilities_detectors",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/sbeteta42/enum_scan"
     ],
     "msf": [
@@ -14804,7 +14797,7 @@
       "https://github.com/Farrhouq/Inpt-report",
       "https://github.com/Ostorlab/KEV",
       "https://github.com/Ostorlab/known_exploited_vulnerbilities_detectors",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/smtp/exim4_string_format.rb"
@@ -15095,7 +15088,7 @@
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/24655.txt",
       "https://www.exploit-db.com/exploits/38859/",
       "https://www.exploit-db.com/exploits/38859",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/oracle_beehive_evaluation.rb"
@@ -15128,7 +15121,7 @@
     "desc": "This module exploits a vulnerability in the Java Runtime Environment\n          that allows an attacker to run an applet outside of the Java Sandbox. When\n          an applet is invoked with:\n\n          1. A \"codebase\" parameter that points at a trusted directory\n          2. A \"code\" parameter that is a URL that does not contain any dots\n\n          the applet will run outside of the sandbox.\n\n          This vulnerability affects JRE prior to version 6 update 24.",
     "poc": [
       "https://www.exploit-db.com/exploits/16990",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/java_codebase_trust.rb"
@@ -15316,7 +15309,7 @@
       "https://www.exploit-db.com/exploits/16916",
       "https://www.exploit-db.com/exploits/15806",
       "http://www.exploit-db.com/exploits/16916",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/citrix_access_gateway_exec.rb"
@@ -15782,7 +15775,7 @@
     "desc": "This module exploits a stack buffer overflow in SCADA\n          Engine BACnet OPC Client v1.0.24. When the BACnet OPC Client\n          parses a specially crafted csv file, arbitrary code may be\n          executed.",
     "poc": [
       "https://www.exploit-db.com/exploits/15026",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/bacnet_csv.rb"
@@ -15797,7 +15790,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16381",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/27389.txt",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/scada/moxa_mdmtool.rb"
@@ -15811,7 +15804,7 @@
     "desc": "This module exploits a stack buffer overflow in MOXA_ActiveX_SDK. When\n          sending an overly long string to the PlayFileName() of MediaDBPlayback.DLL (2.2.0.5)\n          an attacker may be able to execute arbitrary code.",
     "poc": [
       "https://www.exploit-db.com/exploits/16685",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/moxa_mediadbplayback.rb"
@@ -16115,7 +16108,7 @@
       "https://github.com/codeisafourletter/my-stars",
       "https://github.com/CVEDB/awesome-cve-repo",
       "https://github.com/CVEDB/PoC-List",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/thomascannon/android-cve-2010-4804"
     ],
     "msf": [
@@ -18080,7 +18073,7 @@
       "http://www.exploit-db.com/exploits/14373",
       "http://www.exploit-db.com/exploits/18113",
       "https://www.exploit-db.com/exploits/14373",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/mini_stream_pls_bof.rb"
@@ -18156,7 +18149,7 @@
       "https://www.exploit-db.com/exploits/15668",
       "http://www.exploit-db.com/exploits/15668",
       "https://www.exploit-db.com/exploits/18123",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/imgeviewer_tifmergemultifiles.rb"
@@ -18180,7 +18173,6 @@
   },
   {
     "cve": "CVE-2010-5195",
-    "desc": "Escala de privilegios con CVE-2010-5195",
     "poc": [
       "https://www.exploit-db.com/exploits/14781",
       "http://www.exploit-db.com/exploits/14781/",
@@ -18420,7 +18412,6 @@
   },
   {
     "cve": "CVE-2010-5298",
-    "desc": "OpenSSL DTLS CVE-2014-0221 Remote Denial ",
     "poc": [
       "http://seclists.org/fulldisclosure/2014/Dec/23",
       "http://seclists.org/fulldisclosure/2014/Dec/23",
@@ -18444,7 +18435,7 @@
       "http://www.exploit-db.com/exploits/32261",
       "https://www.exploit-db.com/exploits/32261",
       "http://packetstormsecurity.com/files/125723/MicroP-0.1.1.1600-Buffer-Overflow.html",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
@@ -18559,7 +18550,7 @@
     "desc": "This module exploits a code execution flaw in Novell ZENworks Configuration Management 10.2.0.\n          By exploiting the UploadServlet, an attacker can upload a malicious file outside of the TEMP directory\n          and then make a secondary request that allows for arbitrary code execution.",
     "poc": [
       "https://www.exploit-db.com/exploits/16784",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/zenworks_uploadservlet.rb"
@@ -18868,7 +18859,7 @@
       "https://github.com/ZooPaparazzi/bear_voila/pull/28",
       "https://github.com/advisories/GHSA-qvc6-mjf5-whqr",
       "https://github.com/purpl3-f0x/OSCE-prep/blob/master/eip_integard.py",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/integard_password_bof.rb"

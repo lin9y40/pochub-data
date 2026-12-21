@@ -1,7 +1,6 @@
 [
   {
     "cve": "CVE-2003-0001",
-    "desc": "This Python script helps to detect the Etherleak (CVE-2003-0001) vulnerability on a target host by analyzing the padding data in network packets. The script uses Scapy to send various types of requests (ICMP, ARP, or TCP) and checks if the responses contain any padding data that could potentially leak sensitive memory contents.",
     "poc": [
       "https://www.exploit-db.com/exploits/26076",
       "https://www.exploit-db.com/exploits/22131",
@@ -79,7 +78,7 @@
     "cve": "CVE-2003-0027",
     "desc": "This module targets a directory traversal vulnerability in the\n        kcms_server component from the Kodak Color Management System. By\n        utilizing the ToolTalk Database Server\\'s TT_ISBUILD procedure, an\n        attacker can bypass existing directory traversal validation and\n        read arbitrary files.\n\n        Vulnerable systems include Solaris 2.5 - 9 SPARC and x86. Both\n        kcms_server and rpc.ttdbserverd must be running on the target\n        host.",
     "poc": [
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/sunrpc/solaris_kcms_readfile.rb"
@@ -119,7 +118,7 @@
     "desc": "The QuickTime Streaming Server contains a CGI script that is vulnerable\n          to metacharacter injection, allow arbitrary commands to be executed as root.",
     "poc": [
       "https://www.exploit-db.com/exploits/16891",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/qtss_parse_xml_exec.rb"
@@ -255,7 +254,7 @@
       "https://www.exploit-db.com/exploits/1",
       "https://www.exploit-db.com/exploits/16470",
       "https://github.com/Farrhouq/Inpt-report",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/iis/ms03_007_ntdll_webdav.rb"
@@ -339,7 +338,6 @@
   },
   {
     "cve": "CVE-2003-0127",
-    "desc": "Secured root-level access by identifying and exploiting misconfigurations and outdated software. Buffer overflow vulnerability in an outdated version of mod_ssl (CVE-2002-0082). Privilege escalation was subsequently achieved by exploiting a race condition in the Linux kernel's \"ptrace\" utility (CVE-2003-0127),",
     "poc": [
       "https://www.exploit-db.com/exploits/22363",
       "https://www.exploit-db.com/exploits/12",
@@ -558,7 +556,7 @@
       "https://github.com/Live-Hack-CVE/CVE-2003-0190",
       "https://github.com/Live-Hack-CVE/CVE-2003-1562",
       "https://github.com/octane23/CASE-STUDY-1",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/ryanalieh/openSSH-scanner"
     ],
     "msf": [
@@ -597,7 +595,7 @@
       "https://www.exploit-db.com/exploits/22470",
       "https://github.com/0xcybermonk/Kioptrix-Pentest-Report",
       "https://github.com/2davic3/Reporte",
-      "https://github.com/americooo/pentest-writeups/tree/main/djangoSIGE-CVE-2026-64821-64822",
+      "https://github.com/americooo/pentest-writeups",
       "https://github.com/antiscammerarmy/ShadowBrokersFiles",
       "https://github.com/AnyMaster/EQGRP",
       "https://github.com/Bakr-Ht/samba-trans2open-exploit-report",
@@ -627,7 +625,7 @@
       "https://github.com/Ninja-Tw1sT/EQGRP",
       "https://github.com/R3K1NG/ShadowBrokersFiles",
       "https://github.com/r3p3r/x0rz-EQGRP",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/readloud/EQGRP",
       "https://github.com/rebekattan/Reporte-de-Resultados",
       "https://github.com/roshan11420/Ethical-hacking-project",
@@ -700,7 +698,7 @@
       "https://www.exploit-db.com/exploits/19",
       "https://www.exploit-db.com/exploits/9952",
       "https://www.exploit-db.com/exploits/22479",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/pptp/poptop_negative_read.rb"
@@ -731,7 +729,7 @@
       "https://www.exploit-db.com/exploits/22417",
       "https://www.exploit-db.com/exploits/16465",
       "https://www.exploit-db.com/exploits/22418",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/stevek2k/exploits"
     ],
     "msf": [
@@ -869,7 +867,7 @@
       "https://github.com/mednic/slmail-exploit",
       "https://github.com/nobodyatall648/CVE-2003-0264",
       "https://github.com/pwncone/CVE-2003-0264-SLmail-5.5",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rosonsec/Exploits",
       "https://github.com/SxNade/CVE-2003-0264_EXPLOIT",
       "https://github.com/TheMalwareGuardian/CVE-2003-0264",
@@ -908,7 +906,7 @@
     "cve": "CVE-2003-0270",
     "desc": "This module attempts to authenticate to an Apple Airport using its\n        proprietary and largely undocumented protocol known only as ACPP.",
     "poc": [
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/acpp/login.rb"
@@ -1203,7 +1201,7 @@
       "https://www.exploit-db.com/exploits/16581",
       "https://www.exploit-db.com/exploits/22726",
       "https://www.exploit-db.com/exploits/37",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ms03_020_ie_objecttype.rb"
@@ -1230,7 +1228,7 @@
       "https://www.exploit-db.com/exploits/16355",
       "https://www.exploit-db.com/exploits/22837",
       "https://www.exploit-db.com/exploits/48",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/isapi/ms03_022_nsiislog_post.rb"
@@ -1256,7 +1254,7 @@
       "https://github.com/makoto56/penetration-suite-toolkit",
       "https://github.com/Naniprabhas07/nmap",
       "https://github.com/nitishbadole/oscp-note-2",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rmsbpro/rmsbpro",
       "https://github.com/siri7997/task1",
       "https://github.com/willamygarcia/Vuln_Windows_7_11",
@@ -1614,7 +1612,7 @@
       "https://www.exploit-db.com/exploits/16776",
       "https://www.exploit-db.com/exploits/1210",
       "https://www.exploit-db.com/exploits/22833",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/altn_webadmin.rb"
@@ -1839,7 +1837,7 @@
       "https://github.com/FontouraAbreu/traffic-analysis",
       "https://github.com/nitishbadole/oscp-note-2",
       "https://github.com/Paulo299/readme",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rmsbpro/rmsbpro",
       "https://github.com/tim-barc/ctf_writeups"
     ],
@@ -1897,7 +1895,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/54",
       "https://www.exploit-db.com/exploits/16708",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/leapftp_pasv_reply.rb"
@@ -2256,7 +2254,7 @@
       "https://github.com/Ninja-Tw1sT/EQGRP",
       "https://github.com/R3K1NG/ShadowBrokersFiles",
       "https://github.com/r3p3r/x0rz-EQGRP",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/shakenetwork/shadowbrokerstuff",
       "https://github.com/sinloss/EQGRP",
       "https://github.com/Soldie/EQGRP-nasa",
@@ -2305,7 +2303,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/113",
       "https://www.exploit-db.com/exploits/16820",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/smtp/ms03_046_exchange2000_xexch50.rb"
@@ -2346,7 +2344,7 @@
       "https://www.exploit-db.com/exploits/16334",
       "https://www.exploit-db.com/exploits/275",
       "https://github.com/nitishbadole/oscp-note-2",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rmsbpro/rmsbpro"
     ],
     "msf": [
@@ -2372,7 +2370,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16324",
       "https://www.exploit-db.com/exploits/101",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/solaris/sunrpc/sadmind_exec.rb"
@@ -2424,7 +2422,7 @@
       "https://www.exploit-db.com/exploits/42780/",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/28634.txt",
       "https://github.com/ankh2054/python-exploits",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/oracle9i_xdb_ftp_pass.rb",
@@ -2738,7 +2736,7 @@
       "https://www.exploit-db.com/exploits/130",
       "https://github.com/kmukoo101/CVEye",
       "https://github.com/nitishbadole/oscp-note-2",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rmsbpro/rmsbpro"
     ],
     "msf": [
@@ -2770,7 +2768,7 @@
       "https://www.exploit-db.com/exploits/3022",
       "https://www.exploit-db.com/exploits/153",
       "https://github.com/nitishbadole/oscp-note-2",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rmsbpro/rmsbpro"
     ],
     "msf": [
@@ -2789,7 +2787,7 @@
       "https://www.exploit-db.com/exploits/16356",
       "https://www.exploit-db.com/exploits/121",
       "https://github.com/nitishbadole/oscp-note-2",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rmsbpro/rmsbpro"
     ],
     "msf": [
@@ -3180,7 +3178,7 @@
     "desc": "This module exploits a command execution vulnerability in the\n          PGP plugin of SquirrelMail. This flaw was found while quickly\n          grepping the code after release of some information at\n          http://www.wslabi.com/. Later, iDefense published an advisory ....\n\n          Reading an email in SquirrelMail with the PGP plugin activated\n          is enough to compromise the underlying server.\n\n          Only \"cmd/unix/generic\" payloads were tested.",
     "poc": [
       "https://www.exploit-db.com/exploits/16888",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/squirrelmail_pgp_plugin.rb"
@@ -3546,7 +3544,7 @@
     "desc": "This module exploits a stack buffer overflow in the\n          Network Instrument NIPrint LPD service. Inspired by\n          Immunity's VisualSploit :-)",
     "poc": [
       "https://www.exploit-db.com/exploits/16336",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/lpd/niprint.rb"
@@ -3808,7 +3806,7 @@
       "https://www.exploit-db.com/exploits/23334",
       "https://www.exploit-db.com/exploits/16767",
       "https://www.exploit-db.com/exploits/124",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/ia_webmail.rb"
@@ -3853,7 +3851,7 @@
       "https://www.exploit-db.com/exploits/23501",
       "https://www.exploit-db.com/exploits/16812",
       "https://www.exploit-db.com/exploits/23502",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/mdaemon_worldclient_form2raw.rb"
@@ -4255,7 +4253,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16530",
       "https://www.exploit-db.com/exploits/112",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/mirc_irc_url.rb"

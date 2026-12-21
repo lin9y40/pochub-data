@@ -135,7 +135,6 @@
   },
   {
     "cve": "CVE-2002-0082",
-    "desc": "Secured root-level access by identifying and exploiting misconfigurations and outdated software. Buffer overflow vulnerability in an outdated version of mod_ssl (CVE-2002-0082). Privilege escalation was subsequently achieved by exploiting a race condition in the Linux kernel's \"ptrace\" utility (CVE-2003-0127),",
     "poc": [
       "https://www.exploit-db.com/exploits/764",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/32964.txt",
@@ -431,7 +430,6 @@
   },
   {
     "cve": "CVE-2002-0200",
-    "desc": "Cyberstop Web Server for Windows 0.1 allows remote attackers to cause a denial of service via an HTTP request for an MS-DOS device name.",
     "poc": [
       "https://github.com/alt3kx/CVE-2002-0200",
       "https://github.com/CVEDB/awesome-cve-repo",
@@ -440,7 +438,6 @@
   },
   {
     "cve": "CVE-2002-0201",
-    "desc": "Cyberstop Web Server for Windows 0.1 allows remote attackers to cause a denial of service (crash) and possibly execute arbitrary code via a long HTTP GET request, possibly triggering a buffer overflow.",
     "poc": [
       "https://www.exploit-db.com/exploits/21237",
       "https://github.com/alt3kx/CVE-2002-0201",
@@ -660,7 +657,6 @@
   },
   {
     "cve": "CVE-2002-0288",
-    "desc": "Phusion WebServer 1.0 - Directory Traversal",
     "poc": [
       "https://www.exploit-db.com/exploits/21292",
       "https://www.exploit-db.com/exploits/21291",
@@ -675,7 +671,6 @@
   },
   {
     "cve": "CVE-2002-0289",
-    "desc": "Phusion WebServer 1.0 - 'URL' Remote Buffer Overflow",
     "poc": [
       "https://www.exploit-db.com/exploits/21293",
       "https://www.exploit-db.com/exploits/21294",
@@ -845,7 +840,6 @@
   },
   {
     "cve": "CVE-2002-0346",
-    "desc": "Cross-site scripting vulnerability in Cobalt RAQ 4 allows remote attackers to execute arbitrary script as other Cobalt users via Javascript in a URL to (1) service.cgi or (2) alert.cgi.",
     "poc": [
       "https://github.com/alt3kx/CVE-2002-0346",
       "https://github.com/CVEDB/awesome-cve-repo",
@@ -854,7 +848,6 @@
   },
   {
     "cve": "CVE-2002-0347",
-    "desc": "Directory traversal vulnerability in Cobalt RAQ 4 allows remote attackers to read password-protected files, and possibly files outside the web root, via a .. (dot dot) in an HTTP request.",
     "poc": [
       "https://github.com/alt3kx/CVE-2002-0347",
       "https://github.com/CVEDB/awesome-cve-repo",
@@ -863,7 +856,6 @@
   },
   {
     "cve": "CVE-2002-0348",
-    "desc": "service.cgi in Cobalt RAQ 4 allows remote attackers to cause a denial of service",
     "poc": [
       "https://github.com/alt3kx/CVE-2002-0348",
       "https://github.com/CVEDB/awesome-cve-repo",
@@ -942,7 +934,7 @@
       "https://www.exploit-db.com/exploits/16782",
       "https://github.com/attwad/gocvss",
       "https://github.com/goark/go-cvss",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rebstan97/AttackGraphGeneration"
     ],
     "msf": [
@@ -986,7 +978,7 @@
     "desc": "Collect any leaked internal IPs by requesting commonly redirected locations from IIS.\n          CVE-2000-0649 references IIS 5.1 (win2k, XP) and older.  However, in newer servers\n          such as IIS 7+, this occurs when the alternateHostName is not set or misconfigured. Also\n          collects internal IPs leaked from the PROPFIND method in certain IIS versions.",
     "poc": [
       "https://github.com/k0pak4/k0pak4",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/iis_internal_ip.rb",
@@ -1035,7 +1027,6 @@
   },
   {
     "cve": "CVE-2002-0448",
-    "desc": "Xerver 2.10 - Multiple Request Denial of Service Vulnerabilities",
     "poc": [
       "https://www.exploit-db.com/exploits/21336",
       "https://github.com/alt3kx/CVE-2002-0448",
@@ -1488,7 +1479,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16393",
       "https://www.exploit-db.com/exploits/21652",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/mssql/ms02_039_slammer.rb"
@@ -1739,7 +1730,6 @@
   },
   {
     "cve": "CVE-2002-0740",
-    "desc": "SLRNPull Spool Directory Command Line Parameter Buffer Overflow Vulnerability",
     "poc": [
       "https://www.exploit-db.com/exploits/21408",
       "https://github.com/alt3kx/CVE-2002-0740",
@@ -2305,7 +2295,6 @@
   },
   {
     "cve": "CVE-2002-0936",
-    "desc": "Full-cycle Pentest on Metasploitable (VMware/Kali). Scanned services (Apache Tomcat/8180), researched CVE-2002-0936 via Exploit-DB, and gained access using default creds (Metasploit). Performed local enumeration for SUID misconfigs, exploiting a legacy Nmap binary to escalate privileges to Root.",
     "poc": [
       "https://www.exploit-db.com/exploits/21534",
       "https://github.com/m3n0sd0n4ld/uCVE",
@@ -2441,7 +2430,7 @@
     "desc": "This module exploits a stack buffer overflow in Oracle. When\n          sending a specially crafted packet containing a long SERVICE_NAME\n          to the TNS service, an attacker may be able to execute arbitrary code.",
     "poc": [
       "https://www.exploit-db.com/exploits/16341",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/oracle/tns_service_name.rb"
@@ -2506,7 +2495,6 @@
   },
   {
     "cve": "CVE-2002-0991",
-    "desc": "Buffer overflows in the cifslogin command for HP CIFS/9000 Client A.01.06 and earlier",
     "poc": [
       "https://www.exploit-db.com/exploits/21577",
       "https://github.com/alt3kx/CVE-2002-0991",
@@ -2749,7 +2737,7 @@
       "https://www.exploit-db.com/exploits/16460",
       "https://www.exploit-db.com/exploits/21634",
       "https://www.exploit-db.com/exploits/21635",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ssh/securecrt_ssh1.rb"
@@ -2877,7 +2865,7 @@
       "https://www.exploit-db.com/exploits/16770",
       "https://www.exploit-db.com/exploits/16770/",
       "https://www.exploit-db.com/exploits/10434",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/ret2eax/exploits",
       "https://github.com/shanekhantaun9/win32-exploit-development",
       "https://github.com/TheMalwareGuardian/CVE-2002-1120"
@@ -2898,7 +2886,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/21693",
       "https://www.exploit-db.com/exploits/16398",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/mssql/ms02_056_hello.rb"
@@ -2964,7 +2952,7 @@
     "desc": "This module can be used to execute arbitrary code on IIS servers\n          that expose the /msadc/msadcs.dll Microsoft Data Access Components\n          (MDAC) Remote Data Service (RDS) DataFactory service. The service is\n          exploitable even when RDS is configured to deny remote connections\n          (handsafe.reg). The service is vulnerable to a heap overflow where\n          the RDS DataStub 'Content-Type' string is overly long. Microsoft Data\n          Access Components (MDAC) 2.1 through 2.6 are known to be vulnerable.",
     "poc": [
       "https://www.exploit-db.com/exploits/19026",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/iis/ms02_065_msadc.rb"
@@ -3120,7 +3108,7 @@
     "desc": "This module exploits a kernel based overflow when sending abnormal PPTP Control Data\n          packets\tto Microsoft Windows 2000 SP0-3 and XP SP0-1 based PPTP RAS servers\n          (Remote Access Services). Kernel memory is overwritten resulting in a BSOD.\n          Code execution may be possible however this module is only a DoS.",
     "poc": [
       "https://github.com/nitishbadole/oscp-note-2",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rmsbpro/rmsbpro"
     ],
     "msf": [
@@ -3285,7 +3273,7 @@
     "desc": "This module attempts to exploit a buffer overflow vulnerability present in\n          versions 2.2.2 through 2.2.6 of Samba.\n\n          The Samba developers report this as:\n          \"Bug in the length checking for encrypted password change requests from clients.\"\n\n          The bug was discovered and reported by the Debian Samba Maintainers.",
     "poc": [
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/27398.txt",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/samba/nttrans.rb"
@@ -3361,7 +3349,7 @@
       "https://www.exploit-db.com/exploits/16463",
       "https://github.com/kaleShashi/PuTTY",
       "https://github.com/pbr94/PuTTy-",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ssh/putty_msg_debug.rb"
@@ -3678,7 +3666,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/10034",
       "https://www.exploit-db.com/exploits/16927",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/hpux/lpd/cleanup_exec.rb"
@@ -4176,7 +4164,7 @@
       "https://www.exploit-db.com/exploits/16286",
       "https://www.exploit-db.com/exploits/9937",
       "https://www.exploit-db.com/exploits/23",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/realserver/describe.rb"
@@ -4718,7 +4706,7 @@
     "cve": "CVE-2002-1864",
     "desc": "This module exploits a directory traversal vulnerability found in\n          Simple Web Server 2.3-RC1.",
     "poc": [
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/simple_webserver_traversal.rb"
@@ -5038,7 +5026,6 @@
   },
   {
     "cve": "CVE-2002-20001",
-    "desc": "D(HE)ater is a proof of concept implementation of the D(HE)at  attack (CVE-2002-20001) through which denial-of-service can be performed by enforcing the Diffie-Hellman key exchange. (read-only clone of the original GitLab project)",
     "poc": [
       "https://github.com/mozilla/ssl-config-generator/issues/162",
       "https://github.com/anquanscan/sec-tools",
@@ -5532,7 +5519,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/22025",
       "https://www.exploit-db.com/exploits/16349",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/tftp/tftpd32_long_filename.rb"
@@ -5622,7 +5609,7 @@
       "https://www.exploit-db.com/exploits/16802",
       "http://seclists.org/lists/bugtraq/2002/Dec/0013.html",
       "https://github.com/cherry-wb/monalisa",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/kolibri_http.rb",

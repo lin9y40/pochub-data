@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-R897-WRPM-H4VW",
-  "content_hash": "825f360ae42a58d1c6d291ac62e9fefc42a3f3d7ff1a4d24fdd220ece555f4dd",
+  "content_hash": "b69c0d1e069823aadddfe3b58daabbd9ded827eaf9a773cd3390bf490915572a",
   "ids": {
     "ghsa": [
       "GHSA-R897-WRPM-H4VW"
@@ -55,7 +55,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/pvharmo2/gha-lab-ee08e207a8",
-      "title": "gha-lab-ee08e207a8",
+      "title": "pvharmo2/gha-lab-ee08e207a8 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -68,12 +68,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-09-01T22:59:42Z",
-      "pushed": "2026-09-01T23:02:41Z",
+      "released": "2026-09-01T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -85,7 +84,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

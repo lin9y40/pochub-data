@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-2M67-WJPJ-XHG9",
-  "content_hash": "655e8459b4603606845f4d61ead9d8d782a8327546f9428df4db399fbc234ab4",
+  "content_hash": "a6795d1c30b904397a7a21c1a0b01998ee58e642de9eb975a2ed88c5817369fd",
   "ids": {
     "ghsa": [
       "GHSA-2M67-WJPJ-XHG9"
@@ -55,7 +55,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/sassoftware/jackson",
-      "title": "jackson",
+      "title": "sassoftware/jackson exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -68,12 +68,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-02-23T15:12:34Z",
-      "pushed": "2026-04-16T18:07:22Z",
+      "released": "2026-02-23T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -85,7 +84,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

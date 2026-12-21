@@ -1,14 +1,14 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2024-31551",
-  "content_hash": "1e0ba32961da662717ab6b5edb71df034889a08d37710cd606433655bf84735f",
+  "content_hash": "15034ce7b548c71ac1781c9c04d95d00b32bbe2d0681d51935e7a260d7436251",
   "ids": {
     "cnvd": [
       "CNVD-2024-31551"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2024-06-18",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "poc",
@@ -43,7 +43,7 @@
     "scanners": [],
     "scanner_counts": {},
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2024-06-18"
     },
     "code_audited": false
   },
@@ -55,7 +55,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/phtcloud-dev/CVE-2024-39199",
-      "title": "CVE-2024-39199",
+      "title": "phtcloud-dev/CVE-2024-39199 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -72,6 +72,7 @@
         }
       },
       "confidence": "unverified",
+      "released": "2024-06-18T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",

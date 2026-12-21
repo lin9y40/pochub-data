@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-3796-3F93-CFVX",
-  "content_hash": "0be77ca484288bf9ebfd6d335a11059b3619069aa20d10508c6bff115f57c544",
+  "content_hash": "a7508c0610fe8cb7726e7253903ab357173ce8a14b2f7b75f0d9ac44b44c8f80",
   "ids": {
     "ghsa": [
       "GHSA-3796-3F93-CFVX"
@@ -55,7 +55,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/pvharmo2/gha-lab-232af4821f",
-      "title": "gha-lab-232af4821f",
+      "title": "pvharmo2/gha-lab-232af4821f exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -68,12 +68,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-08-31T09:41:35Z",
-      "pushed": "2026-08-31T09:42:38Z",
+      "released": "2026-08-31T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -85,7 +84,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

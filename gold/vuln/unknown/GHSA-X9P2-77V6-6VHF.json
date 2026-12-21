@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-X9P2-77V6-6VHF",
-  "content_hash": "24b6227d3d8087907ccdeb155c76a0903707e6183daa67de1f20c39746b66edb",
+  "content_hash": "d255e1c42b81230292f6d4fe241cef3c05fe51731908c8f63cb6312b58859db3",
   "ids": {
     "ghsa": [
       "GHSA-X9P2-77V6-6VHF"
@@ -55,7 +55,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/googlesky/CVE-2026-128027",
-      "title": "CVE-2026-128027",
+      "title": "googlesky/CVE-2026-128027 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -68,12 +68,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-11-14T07:11:12Z",
-      "pushed": "2026-11-19T15:52:27Z",
+      "released": "2026-11-14T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -85,7 +84,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

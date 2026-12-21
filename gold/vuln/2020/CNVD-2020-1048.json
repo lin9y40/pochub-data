@@ -1,14 +1,14 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2020-1048",
-  "content_hash": "dda14b63f1b174225c2a4678e2104d35ff26dcd794d54b6c2bb2f8656f68d156",
+  "content_hash": "5a198cc85ebf6a1b2cf6a7c11414aa8e14df3992bca7875e9c2562abb456c407",
   "ids": {
     "cnvd": [
       "CNVD-2020-1048"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2020-03-27",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "poc",
@@ -43,7 +43,7 @@
     "scanners": [],
     "scanner_counts": {},
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2020-03-27"
     },
     "code_audited": false
   },
@@ -55,7 +55,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/doggycheng/CNVD-2020-10487",
-      "title": "CNVD-2020-10487",
+      "title": "doggycheng/CNVD-2020-10487 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -72,6 +72,7 @@
         }
       },
       "confidence": "unverified",
+      "released": "2020-03-27T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",

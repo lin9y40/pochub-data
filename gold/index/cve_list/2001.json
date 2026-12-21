@@ -555,7 +555,7 @@
     "cve": "CVE-2001-0152",
     "desc": "This module extracts clear text credentials from dynazip.log.\n          The log file contains passwords used to encrypt compressed zip\n          files in Microsoft Plus! 98 and Windows Me.",
     "poc": [
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/post/windows/gather/credentials/dynazip_log.rb"
@@ -587,7 +587,7 @@
     "desc": "This module exploits a buffer overflow in RealVNC 3.3.7 (vncviewer.exe).",
     "poc": [
       "https://www.exploit-db.com/exploits/16489",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/vnc/realvnc_client.rb"
@@ -601,7 +601,7 @@
     "desc": "This module exploits a buffer overflow in the AT\u0026T WinVNC version\n          \u003c= v3.3.3r7 web server. When debugging mode with logging is\n          enabled (non-default), an overly long GET request can overwrite\n          the stack. This exploit does not work well with VNC payloads!",
     "poc": [
       "https://www.exploit-db.com/exploits/16491",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/vnc/winvnc_http_get.rb"
@@ -963,7 +963,7 @@
       "https://www.exploit-db.com/exploits/20818",
       "https://www.exploit-db.com/exploits/16469",
       "https://www.exploit-db.com/exploits/20817",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/ret2eax/exploits"
     ],
     "msf": [
@@ -1257,7 +1257,7 @@
       "https://www.exploit-db.com/exploits/16291",
       "https://www.exploit-db.com/exploits/9942",
       "https://www.exploit-db.com/exploits/1114",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/misc/openview_omniback_exec.rb"
@@ -1343,7 +1343,7 @@
       "https://www.exploit-db.com/exploits/20837",
       "https://www.exploit-db.com/exploits/20836",
       "https://www.exploit-db.com/exploits/20838",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/iis/ms01_026_dbldecode.rb"
@@ -1573,7 +1573,7 @@
       "https://www.exploit-db.com/exploits/16285",
       "https://www.exploit-db.com/exploits/9940",
       "https://github.com/fakowajo123/live-traffic-cyber-threat-analysis-using-honeypot-and-elk-stack",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/ntp/ntp_overflow.rb"
@@ -1857,7 +1857,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/20980",
       "https://www.exploit-db.com/exploits/16340",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/oracle/tns_arguments.rb"
@@ -1877,7 +1877,7 @@
       "https://www.exploit-db.com/exploits/20932",
       "https://www.exploit-db.com/exploits/16472",
       "https://github.com/mmpx12/netlas-go",
-      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/ret2eax/exploits"
     ],
     "msf": [
@@ -1974,7 +1974,7 @@
       "https://www.exploit-db.com/exploits/20975",
       "https://github.com/NCNU-OpenSource/Web-Vulnerability",
       "https://github.com/POORVAJA-195/Nuclei-Analysis-main",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2001/CVE-2001-0537.yaml"
@@ -2011,7 +2011,6 @@
   },
   {
     "cve": "CVE-2001-0550",
-    "desc": "Reports on post-exploitation on honeypot exploiting vulnerable wu-ftpd (CVE-2001-0550)",
     "poc": [
       "https://www.exploit-db.com/exploits/348",
       "https://www.exploit-db.com/exploits/21161",
@@ -2528,7 +2527,6 @@
   },
   {
     "cve": "CVE-2001-0680",
-    "desc": "Directory traversal vulnerability in ftpd in QPC QVT/Net 4.0 and AVT/Term 5.0",
     "poc": [
       "https://github.com/alt3kx/CVE-2001-0680",
       "https://github.com/CVEDB/awesome-cve-repo",
@@ -2787,7 +2785,6 @@
   },
   {
     "cve": "CVE-2001-0758",
-    "desc": "Directory traversal vulnerability in Shambala 4.5 ",
     "poc": [
       "https://github.com/alt3kx/CVE-2001-0758",
       "https://github.com/CVEDB/awesome-cve-repo",
@@ -2943,7 +2940,7 @@
       "https://www.exploit-db.com/exploits/16327",
       "https://github.com/0xdea/exploits",
       "https://github.com/Kicksecure/security-misc",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/solaris/dialup/manyargs.rb",
@@ -2965,7 +2962,7 @@
     "desc": "This module exploits an arbitrary command execution flaw in\n          the in.lpd service shipped with all versions of Irix.",
     "poc": [
       "https://www.exploit-db.com/exploits/10033",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/irix/lpd/tagprinter_exec.rb"
@@ -2980,7 +2977,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/9923",
       "https://www.exploit-db.com/exploits/16323",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/solaris/dtspcd/heap_noir.rb"
@@ -3271,7 +3268,6 @@
   },
   {
     "cve": "CVE-2001-0931",
-    "desc": "Directory traversal vulnerability in Cooolsoft PowerFTP Server 2.03 allows attackers to list or read arbitrary files and directories via a .. (dot dot) in (1) LS or (2) GET.",
     "poc": [
       "https://github.com/alt3kx/CVE-2001-0931",
       "https://github.com/CVEDB/awesome-cve-repo",
@@ -3280,7 +3276,6 @@
   },
   {
     "cve": "CVE-2001-0932",
-    "desc": "Cooolsoft PowerFTP Server 2.0 3/2.10 - Multiple Denial of Service Vulnerabilities",
     "poc": [
       "https://www.exploit-db.com/exploits/21163",
       "https://www.exploit-db.com/exploits/21162",
@@ -3295,7 +3290,6 @@
   },
   {
     "cve": "CVE-2001-0933",
-    "desc": "Cooolsoft PowerFTP Server 2.03 allows remote attackers to list the contents of arbitrary drives via a ls (LIST) command that includes the drive letter as an argument, e.g. \"ls C:\".",
     "poc": [
       "https://github.com/alt3kx/CVE-2001-0933",
       "https://github.com/CVEDB/awesome-cve-repo",
@@ -3304,7 +3298,6 @@
   },
   {
     "cve": "CVE-2001-0934",
-    "desc": "Cooolsoft PowerFTP Server 2.03 allows remote attackers to obtain the physical path of the server root via the pwd command, which lists the full pathname.",
     "poc": [
       "https://github.com/alt3kx/CVE-2001-0934",
       "https://github.com/CVEDB/awesome-cve-repo",
@@ -3476,7 +3469,7 @@
     "desc": "Apache with the UserDir directive enabled generates different error\n      codes when a username exists and there is no public_html directory and when the username\n      does not exist, which could allow remote attackers to determine valid usernames on the\n      server.",
     "poc": [
       "https://www.exploit-db.com/exploits/21112",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/http/apache_userdir_enum.rb"
@@ -4103,7 +4096,7 @@
     "desc": "This module exploits a stack buffer overflow in the LDAP service that is\n          part of the NAI PGP Enterprise product suite. This module was tested\n          against PGP KeyServer v7.0. Due to space restrictions, egghunter is\n          used to find our payload - therefore you may wish to adjust WfsDelay.",
     "poc": [
       "https://www.exploit-db.com/exploits/16823",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ldap/pgp_keyserver7.rb"
@@ -4259,7 +4252,6 @@
   },
   {
     "cve": "CVE-2001-1442",
-    "desc": "ISC INN 2.x - Command-Line Buffer Overflow",
     "poc": [
       "https://www.exploit-db.com/exploits/20777",
       "https://www.exploit-db.com/exploits/20778",
@@ -4498,7 +4490,7 @@
       "https://www.exploit-db.com/exploits/9921",
       "https://www.exploit-db.com/exploits/16322",
       "https://github.com/Live-Hack-CVE/CVE-2001-1583",
-      "https://github.com/rapid7/metasploit-framework"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/solaris/lpd/sendmail_exec.rb"
