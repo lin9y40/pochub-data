@@ -26169,7 +26169,7 @@
     "poc": [
       "https://github.com/cyb3r-w0lf/nuclei-template-collection",
       "https://github.com/leoambrus/artefactswithoutCVEonGitHubAdvisoryDatabase",
-      "https://github.com/WWBN/AVideo/security/advisories/GHSA-rg4h-fcmm-8w26"
+      "https://github.com/WWBN/AVideo/security/advisories/GHSA-fr98-mjq9-7jmj"
     ]
   },
   {
@@ -27829,7 +27829,7 @@
     "poc": [
       "https://github.com/opencontainers/runc/commit/0d62b950e60f6980b54fe3bafd9a9c608dc1df17",
       "https://github.com/8-cm/kube-dump",
-      "https://github.com/opencontainers/runc"
+      "https://github.com/opencontainers/runc/security/advisories/GHSA-g2c3-j8g3-7gpw"
     ]
   },
   {
@@ -28416,6 +28416,7 @@
   },
   {
     "cve": "CVE-2023-2598",
+    "desc": "A data-only attack based on CVE-2024-0582",
     "poc": [
       "https://github.com/0xor0ne/awesome-list",
       "https://github.com/101010zyl/CVE-2024-0582",
@@ -37932,7 +37933,7 @@
       "https://github.com/8-cm/kube-dump",
       "https://github.com/ctrsploit/ctrsploit",
       "https://github.com/docker-library/faq",
-      "https://github.com/opencontainers/runc",
+      "https://github.com/opencontainers/runc/security/advisories/GHSA-g2c3-j8g3-7gpw",
       "https://github.com/ssst0n3/my_vulnerabilities",
       "https://github.com/ssst0n3/ssst0n3"
     ]
@@ -44364,7 +44365,7 @@
       "https://github.com/jmrcsnchz/CVE-2023-30854",
       "https://github.com/jmrcsnchz/CVE-2023-32073",
       "https://github.com/nomi-sec/PoC-in-GitHub",
-      "https://github.com/WWBN/AVideo/security/advisories/GHSA-rg4h-fcmm-8w26"
+      "https://github.com/WWBN/AVideo/security/advisories/GHSA-fr98-mjq9-7jmj"
     ]
   },
   {
@@ -44415,7 +44416,7 @@
   {
     "cve": "CVE-2023-30860",
     "poc": [
-      "https://github.com/WWBN/AVideo/security/advisories/GHSA-rg4h-fcmm-8w26"
+      "https://github.com/WWBN/AVideo/security/advisories/GHSA-fr98-mjq9-7jmj"
     ]
   },
   {
@@ -45040,7 +45041,7 @@
     "cve": "CVE-2023-31135",
     "poc": [
       "https://github.com/dgraph-io/dgraph/pull/8323",
-      "https://github.com/dgraph-io/dgraph/security/advisories/GHSA-33p8-wc97-5qcj",
+      "https://github.com/dgraph-io/dgraph/blob/v25.5.1/x/server.go#L98-L140",
       "https://github.com/HakuPiku/CVEs"
     ]
   },
@@ -48003,7 +48004,7 @@
       "https://github.com/WWBN/AVideo/commit/1df4af01f80d56ff2c4c43b89d0bac151e7fb6e3",
       "https://github.com/jmrcsnchz/CVE-2023-32073",
       "https://github.com/nomi-sec/PoC-in-GitHub",
-      "https://github.com/WWBN/AVideo/security/advisories/GHSA-rg4h-fcmm-8w26"
+      "https://github.com/WWBN/AVideo/security/advisories/GHSA-fr98-mjq9-7jmj"
     ]
   },
   {
@@ -49947,7 +49948,6 @@
   {
     "cve": "CVE-2023-32692",
     "poc": [
-      "https://github.com/codeigniter4/CodeIgniter4/blob/develop/CHANGELOG.md",
       "https://github.com/mogwailabs/CVE-2023-32692-CodeIgniter4"
     ]
   },
@@ -50669,7 +50669,7 @@
   },
   {
     "cve": "CVE-2023-33107",
-    "desc": "A kernel exploit for Pico 4 devices based on cve-2023-33107. ",
+    "desc": "Runtime-only CVE-2023-33107 root app for the Galaxy A52s 5G (SM-A528B), targeting Android 13 build A528BXXU1DVK5 and its Samsung 5.4.147 kernel; includes an Adreno KGSL exploit, DEFEX module, and app-facing su client.",
     "poc": [
       "https://vulncheck.com/xdb/45be5e5c569d",
       "https://vulncheck.com/xdb/5ac130590717",
@@ -55291,14 +55291,14 @@
     "cve": "CVE-2023-34251",
     "poc": [
       "https://github.com/getgrav/grav/commit/9d01140a63c77075ef09b26ef57cf186138151a5",
-      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
+      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
     ]
   },
   {
     "cve": "CVE-2023-34252",
     "poc": [
       "https://github.com/getgrav/grav/commit/244758d4383034fe4cd292d41e477177870b65ec",
-      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
+      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
     ]
   },
   {
@@ -55306,7 +55306,7 @@
     "poc": [
       "https://github.com/getgrav/grav/commit/71bbed12f950de8335006d7f91112263d8504f1b",
       "https://github.com/getgrav/grav/commit/9d6a2dba09fd4e56f5cdfb9a399caea355bfeb83",
-      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
+      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
     ]
   },
   {
@@ -55716,7 +55716,7 @@
     "poc": [
       "https://github.com/getgrav/grav/commit/8c2c1cb72611a399f13423fc6d0e1d998c03e5c8",
       "https://github.com/getgrav/grav/commit/9d6a2dba09fd4e56f5cdfb9a399caea355bfeb83",
-      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174",
+      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp",
       "https://github.com/twigphp/Twig/blob/2.x/CHANGELOG"
     ]
   },
@@ -55755,7 +55755,7 @@
     "cve": "CVE-2023-34452",
     "poc": [
       "https://github.com/cyb3r-w0lf/nuclei-template-collection",
-      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
+      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
     ]
   },
   {
@@ -64170,7 +64170,7 @@
     "poc": [
       "https://github.com/getgrav/grav/commit/71bbed12f950de8335006d7f91112263d8504f1b",
       "https://github.com/getgrav/grav/commit/b4c62101a43051fc7f5349c7d0a5b6085375c1d7",
-      "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
+      "https://github.com/getgrav/grav/security/advisories/GHSA-r932-r4wq-x4fp"
     ]
   },
   {
@@ -85669,6 +85669,7 @@
   },
   {
     "cve": "CVE-2023-45866",
+    "desc": "Exploits Tested in Mi A2 Lite and Realme 2 pro",
     "poc": [
       "http://seclists.org/fulldisclosure/2023/Dec/9",
       "http://seclists.org/fulldisclosure/2023/Dec/7",
@@ -87297,8 +87298,7 @@
   {
     "cve": "CVE-2023-46240",
     "poc": [
-      "https://github.com/codeigniter4/CodeIgniter4/commit/423569fc31e29f51635a2e59c89770333f0e7563",
-      "https://github.com/codeigniter4/CodeIgniter4/blob/develop/CHANGELOG.md"
+      "https://github.com/codeigniter4/CodeIgniter4/commit/423569fc31e29f51635a2e59c89770333f0e7563"
     ]
   },
   {

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-QV97-83W4-FF86",
-  "content_hash": "1c3833049cd42ce2051b394292afc34711b6d9942db7c9948803ce1b9ca7c4ce",
+  "content_hash": "e20f782b1bbe9c53dcf95754fc2c360fd5dfffdd8f98de12e6d4477904489725",
   "ids": {
     "ghsa": [
       "GHSA-QV97-83W4-FF86"
@@ -11,10 +11,10 @@
   "poc_observed": "2026-07-09",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "unknown",
-    "maturity_level": -1,
+    "max_maturity": "poc",
+    "maturity_level": 3,
     "counts": {
-      "unknown": 1
+      "poc": 1
     },
     "buckets": {
       "poc": 1
@@ -22,7 +22,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": false,
+      "has_poc": true,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -52,7 +52,7 @@
       "aid": "repo:github.com/chaitanyagarware/cve-2026-54519",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/chaitanyagarware/CVE-2026-54519",
       "title": "CVE-2026-54519",
@@ -60,7 +60,7 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"

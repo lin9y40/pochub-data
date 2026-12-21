@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-37CP-FGQ5-7WC2",
-  "content_hash": "116efbb9d3f473a952fe1642b8afb96e5fade34835a5a4ca94dd2ee184de74da",
+  "content_hash": "7c22bb51ae9dd2a63eba05f2b9e515b2825b683c28b70eb919ad7dbe359416be",
   "ids": {
     "ghsa": [
       "GHSA-37CP-FGQ5-7WC2",
@@ -96,7 +96,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/ProDefense/CVE-2025-32433",
-      "title": "ProDefense/CVE-2025-32433 exploit repository",
+      "title": "CVE-2025-32433",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -109,11 +109,12 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2025-04-18T00:00:00Z",
+      "released": "2025-04-18T00:35:11Z",
+      "pushed": "2025-08-02T18:24:05Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -125,7 +126,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 2
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

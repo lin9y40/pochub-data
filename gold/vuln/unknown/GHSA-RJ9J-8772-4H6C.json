@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-RJ9J-8772-4H6C",
-  "content_hash": "82f75c9e78679841b3778b5f72ca58eaa7c9366bbc52b8afa0854b4acd0aa5b4",
+  "content_hash": "5136c34abe5dfcad5ac1cd19965aa210cd6ba8c50fe4b0f61620f536f63f9424",
   "ids": {
     "ghsa": [
       "GHSA-RJ9J-8772-4H6C"
@@ -11,10 +11,10 @@
   "poc_observed": "2026-10-13",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "unknown",
-    "maturity_level": -1,
+    "max_maturity": "poc",
+    "maturity_level": 3,
     "counts": {
-      "unknown": 1
+      "poc": 1
     },
     "buckets": {
       "poc": 1
@@ -22,7 +22,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": false,
+      "has_poc": true,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -52,7 +52,7 @@
       "aid": "repo:github.com/comradezephyr/cve-2026-68582-poc",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/comradezephyr/CVE-2026-68582-PoC",
       "title": "CVE-2026-68582-PoC",
@@ -60,7 +60,7 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"

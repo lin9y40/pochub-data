@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-XFMP-2HF9-GFJP",
-  "content_hash": "c26355b277bfc6a806803547560f41e87092e7867d279ed6871d267724de76a7",
+  "content_hash": "1be451fd6d6b6ef0a21685f448f9722ed8983a8f5f5f4c9b6d014f92961eaade",
   "ids": {
     "ghsa": [
       "GHSA-XFMP-2HF9-GFJP"
@@ -11,10 +11,10 @@
   "poc_observed": "2026-02-09",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "unknown",
-    "maturity_level": -1,
+    "max_maturity": "poc",
+    "maturity_level": 3,
     "counts": {
-      "unknown": 1
+      "poc": 1
     },
     "buckets": {
       "poc": 1
@@ -22,7 +22,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": false,
+      "has_poc": true,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -52,7 +52,7 @@
       "aid": "repo:github.com/ch35h1r3c47/cve-2026-23723-poc",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/Ch35h1r3c47/CVE-2026-23723-POC",
       "title": "CVE-2026-23723-POC",
@@ -60,7 +60,7 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"
