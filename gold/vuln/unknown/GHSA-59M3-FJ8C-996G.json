@@ -1,0 +1,144 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-59M3-FJ8C-996G",
+  "content_hash": "72f5aaee2342f8f886d76a80e57992c681f32788b2126084b21f7dcf628b6be2",
+  "ids": {
+    "ghsa": [
+      "GHSA-59M3-FJ8C-996G",
+      "GHSA-59M3-FJ8C-996G"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2025-07-28",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "detection",
+    "maturity_level": 2,
+    "counts": {
+      "detection": 1,
+      "none": 1
+    },
+    "buckets": {
+      "msf": 1,
+      "nuclei": 1
+    },
+    "flags": {
+      "has_detection": true,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": true,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": true,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {
+      "safe-to-run": 1
+    },
+    "sources": [
+      "metasploit",
+      "nuclei"
+    ],
+    "scanners": [
+      "nuclei"
+    ],
+    "scanner_counts": {
+      "nuclei": 1
+    },
+    "timeline": {
+      "first_public_exploit_at": "2025-07-28"
+    },
+    "code_audited": false
+  },
+  "detections": [
+    {
+      "aid": "nuclei:CVE-2025-57231",
+      "kind": "template",
+      "artifact_level": "file",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-57231.yaml",
+      "title": "Docmost 0.2.1-0.21.0 - Arbitrary File Read",
+      "source": "nuclei",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "scanner": [
+          "nuclei"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "evidence": "info.name / info.description / info.reference 正则命中",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    }
+  ],
+  "other": [
+    {
+      "aid": "msf:auxiliary/gather/docmost_fileread_cve_2025_57231",
+      "kind": "module",
+      "artifact_level": "repository",
+      "maturity": "none",
+      "form": "module",
+      "native_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/gather/docmost_fileread_cve_2025_57231.rb",
+      "title": "Docmost Arbitrary File Read (CVE-2025-57231)",
+      "source": "metasploit",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "none",
+        "form": "module",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "released": "2025-07-28T00:00:00Z",
+      "evidence": "modules_metadata_base.json: references[] / fullname / description",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 2
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

@@ -1,0 +1,180 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-4R7V-WHPG-8RX3",
+  "content_hash": "e5f10217645ba00f6bf92fe2fcb8574afa4bdc2f8176863dc800584a91b6a0f3",
+  "ids": {
+    "ghsa": [
+      "GHSA-4R7V-WHPG-8RX3",
+      "GHSA-4R7V-WHPG-8RX3",
+      "GHSA-4R7V-WHPG-8RX3"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2024-05-08",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "weaponized",
+    "maturity_level": 5,
+    "counts": {
+      "detection": 1,
+      "poc": 1,
+      "weaponized": 1
+    },
+    "buckets": {
+      "edb": 1,
+      "msf": 1,
+      "nuclei": 1
+    },
+    "flags": {
+      "has_detection": true,
+      "has_exploit": true,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": true
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": true,
+      "exploit_ready": true,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": true,
+      "suspicious": false,
+      "weaponized_ready": true
+    },
+    "risk": {
+      "safe-to-run": 1
+    },
+    "sources": [
+      "exploitdb",
+      "metasploit",
+      "nuclei"
+    ],
+    "scanners": [
+      "nuclei"
+    ],
+    "scanner_counts": {
+      "nuclei": 1
+    },
+    "timeline": {
+      "first_public_exploit_at": "2024-05-08"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "edb:52027",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://www.exploit-db.com/exploits/52027",
+      "title": "changedetection \u003c= 0.45.20 - Remote Code Execution (RCE)",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2024-05-31T00:00:00Z",
+      "evidence": "files_exploits.csv: codes 列（; 分隔）",
+      "relation": "exploits",
+      "link_confidence": "verified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "msf:exploit/linux/http/changedetection_rce_cve_2024_32651",
+      "kind": "module",
+      "artifact_level": "repository",
+      "maturity": "weaponized",
+      "form": "module",
+      "native_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/changedetection_rce_cve_2024_32651.rb",
+      "title": "changedetection.io Notification Jinja2 SSTI RCE",
+      "source": "metasploit",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "weaponized",
+        "form": "module",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "released": "2024-05-08T00:00:00Z",
+      "evidence": "modules_metadata_base.json: references[] / fullname / description",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    }
+  ],
+  "detections": [
+    {
+      "aid": "nuclei:CVE-2024-32651",
+      "kind": "template",
+      "artifact_level": "file",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2024/CVE-2024-32651.yaml",
+      "title": "Change Detection - Server Side Template Injection",
+      "source": "nuclei",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "scanner": [
+          "nuclei"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "evidence": "info.name / info.description / info.reference 正则命中",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 2
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

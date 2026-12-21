@@ -1,0 +1,210 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "CNVD-2021-09650",
+  "content_hash": "12a0fb02e24dd027b33a48c3e608810a748804b217e375aeb23440b733cdaa9e",
+  "ids": {
+    "cnvd": [
+      "CNVD-2021-09650",
+      "CNVD-2021-09650",
+      "CNVD-2021-09650",
+      "CNVD-2021-09650"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-21",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "counts": {
+      "detection": 2,
+      "poc": 2
+    },
+    "buckets": {
+      "collections": 4
+    },
+    "flags": {
+      "has_detection": true,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": true,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {
+      "safe-to-run": 2
+    },
+    "sources": [
+      "collections"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-21"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "file:github.com/XiaomingX/data-cve-poc@db5f5fcb1c34b81b198cdb8f1f67866e8eef67b1/frog-poc/CNVD/2021/CNVD-2021-09650.yaml",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "XiaomingX/data-cve-poc",
+      "maturity": "poc",
+      "form": "template",
+      "native_url": "https://github.com/XiaomingX/data-cve-poc/blob/c62c25f0cb33a77767316a959df20a05cad620fe/frog-poc/CNVD/2021/CNVD-2021-09650.yaml",
+      "title": "CNVD-2021-09650.yaml",
+      "source": "collections",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "template",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "collections 路径扫描: 路径含 CNVD-2021-09650",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "file:github.com/lal0ne/vulnerability@c46db51e7782106f58fff99d724f5aad97e778bf/锐捷/EWEB/CNVD-2021-09650/RG_NBR_rce.py",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "lal0ne/vulnerability",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://github.com/lal0ne/vulnerability/blob/5b9f397c1970203b1764fb7a66a0ffac39bef4cc/%E9%94%90%E6%8D%B7/EWEB/CNVD-2021-09650/RG_NBR_rce.py",
+      "title": "RG_NBR_rce.py",
+      "source": "collections",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "collections 路径扫描: 路径含 CNVD-2021-09650",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    }
+  ],
+  "detections": [
+    {
+      "aid": "file:github.com/chaitin/xray@fe8b401678269d5b88d776f03f7beb8ff1084d3d/pocs/ruijie-eweb-rce-cnvd-2021-09650.yml",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "chaitin/xray",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/chaitin/xray/blob/aee9f9cecc3d49a1842a33c38b96af35a7d90168/pocs/ruijie-eweb-rce-cnvd-2021-09650.yml",
+      "title": "ruijie-eweb-rce-cnvd-2021-09650.yml",
+      "source": "collections",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "collections 路径扫描: 路径含 CNVD-2021-09650",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "file:github.com/zan8in/afrog@24679a24f0e657617ea0e77d8c10634a0808f81b/pocs/afrog-pocs/CNVD/2021/CNVD-2021-09650.yaml",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "zan8in/afrog",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/zan8in/afrog/blob/89edd28f3b84d60e0efe6e82ae905f934b96130c/pocs/afrog-pocs/CNVD/2021/CNVD-2021-09650.yaml",
+      "title": "CNVD-2021-09650.yaml",
+      "source": "collections",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "collections 路径扫描: 路径含 CNVD-2021-09650",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

@@ -1,0 +1,188 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-VJV5-GP2W-65VM",
+  "content_hash": "347eaa2dbaad5b6f559b03be8b58f787292996d4f84ce7b2d94245080ff67b3a",
+  "ids": {
+    "ghsa": [
+      "GHSA-VJV5-GP2W-65VM",
+      "GHSA-VJV5-GP2W-65VM",
+      "GHSA-VJV5-GP2W-65VM"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2021-07-15",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "counts": {
+      "detection": 2,
+      "poc": 1
+    },
+    "buckets": {
+      "edb": 1,
+      "msf": 1,
+      "nuclei": 1
+    },
+    "flags": {
+      "has_detection": true,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": true,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": true,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {
+      "safe-to-run": 2
+    },
+    "sources": [
+      "exploitdb",
+      "metasploit",
+      "nuclei"
+    ],
+    "scanners": [
+      "metasploit",
+      "nuclei"
+    ],
+    "scanner_counts": {
+      "metasploit": 1,
+      "nuclei": 1
+    },
+    "timeline": {
+      "first_public_exploit_at": "2021-07-15"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "edb:50478",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "poc",
+      "form": "snippet",
+      "native_url": "https://www.exploit-db.com/exploits/50478",
+      "title": "Eclipse Jetty 11.0.5 - Sensitive File Disclosure",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "snippet",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2021-11-03T00:00:00Z",
+      "evidence": "files_exploits.csv: codes 列（; 分隔）",
+      "relation": "exploits",
+      "link_confidence": "verified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    }
+  ],
+  "detections": [
+    {
+      "aid": "msf:auxiliary/gather/jetty_web_inf_disclosure",
+      "kind": "module",
+      "artifact_level": "repository",
+      "maturity": "detection",
+      "form": "module",
+      "native_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/gather/jetty_web_inf_disclosure.rb",
+      "title": "Jetty WEB-INF File Disclosure",
+      "source": "metasploit",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "module",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "scanner": [
+          "metasploit"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "released": "2021-07-15T00:00:00Z",
+      "evidence": "modules_metadata_base.json: references[] / fullname / description",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "nuclei:CVE-2021-34429",
+      "kind": "template",
+      "artifact_level": "file",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2021/CVE-2021-34429.yaml",
+      "title": "Eclipse Jetty - Information Disclosure",
+      "source": "nuclei",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "scanner": [
+          "nuclei"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "evidence": "info.name / info.description / info.reference 正则命中",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 2
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

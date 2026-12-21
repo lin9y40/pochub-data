@@ -1,0 +1,5151 @@
+[
+  {
+    "cve": "CVE-2003-0001",
+    "desc": "This Python script helps to detect the Etherleak (CVE-2003-0001) vulnerability on a target host by analyzing the padding data in network packets. The script uses Scapy to send various types of requests (ICMP, ARP, or TCP) and checks if the responses contain any padding data that could potentially leak sensitive memory contents.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/26076",
+      "https://www.exploit-db.com/exploits/22131",
+      "https://www.exploit-db.com/exploits/3555",
+      "https://github.com/CVEDB/awesome-cve-repo",
+      "https://github.com/hackerhouse-opensource/exploits",
+      "https://github.com/Live-Hack-CVE/CVE-2021-3031",
+      "https://github.com/marb08/etherleak-checker",
+      "https://github.com/umsundu/etherleak-python3-poc"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22131",
+      "https://www.exploit-db.com/exploits/26076",
+      "https://www.exploit-db.com/exploits/3555"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0002",
+    "poc": [
+      "https://www.exploit-db.com/exploits/21920"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/21920"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0003",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22194",
+      "https://www.exploit-db.com/exploits/5",
+      "https://github.com/Farrhouq/Inpt-report"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22194",
+      "https://www.exploit-db.com/exploits/5"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0004",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22225"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22225"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0009",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22289"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22289"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0015",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22187"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22187"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0019",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22640"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22640"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0027",
+    "desc": "This module targets a directory traversal vulnerability in the\n        kcms_server component from the Kodak Color Management System. By\n        utilizing the ToolTalk Database Server\\'s TT_ISBUILD procedure, an\n        attacker can bypass existing directory traversal validation and\n        read arbitrary files.\n\n        Vulnerable systems include Solaris 2.5 - 9 SPARC and x86. Both\n        kcms_server and rpc.ttdbserverd must be running on the target\n        host.",
+    "poc": [
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/sunrpc/solaris_kcms_readfile.rb"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0034",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22189"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22189"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0038",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22198",
+      "https://www.exploit-db.com/exploits/22199"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22198",
+      "https://www.exploit-db.com/exploits/22199"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0042",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22205"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22205"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0050",
+    "desc": "The QuickTime Streaming Server contains a CGI script that is vulnerable\n          to metacharacter injection, allow arbitrary commands to be executed as root.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/16891",
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/qtss_parse_xml_exec.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/16891"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0056",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22197"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22197"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0078",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22264",
+      "https://github.com/chnzzh/OpenSSL-CVE-lib"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22264"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0085",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22356",
+      "https://www.exploit-db.com/exploits/16321",
+      "https://www.exploit-db.com/exploits/9936"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/16321",
+      "https://www.exploit-db.com/exploits/22356",
+      "https://www.exploit-db.com/exploits/9936"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0087",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22249"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22249"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0089",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23343"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23343"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0090",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23341",
+      "https://www.exploit-db.com/exploits/23342",
+      "https://www.exploit-db.com/exploits/134"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/134",
+      "https://www.exploit-db.com/exploits/23341",
+      "https://www.exploit-db.com/exploits/23342"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0100",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22271"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22271"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0101",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22275"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22275"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0102",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22325",
+      "https://www.exploit-db.com/exploits/22324",
+      "https://github.com/being1943/my_rss_reader"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22324",
+      "https://www.exploit-db.com/exploits/22325"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0107",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22274",
+      "https://www.exploit-db.com/exploits/22273"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22273",
+      "https://www.exploit-db.com/exploits/22274"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0108",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22294"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22294"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0109",
+    "desc": "This exploits a buffer overflow in NTDLL.dll on Windows 2000\n          through the SEARCH WebDAV method in IIS. This particular\n          module only works against Windows 2000. It should have a\n          reasonable chance of success against SP0 to SP3.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22368",
+      "https://www.exploit-db.com/exploits/22367",
+      "https://www.exploit-db.com/exploits/22365",
+      "https://www.exploit-db.com/exploits/51",
+      "https://www.exploit-db.com/exploits/22366",
+      "https://www.exploit-db.com/exploits/2",
+      "https://www.exploit-db.com/exploits/36",
+      "https://www.exploit-db.com/exploits/1",
+      "https://www.exploit-db.com/exploits/16470",
+      "https://github.com/Farrhouq/Inpt-report",
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/iis/ms03_007_ntdll_webdav.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/1",
+      "https://www.exploit-db.com/exploits/16470",
+      "https://www.exploit-db.com/exploits/2",
+      "https://www.exploit-db.com/exploits/22365",
+      "https://www.exploit-db.com/exploits/22366",
+      "https://www.exploit-db.com/exploits/22367",
+      "https://www.exploit-db.com/exploits/22368",
+      "https://www.exploit-db.com/exploits/36",
+      "https://www.exploit-db.com/exploits/51"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0111",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22027"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22027"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0113",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22530"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22530"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0117",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22553"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22553"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0118",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22554",
+      "https://www.exploit-db.com/exploits/22555"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22554",
+      "https://www.exploit-db.com/exploits/22555"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0121",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22338"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22338"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0124",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22344"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22344"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0125",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22345"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22345"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0127",
+    "desc": "Secured root-level access by identifying and exploiting misconfigurations and outdated software. Buffer overflow vulnerability in an outdated version of mod_ssl (CVE-2002-0082). Privilege escalation was subsequently achieved by exploiting a race condition in the Linux kernel's \"ptrace\" utility (CVE-2003-0127),",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22363",
+      "https://www.exploit-db.com/exploits/12",
+      "https://www.exploit-db.com/exploits/22362",
+      "https://www.exploit-db.com/exploits/3",
+      "https://github.com/0xcybermonk/Kioptrix-Pentest-Report",
+      "https://github.com/3sc4p3/oscp-notes",
+      "https://github.com/anilkashyap01/Binary-Exploitation-and-Kernel-Escalation",
+      "https://github.com/antiscammerarmy/ShadowBrokersFiles",
+      "https://github.com/AnyMaster/EQGRP",
+      "https://github.com/bensongithub/EQGRP",
+      "https://github.com/briceayan/Opensource88888",
+      "https://github.com/cipherreborn/SB--.-HACK-the-EQGRP-1",
+      "https://github.com/CKmaenn/EQGRP",
+      "https://github.com/cyberheartmi9/EQGRP",
+      "https://github.com/CybernetiX-S3C/EQGRP_Linux",
+      "https://github.com/DotSight7/Cheatsheet",
+      "https://github.com/Drift-Security/Shadow_Brokers-Vs-NSA",
+      "https://github.com/hackcrypto/EQGRP",
+      "https://github.com/happysmack/x0rzEQGRP",
+      "https://github.com/kicku6/Opensource88888",
+      "https://github.com/kongjiexi/leaked2",
+      "https://github.com/maxcvnd/bdhglopoj",
+      "https://github.com/Mofty/EQGRP",
+      "https://github.com/MrAli-Code/EQGRP",
+      "https://github.com/Muhammd/EQGRP",
+      "https://github.com/namangangwar/EQGRP",
+      "https://github.com/Nekkidso/EQGRP",
+      "https://github.com/Ninja-Tw1sT/EQGRP",
+      "https://github.com/nisadevi11/Localroot-ALL-CVE",
+      "https://github.com/R3K1NG/ShadowBrokersFiles",
+      "https://github.com/r3p3r/x0rz-EQGRP",
+      "https://github.com/readloud/EQGRP",
+      "https://github.com/shakenetwork/shadowbrokerstuff",
+      "https://github.com/sinloss/EQGRP",
+      "https://github.com/Snoopy-Sec/Localroot-ALL-CVE",
+      "https://github.com/Soldie/EQGRP-nasa",
+      "https://github.com/sphinxs329/OSCP-PWK-Notes-Public",
+      "https://github.com/ste777V6/OSCP",
+      "https://github.com/thePevertedSpartan/EQ1",
+      "https://github.com/thetrentus/EQGRP",
+      "https://github.com/thetrentus/ShadowBrokersStuff",
+      "https://github.com/thetrentusdev/shadowbrokerstuff",
+      "https://github.com/wuvuw/EQGR",
+      "https://github.com/x0rz/EQGRP",
+      "https://github.com/xcsrf/OSCP-PWK-Notes-Public"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/12",
+      "https://www.exploit-db.com/exploits/22362",
+      "https://www.exploit-db.com/exploits/22363",
+      "https://www.exploit-db.com/exploits/3"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0128",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22370"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22370"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0129",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22369"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22369"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0130",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22371"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22371"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0132",
+    "poc": [
+      "https://www.exploit-db.com/exploits/11",
+      "https://www.exploit-db.com/exploits/9",
+      "https://github.com/shlin168/go-nvd"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/11",
+      "https://www.exploit-db.com/exploits/9"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0143",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22342"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22342"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0144",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22332",
+      "https://www.exploit-db.com/exploits/22331"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22331",
+      "https://www.exploit-db.com/exploits/22332"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0150",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22340"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22340"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0153",
+    "poc": [
+      "https://www.exploit-db.com/exploits/21730"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/21730"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0154",
+    "poc": [
+      "https://www.exploit-db.com/exploits/21729"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/21729"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0161",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22442",
+      "https://www.exploit-db.com/exploits/24",
+      "https://github.com/byte-mug/cumes"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22442",
+      "https://www.exploit-db.com/exploits/24"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0165",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22376"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22376"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0166",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22426",
+      "https://www.exploit-db.com/exploits/22425",
+      "https://www.exploit-db.com/exploits/22419"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22419",
+      "https://www.exploit-db.com/exploits/22425",
+      "https://www.exploit-db.com/exploits/22426"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0169",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22447"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22447"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0171",
+    "poc": [
+      "https://www.exploit-db.com/exploits/15"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/15"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0172",
+    "poc": [
+      "https://www.exploit-db.com/exploits/729",
+      "https://github.com/CVEDB/awesome-cve-repo",
+      "https://github.com/cyberdesu/Remote-Buffer-overflow-CVE-2003-0172"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/729"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0190",
+    "desc": "This module uses a malformed packet or timing attack to enumerate users on\n          an OpenSSH server.\n\n          The default action sends a malformed (corrupted) SSH_MSG_USERAUTH_REQUEST\n          packet using public key authentication (must be enabled) to enumerate users.\n\n          On some versions of OpenSSH under some configurations, OpenSSH will return a\n          \"permission denied\" error for an invalid user faster than for a valid user,\n          creating an opportunity for a timing attack to enumerate users.\n\n          Testing note: invalid users were logged, while valid users were not. YMMV.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/25",
+      "https://www.exploit-db.com/exploits/26",
+      "https://www.exploit-db.com/exploits/3303",
+      "https://github.com/0xdea/advisories",
+      "https://github.com/0xdea/exploits",
+      "https://github.com/bigb0x/CVE-2024-6387",
+      "https://github.com/bigb0x/OpenSSH-Scanner",
+      "https://github.com/edsonjt81/https-github.com-gotr00t0day-OpenSSH-Scanner",
+      "https://github.com/Live-Hack-CVE/CVE-2003-0190",
+      "https://github.com/Live-Hack-CVE/CVE-2003-1562",
+      "https://github.com/octane23/CASE-STUDY-1",
+      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/ryanalieh/openSSH-scanner"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/ssh/ssh_enumusers.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/25",
+      "https://www.exploit-db.com/exploits/26",
+      "https://www.exploit-db.com/exploits/3303"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0195",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22619"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22619"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0201",
+    "desc": "This exploits the buffer overflow found in Samba versions\n          2.2.0 to 2.2.8. This particular module is capable of\n          exploiting the flaw on x86 Linux systems that do not\n          have the noexec stack option set.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/16330",
+      "https://www.exploit-db.com/exploits/9924",
+      "https://www.exploit-db.com/exploits/7",
+      "https://www.exploit-db.com/exploits/16880",
+      "https://www.exploit-db.com/exploits/22469",
+      "https://www.exploit-db.com/exploits/16876",
+      "https://www.exploit-db.com/exploits/22468",
+      "https://www.exploit-db.com/exploits/55",
+      "https://www.exploit-db.com/exploits/16861",
+      "https://www.exploit-db.com/exploits/10",
+      "https://www.exploit-db.com/exploits/22471",
+      "https://www.exploit-db.com/exploits/22470",
+      "https://github.com/0xcybermonk/Kioptrix-Pentest-Report",
+      "https://github.com/2davic3/Reporte",
+      "https://github.com/americooo/pentest-writeups/tree/main/djangoSIGE-CVE-2026-64821-64822",
+      "https://github.com/antiscammerarmy/ShadowBrokersFiles",
+      "https://github.com/AnyMaster/EQGRP",
+      "https://github.com/Bakr-Ht/samba-trans2open-exploit-report",
+      "https://github.com/beatrice-mutunga/KIOPTRIX-LEVEL-1",
+      "https://github.com/bensongithub/EQGRP",
+      "https://github.com/cipherreborn/SB--.-HACK-the-EQGRP-1",
+      "https://github.com/CKmaenn/EQGRP",
+      "https://github.com/CVEDB/awesome-cve-repo",
+      "https://github.com/CVEDB/PoC-List",
+      "https://github.com/cyberheartmi9/EQGRP",
+      "https://github.com/CybernetiX-S3C/EQGRP_Linux",
+      "https://github.com/deepakkcybersec-eng/Kioptrix-Level1-Vulnerability-Analysis",
+      "https://github.com/Drift-Security/Shadow_Brokers-Vs-NSA",
+      "https://github.com/hackcrypto/EQGRP",
+      "https://github.com/happysmack/x0rzEQGRP",
+      "https://github.com/KernelPan1k/trans2open-CVE-2003-0201",
+      "https://github.com/kmukoo101/CVEye",
+      "https://github.com/kongjiexi/leaked2",
+      "https://github.com/liuyu771/GithubRepoSpider",
+      "https://github.com/maxcvnd/bdhglopoj",
+      "https://github.com/Mofty/EQGRP",
+      "https://github.com/MrAli-Code/EQGRP",
+      "https://github.com/Muffinz1/NetworkVulnerabilityReport",
+      "https://github.com/Muhammd/EQGRP",
+      "https://github.com/namangangwar/EQGRP",
+      "https://github.com/Nekkidso/EQGRP",
+      "https://github.com/Ninja-Tw1sT/EQGRP",
+      "https://github.com/R3K1NG/ShadowBrokersFiles",
+      "https://github.com/r3p3r/x0rz-EQGRP",
+      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/readloud/EQGRP",
+      "https://github.com/rebekattan/Reporte-de-Resultados",
+      "https://github.com/roshan11420/Ethical-hacking-project",
+      "https://github.com/shakenetwork/shadowbrokerstuff",
+      "https://github.com/sinloss/EQGRP",
+      "https://github.com/Soldie/EQGRP-nasa",
+      "https://github.com/THEKINGSTAR/nd350-bmann-nextgen-challenge",
+      "https://github.com/thePevertedSpartan/EQ1",
+      "https://github.com/thetrentus/EQGRP",
+      "https://github.com/thetrentus/ShadowBrokersStuff",
+      "https://github.com/thetrentusdev/shadowbrokerstuff",
+      "https://github.com/whoami-a51/secret-tools-nsa",
+      "https://github.com/wuvuw/EQGR",
+      "https://github.com/x0rz/EQGRP"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/freebsd/samba/trans2open.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/samba/trans2open.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/osx/samba/trans2open.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/solaris/samba/trans2open.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/10",
+      "https://www.exploit-db.com/exploits/16330",
+      "https://www.exploit-db.com/exploits/16861",
+      "https://www.exploit-db.com/exploits/16876",
+      "https://www.exploit-db.com/exploits/16880",
+      "https://www.exploit-db.com/exploits/22468",
+      "https://www.exploit-db.com/exploits/22469",
+      "https://www.exploit-db.com/exploits/22470",
+      "https://www.exploit-db.com/exploits/22471",
+      "https://www.exploit-db.com/exploits/55",
+      "https://www.exploit-db.com/exploits/7",
+      "https://www.exploit-db.com/exploits/9924"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0203",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22278"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22278"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0209",
+    "poc": [
+      "https://www.exploit-db.com/exploits/18"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/18"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0211",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22508"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22508"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0213",
+    "desc": "This is an exploit for the Poptop negative read overflow.  This will\n          work against versions prior to 1.1.3-b3 and 1.1.3-20030409, but I\n          currently do not have a good way to detect Poptop versions.\n\n          The server will by default only allow 4 concurrent manager processes\n          (what we run our code in), so you could have a max of 4 shells at once.\n\n          Using the current method of exploitation, our socket will be closed\n          before we have the ability to run code, preventing the use of Findsock.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/16845",
+      "https://www.exploit-db.com/exploits/16",
+      "https://www.exploit-db.com/exploits/19",
+      "https://www.exploit-db.com/exploits/9952",
+      "https://www.exploit-db.com/exploits/22479",
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/pptp/poptop_negative_read.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/16",
+      "https://www.exploit-db.com/exploits/16845",
+      "https://www.exploit-db.com/exploits/19",
+      "https://www.exploit-db.com/exploits/22479",
+      "https://www.exploit-db.com/exploits/9952"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0215",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22529"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22529"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0220",
+    "desc": "This module exploits a stack buffer overflow in Kerio Personal Firewall\n          administration authentication process. This module has only been tested\n          against Kerio Personal Firewall 2 (2.1.4).",
+    "poc": [
+      "https://www.exploit-db.com/exploits/1537",
+      "https://www.exploit-db.com/exploits/28",
+      "https://www.exploit-db.com/exploits/22417",
+      "https://www.exploit-db.com/exploits/16465",
+      "https://www.exploit-db.com/exploits/22418",
+      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/stevek2k/exploits"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/firewall/kerio_auth.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/1537",
+      "https://www.exploit-db.com/exploits/16465",
+      "https://www.exploit-db.com/exploits/22417",
+      "https://www.exploit-db.com/exploits/22418",
+      "https://www.exploit-db.com/exploits/28"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0222",
+    "poc": [
+      "https://github.com/CVEDB/awesome-cve-repo",
+      "https://github.com/CVEDB/PoC-List",
+      "https://github.com/phamthanhsang280477/CVE-2003-0222"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0226",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22670",
+      "https://www.exploit-db.com/exploits/35"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22670",
+      "https://www.exploit-db.com/exploits/35"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0227",
+    "poc": [
+      "https://www.exploit-db.com/exploits/56"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/56"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0228",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22570"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22570"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0231",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22957"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22957"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0232",
+    "poc": [
+      "https://www.exploit-db.com/exploits/65"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/65"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0240",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22626"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22626"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0243",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22572",
+      "https://www.exploit-db.com/exploits/22571"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22571",
+      "https://www.exploit-db.com/exploits/22572"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0245",
+    "poc": [
+      "https://www.exploit-db.com/exploits/38"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/38"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0262",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22567"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22567"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0263",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22568",
+      "https://www.exploit-db.com/exploits/22569"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22568",
+      "https://www.exploit-db.com/exploits/22569"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0264",
+    "desc": "There exists an unauthenticated buffer overflow vulnerability\n          in the POP3 server of Seattle Lab Mail 5.5 when sending a password\n          with excessive length.\n\n          Successful exploitation should not crash either the\n          service or the server; however, after initial use the\n          port cannot be reused for successive exploitation until\n          the service has been restarted. Consider using a command\n          execution payload following the bind shell to restart\n          the service if you need to reuse the same port.\n\n          The overflow appears to occur in the debugging/error reporting\n          section of the slmail.exe executable, and there are multiple\n          offsets that will lead to successful exploitation. This exploit\n          uses 2606, the offset that creates the smallest overall payload.\n          The other offset is 4654.\n\n          The return address is overwritten with a \"jmp esp\" call from the\n          application library SLMFC.DLL found in %SYSTEM%\\system32\\. This\n          return address works against all version of Windows and service packs.\n\n          The last modification date on the library is dated 06/02/99. Assuming\n          that the code where the overflow occurs has not changed in some time,\n          prior version of SLMail may also be vulnerable with this exploit. The\n          author has not been able to acquire older versions of SLMail for\n          testing purposes. Please let us know if you were able to get this\n          exploit working against other SLMail versions.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/16399",
+      "https://www.exploit-db.com/exploits/638",
+      "https://www.exploit-db.com/exploits/643",
+      "https://www.exploit-db.com/exploits/646",
+      "http://packetstormsecurity.com/files/161526/SLMail-5.1.0.4420-Remote-Code-Execution.html",
+      "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/35861.txt",
+      "http://packetstormsecurity.com/files/161526/SLMail-5.1.0.4420-Remote-Code-Execution.html",
+      "https://github.com/adenkiewicz/CVE-2003-0264",
+      "https://github.com/CVEDB/awesome-cve-repo",
+      "https://github.com/CVEDB/PoC-List",
+      "https://github.com/cytopia/fuzza",
+      "https://github.com/fyoderxx/slmail-exploit",
+      "https://github.com/mclohrk/exploit-slmail-5.5-pop3-xp-sp3",
+      "https://github.com/mednic/slmail-exploit",
+      "https://github.com/nobodyatall648/CVE-2003-0264",
+      "https://github.com/pwncone/CVE-2003-0264-SLmail-5.5",
+      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rosonsec/Exploits",
+      "https://github.com/SxNade/CVE-2003-0264_EXPLOIT",
+      "https://github.com/TheMalwareGuardian/CVE-2003-0264",
+      "https://github.com/vrikodar/CVE-2003-0264_EXPLOIT",
+      "https://github.com/war4uthor/CVE-2003-0264"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/pop3/seattlelab_pass.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/16399",
+      "https://www.exploit-db.com/exploits/638",
+      "https://www.exploit-db.com/exploits/643",
+      "https://www.exploit-db.com/exploits/646"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0265",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22531"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22531"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0269",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22566"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22566"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0270",
+    "desc": "This module attempts to authenticate to an Apple Airport using its\n        proprietary and largely undocumented protocol known only as ACPP.",
+    "poc": [
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/acpp/login.rb"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0274",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22573"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22573"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0276",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22",
+      "https://www.exploit-db.com/exploits/22587"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22",
+      "https://www.exploit-db.com/exploits/22587"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0277",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22592"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22592"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0278",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22588"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22588"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0280",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22581",
+      "https://www.exploit-db.com/exploits/22582"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22581",
+      "https://www.exploit-db.com/exploits/22582"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0281",
+    "poc": [
+      "https://www.exploit-db.com/exploits/21566",
+      "http://seclists.org/lists/bugtraq/2002/Jun/0212.html",
+      "https://www.exploit-db.com/exploits/21565",
+      "https://www.exploit-db.com/exploits/29"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/21565",
+      "https://www.exploit-db.com/exploits/21566",
+      "https://www.exploit-db.com/exploits/22580",
+      "https://www.exploit-db.com/exploits/29"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0282",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22584",
+      "https://github.com/angus-cx/cve-2003-0282",
+      "https://github.com/CVEDB/awesome-cve-repo",
+      "https://github.com/CVEDB/PoC-List",
+      "https://github.com/ronomon/zip",
+      "https://github.com/runtimed/cve-2003-0282",
+      "https://github.com/runtimem/cve-2003-0282",
+      "https://github.com/runtimme/cve-2003-0282",
+      "https://github.com/silasol/cve-2003-0282",
+      "https://github.com/sion-codin/cve-2003-0282",
+      "https://github.com/sionnx/cve-2003-0282",
+      "https://github.com/theseann/cve-2003-0282"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22584"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0283",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22579"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22579"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0289",
+    "poc": [
+      "https://www.exploit-db.com/exploits/31",
+      "https://www.exploit-db.com/exploits/22594",
+      "https://github.com/hongdal/notes"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22594",
+      "https://www.exploit-db.com/exploits/31"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0290",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22585",
+      "https://www.exploit-db.com/exploits/22586"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22585",
+      "https://www.exploit-db.com/exploits/22586"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0293",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22602"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22602"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0295",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22599"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22599"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0303",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22605"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22605"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0304",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22606"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22606"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0306",
+    "poc": [
+      "https://www.exploit-db.com/exploits/32"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/32"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0309",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22575"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22575"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0310",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22607"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22607"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0312",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22609"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22609"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0314",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22608"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22608"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0315",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22610"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22610"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0317",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22631"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22631"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0320",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22612"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22612"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0325",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22613",
+      "https://www.exploit-db.com/exploits/22614",
+      "https://www.exploit-db.com/exploits/22615"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22613",
+      "https://www.exploit-db.com/exploits/22614",
+      "https://www.exploit-db.com/exploits/22615"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0328",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23366"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23366"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0332",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22620"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22620"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0336",
+    "poc": [
+      "https://www.exploit-db.com/exploits/19885"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/19885"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0338",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22623"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22623"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0339",
+    "poc": [
+      "https://www.exploit-db.com/exploits/33"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/33"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0344",
+    "desc": "This module exploits a vulnerability in Internet Explorer's\n          handling of the OBJECT type attribute.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/16581",
+      "https://www.exploit-db.com/exploits/22726",
+      "https://www.exploit-db.com/exploits/37",
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ms03_020_ie_objecttype.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/16581",
+      "https://www.exploit-db.com/exploits/22726",
+      "https://www.exploit-db.com/exploits/37"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0347",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23094"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23094"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0349",
+    "desc": "This exploits a buffer overflow found in the nsiislog.dll\n          ISAPI filter that comes with Windows Media Server. This\n          module will also work against the 'patched' MS03-019\n          version. This vulnerability was addressed by MS03-022.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/16355",
+      "https://www.exploit-db.com/exploits/22837",
+      "https://www.exploit-db.com/exploits/48",
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/isapi/ms03_022_nsiislog_post.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/16355",
+      "https://www.exploit-db.com/exploits/22837",
+      "https://www.exploit-db.com/exploits/48"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0352",
+    "desc": "This module exploits a stack buffer overflow in the RPCSS service, this vulnerability\n          was originally found by the Last Stage of Delirium research group and has been\n          widely exploited ever since. This module can exploit the English versions of\n          Windows NT 4.0 SP3-6a, Windows 2000, Windows XP, and Windows 2003 all in one request :)",
+    "poc": [
+      "https://www.exploit-db.com/exploits/100",
+      "https://www.exploit-db.com/exploits/16749",
+      "https://www.exploit-db.com/exploits/22917",
+      "https://github.com/Al1ex/WindowsElevation",
+      "https://github.com/Ascotbe/Kernelhub",
+      "https://github.com/Cruxer8Mech/Idk",
+      "https://github.com/fei9747/WindowsElevation",
+      "https://github.com/lyshark/Windows-exploits",
+      "https://github.com/makoto56/penetration-suite-toolkit",
+      "https://github.com/Naniprabhas07/nmap",
+      "https://github.com/nitishbadole/oscp-note-2",
+      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rmsbpro/rmsbpro",
+      "https://github.com/siri7997/task1",
+      "https://github.com/willamygarcia/Vuln_Windows_7_11",
+      "https://github.com/ycdxsb/WindowsPrivilegeEscalation"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/dcerpc/ms03_026_dcom.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/100",
+      "https://www.exploit-db.com/exploits/16749",
+      "https://www.exploit-db.com/exploits/22917",
+      "https://www.exploit-db.com/exploits/66"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0358",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22233",
+      "https://www.exploit-db.com/exploits/22234",
+      "https://www.exploit-db.com/exploits/22235",
+      "https://github.com/7etsuo/7etsuo",
+      "https://github.com/CVEDB/awesome-cve-repo",
+      "https://github.com/CVEDB/PoC-List",
+      "https://github.com/fengjixuchui/CVE-2003-0358",
+      "https://github.com/gmh5225/CVE-2003-0358",
+      "https://github.com/snowcra5h/CVE-2003-0358"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22233",
+      "https://www.exploit-db.com/exploits/22234",
+      "https://www.exploit-db.com/exploits/22235"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0371",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22637"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22637"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0372",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22634"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22634"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0375",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22820",
+      "https://www.exploit-db.com/exploits/22632"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22632",
+      "https://www.exploit-db.com/exploits/22820"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0376",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23374"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23374"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0377",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22639"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22639"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0380",
+    "poc": [
+      "https://www.exploit-db.com/exploits/39"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/39"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0385",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22748"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22748"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0388",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22781"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22781"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0390",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22538",
+      "https://www.exploit-db.com/exploits/22537"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22537",
+      "https://www.exploit-db.com/exploits/22538"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0391",
+    "poc": [
+      "https://www.exploit-db.com/exploits/42"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/42"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0394",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22641"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22641"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0395",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22642"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22642"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0396",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22540"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22540"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0400",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22472",
+      "https://www.exploit-db.com/exploits/22646"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22472",
+      "https://www.exploit-db.com/exploits/22646"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0404",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22648"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22648"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0407",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22659",
+      "https://www.exploit-db.com/exploits/22658"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22658",
+      "https://www.exploit-db.com/exploits/22659"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0408",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22661"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22661"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0409",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22650"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22650"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0411",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22664"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22664"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0413",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22665"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22665"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0416",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22669"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22669"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0434",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22771"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22771"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0436",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22753",
+      "https://www.exploit-db.com/exploits/22754"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22753",
+      "https://www.exploit-db.com/exploits/22754"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0437",
+    "poc": [
+      "https://www.exploit-db.com/exploits/41"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/41"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0442",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22696"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22696"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0446",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22783"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22783"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0447",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22784"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22784"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0449",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22773"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22773"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0454",
+    "poc": [
+      "https://www.exploit-db.com/exploits/71"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/71"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0462",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22840"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22840"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0466",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22975",
+      "https://www.exploit-db.com/exploits/22976",
+      "https://www.exploit-db.com/exploits/22974",
+      "https://www.exploit-db.com/exploits/78",
+      "https://www.exploit-db.com/exploits/74"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22974",
+      "https://www.exploit-db.com/exploits/22975",
+      "https://www.exploit-db.com/exploits/22976",
+      "https://www.exploit-db.com/exploits/74",
+      "https://www.exploit-db.com/exploits/78"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0469",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22824"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22824"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0470",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22816"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22816"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0471",
+    "desc": "Alt-N WebAdmin is prone to a buffer overflow condition. This\n          is due to insufficient bounds checking on the USER\n          parameter. Successful exploitation could result in code\n          execution with SYSTEM level privileges.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22834",
+      "https://www.exploit-db.com/exploits/16776",
+      "https://www.exploit-db.com/exploits/1210",
+      "https://www.exploit-db.com/exploits/22833",
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/altn_webadmin.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/1210",
+      "https://www.exploit-db.com/exploits/16776",
+      "https://www.exploit-db.com/exploits/22833",
+      "https://www.exploit-db.com/exploits/22834"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0478",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22839"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22839"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0481",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22818"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22818"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0482",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22819"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22819"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0483",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22821"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22821"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0486",
+    "poc": [
+      "https://www.exploit-db.com/exploits/44"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/44"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0487",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22801",
+      "https://www.exploit-db.com/exploits/22803",
+      "https://www.exploit-db.com/exploits/46",
+      "https://www.exploit-db.com/exploits/22802",
+      "https://www.exploit-db.com/exploits/22800"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22800",
+      "https://www.exploit-db.com/exploits/22801",
+      "https://www.exploit-db.com/exploits/22802",
+      "https://www.exploit-db.com/exploits/22803",
+      "https://www.exploit-db.com/exploits/46"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0488",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22799",
+      "https://www.exploit-db.com/exploits/22804"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22799",
+      "https://www.exploit-db.com/exploits/22804"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0492",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22778"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22778"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0495",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22777"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22777"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0496",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22882",
+      "https://www.exploit-db.com/exploits/22883"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22882",
+      "https://www.exploit-db.com/exploits/22883"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0497",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22847"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22847"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0500",
+    "poc": [
+      "https://www.exploit-db.com/exploits/43"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/43"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0501",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22813"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22813"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0508",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22846"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22846"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0509",
+    "poc": [
+      "https://www.exploit-db.com/exploits/25923",
+      "https://www.exploit-db.com/exploits/25922"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/25922",
+      "https://www.exploit-db.com/exploits/25923"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0510",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22848"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22848"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0511",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22962"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22962"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0514",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23800"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23800"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0521",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22874"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22874"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0523",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22866"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22866"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0526",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22919"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22919"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0533",
+    "desc": "This module exploits a stack buffer overflow in the LSASS service, this vulnerability\n          was originally found by eEye. When re-exploiting a Windows XP system, you will need\n          need to run this module twice. DCERPC request fragmentation can be performed by setting\n          'FragSize' parameter.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/293",
+      "https://www.exploit-db.com/exploits/295",
+      "https://www.exploit-db.com/exploits/16368",
+      "https://github.com/FontouraAbreu/traffic-analysis",
+      "https://github.com/nitishbadole/oscp-note-2",
+      "https://github.com/Paulo299/readme",
+      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rmsbpro/rmsbpro",
+      "https://github.com/tim-barc/ctf_writeups"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/smb/ms04_011_lsass.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/16368",
+      "https://www.exploit-db.com/exploits/293",
+      "https://www.exploit-db.com/exploits/295"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0536",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22459"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22459"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0540",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22981",
+      "https://www.exploit-db.com/exploits/22982"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22981",
+      "https://www.exploit-db.com/exploits/22982"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0543",
+    "poc": [
+      "https://www.exploit-db.com/exploits/146",
+      "https://github.com/chnzzh/OpenSSL-CVE-lib"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/146"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0557",
+    "poc": [
+      "https://www.exploit-db.com/exploits/25847"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/25847"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0558",
+    "desc": "This module exploits a buffer overflow in the LeapWare LeapFTP v2.7.3.600\n          client that is triggered through an excessively long PASV reply command. This\n          module was ported from the original exploit by drG4njubas with minor improvements.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/54",
+      "https://www.exploit-db.com/exploits/16708",
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/leapftp_pasv_reply.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/16708",
+      "https://www.exploit-db.com/exploits/54"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0560",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22889",
+      "https://www.exploit-db.com/exploits/22888"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22888",
+      "https://www.exploit-db.com/exploits/22889"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0561",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22871",
+      "https://www.exploit-db.com/exploits/22872",
+      "https://www.exploit-db.com/exploits/22891"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22871",
+      "https://www.exploit-db.com/exploits/22872",
+      "https://www.exploit-db.com/exploits/22891"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0562",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22949"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22949"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0567",
+    "poc": [
+      "https://www.exploit-db.com/exploits/59",
+      "https://www.exploit-db.com/exploits/60",
+      "https://www.exploit-db.com/exploits/62"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/59",
+      "https://www.exploit-db.com/exploits/60",
+      "https://www.exploit-db.com/exploits/62"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0579",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22912"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22912"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0584",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22924",
+      "https://www.exploit-db.com/exploits/22923"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22923",
+      "https://www.exploit-db.com/exploits/22924"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0586",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22925"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22925"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0590",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22910"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22910"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0595",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22926"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22926"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0605",
+    "poc": [
+      "https://www.exploit-db.com/exploits/64",
+      "https://www.exploit-db.com/exploits/117",
+      "https://www.exploit-db.com/exploits/66",
+      "https://www.exploit-db.com/exploits/97",
+      "https://www.exploit-db.com/exploits/69",
+      "https://www.exploit-db.com/exploits/70",
+      "https://www.exploit-db.com/exploits/109",
+      "https://www.exploit-db.com/exploits/76",
+      "https://www.exploit-db.com/exploits/103",
+      "https://www.exploit-db.com/exploits/61"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/103",
+      "https://www.exploit-db.com/exploits/109",
+      "https://www.exploit-db.com/exploits/117",
+      "https://www.exploit-db.com/exploits/61",
+      "https://www.exploit-db.com/exploits/64",
+      "https://www.exploit-db.com/exploits/69",
+      "https://www.exploit-db.com/exploits/70",
+      "https://www.exploit-db.com/exploits/76",
+      "https://www.exploit-db.com/exploits/97"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0609",
+    "poc": [
+      "https://www.exploit-db.com/exploits/114",
+      "https://www.exploit-db.com/exploits/1182",
+      "https://github.com/0xdea/exploits"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/114",
+      "https://www.exploit-db.com/exploits/1182"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0611",
+    "poc": [
+      "https://www.exploit-db.com/exploits/72"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/72"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0614",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22961"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22961"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0619",
+    "poc": [
+      "https://www.exploit-db.com/exploits/68"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/68"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0620",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22971"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22971"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0621",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23312"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23312"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0624",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23315"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23315"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0625",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22952"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22952"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0645",
+    "poc": [
+      "https://www.exploit-db.com/exploits/75"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/75"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0647",
+    "poc": [
+      "https://www.exploit-db.com/exploits/77"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/77"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0649",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22996"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22996"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0651",
+    "poc": [
+      "https://www.exploit-db.com/exploits/67"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/67"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0655",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22979"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22979"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0658",
+    "poc": [
+      "https://github.com/Live-Hack-CVE/CVE-2003-0658"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0659",
+    "poc": [
+      "https://www.exploit-db.com/exploits/122",
+      "https://www.exploit-db.com/exploits/23255"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/122",
+      "https://www.exploit-db.com/exploits/23255"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0665",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23095"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23095"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0666",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23096",
+      "https://www.exploit-db.com/exploits/92"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23096",
+      "https://www.exploit-db.com/exploits/92"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0681",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23154",
+      "https://github.com/antiscammerarmy/ShadowBrokersFiles",
+      "https://github.com/AnyMaster/EQGRP",
+      "https://github.com/cipherreborn/SB--.-HACK-the-EQGRP-1",
+      "https://github.com/CKmaenn/EQGRP",
+      "https://github.com/cyberheartmi9/EQGRP",
+      "https://github.com/CybernetiX-S3C/EQGRP_Linux",
+      "https://github.com/Drift-Security/Shadow_Brokers-Vs-NSA",
+      "https://github.com/hackcrypto/EQGRP",
+      "https://github.com/happysmack/x0rzEQGRP",
+      "https://github.com/kongjiexi/leaked2",
+      "https://github.com/maxcvnd/bdhglopoj",
+      "https://github.com/Mofty/EQGRP",
+      "https://github.com/MrAli-Code/EQGRP",
+      "https://github.com/Muhammd/EQGRP",
+      "https://github.com/namangangwar/EQGRP",
+      "https://github.com/Nekkidso/EQGRP",
+      "https://github.com/Ninja-Tw1sT/EQGRP",
+      "https://github.com/R3K1NG/ShadowBrokersFiles",
+      "https://github.com/r3p3r/x0rz-EQGRP",
+      "https://github.com/shakenetwork/shadowbrokerstuff",
+      "https://github.com/sinloss/EQGRP",
+      "https://github.com/Soldie/EQGRP-nasa",
+      "https://github.com/thePevertedSpartan/EQ1",
+      "https://github.com/thetrentus/EQGRP",
+      "https://github.com/thetrentus/ShadowBrokersStuff",
+      "https://github.com/thetrentusdev/shadowbrokerstuff",
+      "https://github.com/whoami-a51/secret-tools-nsa",
+      "https://github.com/wuvuw/EQGR",
+      "https://github.com/x0rz/EQGRP"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23154"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0686",
+    "poc": [
+      "https://www.exploit-db.com/exploits/89"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/89"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0694",
+    "desc": "This is a proof of concept denial of service module for Sendmail versions\n          8.12.8 and earlier. The vulnerability is within the prescan() method when\n          parsing SMTP headers. Due to the prescan function, only 0x5c and 0x00\n          bytes can be used, limiting the likelihood for arbitrary code execution.",
+    "poc": [
+      "https://packetstorm.news/files/id/180502",
+      "https://packetstorm.news/files/id/192302",
+      "https://github.com/antiscammerarmy/ShadowBrokersFiles",
+      "https://github.com/AnyMaster/EQGRP",
+      "https://github.com/byte-mug/cumes",
+      "https://github.com/cipherreborn/SB--.-HACK-the-EQGRP-1",
+      "https://github.com/CKmaenn/EQGRP",
+      "https://github.com/cyberheartmi9/EQGRP",
+      "https://github.com/CybernetiX-S3C/EQGRP_Linux",
+      "https://github.com/Drift-Security/Shadow_Brokers-Vs-NSA",
+      "https://github.com/hackcrypto/EQGRP",
+      "https://github.com/happysmack/x0rzEQGRP",
+      "https://github.com/kongjiexi/leaked2",
+      "https://github.com/maxcvnd/bdhglopoj",
+      "https://github.com/Mofty/EQGRP",
+      "https://github.com/MrAli-Code/EQGRP",
+      "https://github.com/Muhammd/EQGRP",
+      "https://github.com/namangangwar/EQGRP",
+      "https://github.com/Nekkidso/EQGRP",
+      "https://github.com/Ninja-Tw1sT/EQGRP",
+      "https://github.com/R3K1NG/ShadowBrokersFiles",
+      "https://github.com/r3p3r/x0rz-EQGRP",
+      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/shakenetwork/shadowbrokerstuff",
+      "https://github.com/sinloss/EQGRP",
+      "https://github.com/Soldie/EQGRP-nasa",
+      "https://github.com/thePevertedSpartan/EQ1",
+      "https://github.com/thetrentus/EQGRP",
+      "https://github.com/thetrentus/ShadowBrokersStuff",
+      "https://github.com/thetrentusdev/shadowbrokerstuff",
+      "https://github.com/whoami-a51/secret-tools-nsa",
+      "https://github.com/wuvuw/EQGR",
+      "https://github.com/x0rz/EQGRP"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/smtp/sendmail_prescan.rb"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0701",
+    "poc": [
+      "https://www.exploit-db.com/exploits/83"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/83"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0705",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23115"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23115"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0706",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23116"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23116"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0714",
+    "desc": "This is an exploit for the Exchange 2000 heap overflow. Due\n          to the nature of the vulnerability, this exploit is not very\n          reliable. This module has been tested against Exchange 2000\n          SP0 and SP3 running a Windows 2000 system patched to SP4. It\n          normally takes between one and 100 connection attempts to\n          successfully obtain a shell. This exploit is *very* unreliable.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/113",
+      "https://www.exploit-db.com/exploits/16820",
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/smtp/ms03_046_exchange2000_xexch50.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/113",
+      "https://www.exploit-db.com/exploits/16820"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0717",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23247",
+      "https://www.exploit-db.com/exploits/135",
+      "https://www.exploit-db.com/exploits/111",
+      "https://www.exploit-db.com/exploits/385"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/111",
+      "https://www.exploit-db.com/exploits/135",
+      "https://www.exploit-db.com/exploits/23247",
+      "https://www.exploit-db.com/exploits/385"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0718",
+    "poc": [
+      "https://www.exploit-db.com/exploits/585"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/585"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0719",
+    "desc": "This module exploits a buffer overflow in the Microsoft\n          Windows SSL PCT protocol stack. This code is based on Johnny\n          Cyberpunk's THC release and has been tested against Windows\n          2000 and Windows XP. To use this module, specify the remote\n          port of any SSL service, or the port and protocol of an\n          application that uses SSL. The only application protocol\n          supported at this time is SMTP. You only have one chance to\n          select the correct target, if you are attacking IIS, you may\n          want to try one of the other exploits first (WebDAV). If\n          WebDAV does not work, this more than likely means that this\n          is either Windows 2000 SP4+ or Windows XP (IIS 5.0 vs IIS\n          5.1). Using the wrong target may not result in an immediate\n          crash of the remote system.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/16334",
+      "https://www.exploit-db.com/exploits/275",
+      "https://github.com/nitishbadole/oscp-note-2",
+      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rmsbpro/rmsbpro"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ssl/ms04_011_pct.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/16334",
+      "https://www.exploit-db.com/exploits/275"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0720",
+    "poc": [
+      "https://www.exploit-db.com/exploits/99"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/99"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0722",
+    "desc": "This exploit targets a weakness in the default security settings of\n          the Sun Solstice AdminSuite distributed system administration daemon\n          (sadmind) RPC application. This server is installed and enabled by\n          default on most versions of the Solaris operating system.\n\n          Vulnerable systems include Solaris 2.7, 8, and 9.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/16324",
+      "https://www.exploit-db.com/exploits/101",
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/solaris/sunrpc/sadmind_exec.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/101",
+      "https://www.exploit-db.com/exploits/16324"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0723",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22832",
+      "https://www.exploit-db.com/exploits/22831"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22831",
+      "https://www.exploit-db.com/exploits/22832"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0725",
+    "poc": [
+      "https://www.exploit-db.com/exploits/86"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/86"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0726",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23043"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23043"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0727",
+    "desc": "By passing an overly long string to the PASS command, a\n          stack based buffer overflow occurs. David Litchfield, has\n          illustrated multiple vulnerabilities in the Oracle 9i XML\n          Database (XDB), during a seminar on \"Variations in exploit\n          methods between Linux and Windows\" presented at the Blackhat\n          conference.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/1365",
+      "https://www.exploit-db.com/exploits/80",
+      "https://www.exploit-db.com/exploits/16731",
+      "https://www.exploit-db.com/exploits/42780",
+      "https://www.exploit-db.com/exploits/16809",
+      "https://www.exploit-db.com/exploits/16714",
+      "https://www.exploit-db.com/exploits/42780/",
+      "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/28634.txt",
+      "https://github.com/ankh2054/python-exploits",
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/oracle9i_xdb_ftp_pass.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/oracle9i_xdb_ftp_unlock.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/oracle9i_xdb_pass.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/1365",
+      "https://www.exploit-db.com/exploits/16714",
+      "https://www.exploit-db.com/exploits/16731",
+      "https://www.exploit-db.com/exploits/16809",
+      "https://www.exploit-db.com/exploits/42780",
+      "https://www.exploit-db.com/exploits/80"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0729",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23066"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23066"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0735",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23013"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23013"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0736",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23015",
+      "https://www.exploit-db.com/exploits/23017",
+      "https://www.exploit-db.com/exploits/23016",
+      "https://www.exploit-db.com/exploits/23014"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23014",
+      "https://www.exploit-db.com/exploits/23015",
+      "https://www.exploit-db.com/exploits/23016",
+      "https://www.exploit-db.com/exploits/23017"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0740",
+    "poc": [
+      "https://www.exploit-db.com/exploits/91"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/91"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0742",
+    "poc": [
+      "https://github.com/Live-Hack-CVE/CVE-2003-0742"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0747",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23069"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23069"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0748",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23070"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23070"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0749",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23071"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23071"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0752",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23064"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23064"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0755",
+    "poc": [
+      "https://www.exploit-db.com/exploits/88"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/88"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0757",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23087"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23087"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0758",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23112"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23112"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0759",
+    "poc": [
+      "https://www.exploit-db.com/exploits/106"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/106"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0760",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23056"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23056"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0762",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23102"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23102"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0763",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23127"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23127"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0765",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23124"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23124"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0766",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23118",
+      "https://www.exploit-db.com/exploits/23117"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23117",
+      "https://www.exploit-db.com/exploits/23118"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0767",
+    "poc": [
+      "https://www.exploit-db.com/exploits/95"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/95"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0769",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23120",
+      "https://github.com/Live-Hack-CVE/CVE-2003-0769"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23120"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0770",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22499",
+      "https://www.exploit-db.com/exploits/22500"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22499",
+      "https://www.exploit-db.com/exploits/22500"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0772",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23100"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23100"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0780",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23138",
+      "https://www.exploit-db.com/exploits/98"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23138",
+      "https://www.exploit-db.com/exploits/98"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0783",
+    "poc": [
+      "https://www.exploit-db.com/exploits/104"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/104"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0789",
+    "poc": [
+      "https://github.com/Live-Hack-CVE/CVE-2003-0789"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0795",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23375"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23375"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0801",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23149"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23149"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0802",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23147"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23147"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0803",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23148"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23148"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0805",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22894",
+      "https://www.exploit-db.com/exploits/22893"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22893",
+      "https://www.exploit-db.com/exploits/22894"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0809",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23122"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23122"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0812",
+    "desc": "This module exploits a stack buffer overflow in the NetApi32 NetAddAlternateComputerName\n          function using the Workstation service in Windows XP.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/119",
+      "https://www.exploit-db.com/exploits/123",
+      "https://www.exploit-db.com/exploits/16378",
+      "https://www.exploit-db.com/exploits/130",
+      "https://github.com/kmukoo101/CVEye",
+      "https://github.com/nitishbadole/oscp-note-2",
+      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rmsbpro/rmsbpro"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/smb/ms03_049_netapi.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/119",
+      "https://www.exploit-db.com/exploits/123",
+      "https://www.exploit-db.com/exploits/130",
+      "https://www.exploit-db.com/exploits/16378"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0816",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23131",
+      "https://www.exploit-db.com/exploits/23790"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23131",
+      "https://www.exploit-db.com/exploits/23790"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0818",
+    "desc": "This is an exploit for a previously undisclosed\n          vulnerability in the bit string decoding code in the\n          Microsoft ASN.1 library. This vulnerability is not related\n          to the bit string vulnerability described in eEye advisory\n          AD20040210-2. Both vulnerabilities were fixed in the\n          MS04-007 patch.  Windows 2000 SP4 Rollup 1 also patches this\n          vulnerability.\n\n          You are only allowed one attempt with this vulnerability. If\n          the payload fails to execute, the LSASS system service will\n          crash and the target system will automatically reboot itself\n          in 60 seconds. If the payload succeeds, the system will no\n          longer be able to process authentication requests, denying\n          all attempts to login through SMB or at the console. A\n          reboot is required to restore proper functioning of an\n          exploited system.\n\n          This exploit has been successfully tested with the win32/*/reverse_tcp\n          payloads, however a few problems were encountered when using the\n          equivalent bind payloads. Your mileage may vary.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/16377",
+      "https://www.exploit-db.com/exploits/3022",
+      "https://www.exploit-db.com/exploits/153",
+      "https://github.com/nitishbadole/oscp-note-2",
+      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rmsbpro/rmsbpro"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/smb/ms04_007_killbill.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/153",
+      "https://www.exploit-db.com/exploits/16377",
+      "https://www.exploit-db.com/exploits/3022"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0822",
+    "desc": "This is an exploit for the chunked encoding buffer overflow\n          described in MS03-051 and originally reported by Brett\n          Moore. This particular modules works against versions of\n          Windows 2000 between SP0 and SP3. Service Pack 4 fixes the\n          issue.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/16356",
+      "https://www.exploit-db.com/exploits/121",
+      "https://github.com/nitishbadole/oscp-note-2",
+      "https://github.com/rapid7/metasploit-framework",
+      "https://github.com/rmsbpro/rmsbpro"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/isapi/ms03_051_fp30reg_chunked.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/121",
+      "https://www.exploit-db.com/exploits/16356",
+      "https://www.exploit-db.com/exploits/20951"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0826",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23162",
+      "https://www.exploit-db.com/exploits/23161"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23161",
+      "https://www.exploit-db.com/exploits/23162"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0830",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23189"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23189"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0831",
+    "poc": [
+      "https://www.exploit-db.com/exploits/110",
+      "https://www.exploit-db.com/exploits/107/",
+      "https://www.exploit-db.com/exploits/107",
+      "https://www.exploit-db.com/exploits/23170"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/107",
+      "https://www.exploit-db.com/exploits/110",
+      "https://www.exploit-db.com/exploits/23170"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0833",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23196"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23196"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0834",
+    "poc": [
+      "https://www.exploit-db.com/exploits/714",
+      "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/26269.txt",
+      "https://www.exploit-db.com/exploits/713",
+      "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/26268.txt",
+      "https://github.com/0xdea/exploits"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/713",
+      "https://www.exploit-db.com/exploits/714"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0835",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23186"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23186"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0838",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23114"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23114"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0840",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23236"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23236"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0842",
+    "poc": [
+      "https://www.exploit-db.com/exploits/126"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/126"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0845",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23221"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23221"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0847",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23223"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23223"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0848",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23228"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23228"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0849",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23182",
+      "https://www.exploit-db.com/exploits/105",
+      "https://www.exploit-db.com/exploits/23183"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/105",
+      "https://www.exploit-db.com/exploits/23182",
+      "https://www.exploit-db.com/exploits/23183"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0853",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23274"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23274"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0854",
+    "poc": [
+      "https://www.exploit-db.com/exploits/115",
+      "https://www.exploit-db.com/exploits/115"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/115",
+      "https://www.exploit-db.com/exploits/23274"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0863",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22911"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22911"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0864",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23239"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23239"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0865",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23171"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23171"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0866",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23245"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23245"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0870",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23263"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23263"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0886",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23371"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23371"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0896",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23276"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23276"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0898",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22988"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22988"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0899",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23306",
+      "https://www.exploit-db.com/exploits/23305"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23305",
+      "https://www.exploit-db.com/exploits/23306"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0908",
+    "poc": [
+      "https://www.exploit-db.com/exploits/271"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/271"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0910",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23989"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23989"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0947",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23300",
+      "https://www.exploit-db.com/exploits/23299",
+      "https://www.exploit-db.com/exploits/23301",
+      "https://www.exploit-db.com/exploits/1215"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/1215",
+      "https://www.exploit-db.com/exploits/23299",
+      "https://www.exploit-db.com/exploits/23300",
+      "https://www.exploit-db.com/exploits/23301"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0948",
+    "poc": [
+      "https://www.exploit-db.com/exploits/1215"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/1215"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0955",
+    "poc": [
+      "https://www.exploit-db.com/exploits/125",
+      "https://www.exploit-db.com/exploits/118"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/118",
+      "https://www.exploit-db.com/exploits/125"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0961",
+    "poc": [
+      "https://www.exploit-db.com/exploits/131",
+      "https://www.exploit-db.com/exploits/129",
+      "https://github.com/antiscammerarmy/ShadowBrokersFiles",
+      "https://github.com/AnyMaster/EQGRP",
+      "https://github.com/bensongithub/EQGRP",
+      "https://github.com/cipherreborn/SB--.-HACK-the-EQGRP-1",
+      "https://github.com/CKmaenn/EQGRP",
+      "https://github.com/cyberheartmi9/EQGRP",
+      "https://github.com/CybernetiX-S3C/EQGRP_Linux",
+      "https://github.com/Drift-Security/Shadow_Brokers-Vs-NSA",
+      "https://github.com/hackcrypto/EQGRP",
+      "https://github.com/happysmack/x0rzEQGRP",
+      "https://github.com/kongjiexi/leaked2",
+      "https://github.com/maxcvnd/bdhglopoj",
+      "https://github.com/Mofty/EQGRP",
+      "https://github.com/MrAli-Code/EQGRP",
+      "https://github.com/Muhammd/EQGRP",
+      "https://github.com/namangangwar/EQGRP",
+      "https://github.com/Nekkidso/EQGRP",
+      "https://github.com/Ninja-Tw1sT/EQGRP",
+      "https://github.com/nisadevi11/Localroot-ALL-CVE",
+      "https://github.com/R3K1NG/ShadowBrokersFiles",
+      "https://github.com/r3p3r/x0rz-EQGRP",
+      "https://github.com/readloud/EQGRP",
+      "https://github.com/shakenetwork/shadowbrokerstuff",
+      "https://github.com/sinloss/EQGRP",
+      "https://github.com/Snoopy-Sec/Localroot-ALL-CVE",
+      "https://github.com/Soldie/EQGRP-nasa",
+      "https://github.com/thePevertedSpartan/EQ1",
+      "https://github.com/thetrentus/EQGRP",
+      "https://github.com/thetrentus/ShadowBrokersStuff",
+      "https://github.com/thetrentusdev/shadowbrokerstuff",
+      "https://github.com/wuvuw/EQGR",
+      "https://github.com/x0rz/EQGRP"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/129",
+      "https://www.exploit-db.com/exploits/131"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0963",
+    "poc": [
+      "https://www.exploit-db.com/exploits/143"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/143"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0967",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23391"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23391"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0974",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23404",
+      "https://www.exploit-db.com/exploits/23405"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23404",
+      "https://www.exploit-db.com/exploits/23405"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0985",
+    "poc": [
+      "https://www.exploit-db.com/exploits/145",
+      "https://www.exploit-db.com/exploits/141",
+      "https://www.exploit-db.com/exploits/142"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/141",
+      "https://www.exploit-db.com/exploits/142",
+      "https://www.exploit-db.com/exploits/145"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0990",
+    "desc": "This module exploits a command execution vulnerability in the\n          PGP plugin of SquirrelMail. This flaw was found while quickly\n          grepping the code after release of some information at\n          http://www.wslabi.com/. Later, iDefense published an advisory ....\n\n          Reading an email in SquirrelMail with the PGP plugin activated\n          is enough to compromise the underlying server.\n\n          Only \"cmd/unix/generic\" payloads were tested.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/16888",
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/squirrelmail_pgp_plugin.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/16888"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1006",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23442"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23442"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1017",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23298"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23298"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1025",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23423",
+      "https://www.exploit-db.com/exploits/23422",
+      "https://www.exploit-db.com/exploits/23465"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23422",
+      "https://www.exploit-db.com/exploits/23423"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1026",
+    "poc": [
+      "https://www.exploit-db.com/exploits/151"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/151"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1029",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23452"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23452"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1030",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23436",
+      "https://www.exploit-db.com/exploits/79",
+      "https://www.exploit-db.com/exploits/23435",
+      "https://www.exploit-db.com/exploits/23437"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23435",
+      "https://www.exploit-db.com/exploits/23436",
+      "https://www.exploit-db.com/exploits/23437",
+      "https://www.exploit-db.com/exploits/79"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1031",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22990"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22990"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1032",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22718"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22718"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1041",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23504"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23504"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1050",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23348",
+      "https://www.exploit-db.com/exploits/23347",
+      "https://www.exploit-db.com/exploits/23349"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23347",
+      "https://www.exploit-db.com/exploits/23348",
+      "https://www.exploit-db.com/exploits/23349"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1051",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23344",
+      "https://www.exploit-db.com/exploits/23346",
+      "https://www.exploit-db.com/exploits/23345"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23344",
+      "https://www.exploit-db.com/exploits/23345",
+      "https://www.exploit-db.com/exploits/23346"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1052",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22989"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22989"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1054",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22505"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22505"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1055",
+    "poc": [
+      "https://www.exploit-db.com/exploits/4"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/4"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1071",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22120"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22120"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1073",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22203"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22203"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1083",
+    "poc": [
+      "https://www.exploit-db.com/exploits/173",
+      "https://www.exploit-db.com/exploits/23397"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/173",
+      "https://www.exploit-db.com/exploits/23397"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1085",
+    "poc": [
+      "https://www.exploit-db.com/exploits/25124"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/25124"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1086",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22776"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22776"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1088",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23011"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23011"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1089",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23018"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23018"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1090",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22229"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22229"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1091",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22630"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22630"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1092",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22326"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22326"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1096",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23212"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23212"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1097",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22552"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22552"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1118",
+    "poc": [
+      "https://www.exploit-db.com/exploits/8"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/8"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1123",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22732"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22732"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1129",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22593"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22593"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1131",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23476"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23476"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1134",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23292"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23292"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1135",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23293"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23293"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1136",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23294"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23294"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1137",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23295"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23295"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1138",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23296"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23296"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1139",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23297"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23297"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1140",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23303"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23303"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1141",
+    "desc": "This module exploits a stack buffer overflow in the\n          Network Instrument NIPrint LPD service. Inspired by\n          Immunity's VisualSploit :-)",
+    "poc": [
+      "https://www.exploit-db.com/exploits/16336",
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/lpd/niprint.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/16336"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1142",
+    "poc": [
+      "https://www.exploit-db.com/exploits/116"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/116"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1143",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23314"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23314"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1145",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23336",
+      "https://github.com/AlienTec1908/Shemhamphorash_HackMyVM_Medium"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23336"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1146",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23338"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23338"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1148",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23302"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23302"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1149",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23304"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23304"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1151",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23307"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23307"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1157",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23316"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23316"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1158",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23166"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23166"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1160",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23317"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23317"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1162",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23319"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23319"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1164",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23320"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23320"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1165",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23325"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23325"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1166",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23326"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23326"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1167",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23308"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23308"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1169",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23327"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23327"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1172",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23282"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23282"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1173",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23309"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23309"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1174",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23328",
+      "https://www.exploit-db.com/exploits/23329"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23328",
+      "https://www.exploit-db.com/exploits/23329"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1175",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23330"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23330"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1176",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23331"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23331"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1177",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23267"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23267"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1179",
+    "poc": [
+      "https://www.exploit-db.com/exploits/28253"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/28253"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1181",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22412"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22412"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1182",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23332"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23332"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1187",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23333"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23333"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1191",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23311"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23311"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1192",
+    "desc": "This exploits a stack buffer overflow in the IA WebMail server.\n          This exploit has not been tested against a live system at\n          this time.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23334",
+      "https://www.exploit-db.com/exploits/16767",
+      "https://www.exploit-db.com/exploits/124",
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/ia_webmail.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/124",
+      "https://www.exploit-db.com/exploits/16767",
+      "https://www.exploit-db.com/exploits/23334"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1196",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23335"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23335"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1197",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23313"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23313"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1199",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23801"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23801"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1200",
+    "desc": "This module exploits a stack buffer overflow in Alt-N MDaemon SMTP server for\n          versions 6.8.5 and earlier. When WorldClient HTTP server is installed (default),\n          a CGI script is provided to accept html FORM based emails and deliver via MDaemon.exe,\n          by writing the CGI output to the Raw Queue. When X-FromCheck is enabled (also default),\n          the temporary form2raw.cgi data is copied by MDaemon.exe and a stack based\n          overflow occurs when an excessively long From field is specified.\n          The RawQueue is processed every 1 minute by default, to a maximum of 60 minutes.\n          Keep this in mind when choosing payloads or setting WfsDelay... You'll need to wait.\n\n          Furthermore, this exploit uses a direct memory jump into a nopsled (which isn't very\n          reliable). Once the payload is written into the Raw Queue by Form2Raw, MDaemon will\n          continue to crash/execute the payload until the CGI output is manually deleted\n          from the queue in C:\\MDaemon\\RawFiles\\*.raw.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23501",
+      "https://www.exploit-db.com/exploits/16812",
+      "https://www.exploit-db.com/exploits/23502",
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/mdaemon_worldclient_form2raw.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/16812",
+      "https://www.exploit-db.com/exploits/23501",
+      "https://www.exploit-db.com/exploits/23502"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1203",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22382"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22382"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1207",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23633"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23633"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1210",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22597"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22597"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1213",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22747"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22747"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1216",
+    "poc": [
+      "https://www.exploit-db.com/exploits/137"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/137"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1219",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23445"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23445"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1227",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23238"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23238"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1228",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23811"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23811"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1229",
+    "poc": [
+      "https://github.com/Live-Hack-CVE/CVE-2003-1229"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1232",
+    "poc": [
+      "https://www.exploit-db.com/exploits/26492"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/26492"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1236",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22135"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22135"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1239",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22282"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22282"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1240",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22285",
+      "https://www.exploit-db.com/exploits/22284",
+      "https://www.exploit-db.com/exploits/22283"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22283",
+      "https://www.exploit-db.com/exploits/22284",
+      "https://www.exploit-db.com/exploits/22285"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1242",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22269"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22269"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1243",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22270"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22270"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1244",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22267"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22267"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1245",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22281"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22281"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1247",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22129",
+      "https://www.exploit-db.com/exploits/22128"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22128",
+      "https://www.exploit-db.com/exploits/22129"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1251",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22115",
+      "https://www.exploit-db.com/exploits/22116"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22115",
+      "https://www.exploit-db.com/exploits/22116"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1252",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22134"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22134"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1256",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22293"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22293"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1260",
+    "poc": [
+      "http://seclists.org/lists/fulldisclosure/2003/Jan/0126.html",
+      "https://www.exploit-db.com/exploits/22184"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22184"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1263",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22118",
+      "https://www.exploit-db.com/exploits/22117"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22117",
+      "https://www.exploit-db.com/exploits/22118"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1266",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22122",
+      "https://www.exploit-db.com/exploits/22124",
+      "https://www.exploit-db.com/exploits/22123",
+      "https://www.exploit-db.com/exploits/22121"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22121",
+      "https://www.exploit-db.com/exploits/22122",
+      "https://www.exploit-db.com/exploits/22123",
+      "https://www.exploit-db.com/exploits/22124"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1271",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22130"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22130"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1275",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22119"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22119"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1278",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22125"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22125"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1286",
+    "poc": [
+      "https://www.exploit-db.com/exploits/24076"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/24076"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1292",
+    "poc": [
+      "https://www.exploit-db.com/exploits/1864",
+      "https://www.exploit-db.com/exploits/1864"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/1864"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1304",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22868"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22868"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1307",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23482",
+      "https://www.exploit-db.com/exploits/23481",
+      "https://github.com/actions-marketplace-validations/ajinkya599_container-scan",
+      "https://github.com/actions-marketplace-validations/Azure_container-scan",
+      "https://github.com/actions-marketplace-validations/cynalytica_container-scan",
+      "https://github.com/Azure/container-scan",
+      "https://github.com/cynalytica/container-scan",
+      "https://github.com/drjhunter/container-scan",
+      "https://github.com/fkie-cad/nvd-json-data-feeds"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23481",
+      "https://www.exploit-db.com/exploits/23482"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1308",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23414"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23414"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1310",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22980"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22980"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1313",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23218"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23218"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1314",
+    "poc": [
+      "https://www.exploit-db.com/exploits/2980",
+      "https://www.exploit-db.com/exploits/2980"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/2980"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1317",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23067"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23067"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1318",
+    "poc": [
+      "https://www.exploit-db.com/exploits/3138"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/3138"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1321",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23050"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23050"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1325",
+    "poc": [
+      "https://www.exploit-db.com/exploits/1483"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/1483"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1328",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22226"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22226"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1336",
+    "desc": "This module exploits a stack buffer overflow in mIRC 6.1. By\n          submitting an overly long and specially crafted URL to\n          the 'irc' protocol, an attacker can overwrite the buffer\n          and control program execution.",
+    "poc": [
+      "https://www.exploit-db.com/exploits/16530",
+      "https://www.exploit-db.com/exploits/112",
+      "https://github.com/rapid7/metasploit-framework"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/mirc_irc_url.rb"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/112",
+      "https://www.exploit-db.com/exploits/16530"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1339",
+    "poc": [
+      "https://www.exploit-db.com/exploits/133",
+      "http://seclists.org/bugtraq/2003/Dec/0195.html",
+      "https://www.exploit-db.com/exploits/136",
+      "https://www.exploit-db.com/exploits/133"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/133",
+      "https://www.exploit-db.com/exploits/136"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1341",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22171"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22171"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1342",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22172"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22172"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1343",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22174"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22174"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1344",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22173"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22173"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1347",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22165",
+      "https://www.exploit-db.com/exploits/22164",
+      "https://www.exploit-db.com/exploits/22166",
+      "https://www.exploit-db.com/exploits/22163"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22163",
+      "https://www.exploit-db.com/exploits/22164",
+      "https://www.exploit-db.com/exploits/22165",
+      "https://www.exploit-db.com/exploits/22166"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1348",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22202"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22202"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1350",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22201"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22201"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1354",
+    "poc": [
+      "http://seclists.org/lists/bugtraq/2003/Jan/0178.html",
+      "http://seclists.org/lists/bugtraq/2003/Jan/0178.html",
+      "https://www.exploit-db.com/exploits/22183"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22183"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1355",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22290"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22290"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1358",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22248"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22248"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1359",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22246",
+      "https://www.exploit-db.com/exploits/22247"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22246",
+      "https://www.exploit-db.com/exploits/22247"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1364",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22460"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22460"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1366",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22210"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22210"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1368",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22221"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22221"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1369",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22220"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22220"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1371",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22277"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22277"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1372",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22268"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22268"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1375",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22231"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22231"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1378",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22280",
+      "https://github.com/GuiMatosInfra/explorer2sectool",
+      "https://github.com/xaitax/SploitScan"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22280"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1381",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22291"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22291"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1385",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22295"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22295"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1386",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22296"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22296"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1387",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22239"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22239"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1396",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22550"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22550"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1397",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22240"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22240"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1400",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22211"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22211"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1401",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22252"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22252"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1405",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22254",
+      "https://www.exploit-db.com/exploits/22253"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22253",
+      "https://www.exploit-db.com/exploits/22254"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1406",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22256",
+      "https://www.exploit-db.com/exploits/22257"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22256",
+      "https://www.exploit-db.com/exploits/22257"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1407",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22245"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22245"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1409",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22222"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22222"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1410",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22241"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22241"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1411",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22242"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22242"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1412",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22279"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22279"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1414",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22312"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22312"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1419",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22287"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22287"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1425",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22262",
+      "https://www.exploit-db.com/exploits/22263",
+      "https://www.exploit-db.com/exploits/22260",
+      "https://www.exploit-db.com/exploits/22261",
+      "https://github.com/krlabs/cpanel-vulnerabilities"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22260",
+      "https://www.exploit-db.com/exploits/22261",
+      "https://www.exploit-db.com/exploits/22262",
+      "https://www.exploit-db.com/exploits/22263"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1427",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22236"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22236"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1430",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22224"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22224"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1431",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22223"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22223"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1435",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22266"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22266"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1436",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22206"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22206"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1442",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22244"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22244"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1445",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22243"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22243"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1450",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22259"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22259"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1452",
+    "poc": [
+      "https://www.exploit-db.com/exploits/21"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/21"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1453",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22539"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22539"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1456",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22545"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22545"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1459",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22577",
+      "https://www.exploit-db.com/exploits/22578"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22577",
+      "https://www.exploit-db.com/exploits/22578"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1461",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22561"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22561"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1463",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22541",
+      "https://www.exploit-db.com/exploits/22542"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22541",
+      "https://www.exploit-db.com/exploits/22542"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1468",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22598"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22598"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1469",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22544"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22544"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1472",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22551"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22551"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1473",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22574"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22574"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1478",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22560"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22560"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1480",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22565"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22565"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1481",
+    "poc": [
+      "https://www.exploit-db.com/exploits/27"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/27"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1488",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22534"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22534"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1498",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23244"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23244"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1499",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23261"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23261"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1504",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23259"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23259"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1505",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23273"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23273"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1506",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23275"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23275"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1511",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23257"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23257"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1512",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23240",
+      "https://www.exploit-db.com/exploits/23241"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23240",
+      "https://www.exploit-db.com/exploits/23241"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1513",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23262"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23262"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1516",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23265"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23265"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1517",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23266"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23266"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1518",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23242"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23242"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1519",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23268"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23268"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1520",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23269"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23269"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1521",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23270"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23270"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1522",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23271"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23271"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1530",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22182"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22182"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1532",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22209"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22209"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1533",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22148"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22148"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1535",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22444"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22444"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1536",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22387"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22387"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1540",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22388"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22388"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1541",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22408"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22408"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1545",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22422"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22422"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1548",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22378"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22378"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1550",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22389"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22389"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1553",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22381"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22381"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1555",
+    "poc": [
+      "https://www.exploit-db.com/exploits/22445"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/22445"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1562",
+    "poc": [
+      "https://github.com/Live-Hack-CVE/CVE-2003-1562"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1566",
+    "poc": [
+      "https://www.exploit-db.com/exploits/23490"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/23490"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1567",
+    "poc": [
+      "https://github.com/elzerjp/nuclei-CiscoRV320Dump-CVE-2019-1653",
+      "https://github.com/hibahmad30/MetasploitVulnAnalysis"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1571",
+    "poc": [
+      "https://www.exploit-db.com/exploits/7488",
+      "https://www.exploit-db.com/exploits/7488"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/7488"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1573",
+    "poc": [
+      "http://seclists.org/bugtraq/2003/Dec/0249.html"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1598",
+    "collections": [
+      "https://github.com/topscoder/nuclei-wordfence-cve/blob/0761a805906f82851ce908bb5ca4b3bec9bdccaa/nuclei-templates/2003/CVE-2003-1598-wordpress-0534bc03-5d7d-47fe-9c07-c9a61af38df2.yaml"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1599",
+    "collections": [
+      "https://github.com/topscoder/nuclei-wordfence-cve/blob/0761a805906f82851ce908bb5ca4b3bec9bdccaa/nuclei-templates/2003/CVE-2003-1599-wordpress-da760bcf-b252-4b88-9f54-af0a097e3295.yaml"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1604",
+    "poc": [
+      "https://github.com/Live-Hack-CVE/CVE-2015-8787"
+    ]
+  },
+  {
+    "cve": "CVE-2003-20001",
+    "poc": [
+      "https://packetstorm.news/files/id/31445",
+      "https://www.exploit-db.com/exploits/49176",
+      "https://www.exploit-db.com/exploits/49176"
+    ],
+    "edb": [
+      "https://www.exploit-db.com/exploits/49176"
+    ]
+  }
+]

@@ -1,0 +1,94 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-M4F8-9C8X-8F3F",
+  "content_hash": "16702dc307a6f8a8b748406693ca06eb6b6b27e9210e5a78eee266ff54ab6056",
+  "ids": {
+    "ghsa": [
+      "GHSA-M4F8-9C8X-8F3F"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2025-06-10",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "weaponized",
+    "maturity_level": 5,
+    "counts": {
+      "weaponized": 1
+    },
+    "buckets": {
+      "msf": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": true,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": true
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": true,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": true
+    },
+    "risk": {},
+    "sources": [
+      "metasploit"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2025-06-10"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "msf:exploit/linux/http/pandora_itsm_auth_rce_cve_2025_4653",
+      "kind": "module",
+      "artifact_level": "repository",
+      "maturity": "weaponized",
+      "form": "module",
+      "native_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/pandora_itsm_auth_rce_cve_2025_4653.rb",
+      "title": "Pandora ITSM authenticated command injection leading to RCE via the backup function",
+      "source": "metasploit",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "weaponized",
+        "form": "module",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "released": "2025-06-10T00:00:00Z",
+      "evidence": "modules_metadata_base.json: references[] / fullname / description",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 1
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

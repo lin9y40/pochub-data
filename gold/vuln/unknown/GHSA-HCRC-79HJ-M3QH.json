@@ -1,0 +1,144 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-HCRC-79HJ-M3QH",
+  "content_hash": "ad5e7d4f1a07a43db3823da14fab25ce84612c3b96893bc3aa9014696e3c8f03",
+  "ids": {
+    "ghsa": [
+      "GHSA-HCRC-79HJ-M3QH",
+      "GHSA-HCRC-79HJ-M3QH"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2025-02-10",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "weaponized",
+    "maturity_level": 5,
+    "counts": {
+      "detection": 1,
+      "weaponized": 1
+    },
+    "buckets": {
+      "msf": 1,
+      "nuclei": 1
+    },
+    "flags": {
+      "has_detection": true,
+      "has_exploit": true,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": true
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": true,
+      "exploit_ready": true,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": true,
+      "suspicious": false,
+      "weaponized_ready": true
+    },
+    "risk": {
+      "safe-to-run": 1
+    },
+    "sources": [
+      "metasploit",
+      "nuclei"
+    ],
+    "scanners": [
+      "nuclei"
+    ],
+    "scanner_counts": {
+      "nuclei": 1
+    },
+    "timeline": {
+      "first_public_exploit_at": "2025-02-10"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "msf:exploit/linux/http/wazuh_auth_rce_cve_2025_24016",
+      "kind": "module",
+      "artifact_level": "repository",
+      "maturity": "weaponized",
+      "form": "module",
+      "native_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/wazuh_auth_rce_cve_2025_24016.rb",
+      "title": "Wazuh server remote code execution caused by an unsafe deserialization vulnerability.",
+      "source": "metasploit",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "weaponized",
+        "form": "module",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "released": "2025-02-10T00:00:00Z",
+      "evidence": "modules_metadata_base.json: references[] / fullname / description",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    }
+  ],
+  "detections": [
+    {
+      "aid": "nuclei:CVE-2025-24016",
+      "kind": "template",
+      "artifact_level": "file",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-24016.yaml",
+      "title": "Wazuh - Unsafe Deserialization Remote Code Execution",
+      "source": "nuclei",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "scanner": [
+          "nuclei"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "evidence": "info.name / info.description / info.reference 正则命中",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 2
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

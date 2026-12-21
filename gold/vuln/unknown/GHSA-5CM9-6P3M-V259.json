@@ -1,0 +1,107 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-5CM9-6P3M-V259",
+  "content_hash": "ac865e8378e8c32f08e631e229605c089532c259c2d4aafad8cbac1dc3ffa189",
+  "ids": {
+    "ghsa": [
+      "GHSA-5CM9-6P3M-V259"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2021-08-04",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "detection",
+    "maturity_level": 2,
+    "counts": {
+      "detection": 1
+    },
+    "buckets": {
+      "msf": 1
+    },
+    "flags": {
+      "has_detection": true,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": true,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": true,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {
+      "safe-to-run": 1
+    },
+    "sources": [
+      "metasploit"
+    ],
+    "scanners": [
+      "metasploit"
+    ],
+    "scanner_counts": {
+      "metasploit": 1
+    },
+    "timeline": {
+      "first_public_exploit_at": "2021-08-04"
+    },
+    "code_audited": false
+  },
+  "detections": [
+    {
+      "aid": "msf:auxiliary/admin/http/pihole_domains_api_exec",
+      "kind": "module",
+      "artifact_level": "repository",
+      "maturity": "detection",
+      "form": "module",
+      "native_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/http/pihole_domains_api_exec.rb",
+      "title": "Pi-Hole Top Domains API Authenticated Exec",
+      "source": "metasploit",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "module",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "scanner": [
+          "metasploit"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "released": "2021-08-04T00:00:00Z",
+      "evidence": "modules_metadata_base.json: references[] / fullname / description",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 1
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

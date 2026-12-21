@@ -1,0 +1,107 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-G7J7-H4Q8-8W2F",
+  "content_hash": "7de4dd2c18958e3b16404f410e29574e97a59f86e005f2d2a8f5779f832a236b",
+  "ids": {
+    "ghsa": [
+      "GHSA-G7J7-H4Q8-8W2F"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2022-08-18",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "detection",
+    "maturity_level": 2,
+    "counts": {
+      "detection": 1
+    },
+    "buckets": {
+      "msf": 1
+    },
+    "flags": {
+      "has_detection": true,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": true,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": true,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {
+      "safe-to-run": 1
+    },
+    "sources": [
+      "metasploit"
+    ],
+    "scanners": [
+      "metasploit"
+    ],
+    "scanner_counts": {
+      "metasploit": 1
+    },
+    "timeline": {
+      "first_public_exploit_at": "2022-08-18"
+    },
+    "code_audited": false
+  },
+  "detections": [
+    {
+      "aid": "msf:auxiliary/gather/rancher_authenticated_api_cred_exposure",
+      "kind": "module",
+      "artifact_level": "repository",
+      "maturity": "detection",
+      "form": "module",
+      "native_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/gather/rancher_authenticated_api_cred_exposure.rb",
+      "title": "Rancher Authenticated API Credential Exposure",
+      "source": "metasploit",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "module",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "scanner": [
+          "metasploit"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "released": "2022-08-18T00:00:00Z",
+      "evidence": "modules_metadata_base.json: references[] / fullname / description",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 1
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

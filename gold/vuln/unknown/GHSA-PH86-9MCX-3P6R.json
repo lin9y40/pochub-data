@@ -1,0 +1,101 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-PH86-9MCX-3P6R",
+  "content_hash": "9bcd8f64fb9494f6db9a409a5bd107a14b548f40e8a99b22cb94282394e02ca6",
+  "ids": {
+    "ghsa": [
+      "GHSA-PH86-9MCX-3P6R"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-09-22",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "counts": {
+      "unknown": 1
+    },
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": true,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {
+      "exfil": 1
+    },
+    "sources": [
+      "poc-in-github"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-09-22"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "repo:github.com/aayushbankar/cve-2026-28576",
+      "kind": "repo",
+      "artifact_level": "repository",
+      "maturity": "unknown",
+      "form": "repo",
+      "native_url": "https://github.com/Aayushbankar/cve-2026-28576",
+      "title": "cve-2026-28576",
+      "source": "poc-in-github",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "unknown",
+        "form": "repo",
+        "relation": [
+          "exploits"
+        ],
+        "risk": [
+          "exfil"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "unverified",
+      "released": "2026-09-22T04:23:04Z",
+      "pushed": "2026-09-22T04:23:17Z",
+      "evidence": "PoC-in-GitHub: name / description 正则命中",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "exfil",
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 1
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

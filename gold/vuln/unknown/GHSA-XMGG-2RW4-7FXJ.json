@@ -1,0 +1,130 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-XMGG-2RW4-7FXJ",
+  "content_hash": "eaa7580f496b8266f0697b2631c15910dbc90d3d9cf4e0634ea32aa6579e49e2",
+  "ids": {
+    "ghsa": [
+      "GHSA-XMGG-2RW4-7FXJ",
+      "GHSA-XMGG-2RW4-7FXJ"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-01-26",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "weaponized",
+    "maturity_level": 5,
+    "counts": {
+      "poc": 1,
+      "weaponized": 1
+    },
+    "buckets": {
+      "edb": 1,
+      "msf": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": true,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": true
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": true,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": true
+    },
+    "risk": {},
+    "sources": [
+      "exploitdb",
+      "metasploit"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-01-26"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "edb:52539",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://www.exploit-db.com/exploits/52539",
+      "title": "HUSTOJ Zip-Slip 26.01.24 - Remote Code Execution (RCE) (Metasploit)",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2026-04-30T00:00:00Z",
+      "evidence": "files_exploits.csv: codes 列（; 分隔）",
+      "relation": "exploits",
+      "link_confidence": "verified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "msf:exploit/linux/http/hustoj_problem_import_rce",
+      "kind": "module",
+      "artifact_level": "repository",
+      "maturity": "weaponized",
+      "form": "module",
+      "native_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/hustoj_problem_import_rce.rb",
+      "title": "HUSTOJ Admin users can zip-slip problem_import_qduoj.php, planting PHP files in webroot for RCE",
+      "source": "metasploit",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "weaponized",
+        "form": "module",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "released": "2026-01-26T00:00:00Z",
+      "evidence": "modules_metadata_base.json: references[] / fullname / description",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 1
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

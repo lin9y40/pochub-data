@@ -1,0 +1,176 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "CNVD-2018-13393",
+  "content_hash": "c8c604f1f2f6d47349967a4c8f53a9af439eb24929749d0273a6dc7d38beaaf0",
+  "ids": {
+    "cnvd": [
+      "CNVD-2018-13393",
+      "CNVD-2018-13393",
+      "CNVD-2018-13393"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-21",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "counts": {
+      "detection": 2,
+      "poc": 1
+    },
+    "buckets": {
+      "collections": 3
+    },
+    "flags": {
+      "has_detection": true,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": true,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {
+      "safe-to-run": 2
+    },
+    "sources": [
+      "collections"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-21"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "file:github.com/XiaomingX/data-cve-poc@2ce9935be8f09ed05aea4b9d71c6f02ef7aa0455/frog-poc/CNVD/2018/CNVD-2018-13393.yaml",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "XiaomingX/data-cve-poc",
+      "maturity": "poc",
+      "form": "template",
+      "native_url": "https://github.com/XiaomingX/data-cve-poc/blob/c62c25f0cb33a77767316a959df20a05cad620fe/frog-poc/CNVD/2018/CNVD-2018-13393.yaml",
+      "title": "CNVD-2018-13393.yaml",
+      "source": "collections",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "template",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "collections 路径扫描: 路径含 CNVD-2018-13393",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    }
+  ],
+  "detections": [
+    {
+      "aid": "file:github.com/chaitin/xray@3f32fd7bcc0cf8d345389a7ff815a2819e611403/pocs/metinfo-lfi-cnvd-2018-13393.yml",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "chaitin/xray",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/chaitin/xray/blob/aee9f9cecc3d49a1842a33c38b96af35a7d90168/pocs/metinfo-lfi-cnvd-2018-13393.yml",
+      "title": "metinfo-lfi-cnvd-2018-13393.yml",
+      "source": "collections",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "collections 路径扫描: 路径含 CNVD-2018-13393",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "file:github.com/zan8in/afrog@f50ebf6d341d21b37525fe864ac551f2b5d29208/pocs/afrog-pocs/CNVD/2018/CNVD-2018-13393.yaml",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "zan8in/afrog",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/zan8in/afrog/blob/89edd28f3b84d60e0efe6e82ae905f934b96130c/pocs/afrog-pocs/CNVD/2018/CNVD-2018-13393.yaml",
+      "title": "CNVD-2018-13393.yaml",
+      "source": "collections",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "collections 路径扫描: 路径含 CNVD-2018-13393",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

@@ -1,0 +1,353 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "CNVD-2022-10270",
+  "content_hash": "9fbd0985de20354e45b2ab4e39d695e6971d1724e8003dfc2e28057a9b63029f",
+  "ids": {
+    "cnvd": [
+      "CNVD-2022-10270",
+      "CNVD-2022-10270",
+      "CNVD-2022-10270",
+      "CNVD-2022-10270",
+      "CNVD-2022-10270",
+      "CNVD-2022-10270",
+      "CNVD-2022-10270",
+      "CNVD-2022-10270"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-21",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "counts": {
+      "detection": 2,
+      "poc": 6
+    },
+    "buckets": {
+      "collections": 7,
+      "nuclei": 1
+    },
+    "flags": {
+      "has_detection": true,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": true,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": true,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {
+      "safe-to-run": 2
+    },
+    "sources": [
+      "collections",
+      "nuclei"
+    ],
+    "scanners": [
+      "nuclei"
+    ],
+    "scanner_counts": {
+      "nuclei": 1
+    },
+    "timeline": {
+      "first_public_exploit_at": "2026-12-21"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "file:github.com/XiaomingX/data-cve-poc@d2d3a613cbd830169975c110a1b6995517331757/frog-poc/CNVD/2022/CNVD-2022-10270.yaml",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "XiaomingX/data-cve-poc",
+      "maturity": "poc",
+      "form": "template",
+      "native_url": "https://github.com/XiaomingX/data-cve-poc/blob/c62c25f0cb33a77767316a959df20a05cad620fe/frog-poc/CNVD/2022/CNVD-2022-10270.yaml",
+      "title": "CNVD-2022-10270.yaml",
+      "source": "collections",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "template",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "collections 路径扫描: 路径含 CNVD-2022-10270",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "file:github.com/lal0ne/vulnerability@13ea83190a8bfddeaf97db3325295b6f952367f4/SunloginClient/CNVD-2022-10270/find/port.go",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "lal0ne/vulnerability",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://github.com/lal0ne/vulnerability/blob/5b9f397c1970203b1764fb7a66a0ffac39bef4cc/SunloginClient/CNVD-2022-10270/find/port.go",
+      "title": "port.go",
+      "source": "collections",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "collections 路径扫描: 路径含 CNVD-2022-10270",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "file:github.com/lal0ne/vulnerability@3bd944ecb9d732e882d5c12439b878d2b5a9a0a0/SunloginClient/CNVD-2022-10270/find/root.go",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "lal0ne/vulnerability",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://github.com/lal0ne/vulnerability/blob/5b9f397c1970203b1764fb7a66a0ffac39bef4cc/SunloginClient/CNVD-2022-10270/find/root.go",
+      "title": "root.go",
+      "source": "collections",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "collections 路径扫描: 路径含 CNVD-2022-10270",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "file:github.com/lal0ne/vulnerability@69f1bffe42b918771c4c88a43ebaf01c7df97482/SunloginClient/CNVD-2022-10270/rce/web.go",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "lal0ne/vulnerability",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://github.com/lal0ne/vulnerability/blob/5b9f397c1970203b1764fb7a66a0ffac39bef4cc/SunloginClient/CNVD-2022-10270/rce/web.go",
+      "title": "web.go",
+      "source": "collections",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "collections 路径扫描: 路径含 CNVD-2022-10270",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "file:github.com/lal0ne/vulnerability@78c746405546cf4ba34f58077e2219bc34418208/SunloginClient/CNVD-2022-10270/config/config.go",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "lal0ne/vulnerability",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://github.com/lal0ne/vulnerability/blob/5b9f397c1970203b1764fb7a66a0ffac39bef4cc/SunloginClient/CNVD-2022-10270/config/config.go",
+      "title": "config.go",
+      "source": "collections",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "collections 路径扫描: 路径含 CNVD-2022-10270",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "file:github.com/lal0ne/vulnerability@92686b40ca016e799e53e1415dadc056153003aa/SunloginClient/CNVD-2022-10270/main.go",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "lal0ne/vulnerability",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://github.com/lal0ne/vulnerability/blob/5b9f397c1970203b1764fb7a66a0ffac39bef4cc/SunloginClient/CNVD-2022-10270/main.go",
+      "title": "main.go",
+      "source": "collections",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "collections 路径扫描: 路径含 CNVD-2022-10270",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    }
+  ],
+  "detections": [
+    {
+      "aid": "file:github.com/zan8in/afrog@eb731c0d63d012e79b111f5621367e6728d7417b/pocs/afrog-pocs/CNVD/2022/CNVD-2022-10270.yaml",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "zan8in/afrog",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/zan8in/afrog/blob/89edd28f3b84d60e0efe6e82ae905f934b96130c/pocs/afrog-pocs/CNVD/2022/CNVD-2022-10270.yaml",
+      "title": "CNVD-2022-10270.yaml",
+      "source": "collections",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "collections 路径扫描: 路径含 CNVD-2022-10270",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "nuclei:CVE-2022-48323",
+      "kind": "template",
+      "artifact_level": "file",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2022/CVE-2022-48323.yaml",
+      "title": "Sunflower Simple and Personal 1.0.1.43315 - Remote Code Execution",
+      "source": "nuclei",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "scanner": [
+          "nuclei"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "evidence": "info.name / info.description / info.reference 正则命中",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 1
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

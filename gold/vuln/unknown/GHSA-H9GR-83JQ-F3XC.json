@@ -1,0 +1,95 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-H9GR-83JQ-F3XC",
+  "content_hash": "c85f063f31090f37be3e822c7ea5c400c5b1dfd94c6045d9408dcabd6210e236",
+  "ids": {
+    "ghsa": [
+      "GHSA-H9GR-83JQ-F3XC"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-08-31",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "counts": {
+      "poc": 1
+    },
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "poc-in-github"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-08-31"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "repo:github.com/pvharmo2/gha-lab-e4a85583c3",
+      "kind": "repo",
+      "artifact_level": "repository",
+      "maturity": "poc",
+      "form": "repo",
+      "native_url": "https://github.com/pvharmo2/gha-lab-e4a85583c3",
+      "title": "gha-lab-e4a85583c3",
+      "source": "poc-in-github",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "repo",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "unverified",
+      "released": "2026-08-31T00:34:14Z",
+      "pushed": "2026-08-31T01:10:04Z",
+      "evidence": "PoC-in-GitHub: name / description 正则命中",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 1
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

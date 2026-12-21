@@ -1,0 +1,310 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "CNVD-2020-10487",
+  "content_hash": "7e2099df5f317222ba35fc03abf6a8340255bd1fff573b6664d64ea748978f4c",
+  "ids": {
+    "cnvd": [
+      "CNVD-2020-10487",
+      "CNVD-2020-10487",
+      "CNVD-2020-10487",
+      "CNVD-2020-10487",
+      "CNVD-2020-10487",
+      "CNVD-2020-10487",
+      "CNVD-2020-10487"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2024-08-29",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "counts": {
+      "detection": 1,
+      "poc": 6
+    },
+    "buckets": {
+      "nuclei": 1,
+      "poc": 6
+    },
+    "flags": {
+      "has_detection": true,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": true,
+      "detection_ready": true,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": true,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {
+      "exfil": 1,
+      "safe-to-run": 1
+    },
+    "sources": [
+      "nuclei",
+      "poc-in-github"
+    ],
+    "scanners": [
+      "nuclei"
+    ],
+    "scanner_counts": {
+      "nuclei": 1
+    },
+    "timeline": {
+      "first_public_exploit_at": "2024-08-29"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "repo:github.com/00theway/ghostcat-cnvd-2020-10487",
+      "kind": "repo",
+      "artifact_level": "repository",
+      "maturity": "poc",
+      "form": "repo",
+      "native_url": "https://github.com/00theway/Ghostcat-CNVD-2020-10487",
+      "title": "Ghostcat-CNVD-2020-10487",
+      "source": "poc-in-github",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "repo",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "PoC-in-GitHub: name / description 正则命中",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "repo:github.com/bkfish/cnvd-2020-10487-tomcat-ajp-lfi-scanner",
+      "kind": "repo",
+      "artifact_level": "repository",
+      "maturity": "poc",
+      "form": "repo",
+      "native_url": "https://github.com/bkfish/CNVD-2020-10487-Tomcat-Ajp-lfi-Scanner",
+      "title": "CNVD-2020-10487-Tomcat-Ajp-lfi-Scanner",
+      "source": "poc-in-github",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "repo",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "PoC-in-GitHub: name / description 正则命中",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "repo:github.com/delsadan/cnvd-2020-10487-bulk-verification",
+      "kind": "repo",
+      "artifact_level": "repository",
+      "maturity": "poc",
+      "form": "repo",
+      "native_url": "https://github.com/delsadan/CNVD-2020-10487-Bulk-verification",
+      "title": "CNVD-2020-10487-Bulk-verification",
+      "source": "poc-in-github",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "repo",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "PoC-in-GitHub: name / description 正则命中",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "repo:github.com/doggycheng/cnvd-2020-10487",
+      "kind": "repo",
+      "artifact_level": "repository",
+      "maturity": "poc",
+      "form": "repo",
+      "native_url": "https://github.com/doggycheng/CNVD-2020-10487",
+      "title": "CNVD-2020-10487",
+      "source": "poc-in-github",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "repo",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "PoC-in-GitHub: name / description 正则命中",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "repo:github.com/lizhianyuguangming/tomcatscanpro",
+      "kind": "repo",
+      "artifact_level": "repository",
+      "maturity": "poc",
+      "form": "repo",
+      "native_url": "https://github.com/lizhianyuguangming/TomcatScanPro",
+      "title": "TomcatScanPro",
+      "source": "poc-in-github",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "repo",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "unverified",
+      "released": "2024-08-29T06:38:16Z",
+      "pushed": "2026-06-16T13:16:53Z",
+      "evidence": "PoC-in-GitHub: name / description 正则命中",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "repo:github.com/si1ence90/ghostcat-tomcat-ajp-exploit-py3",
+      "kind": "repo",
+      "artifact_level": "repository",
+      "maturity": "poc",
+      "form": "repo",
+      "native_url": "https://github.com/si1ence90/Ghostcat-Tomcat-AJP-Exploit-Py3",
+      "title": "Ghostcat-Tomcat-AJP-Exploit-Py3",
+      "source": "poc-in-github",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "repo",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "unverified",
+      "released": "2026-05-08T07:45:59Z",
+      "pushed": "2026-05-08T07:47:57Z",
+      "evidence": "PoC-in-GitHub: name / description 正则命中",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    }
+  ],
+  "detections": [
+    {
+      "aid": "nuclei:CVE-2020-1938",
+      "kind": "template",
+      "artifact_level": "file",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/network/cves/2020/CVE-2020-1938.yaml",
+      "title": "Ghostcat - Apache Tomcat - AJP File Read/Inclusion Vulnerability",
+      "source": "nuclei",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "exfil",
+          "safe-to-run"
+        ],
+        "scanner": [
+          "nuclei"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "evidence": "info.name / info.description / info.reference 正则命中",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "exfil",
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 3
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

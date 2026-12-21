@@ -1,0 +1,100 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-CVP8-5R8G-FHVQ",
+  "content_hash": "10ae64abaced9ca9f302a230266818459b76c6bf3b26d33b597f8c625b5c4fed",
+  "ids": {
+    "ghsa": [
+      "GHSA-CVP8-5R8G-FHVQ"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-21",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "counts": {
+      "poc": 1
+    },
+    "buckets": {
+      "nuclei": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": true,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "nuclei"
+    ],
+    "scanners": [
+      "nuclei"
+    ],
+    "scanner_counts": {
+      "nuclei": 1
+    },
+    "timeline": {
+      "first_public_exploit_at": "2026-12-21"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "nuclei:CVE-2024-45409",
+      "kind": "template",
+      "artifact_level": "file",
+      "maturity": "poc",
+      "form": "template",
+      "native_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/code/cves/2024/CVE-2024-45409.yaml",
+      "title": "GitLab - SAML Authentication Bypass",
+      "source": "nuclei",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "poc",
+        "form": "template",
+        "relation": [
+          "exploits"
+        ],
+        "scanner": [
+          "nuclei"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "evidence": "info.name / info.description / info.reference 正则命中",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 1
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

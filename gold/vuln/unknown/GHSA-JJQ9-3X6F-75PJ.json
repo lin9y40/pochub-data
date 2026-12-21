@@ -1,0 +1,94 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-JJQ9-3X6F-75PJ",
+  "content_hash": "8d8aa41ba806f836a574dc4ba0e69ab62eaf27808623a96901d390012a4bf4dd",
+  "ids": {
+    "ghsa": [
+      "GHSA-JJQ9-3X6F-75PJ"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-07-10",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "none",
+    "maturity_level": 0,
+    "counts": {
+      "none": 1
+    },
+    "buckets": {
+      "msf": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "metasploit"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-07-10"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "msf:auxiliary/gather/wp_planyo_lfi_cve_2026_3576",
+      "kind": "module",
+      "artifact_level": "repository",
+      "maturity": "none",
+      "form": "module",
+      "native_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/gather/wp_planyo_lfi_cve_2026_3576.rb",
+      "title": "Wordpress Planyo Online Reservation System Arbitrary File Read (CVE-2026-3576)",
+      "source": "metasploit",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "none",
+        "form": "module",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "released": "2026-07-10T00:00:00Z",
+      "evidence": "modules_metadata_base.json: references[] / fullname / description",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 1
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

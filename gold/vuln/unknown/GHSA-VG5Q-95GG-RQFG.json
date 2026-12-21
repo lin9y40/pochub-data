@@ -1,0 +1,106 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-VG5Q-95GG-RQFG",
+  "content_hash": "b637840c9bbdf82a89f1b4926544227907e108259bd9256fe24294793fbbac88",
+  "ids": {
+    "ghsa": [
+      "GHSA-VG5Q-95GG-RQFG"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-21",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "detection",
+    "maturity_level": 2,
+    "counts": {
+      "detection": 1
+    },
+    "buckets": {
+      "nuclei": 1
+    },
+    "flags": {
+      "has_detection": true,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": true,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": true,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {
+      "safe-to-run": 1
+    },
+    "sources": [
+      "nuclei"
+    ],
+    "scanners": [
+      "nuclei"
+    ],
+    "scanner_counts": {
+      "nuclei": 1
+    },
+    "timeline": {
+      "first_public_exploit_at": "2026-12-21"
+    },
+    "code_audited": false
+  },
+  "detections": [
+    {
+      "aid": "nuclei:CVE-2025-48927",
+      "kind": "template",
+      "artifact_level": "file",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-48927.yaml",
+      "title": "TeleMessage - Spring Boot Actuator Heap Dump Exposure",
+      "source": "nuclei",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "scanner": [
+          "nuclei"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "evidence": "info.name / info.description / info.reference 正则命中",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 1
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

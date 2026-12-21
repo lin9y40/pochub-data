@@ -1,0 +1,180 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-72RG-H4VF-29GR",
+  "content_hash": "f3e4ee31c3248fbc7513d7fb530122fd2874ad7e2185b4fef10bdce4fefac556",
+  "ids": {
+    "ghsa": [
+      "GHSA-72RG-H4VF-29GR",
+      "GHSA-72RG-H4VF-29GR",
+      "GHSA-72RG-H4VF-29GR"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2023-02-24",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "weaponized",
+    "maturity_level": 5,
+    "counts": {
+      "detection": 1,
+      "poc": 1,
+      "weaponized": 1
+    },
+    "buckets": {
+      "edb": 1,
+      "msf": 1,
+      "nuclei": 1
+    },
+    "flags": {
+      "has_detection": true,
+      "has_exploit": true,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": true
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": true,
+      "exploit_ready": true,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": true,
+      "suspicious": false,
+      "weaponized_ready": true
+    },
+    "risk": {
+      "safe-to-run": 1
+    },
+    "sources": [
+      "exploitdb",
+      "metasploit",
+      "nuclei"
+    ],
+    "scanners": [
+      "nuclei"
+    ],
+    "scanner_counts": {
+      "nuclei": 1
+    },
+    "timeline": {
+      "first_public_exploit_at": "2023-02-24"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "edb:51902",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://www.exploit-db.com/exploits/51902",
+      "title": "ZoneMinder Snapshots \u003c 1.36.33 / \u003c 1.37.33 - 'monitor_ids' Unauthenticated Command Injection",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2024-03-18T00:00:00Z",
+      "evidence": "files_exploits.csv: codes 列（; 分隔）",
+      "relation": "exploits",
+      "link_confidence": "verified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "msf:exploit/unix/webapp/zoneminder_snapshots",
+      "kind": "module",
+      "artifact_level": "repository",
+      "maturity": "weaponized",
+      "form": "module",
+      "native_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/zoneminder_snapshots.rb",
+      "title": "ZoneMinder Snapshots Command Injection",
+      "source": "metasploit",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "weaponized",
+        "form": "module",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "released": "2023-02-24T00:00:00Z",
+      "evidence": "modules_metadata_base.json: references[] / fullname / description",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    }
+  ],
+  "detections": [
+    {
+      "aid": "nuclei:CVE-2023-26035",
+      "kind": "template",
+      "artifact_level": "file",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2023/CVE-2023-26035.yaml",
+      "title": "ZoneMinder Snapshots - Command Injection",
+      "source": "nuclei",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "scanner": [
+          "nuclei"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "evidence": "info.name / info.description / info.reference 正则命中",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 2
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

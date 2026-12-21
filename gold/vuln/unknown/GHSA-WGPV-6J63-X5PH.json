@@ -1,0 +1,188 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-WGPV-6J63-X5PH",
+  "content_hash": "2a228e0c24f271ac824fa1022c51a0b637de095074ac65dc4a756717fcf1f133",
+  "ids": {
+    "ghsa": [
+      "GHSA-WGPV-6J63-X5PH",
+      "GHSA-WGPV-6J63-X5PH",
+      "GHSA-WGPV-6J63-X5PH"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2025-09-12",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "counts": {
+      "detection": 2,
+      "poc": 1
+    },
+    "buckets": {
+      "edb": 1,
+      "msf": 1,
+      "nuclei": 1
+    },
+    "flags": {
+      "has_detection": true,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": true,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": true,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {
+      "safe-to-run": 2
+    },
+    "sources": [
+      "exploitdb",
+      "metasploit",
+      "nuclei"
+    ],
+    "scanners": [
+      "metasploit",
+      "nuclei"
+    ],
+    "scanner_counts": {
+      "metasploit": 1,
+      "nuclei": 1
+    },
+    "timeline": {
+      "first_public_exploit_at": "2025-09-12"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "edb:52557",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://www.exploit-db.com/exploits/52557",
+      "title": "FlowiseAI Flowise \u003c 3.0.5 - 'forgot-password' Missing Authentication for Critical Function",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2026-05-13T00:00:00Z",
+      "evidence": "files_exploits.csv: codes 列（; 分隔）",
+      "relation": "exploits",
+      "link_confidence": "verified",
+      "warnings": [
+        "code_audited=false"
+      ]
+    }
+  ],
+  "detections": [
+    {
+      "aid": "msf:auxiliary/admin/http/flowise_auth_bypass_cve_2025_58434",
+      "kind": "module",
+      "artifact_level": "repository",
+      "maturity": "detection",
+      "form": "module",
+      "native_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/http/flowise_auth_bypass_cve_2025_58434.rb",
+      "title": "Flowise Authentication Bypass",
+      "source": "metasploit",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "module",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "scanner": [
+          "metasploit"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "released": "2025-09-12T00:00:00Z",
+      "evidence": "modules_metadata_base.json: references[] / fullname / description",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    },
+    {
+      "aid": "nuclei:CVE-2025-58434",
+      "kind": "template",
+      "artifact_level": "file",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-58434.yaml",
+      "title": "Flowise \u003c= 3.0.5 - Account Takeover",
+      "source": "nuclei",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "scanner": [
+          "nuclei"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "evidence": "info.name / info.description / info.reference 正则命中",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ]
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 2
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}
