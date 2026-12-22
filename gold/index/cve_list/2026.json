@@ -173974,8 +173974,7 @@
     "cve": "CVE-2026-24124",
     "desc": "Dragonfly Manager before 2.4.1 registers the /api/v1/jobs REST route group without the JWT middleware and RBAC checks that protect the other manager API groups. Unauthenticated users can list, read, create, update and delete preheat and other jobs.",
     "poc": [
-      "https://github.com/dragonflyoss/dragonfly/commit/9fb9a2dfde3100f32dc7f48eabee4c2b64eac55f",
-      "https://github.com/dragonflyoss/dragonfly/blob/main/docs/security/dragonfly-comprehensive-report-2023.pdf"
+      "https://github.com/dragonflyoss/dragonfly/commit/9fb9a2dfde3100f32dc7f48eabee4c2b64eac55f"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-24124.yaml"
@@ -262418,8 +262417,7 @@
   {
     "cve": "CVE-2026-49254",
     "poc": [
-      "https://github.com/dragonflyoss/dragonfly/commit/20cb2f9cb6372d13c029779f427bdb5ede111183",
-      "https://github.com/dragonflyoss/dragonfly/blob/main/docs/security/dragonfly-comprehensive-report-2023.pdf"
+      "https://github.com/dragonflyoss/dragonfly/commit/20cb2f9cb6372d13c029779f427bdb5ede111183"
     ]
   },
   {
@@ -264867,10 +264865,13 @@
   },
   {
     "cve": "CVE-2026-5006",
-    "desc": "Metasploit modules, Python PoCs and throwaway Docker labs for four platform CVEs: Keycloak (CVE-2026-18963), Apache NiFi (CVE-2026-39816), HashiCorp Vault (CVE-2026-5006), HashiCorp Nomad (CVE-2026-7474).",
+    "desc": "HashiCorp Vault and Vault Enterprise up to and including 2.0.3 fail to\n          sanitize path separators in identity metadata that is interpolated into\n          templated ACL policy paths (CVE-2026-5006, HCSEC-2026-32). When an AppRole\n          is granted a templated read policy such as\n          secret/data/{{identity.entity.aliases.\u003caccessor\u003e.metadata.scope}}/* together\n          with the common self-service capability to create/update its own secret-id,\n          a holder of a low privileged role_id and secret_id can mint a new secret-id\n          whose metadata.scope contains slashes. Logging in with that secret-id expands\n          the templated path across segment boundaries, granting read access to secrets\n          outside the intended scope without ever holding a root or admin token.\n\n          This module authenticates with a supplied (leaked) AppRole credential, mints a\n          secret-id carrying an attacker chosen scope, re-authenticates, and reads a\n          target KV v2 secret that the original credential could not reach.",
     "poc": [
       "https://github.com/M4xSec/My-Exploits",
       "https://github.com/tcollins-hashicorp/vault-cve-2026-5006-audit"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/gather/vault_approle_metadata_slash_injection.rb"
     ]
   },
   {
@@ -278913,8 +278914,7 @@
   {
     "cve": "CVE-2026-54637",
     "poc": [
-      "https://github.com/dragonflyoss/dragonfly/commit/4f9bd93d22453e3f433f9d912bfeeca22760c237",
-      "https://github.com/dragonflyoss/dragonfly/blob/main/docs/security/dragonfly-comprehensive-report-2023.pdf"
+      "https://github.com/dragonflyoss/dragonfly/commit/4f9bd93d22453e3f433f9d912bfeeca22760c237"
     ]
   },
   {
