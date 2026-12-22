@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2021-14536",
-  "content_hash": "308c465f25cd7dfd1d167d84e3bdb9192285f40c49ec55d9a692f929dd0ccdba",
+  "content_hash": "1e7cd2723681370eb2d01592e41dfcacb2ee5f41ad294010690a459eadf72a1a",
   "ids": {
     "cnvd": [
       "CNVD-2021-14536",
@@ -103,7 +103,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/1n7erface/PocList",
-      "title": "1n7erface/PocList exploit repository",
+      "title": "PocList",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -116,11 +116,12 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2021-03-11T00:00:00Z",
+      "released": "2021-03-11T22:49:17Z",
+      "pushed": "2023-05-11T14:36:58Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -246,7 +247,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 2
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
