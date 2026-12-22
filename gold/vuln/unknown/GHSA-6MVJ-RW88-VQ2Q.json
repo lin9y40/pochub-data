@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-6MVJ-RW88-VQ2Q",
-  "content_hash": "f8da861064f59660dface92fca44da35f56220f7cef8772483a33d44629319fe",
+  "content_hash": "2456edf7c3eac6a807e73a40a7c2b552247f319717bfe7c963819cc3260907d3",
   "ids": {
     "ghsa": [
       "GHSA-6MVJ-RW88-VQ2Q"
@@ -11,10 +11,10 @@
   "poc_observed": "2026-12-17",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "unknown",
-    "maturity_level": -1,
+    "max_maturity": "poc",
+    "maturity_level": 3,
     "counts": {
-      "unknown": 1
+      "poc": 1
     },
     "buckets": {
       "poc": 1
@@ -22,12 +22,12 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": false,
+      "has_poc": true,
       "has_repro_env": false,
       "has_weaponized": false
     },
     "derived": {
-      "danger": false,
+      "danger": true,
       "detection_ready": false,
       "exploit_ready": false,
       "fix_available": false,
@@ -37,6 +37,7 @@
       "weaponized_ready": false
     },
     "risk": {
+      "destructive": 1,
       "suspicious": 1
     },
     "sources": [
@@ -54,7 +55,7 @@
       "aid": "repo:github.com/cybertuz/cve-2026-151113",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/CyberTuz/CVE-2026-151113",
       "title": "CVE-2026-151113",
@@ -62,13 +63,14 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"
         ],
         "risk": [
-          "suspicious"
+          "suspicious",
+          "destructive"
         ],
         "repro": {
           "env_available": false,
@@ -84,6 +86,7 @@
       "link_confidence": "unverified",
       "warnings": [
         "suspicious",
+        "destructive",
         "code_audited=false"
       ]
     }
