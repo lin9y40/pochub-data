@@ -46229,10 +46229,7 @@
     ]
   },
   {
-    "cve": "CVE-2025-24974",
-    "poc": [
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41"
-    ]
+    "cve": "CVE-2025-24974"
   },
   {
     "cve": "CVE-2025-24975",
@@ -52869,7 +52866,6 @@
   {
     "cve": "CVE-2025-27103",
     "poc": [
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41",
       "https://github.com/h3h3qaq/H3h3QAQ",
       "https://github.com/yulate/yulate"
     ]
@@ -53033,7 +53029,6 @@
   {
     "cve": "CVE-2025-27138",
     "poc": [
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41",
       "https://github.com/RacerZ-fighting/RacerZ-fighting"
     ]
   },
@@ -74237,7 +74232,6 @@
     "desc": "DataEase prior to version 2.10.8 contains a remote code execution caused by insecure backend JDBC link handling, letting authenticated users execute arbitrary code, exploit requires user authentication.",
     "poc": [
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2025/CVE-2025-32966.yaml",
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41",
       "https://github.com/tanjiti/sec_profile"
     ],
     "nuclei": [
@@ -90612,7 +90606,6 @@
   {
     "cve": "CVE-2025-46566",
     "poc": [
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/h3h3qaq/H3h3QAQ"
     ]
@@ -98626,16 +98619,12 @@
     ]
   },
   {
-    "cve": "CVE-2025-48998",
-    "poc": [
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41"
-    ]
+    "cve": "CVE-2025-48998"
   },
   {
     "cve": "CVE-2025-48999",
     "poc": [
-      "https://github.com/dataease/dataease/commit/03b18db8a0fb7e9dc2c44f6d26d8c6221b7748c4",
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41"
+      "https://github.com/dataease/dataease/commit/03b18db8a0fb7e9dc2c44f6d26d8c6221b7748c4"
     ]
   },
   {
@@ -98656,7 +98645,6 @@
     "desc": "DataEase \u003c 2.10.10 contains a broken authentication caused by ineffective secret verification, letting users forge JWT tokens, exploit requires no special privileges.",
     "poc": [
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2025/CVE-2025-49001.yaml",
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41",
       "https://github.com/tanjiti/sec_profile",
       "https://github.com/Threekiii/CVE"
     ],
@@ -98672,7 +98660,6 @@
     "desc": "DataEase is an open-source business intelligence and data visualization platform. Public advisories state that CVE-2025-49002 is related to a bypass in the previous fix for CVE-2025-32966 involving case-insensitive handling of restricted H2 JDBC keywords. This template is a non-invasive detection template intended only to identify exposed DataEase instances and extract possible version hints for manual verification. It does not attempt authentication bypass, JDBC exploitation, or command execution.",
     "poc": [
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2025/CVE-2025-49002.yaml",
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41",
       "https://github.com/Feng-Huang-0520/DataEase_Postgresql_JDBC_Bypass-CVE-2025-49002",
       "https://github.com/jiuzui129-arch/CVE-2025-49002",
       "https://github.com/tanjiti/sec_profile",
@@ -98687,10 +98674,7 @@
     ]
   },
   {
-    "cve": "CVE-2025-49003",
-    "poc": [
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41"
-    ]
+    "cve": "CVE-2025-49003"
   },
   {
     "cve": "CVE-2025-49004",
@@ -103574,15 +103558,11 @@
   {
     "cve": "CVE-2025-50184",
     "poc": [
-      "https://github.com/dbgate/dbgate/commit/18b11df672b5a887bc17a6b9fdd13f9742c8f98e",
-      "https://github.com/dbgate/dbgate/blob/v6.6.0/plugins/dbgate-plugin-csv/src/backend/reader.js#L71-L102"
+      "https://github.com/dbgate/dbgate/commit/18b11df672b5a887bc17a6b9fdd13f9742c8f98e"
     ]
   },
   {
-    "cve": "CVE-2025-50185",
-    "poc": [
-      "https://github.com/dbgate/dbgate/blob/v6.6.0/plugins/dbgate-plugin-csv/src/backend/reader.js#L71-L102"
-    ]
+    "cve": "CVE-2025-50185"
   },
   {
     "cve": "CVE-2025-50186",
@@ -109734,7 +109714,6 @@
   {
     "cve": "CVE-2025-53004",
     "poc": [
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41",
       "https://github.com/for-A1kaid/for-A1kaid",
       "https://github.com/tanjiti/sec_profile"
     ]
@@ -109742,15 +109721,11 @@
   {
     "cve": "CVE-2025-53005",
     "poc": [
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41",
       "https://github.com/for-A1kaid/for-A1kaid"
     ]
   },
   {
-    "cve": "CVE-2025-53006",
-    "poc": [
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41"
-    ]
+    "cve": "CVE-2025-53006"
   },
   {
     "cve": "CVE-2025-53007",
@@ -124706,8 +124681,7 @@
   {
     "cve": "CVE-2025-57772",
     "poc": [
-      "https://github.com/dataease/dataease/commit/1644d81dff46272b09570fa1f4a8f83f01f37440",
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41"
+      "https://github.com/dataease/dataease/commit/1644d81dff46272b09570fa1f4a8f83f01f37440"
     ]
   },
   {
@@ -124716,7 +124690,6 @@
     "poc": [
       "https://github.com/dataease/dataease/commit/8d04e92d44e1bac9284e9e64df5afd7f96d9373c",
       "https://github.com/B1ack4sh/Blackash-CVE-2025-57773",
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41",
       "https://github.com/for-A1kaid/for-A1kaid",
       "https://github.com/nomi-sec/PoC-in-GitHub"
     ],
@@ -126276,7 +126249,6 @@
     "desc": "Dataease \u003c= 2.10.12 contains a server-side request forgery caused by insufficient filtering of the ldap parameter in the DB2 JDBC connection string, letting attackers trigger SSRF, exploit requires crafted DB2 JDBC connection string.",
     "poc": [
       "https://github.com/dataease/dataease/commit/77078658715bd85af5867afbfd5f1fcc37cf03c8",
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/tanjiti/sec_profile"
     ],
@@ -126288,7 +126260,6 @@
     "cve": "CVE-2025-58046",
     "poc": [
       "https://github.com/dataease/dataease/commit/8d04e92d44e1bac9284e9e64df5afd7f96d9373c",
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
@@ -128703,7 +128674,6 @@
     "desc": "Dataease \u003c= 2.10.12 contains a remote code execution caused by lack of JDBC URL validation in H2 data source, letting attackers execute arbitrary code via crafted JDBC configuration with remote XML resource, exploit requires attacker to control JDBC configuration.",
     "poc": [
       "https://github.com/dataease/dataease/commit/23a45e72a7abc37d5680b0a7cf691b8df378d4ef",
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/tanjiti/sec_profile"
     ],
@@ -140644,28 +140614,22 @@
   {
     "cve": "CVE-2025-62419",
     "poc": [
-      "https://github.com/dataease/dataease/commit/bb320e42bf2cf862b9c4b438c1517547b53ed67b",
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41"
+      "https://github.com/dataease/dataease/commit/bb320e42bf2cf862b9c4b438c1517547b53ed67b"
     ]
   },
   {
     "cve": "CVE-2025-62420",
     "poc": [
-      "https://github.com/dataease/dataease/commit/bb320e42bf2cf862b9c4b438c1517547b53ed67b",
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41"
+      "https://github.com/dataease/dataease/commit/bb320e42bf2cf862b9c4b438c1517547b53ed67b"
     ]
   },
   {
-    "cve": "CVE-2025-62421",
-    "poc": [
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41"
-    ]
+    "cve": "CVE-2025-62421"
   },
   {
     "cve": "CVE-2025-62422",
     "poc": [
-      "https://github.com/dataease/dataease/commit/3c52cc26c4cca1000294346cf99a84b25d38bfb2",
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41"
+      "https://github.com/dataease/dataease/commit/3c52cc26c4cca1000294346cf99a84b25d38bfb2"
     ]
   },
   {
@@ -145954,8 +145918,7 @@
     "cve": "CVE-2025-64163",
     "desc": "DataEase \u003c= 2.10.14 contains a server side request forgery caused by omission of dns:// protocol filtering in blacklist, letting attackers perform SSRF, exploit requires network access.",
     "poc": [
-      "https://github.com/dataease/dataease/commit/869b7fb8b10069ac6c326554bfa8f060a539ba85",
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41"
+      "https://github.com/dataease/dataease/commit/869b7fb8b10069ac6c326554bfa8f060a539ba85"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-64163.yaml"
@@ -145965,8 +145928,7 @@
     "cve": "CVE-2025-64164",
     "desc": "DataEase \u003c= 2.10.14 contains a JNDI injection caused by improper filtering when establishing JDBC connections to Oracle, letting attackers perform JNDI injection, exploit requires crafted input to JDBC connection.",
     "poc": [
-      "https://github.com/dataease/dataease/commit/7b68eb3dfccbbd12ec977e6320dbd3e32a7bbfe6",
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41"
+      "https://github.com/dataease/dataease/commit/7b68eb3dfccbbd12ec977e6320dbd3e32a7bbfe6"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-64164.yaml"
@@ -147320,8 +147282,7 @@
   {
     "cve": "CVE-2025-64428",
     "poc": [
-      "https://github.com/dataease/dataease/commit/b7e585c1cc3fc2b73cb289b8680b4b3914be3d53",
-      "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41"
+      "https://github.com/dataease/dataease/commit/b7e585c1cc3fc2b73cb289b8680b4b3914be3d53"
     ]
   },
   {
