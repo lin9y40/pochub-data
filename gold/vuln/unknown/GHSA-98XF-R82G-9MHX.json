@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-98XF-R82G-9MHX",
-  "content_hash": "e40c11c1cadde8edfd519ce1e3fbffac5238b0938322e74852baf0fa62c1bfa7",
+  "content_hash": "c13551df7d7b93a8c7b2ec2b7940a9cc5637420370ed7cdd6548ebd9a5c154af",
   "ids": {
     "ghsa": [
       "GHSA-98XF-R82G-9MHX"
@@ -11,10 +11,10 @@
   "poc_observed": "2026-09-30",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "unknown",
-    "maturity_level": -1,
+    "max_maturity": "poc",
+    "maturity_level": 3,
     "counts": {
-      "unknown": 1
+      "poc": 1
     },
     "buckets": {
       "poc": 1
@@ -22,7 +22,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": false,
+      "has_poc": true,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -52,7 +52,7 @@
       "aid": "repo:github.com/decker757/cs440-langgraph-nosql-demo",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/decker757/cs440-langgraph-nosql-demo",
       "title": "cs440-langgraph-nosql-demo",
@@ -60,7 +60,7 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"

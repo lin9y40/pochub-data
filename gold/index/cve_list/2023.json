@@ -15744,7 +15744,6 @@
     "cve": "CVE-2023-22499",
     "poc": [
       "https://github.com/denoland/deno/pull/17392",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214",
       "https://github.com/Live-Hack-CVE/CVE-2023-22499"
     ]
   },
@@ -37381,15 +37380,13 @@
   {
     "cve": "CVE-2023-28445",
     "poc": [
-      "https://github.com/denoland/deno/pull/18395",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
+      "https://github.com/denoland/deno/pull/18395"
     ]
   },
   {
     "cve": "CVE-2023-28446",
     "poc": [
-      "https://github.com/denoland/deno/blob/7d13d65468c37022f003bb680dfbddd07ea72173/runtime/js/40_process.js#L175",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
+      "https://github.com/denoland/deno/blob/7d13d65468c37022f003bb680dfbddd07ea72173/runtime/js/40_process.js#L175"
     ]
   },
   {
@@ -53196,10 +53193,7 @@
     ]
   },
   {
-    "cve": "CVE-2023-33966",
-    "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
-    ]
+    "cve": "CVE-2023-33966"
   },
   {
     "cve": "CVE-2023-33967",
@@ -85642,6 +85636,7 @@
   },
   {
     "cve": "CVE-2023-45866",
+    "desc": "Exploits Tested in Mi A2 Lite and Realme 2 pro",
     "poc": [
       "http://seclists.org/fulldisclosure/2023/Dec/9",
       "http://seclists.org/fulldisclosure/2023/Dec/7",
@@ -87435,6 +87430,7 @@
   },
   {
     "cve": "CVE-2023-46298",
+    "desc": "x-middleware exploit for next.js CVE-2023–46298 cache poisoning and CVE-2025-29927 bypass",
     "poc": [
       "https://github.com/vercel/next.js/issues/45301",
       "https://github.com/vercel/next.js/pull/54732",

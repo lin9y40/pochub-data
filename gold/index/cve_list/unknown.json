@@ -749,6 +749,13 @@
     ]
   },
   {
+    "cve": "GHSA-3X82-QQ72-G4P3",
+    "desc": "GeoServer before 2.27.7, 2.28.x before 2.28.6 and 3.0.x before 3.0.2 with the wps and wps-download extensions installed contains a server-side request forgery caused by unvalidated Capabilities URL fetching in the gs:DownloadMap and gs:DownloadAnimation processes, letting unauthenticated attackers make GeoServer send requests to arbitrary hosts.",
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-120701.yaml"
+    ]
+  },
+  {
     "cve": "GHSA-42M5-3R2P-WR92",
     "desc": "Monsta FTP = 2.11 contains an unrestricted file upload vulnerability caused by lack of authentication on file uploads, letting unauthenticated attackers execute arbitrary code by uploading crafted files.",
     "nuclei": [
@@ -1489,6 +1496,13 @@
     "desc": "A server-side request forgery vulnerability in the SAML component of Ivanti Connect Secure (9.x, 22.x) and Ivanti Policy Secure (9.x, 22.x) and Ivanti Neurons for ZTA allows an attacker to access certain restricted resources without authentication.",
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2024/CVE-2024-21893.yaml"
+    ]
+  },
+  {
+    "cve": "GHSA-5V3X-F56F-2XM8",
+    "desc": "GeoServer before 2.27.7, 2.28.x before 2.28.6 and 3.0.x before 3.0.2 with the GDAL extension and native GDAL installed contains a server-side request forgery caused by the WPS GeoTIFF input decoder offering inline raster input to every registered format, letting unauthenticated attackers supply a GDAL VRT document declared as image/tiff whose /vsicurl/ source is fetched by native GDAL without URL checks.",
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-120706.yaml"
     ]
   },
   {
@@ -5687,6 +5701,13 @@
     "desc": "Parse Server before 8.6.101 and versions 9.0.0 through 9.10.4-alpha.3 on MongoDB permit clients without a master or maintenance key to delete records in the internal _SCHEMA collection, removing class schemas and their access controls.",
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-116165.yaml"
+    ]
+  },
+  {
+    "cve": "GHSA-QMGX-J96G-4428",
+    "desc": "Apache CXF before 4.0.4, 3.6.3 and 3.5.8 allowed unauthenticated attackers to read local files and reach internal services by injecting a xop:Include element with a file:// or http:// URI inside a MTOM SOAP body, which the server resolved during JAXB unmarshalling and returned base64-encoded in the SOAP fault.",
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2024/CVE-2024-28752.yaml"
     ]
   },
   {

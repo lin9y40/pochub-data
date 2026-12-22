@@ -1690,7 +1690,7 @@
   },
   {
     "cve": "CVE-2026-0920",
-    "desc": "Creating a Wordpress Admin User",
+    "desc": "The LA-Studio Element Kit for Elementor plugin for WordPress is vulnerable to Unauthenticated Administrative User Creation in all versions up to, and including, 1.5.6.3. This is due to the ajax_register_handle function not restricting what user roles a user can register with. An unauthenticated attacker can supply the lakit_bkrole parameter during registration to gain administrator access to the site.",
     "poc": [
       "https://github.com/Dx3iZ/CVE-2026-0920",
       "https://github.com/Galaxy-sc/CVE-2026-0920-WordPress-LA-Studio-Exploit",
@@ -1698,6 +1698,9 @@
       "https://github.com/K3ysTr0K3R/CVE-2026-0920",
       "https://github.com/katranSefa/CVE-2026-0920",
       "https://github.com/Nxploited/CVE-2026-0920-"
+    ],
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-0920.yaml"
     ],
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/0761a805906f82851ce908bb5ca4b3bec9bdccaa/nuclei-templates/2026/CVE-2026-0920-lastudio_element_kit-65ebc744-6cc2-47ce-b225-81820e49d59c.yaml"
@@ -2511,8 +2514,12 @@
   },
   {
     "cve": "CVE-2026-100382",
+    "desc": "Wikimedia MediaWiki's ExternalData Extension before 3.7 contains an OS command injection vulnerability due to improper neutralization of special elements in OS commands. The #get_program_data parser function uses a case-sensitive override check that can be bypassed by supplying Command= (capital C) instead of command=, allowing attacker-controlled values to reach EDConnectorExe which executes them via Shell::command(). The action=parse API endpoint requires only the read permission, granted to anonymous users by default.",
     "poc": [
       "https://github.com/nth347/mediawiki-CVE-2026-100382"
+    ],
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-100382.yaml"
     ]
   },
   {
@@ -6569,7 +6576,7 @@
   },
   {
     "cve": "CVE-2026-101767",
-    "desc": "CVE-2026-101767",
+    "desc": "Oracle Application Object Library 12.2.3-12.2.15 contains a remote code execution caused by an unauthenticated network access via HTTP, allowing attackers to fully compromise the application.",
     "poc": [
       "https://github.com/0xBlackash/CVE-2026-101767",
       "https://github.com/achrafzaryouh/CVE-2026-101767",
@@ -6577,6 +6584,9 @@
       "https://github.com/seck19/CVE-2026-101767-POC",
       "https://github.com/shivrajem/ebs-cve-2026-101767-check",
       "https://github.com/t3chnorv/CVE-2026-101767"
+    ],
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-101767.yaml"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-101767/poc.py"
@@ -12754,8 +12764,7 @@
     "cve": "CVE-2026-103473",
     "poc": [
       "https://github.com/denoland/deno/blob/0c071246a412575e07423263404a5d13e7ed6aa2/ext/node/polyfills/internal/child_process.ts#L1499",
-      "https://github.com/denoland/deno/pull/36772",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
+      "https://github.com/denoland/deno/pull/36772"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-103473/poc.py"
@@ -16931,6 +16940,7 @@
     "cve": "CVE-2026-104935",
     "desc": "Ivanti Connect Secure VPN appliances contain an authentication bypass vulnerability in how the appliance routes requests from front- and back-end processes to CGI script handlers. The URL path is used to determine whether a request is allowed (welcome.cgi is public), while the X-DSCGI-PATH header determines the actual destination of the request. An attacker can send a request to the unauthenticated welcome.cgi endpoint with an X-DSCGI-PATH header pointing to an authenticated CGI script such as wu.cgi, bypassing authentication entirely. This vulnerability is chained with a file write race condition in wu.cgi and a privilege escalation via dsinvoked DSCache trust to achieve unauthenticated root-level remote code execution.",
     "poc": [
+      "https://github.com/0x45dd/CVE-2026-104935",
       "https://github.com/0x45dd/ivanti-cve-2026-104935-check",
       "https://github.com/Bluefire-Redteam-Cybersecurity/bluefire-ivanti-ics-guard",
       "https://github.com/CompleteTech-Security/ivanti-connect-secure-cve-2026-104935-check",
@@ -55322,6 +55332,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-115972",
+    "desc": "Faveo Helpdesk up to 2.0.3 exposes ticket status change endpoints without authentication, allowing unauthenticated attackers to modify ticket status via /show/change-status/{status}/{id} and /show/close/{id}.",
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-115972.yaml"
+    ]
+  },
+  {
     "cve": "CVE-2026-11598",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/0761a805906f82851ce908bb5ca4b3bec9bdccaa/nuclei-templates/2026/CVE-2026-11598-shortcodify-55ba8d6a-df38-4e24-afa4-6f82cb318c6b.yaml"
@@ -69833,6 +69850,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-120701",
+    "desc": "GeoServer before 2.27.7, 2.28.x before 2.28.6 and 3.0.x before 3.0.2 with the wps and wps-download extensions installed contains a server-side request forgery caused by unvalidated Capabilities URL fetching in the gs:DownloadMap and gs:DownloadAnimation processes, letting unauthenticated attackers make GeoServer send requests to arbitrary hosts.",
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-120701.yaml"
+    ]
+  },
+  {
     "cve": "CVE-2026-120705",
     "desc": "This module chains five vulnerabilities in GeoServer to execute an\n          arbitrary command without authentication. An overlong WFS stored-query\n          identifier discloses the GeoServer data-directory path. A prefixed WFS\n          service name then bypasses operation security and creates a stored query\n          whose deferred XInclude directives disclose the active remember-me key\n          and the enabled default administrator's password digest. Those values\n          forge an administrator remember-me cookie. The resulting session uploads\n          a crafted HSQLDB database, registers it as a JDBC user-group service, and\n          triggers Java deserialization from an OTHER column.\n\n          The payload invokes /bin/sh, so the target must be Linux. The default\n          administrator must be enabled in the default file user service, and the\n          encoded command is limited to printable ASCII. GeoServer 2.27.6 and\n          earlier, 2.28.0 through 2.28.5, and 3.0.0 through 3.0.1 are affected.\n          Versions 2.27.7, 2.28.6, and 3.0.2 contain the coordinated fixes. The\n          complete chain is supported on GeoServer 3.0.0 and 3.0.1. In the\n          official 2.27.6 and 2.28.5 images, GeoTools rejects the expanded stored\n          query while encoding the disclosure response, so this module stops\n          before session forgery or command execution on those default images.",
     "poc": [
@@ -69846,6 +69870,13 @@
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/geoserver_wfs_hsqldb_unauth_rce.rb"
+    ]
+  },
+  {
+    "cve": "CVE-2026-120706",
+    "desc": "GeoServer before 2.27.7, 2.28.x before 2.28.6 and 3.0.x before 3.0.2 with the GDAL extension and native GDAL installed contains a server-side request forgery caused by the WPS GeoTIFF input decoder offering inline raster input to every registered format, letting unauthenticated attackers supply a GDAL VRT document declared as image/tiff whose /vsicurl/ source is fetched by native GDAL without URL checks.",
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-120706.yaml"
     ]
   },
   {
@@ -87560,8 +87591,12 @@
   },
   {
     "cve": "CVE-2026-126751",
+    "desc": "Retool Self-Hosted versions 3.253.0 before 3.253.19, 3.254.0 before 3.284.12 and 3.285.0 before 3.300.4 contain a DOM-based cross-site scripting (XSS) vulnerability in the custom component collections iframe handler. The postMessage event listener in custom-component-collections.html accepts messages from any origin without validation and dynamically imports the received code via data:text/javascript URLs, allowing arbitrary JavaScript execution in the Retool instance origin context.",
     "poc": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/vulnerabilities/other/voyager-lfi.yaml"
+    ],
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/vulnerabilities/retool/retool-postmessage-xss.yaml"
     ]
   },
   {
@@ -98789,8 +98824,9 @@
   },
   {
     "cve": "CVE-2026-131524",
-    "desc": "Detection-only per-CVE triage for Cisco ASA/FTD CVE-2026-131524 (CVSS 10.0, exploited, CISA KEV due 2026-12-19) plus SSL VPN siblings CVE-2026-131525/26/27/29. September builds close the 10.0 only; December builds close all five; affected hot fixes above the fixed number grade VULNERABLE.",
+    "desc": "Defensive research on Cisco ASA/FTD CVE-2026-131524 covering SSL VPN security, NGFW vulnerability assessment, Microsoft Sentinel and Defender XDR threat hunting, patch validation, and incident response.",
     "poc": [
+      "https://github.com/donxud/Cisco-ASA-FTD-CVE-2026-131524-Defensive-Playbook",
       "https://github.com/foxcornlab/cisco-asa-ftd-scanner",
       "https://github.com/MrMusaaa/cve-2026-131524-recon",
       "https://github.com/pjcampbe11/asaftd-vpn-detection",
@@ -103090,6 +103126,10 @@
   },
   {
     "cve": "CVE-2026-133410",
+    "desc": "PoC \u0026 write-up: unauthenticated stored XSS via VenoBox gallery title in Majestic Support \u003c= 1.2.5 (CVE-2026-133410, CWE-79)",
+    "poc": [
+      "https://github.com/hjkim-secutest/majestic-support-venobox-xss-poc"
+    ],
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/0761a805906f82851ce908bb5ca4b3bec9bdccaa/nuclei-templates/2026/CVE-2026-133410-majestic_support-c7bc9e8a-5763-4cc4-8514-9159a2680372.yaml"
     ]
@@ -124169,8 +124209,7 @@
     "desc": "Proof of Concept for CVE-2026-140123",
     "poc": [
       "https://github.com/dgtlmoon/changedetection.io/commit/402e799e18d1196ab6c333602a2bcaae4957ca23",
-      "https://github.com/begzaad/CVE-2026-140123-poc",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
+      "https://github.com/begzaad/CVE-2026-140123-poc"
     ]
   },
   {
@@ -128262,16 +128301,10 @@
     ]
   },
   {
-    "cve": "CVE-2026-142280",
-    "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
-    ]
+    "cve": "CVE-2026-142280"
   },
   {
-    "cve": "CVE-2026-142281",
-    "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
-    ]
+    "cve": "CVE-2026-142281"
   },
   {
     "cve": "CVE-2026-142282",
@@ -128714,6 +128747,7 @@
     "cve": "CVE-2026-142383",
     "desc": "Fortinet FortiWeb 7.2.12, 7.4.10 through 7.4.13, 7.6.5 through 7.6.9, and 8.0.2 through 8.0.5 allow an unauthenticated client to bypass the GUI API authentication guard through path confusion and forged request headers.",
     "poc": [
+      "https://github.com/0x45dd/CVE-2026-142383",
       "https://github.com/0xBlackash/CVE-2026-142383",
       "https://github.com/achrafzaryouh/CVE-2026-142383",
       "https://github.com/ansonhsu-ai/fortiweb-cve-2026-142383-ste",
@@ -130003,6 +130037,7 @@
       "https://github.com/Nancy521926/IISHotFixer",
       "https://github.com/navid-alizadeh-v/Velociraptor-NemesIIS-Inventory",
       "https://github.com/NCBrady/NemesIIS",
+      "https://github.com/nemesiis-cve/nemesiis-cve-2026-142748-Patch",
       "https://github.com/nemesiis-patch/nemesiis-cve-2026-142748-Patch",
       "https://github.com/nemo1991/CVE-2026-142748",
       "https://github.com/NinjaMinjax/CVE-2026-142748-NemesIIS-Win2012R2-Fix",
@@ -130370,6 +130405,7 @@
       "https://github.com/FuckYourAndroid/CVE-2026-143204",
       "https://github.com/hashgraph-online/cve-2026-143204-linux-kernel-use-after-rebirth",
       "https://github.com/Ki123e/143204",
+      "https://github.com/lzg134679/IQOO11Pro-root-unlock_bl",
       "https://github.com/mingyu0401/CVE-2026-143204-WinPad",
       "https://github.com/Mrqjj/uar-CVE-2026-143204",
       "https://github.com/muling0721/CVE-2026-143204-kernel4.19",
@@ -130496,6 +130532,8 @@
       "https://github.com/mc493/kshield",
       "https://github.com/mingyu0401/CVE-2026-143466-6.12.81",
       "https://github.com/wnstify/cve-2026-143466-addrform-block",
+      "https://github.com/xplicit-dev/CVE-2026-143466-UAR-Android",
+      "https://github.com/xplicit-dev/RebirthRoot",
       "https://github.com/ylh440104/UAR-Android-CVE-2026-143466"
     ]
   },
@@ -143811,10 +143849,7 @@
     ]
   },
   {
-    "cve": "CVE-2026-150446",
-    "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
-    ]
+    "cve": "CVE-2026-150446"
   },
   {
     "cve": "CVE-2026-150447",
@@ -144231,10 +144266,7 @@
     ]
   },
   {
-    "cve": "CVE-2026-150638",
-    "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
-    ]
+    "cve": "CVE-2026-150638"
   },
   {
     "cve": "CVE-2026-15064",
@@ -144553,10 +144585,7 @@
     ]
   },
   {
-    "cve": "CVE-2026-150762",
-    "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
-    ]
+    "cve": "CVE-2026-150762"
   },
   {
     "cve": "CVE-2026-150769",
@@ -150359,6 +150388,20 @@
     ]
   },
   {
+    "cve": "CVE-2026-156441",
+    "desc": "Detection-only triage for Quantum CatDV Server CVE-2026-156441 (9.1 unauthenticated admin account creation) and CVE-2026-156442 (7.7 SQL injection), both exploited Dec 2026, fixed 10.8.1",
+    "poc": [
+      "https://github.com/foxcornlab/catdv-scanner"
+    ]
+  },
+  {
+    "cve": "CVE-2026-156442",
+    "desc": "Detection-only triage for Quantum CatDV Server CVE-2026-156441 (9.1 unauthenticated admin account creation) and CVE-2026-156442 (7.7 SQL injection), both exploited Dec 2026, fixed 10.8.1",
+    "poc": [
+      "https://github.com/foxcornlab/catdv-scanner"
+    ]
+  },
+  {
     "cve": "CVE-2026-15645",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/0761a805906f82851ce908bb5ca4b3bec9bdccaa/nuclei-templates/2026/CVE-2026-15645-powerkit-5b33aa60-ac20-42c3-a3ab-b29ddfe2284a.yaml"
@@ -150423,6 +150466,16 @@
     "desc": "Daptin auth bypass (CVE-2026-156554, CRITICAL): unauthenticated Olric cache listener on 0.0.0.0. Differential: vuln exposes, fixed loopback-only. Includes lab, PoC, exploit.",
     "poc": [
       "https://github.com/googlesky/CVE-2026-156554"
+    ]
+  },
+  {
+    "cve": "CVE-2026-156569",
+    "desc": "Webmin through 2.680 contains an authentication bypass caused by whitespace field injection in miniserv's full PAM conversation login, allowing unauthenticated attackers to gain root sessions and run OS commands.",
+    "poc": [
+      "https://github.com/0x45dd/CVE-2026-156569"
+    ],
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-156569.yaml"
     ]
   },
   {
@@ -150606,6 +150659,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-156964",
+    "desc": "Khoj insecure default VNC (CVE-2026-156964, CRITICAL): VNC on 0.0.0.0 with hard-coded password, root RCE. Differential: vuln exposes, fixed loopback. Includes lab, PoC, exploit.",
+    "poc": [
+      "https://github.com/googlesky/CVE-2026-156964"
+    ]
+  },
+  {
     "cve": "CVE-2026-15697",
     "poc": [
       "https://github.com/svgdotjs/svg.js/issues/1343",
@@ -150661,6 +150721,13 @@
     "cve": "CVE-2026-15703",
     "poc": [
       "https://github.com/Wut-sys/cve/issues/1"
+    ]
+  },
+  {
+    "cve": "CVE-2026-157031",
+    "desc": "Redis Commander missing auth (CVE-2026-157031, CRITICAL): SSO-only config disables all auth. Differential: vuln unauth, fixed enforced. Includes lab, PoC, exploit.",
+    "poc": [
+      "https://github.com/googlesky/CVE-2026-157031"
     ]
   },
   {
@@ -170927,16 +170994,10 @@
     ]
   },
   {
-    "cve": "CVE-2026-22863",
-    "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
-    ]
+    "cve": "CVE-2026-22863"
   },
   {
-    "cve": "CVE-2026-22864",
-    "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
-    ]
+    "cve": "CVE-2026-22864"
   },
   {
     "cve": "CVE-2026-22865",
@@ -180458,8 +180519,7 @@
     "cve": "CVE-2026-25527",
     "desc": "changedetection.io \u003c= 0.53.9 contains a path traversal caused by improper validation of the 'group' parameter in /static/\u003cgroup\u003e/\u003cfilename\u003e route, letting unauthenticated attackers read local application source files.",
     "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/commit/9d38b4517364831889b5b0d7b3465fd060403fd4",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
+      "https://github.com/dgtlmoon/changedetection.io/commit/9d38b4517364831889b5b0d7b3465fd060403fd4"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-25527.yaml"
@@ -186199,8 +186259,7 @@
   {
     "cve": "CVE-2026-27190",
     "poc": [
-      "https://github.com/denoland/deno/commit/9132ad958c83a0d0b199de12b69b877f63edab4c",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
+      "https://github.com/denoland/deno/commit/9132ad958c83a0d0b199de12b69b877f63edab4c"
     ]
   },
   {
@@ -188162,8 +188221,7 @@
     "cve": "CVE-2026-27645",
     "desc": "changedetection.io \u003c 0.54.1 contains a stored XSS caused by unescaped reflection of UUID path parameter in RSS single-watch endpoint, letting remote attackers execute JavaScript in victim's browser, exploit requires victim to visit crafted URL.",
     "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/commit/a385c89abf44b52fcfa20c7c6a6dd3047c4c1eb5",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
+      "https://github.com/dgtlmoon/changedetection.io/commit/a385c89abf44b52fcfa20c7c6a6dd3047c4c1eb5"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-27645.yaml"
@@ -188294,8 +188352,7 @@
   {
     "cve": "CVE-2026-27696",
     "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/commit/fe7aa38c651d73fe5f41ce09855fa8f97193747b",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
+      "https://github.com/dgtlmoon/changedetection.io/commit/fe7aa38c651d73fe5f41ce09855fa8f97193747b"
     ]
   },
   {
@@ -189514,6 +189571,7 @@
   },
   {
     "cve": "CVE-2026-27978",
+    "desc": "Some Proof-of-Concept (POCs) for CVE-2025-29927, CVE-2026-27978, and CVE-2026-29057 in Next.js.",
     "poc": [
       "https://github.com/vercel/next.js/commit/a27a11d78e748a8c7ccfd14b7759ad2b9bf097d8",
       "https://github.com/Nayekah/Next.js-Proof-of-Concept",
@@ -193574,8 +193632,7 @@
     "cve": "CVE-2026-29038",
     "desc": "changedetection.io before 0.54.4 contains a reflected cross-site scripting vulnerability in the /rss/tag/ endpoint. The tag_uuid path parameter is returned unescaped in the \"Tag with UUID ... not found\" 404 response, which Flask serves as text/html. The RSS access token needed for the request is shown on the home page when no UI password is set.",
     "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/commit/ec7d56f85d1e9690fca7cb4711c1fb20dffec780",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
+      "https://github.com/dgtlmoon/changedetection.io/commit/ec7d56f85d1e9690fca7cb4711c1fb20dffec780"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-29038.yaml"
@@ -193584,8 +193641,7 @@
   {
     "cve": "CVE-2026-29039",
     "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/commit/417d57e5749441e4be9acc4010369bded805d66f",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
+      "https://github.com/dgtlmoon/changedetection.io/commit/417d57e5749441e4be9acc4010369bded805d66f"
     ]
   },
   {
@@ -193713,6 +193769,7 @@
   },
   {
     "cve": "CVE-2026-29057",
+    "desc": "Some Proof-of-Concept (POCs) for CVE-2025-29927, CVE-2026-27978, and CVE-2026-29057 in Next.js.",
     "poc": [
       "https://github.com/vercel/next.js/commit/dc98c04f376c6a1df76ec3e0a2d07edf4abdabd6",
       "https://github.com/learnerxuan/CVE-2026-29057-POC",
@@ -193785,8 +193842,7 @@
   {
     "cve": "CVE-2026-29065",
     "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/commit/1d7d812eb0faab37042246e2fbce04f29bb1b3aa",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
+      "https://github.com/dgtlmoon/changedetection.io/commit/1d7d812eb0faab37042246e2fbce04f29bb1b3aa"
     ]
   },
   {
@@ -201762,10 +201818,7 @@
     ]
   },
   {
-    "cve": "CVE-2026-32260",
-    "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
-    ]
+    "cve": "CVE-2026-32260"
   },
   {
     "cve": "CVE-2026-32261",
@@ -211235,8 +211288,7 @@
   {
     "cve": "CVE-2026-33981",
     "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/commit/65517a9c74a0cbe1a4661314470b28131ef5557f",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
+      "https://github.com/dgtlmoon/changedetection.io/commit/65517a9c74a0cbe1a4661314470b28131ef5557f"
     ]
   },
   {
@@ -217129,10 +217181,7 @@
     ]
   },
   {
-    "cve": "CVE-2026-35490",
-    "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
-    ]
+    "cve": "CVE-2026-35490"
   },
   {
     "cve": "CVE-2026-35491",
@@ -234671,10 +234720,7 @@
     ]
   },
   {
-    "cve": "CVE-2026-41895",
-    "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
-    ]
+    "cve": "CVE-2026-41895"
   },
   {
     "cve": "CVE-2026-41896",
@@ -240227,6 +240273,7 @@
       "https://github.com/lkeld/CVE-2026-43499-poc",
       "https://github.com/lsteiner13/ghostlock-70pus7906",
       "https://github.com/LuckyEnough-Z/NOH-AN00-temp-root-magisk",
+      "https://github.com/lzg134679/IQOO11Pro-root-unlock_bl",
       "https://github.com/MaheshSharan/CVE-2026-43499-T3_Ultra",
       "https://github.com/maulanasdqn/ghostlock-honor-brpnx1",
       "https://github.com/Meowkis/tcp-zerocopy-sm",
@@ -240260,6 +240307,7 @@
       "https://github.com/pimpamebanihah/cve-2026-43499-app.s0",
       "https://github.com/pimpamebanihah/cve-2026-43499-app.so",
       "https://github.com/poisongod/BakaSU-PostLock",
+      "https://github.com/prada101010/ghostlock-k419-adapter",
       "https://github.com/PRTS168/nubia-Z40Pro-temproot",
       "https://github.com/pubglite55/findn2-ksu-chain",
       "https://github.com/qq37836064-bit/vivo-x90-root",
@@ -241321,7 +241369,6 @@
   {
     "cve": "CVE-2026-43891",
     "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19",
       "https://github.com/pocket-id/pocket-id/security/advisories/GHSA-q4xm-p75h-h9p3"
     ]
   },
@@ -245312,10 +245359,7 @@
     ]
   },
   {
-    "cve": "CVE-2026-44726",
-    "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
-    ]
+    "cve": "CVE-2026-44726"
   },
   {
     "cve": "CVE-2026-44727",
@@ -262937,16 +262981,10 @@
     ]
   },
   {
-    "cve": "CVE-2026-49401",
-    "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
-    ]
+    "cve": "CVE-2026-49401"
   },
   {
-    "cve": "CVE-2026-49402",
-    "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
-    ]
+    "cve": "CVE-2026-49402"
   },
   {
     "cve": "CVE-2026-49405",
@@ -262957,10 +262995,7 @@
     ]
   },
   {
-    "cve": "CVE-2026-49406",
-    "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
-    ]
+    "cve": "CVE-2026-49406"
   },
   {
     "cve": "CVE-2026-49407",
@@ -262981,10 +263016,7 @@
     ]
   },
   {
-    "cve": "CVE-2026-49411",
-    "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
-    ]
+    "cve": "CVE-2026-49411"
   },
   {
     "cve": "CVE-2026-49413",
@@ -263023,8 +263055,7 @@
   {
     "cve": "CVE-2026-49440",
     "poc": [
-      "https://github.com/denoland/deno/pull/34391",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
+      "https://github.com/denoland/deno/pull/34391"
     ]
   },
   {
@@ -264102,10 +264133,7 @@
     ]
   },
   {
-    "cve": "CVE-2026-49859",
-    "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
-    ]
+    "cve": "CVE-2026-49859"
   },
   {
     "cve": "CVE-2026-4986",
@@ -264114,10 +264142,7 @@
     ]
   },
   {
-    "cve": "CVE-2026-49860",
-    "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
-    ]
+    "cve": "CVE-2026-49860"
   },
   {
     "cve": "CVE-2026-49861",
@@ -264513,10 +264538,7 @@
     ]
   },
   {
-    "cve": "CVE-2026-49983",
-    "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
-    ]
+    "cve": "CVE-2026-49983"
   },
   {
     "cve": "CVE-2026-49984",
@@ -266070,6 +266092,7 @@
     "cve": "CVE-2026-50522",
     "desc": "Microsoft SharePoint Server 2016, 2019 and Subscription Edition contain a deserialization of untrusted data vulnerability that allows an unauthenticated attacker to execute code over a network.",
     "poc": [
+      "https://github.com/0x45dd/CVE-2026-50522",
       "https://github.com/4minx/CVE-2026-50522",
       "https://github.com/ChPratik/CVE-2026-50522",
       "https://github.com/darses/CVE-2026-50522",
@@ -269365,30 +269388,34 @@
   },
   {
     "cve": "CVE-2026-51994",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) run against loopback canaries in 74 stable releases, 0.1.32 to 0.18.1; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote/security/advisories",
-      "https://github.com/playb0t/mcp-remote-oauth-security/blob/v1.0.1/advisories/F-11-sse-token-origin-scope.md"
+      "https://github.com/playb0t/mcp-remote-oauth-security"
     ]
   },
   {
     "cve": "CVE-2026-51995",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) run against loopback canaries in 74 stable releases, 0.1.32 to 0.18.1; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote/security/advisories",
-      "https://github.com/playb0t/mcp-remote-oauth-security/blob/v1.0.1/advisories/F-11-sse-token-origin-scope.md"
+      "https://github.com/playb0t/mcp-remote-oauth-security"
     ]
   },
   {
     "cve": "CVE-2026-51996",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) run against loopback canaries in 74 stable releases, 0.1.32 to 0.18.1; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote/security/advisories",
-      "https://github.com/playb0t/mcp-remote-oauth-security/blob/v1.0.1/advisories/F-11-sse-token-origin-scope.md"
+      "https://github.com/playb0t/mcp-remote-oauth-security"
     ]
   },
   {
     "cve": "CVE-2026-51997",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) run against loopback canaries in 74 stable releases, 0.1.32 to 0.18.1; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote/security/advisories",
-      "https://github.com/playb0t/mcp-remote-oauth-security/blob/v1.0.1/advisories/F-11-sse-token-origin-scope.md"
+      "https://github.com/playb0t/mcp-remote-oauth-security"
     ]
   },
   {
@@ -269399,9 +269426,10 @@
   },
   {
     "cve": "CVE-2026-52001",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) run against loopback canaries in 74 stable releases, 0.1.32 to 0.18.1; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote/security/advisories",
-      "https://github.com/playb0t/mcp-remote-oauth-security/blob/v1.0.1/advisories/F-11-sse-token-origin-scope.md"
+      "https://github.com/playb0t/mcp-remote-oauth-security"
     ]
   },
   {
@@ -271650,7 +271678,7 @@
   },
   {
     "cve": "CVE-2026-53266",
-    "desc": "Tracking CVE-2026-53266, the Linux kernel ebtables SNAT ARP-rewrite page-cache write",
+    "desc": "Emergency Zero-Downtime Linux Kernel Defense \u0026 Attack-Surface Disarmer. Active hotpatching for CVE-2026-143466 (Use-After-Rebirth), CVE-2026-98432 (MPTCP RCE), CVE-2024-1086, CVE-2026-53266 \u0026 Seccomp sandboxing.",
     "poc": [
       "https://github.com/mc493/kshield",
       "https://github.com/suominen/CVE-2026-53266"
@@ -283519,10 +283547,7 @@
     ]
   },
   {
-    "cve": "CVE-2026-55517",
-    "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
-    ]
+    "cve": "CVE-2026-55517"
   },
   {
     "cve": "CVE-2026-55518",
@@ -298035,6 +298060,13 @@
     "cve": "CVE-2026-59483",
     "poc": [
       "https://github.com/daehyuh/CVE-2026-59483"
+    ]
+  },
+  {
+    "cve": "CVE-2026-59490",
+    "desc": "Servidor MCP Streamable HTTP com teto de sessões configurável, expiração por ociosidade, vida máxima, despejo auditado e métrica de sessão ativa (CVE-2026-59490).",
+    "poc": [
+      "https://github.com/ManoelVictorD/sessao-com-prazo-mcp"
     ]
   },
   {
@@ -328665,7 +328697,7 @@
     "cve": "CVE-2026-71203",
     "desc": "changedetection.io contains an information disclosure vulnerability caused by missing authentication on the /api/v1/full-spec endpoint, letting unauthenticated clients retrieve the full OpenAPI schema, exploit requires no authentication.",
     "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19",
+      "https://github.com/cipheryx/CVE-2026-71203-PoC",
       "https://github.com/Nel-droid/CVE-2026-71203-PoC"
     ],
     "nuclei": [
@@ -328676,7 +328708,7 @@
     "cve": "CVE-2026-71204",
     "desc": "PoC: changedetection.io settings blind-merge mass assignment (CVE-2026-71204, Medium 6.3)",
     "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19",
+      "https://github.com/cipheryx/CVE-2026-71204-PoC",
       "https://github.com/Nel-droid/CVE-2026-71204-PoC"
     ]
   },
@@ -328684,7 +328716,7 @@
     "cve": "CVE-2026-71205",
     "desc": "PoC: changedetection.io unlimited login brute-force, no rate limiting (CVE-2026-71205, Medium 6.5)",
     "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19",
+      "https://github.com/cipheryx/CVE-2026-71205-PoC",
       "https://github.com/Nel-droid/CVE-2026-71205-PoC"
     ]
   },
@@ -328692,6 +328724,7 @@
     "cve": "CVE-2026-71206",
     "desc": "PoC: Shiori JWT CheckToken never re-validates account state (CVE-2026-71206, High 8.2)",
     "poc": [
+      "https://github.com/cipheryx/CVE-2026-71206-PoC",
       "https://github.com/go-shiori/shiori/blob/master/internal/core/download.go",
       "https://github.com/Nel-droid/CVE-2026-71206-PoC"
     ],
@@ -331960,6 +331993,7 @@
     "cve": "CVE-2026-72585",
     "desc": "PoC: Grafana Editor role deletes protected contact points (CVE-2026-72585, Medium 6.5)",
     "poc": [
+      "https://github.com/cipheryx/CVE-2026-72585-PoC",
       "https://github.com/Nel-droid/CVE-2026-72585-PoC"
     ]
   },
@@ -386195,14 +386229,12 @@
   {
     "cve": "CVE-2026-92814",
     "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19",
       "https://github.com/geo-chen/oss/blob/main/ComfyUI.md"
     ]
   },
   {
     "cve": "CVE-2026-92815",
     "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19",
       "https://github.com/geo-chen/oss/blob/main/ComfyUI.md"
     ]
   },
@@ -393371,7 +393403,6 @@
     "cve": "CVE-2026-95656",
     "poc": [
       "https://github.com/dgtlmoon/changedetection.io/commit/71d332d5a0d3da2a0fe89a392413bf4b7d27c84e",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19",
       "https://github.com/herantong/cve/blob/main/changedetection.io_xss-visual-selector_CWE-79"
     ]
   },
@@ -393380,7 +393411,6 @@
     "poc": [
       "https://github.com/dgtlmoon/changedetection.io/commit/aac6fcfa594f17511b8ff73e5eaa4f6c33899de0",
       "https://github.com/dgtlmoon/changedetection.io/pull/4282",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19",
       "https://github.com/herantong/cve/blob/main/changedetection.io_xss-visual-selector_CWE-79"
     ]
   },
@@ -398383,6 +398413,7 @@
       "https://github.com/G4sp4rCS/CVE-2026-97798-exploit",
       "https://github.com/j0wii/CVE-2026-97798_LPE_Windows",
       "https://github.com/noname2kz/LPE_CVE-2026-97798_Research",
+      "https://github.com/rivetline-co-uk/CVE-2026-97798-faultrep-lpe-poc",
       "https://github.com/t3chnorv/CVE-2026-97798"
     ]
   },
@@ -398784,6 +398815,7 @@
       "https://github.com/MocLG/Time-My-Galaxy",
       "https://github.com/molanp/CVE-2026-98260-vivo-s60-poc",
       "https://github.com/mrlihx/galaxy-s24-e1q-dzj3-temp-root",
+      "https://github.com/mrlihx/galaxy-s24-root",
       "https://github.com/mumaosong/cve-2026-98260-app",
       "https://github.com/murordev/MuraByte",
       "https://github.com/murordev/MuraByte-pixel",

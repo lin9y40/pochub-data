@@ -580,6 +580,7 @@
   },
   {
     "cve": "CVE-2024-0230",
+    "desc": "Rust implementation of Marc Newlin's keystroke injection proof of concept (CVE-2023-45866).",
     "poc": [
       "https://github.com/0xor0ne/awesome-list",
       "https://github.com/bachkhoasoft/awesome-list-ks",
@@ -8464,6 +8465,7 @@
   },
   {
     "cve": "CVE-2024-1086",
+    "desc": "HTB OneTwoSeven full walkthrough: deterministic creds, chroot symlink escape, rewrite-rule bypass RCE, CVE-2024-1086 to root",
     "poc": [
       "https://vulncheck.com/xdb/0a100c0c61b0",
       "https://vulncheck.com/xdb/478090f824f3",
@@ -29606,6 +29608,7 @@
   },
   {
     "cve": "CVE-2024-21306",
+    "desc": "Exploit basado en vulnerabilidades criticas Bluetooth (CVE-2023-45866, CVE-2024-21306)",
     "poc": [
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/CerberusMrXi/Advanced-Bluetooth-Penetration-Testing-Tool",
@@ -35809,8 +35812,7 @@
   {
     "cve": "CVE-2024-23329",
     "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/commit/402f1e47e78ecd155b1e90f30cce424ff7763e0f",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
+      "https://github.com/dgtlmoon/changedetection.io/commit/402f1e47e78ecd155b1e90f30cce424ff7763e0f"
     ]
   },
   {
@@ -49757,7 +49759,6 @@
   {
     "cve": "CVE-2024-27931",
     "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214",
       "https://github.com/KTH-LangSec/server-side-prototype-pollution"
     ]
   },
@@ -49765,8 +49766,7 @@
     "cve": "CVE-2024-27932",
     "poc": [
       "https://github.com/denoland/deno/commit/de23e3b60b066481cc390f459497d5bef42a899b",
-      "https://github.com/denoland/deno/blob/3f4639c330a31741b0efda2f93ebbb833f4f95bc/cli/auth_tokens.rs#L89",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
+      "https://github.com/denoland/deno/blob/3f4639c330a31741b0efda2f93ebbb833f4f95bc/cli/auth_tokens.rs#L89"
     ]
   },
   {
@@ -49774,14 +49774,12 @@
     "poc": [
       "https://github.com/denoland/deno/commit/55fac9f5ead6d30996400e8597c969b675c5a22b",
       "https://github.com/denoland/deno/commit/5a91a065b882215dde209baf626247e54c21a392",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214",
       "https://github.com/leesh3288/leesh3288"
     ]
   },
   {
     "cve": "CVE-2024-27934",
     "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214",
       "https://github.com/leesh3288/leesh3288"
     ]
   },
@@ -49789,16 +49787,14 @@
     "cve": "CVE-2024-27935",
     "poc": [
       "https://github.com/denoland/deno/commit/3e9fb8aafd9834ebacd27734cea4310caaf794c6",
-      "https://github.com/denoland/deno/issues/20188",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
+      "https://github.com/denoland/deno/issues/20188"
     ]
   },
   {
     "cve": "CVE-2024-27936",
     "poc": [
       "https://github.com/denoland/deno/commit/78d430103a8f6931154ddbbe19d36f3b8630286d",
-      "https://github.com/denoland/deno/commit/7e6b94231290020b55f1d08fb03ea8132781abc5",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
+      "https://github.com/denoland/deno/commit/7e6b94231290020b55f1d08fb03ea8132781abc5"
     ]
   },
   {
@@ -52840,6 +52836,7 @@
   },
   {
     "cve": "CVE-2024-28752",
+    "desc": "Apache CXF before 4.0.4, 3.6.3 and 3.5.8 allowed unauthenticated attackers to read local files and reach internal services by injecting a xop:Include element with a file:// or http:// URI inside a MTOM SOAP body, which the server resolved during JAXB unmarshalling and returned base64-encoded in the SOAP fault.",
     "poc": [
       "https://github.com/CyberCTF/vulhub-apache-cxf-cve-2024-28752",
       "https://github.com/J1ezds/Vulnerability-Wiki-page",
@@ -52853,6 +52850,9 @@
       "https://github.com/Threekiii/CVE",
       "https://github.com/Wala-Alnozmai/SVD-Benchmark",
       "https://github.com/ytono/gcp-arcade"
+    ],
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2024/CVE-2024-28752.yaml"
     ],
     "collections": [
       "https://github.com/XiaomingX/data-cve-poc/blob/c62c25f0cb33a77767316a959df20a05cad620fe/2024/CVE-2024-28752/src/main/java/Test.java",
@@ -67020,8 +67020,7 @@
   {
     "cve": "CVE-2024-32468",
     "poc": [
-      "https://github.com/denoland/deno_doc/blob/dc556c848831d7ae48f3eff2ababc6e75eb6b73e/src/html/templates/pages/search.js#L120-L144",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
+      "https://github.com/denoland/deno_doc/blob/dc556c848831d7ae48f3eff2ababc6e75eb6b73e/src/html/templates/pages/search.js#L120-L144"
     ]
   },
   {
@@ -67078,10 +67077,7 @@
     ]
   },
   {
-    "cve": "CVE-2024-32477",
-    "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
-    ]
+    "cve": "CVE-2024-32477"
   },
   {
     "cve": "CVE-2024-32478",
@@ -67941,7 +67937,6 @@
     "poc": [
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/39628.txt",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2024/CVE-2024-32651.yaml",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19",
       "https://github.com/eetukarttunen/security-testing",
       "https://github.com/Mr-Tree-S/POC_EXP",
       "https://github.com/nomi-sec/PoC-in-GitHub",
@@ -72650,7 +72645,6 @@
     "poc": [
       "https://github.com/dgtlmoon/changedetection.io/commit/c0f000b1d1ce03733460805dbbedde445fe2c762",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2024/CVE-2024-34061.yaml",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/Nguyen-Trung-Kien/CVE"
     ],
@@ -73575,10 +73569,7 @@
     ]
   },
   {
-    "cve": "CVE-2024-34346",
-    "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
-    ]
+    "cve": "CVE-2024-34346"
   },
   {
     "cve": "CVE-2024-34347",
@@ -82737,7 +82728,6 @@
     "cve": "CVE-2024-37150",
     "poc": [
       "https://github.com/denoland/deno/commit/566adb7c0a0c0845e90a6e867a2c0ef5d2ada575",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/npm/cli/wiki/%22No-auth-for-URI,-but-auth-present-for-scoped-registry%22"
     ]
@@ -87528,7 +87518,9 @@
   },
   {
     "cve": "CVE-2024-38474",
+    "desc": "CVE-2024-38474 - analysis and detection. CVE-2024-38474 is a high-severity security vulnerability in Apache Software Foundation Apache HTTP Server, carrying a CV",
     "poc": [
+      "https://github.com/0x45dd/CVE-2024-38474",
       "https://github.com/d13-l1t3/cve-2024-38474",
       "https://github.com/dusbot/cpe2cve",
       "https://github.com/ere6u5/-containerization-security-assessment-",
@@ -142638,7 +142630,6 @@
     "desc": "changedetection.io is free, open source web page change detection software. Prior to version 0.47.5, when a WebDriver is used to fetch files, `source-file-///etc/passwd` can be used to retrieve local system files, where the more traditional `file-///etc/passwd` gets blocked. Version 0.47.5 fixes the issue.",
     "poc": [
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2024/CVE-2024-51483.yaml",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/user-attachments/files/16767988/ouch.crash.report.docx"
     ],
@@ -145386,8 +145377,7 @@
     "cve": "CVE-2024-51998",
     "poc": [
       "https://github.com/dgtlmoon/changedetection.io/commit/49bc982c697169c98b79698889fb9d26f6b3317f",
-      "https://github.com/dgtlmoon/changedetection.io/blob/e0abf0b50507a8a3d0c1d8522ab23519b3e4cdf4/changedetectionio/model/Watch.py#L11-L13",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
+      "https://github.com/dgtlmoon/changedetection.io/blob/e0abf0b50507a8a3d0c1d8522ab23519b3e4cdf4/changedetectionio/model/Watch.py#L11-L13"
     ]
   },
   {
@@ -157737,8 +157727,7 @@
   {
     "cve": "CVE-2024-56509",
     "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/commit/f7e9846c9b40a229813d19cdb66bf60fbe5e6a2a",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
+      "https://github.com/dgtlmoon/changedetection.io/commit/f7e9846c9b40a229813d19cdb66bf60fbe5e6a2a"
     ]
   },
   {

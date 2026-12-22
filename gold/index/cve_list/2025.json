@@ -29988,6 +29988,7 @@
   },
   {
     "cve": "CVE-2025-2025",
+    "desc": "🔍 Demonstrate the CVE-2025-32463 privilege-escalation flaw in sudo's chroot feature with this minimal, reproducible proof of concept environment.",
     "poc": [
       "https://github.com/9988700/CVE-2025-55182-POC-NEXTJS",
       "https://github.com/ahmed-dev-op/CVE-2025-55182",
@@ -30575,12 +30576,15 @@
   },
   {
     "cve": "CVE-2025-20700",
+    "desc": "No-dongle, no-root Bluetooth security assessment tool for wireless earbuds affected by the Airoha SDK vulnerability chain (CVE-2025-20700/20701/20702)",
     "poc": [
-      "https://github.com/SpiritualMachines/buds-audit"
+      "https://github.com/SpiritualMachines/buds-audit",
+      "https://github.com/srioo10/budcheck"
     ]
   },
   {
     "cve": "CVE-2025-20701",
+    "desc": "No-dongle, no-root Bluetooth security assessment tool for wireless earbuds affected by the Airoha SDK vulnerability chain (CVE-2025-20700/20701/20702)",
     "poc": [
       "http://seclists.org/fulldisclosure/2026/Jun/18",
       "https://github.com/SpiritualMachines/buds-audit",
@@ -32221,6 +32225,7 @@
   },
   {
     "cve": "CVE-2025-21479",
+    "desc": "This is an SELinux permissive version of the Cheese exploit also known as CVE-2025-21479 which affected the adreno kgsl on many devices including Samsung snapdragon devices",
     "poc": [
       "https://vulncheck.com/xdb/5b9d22c7580d",
       "https://vulncheck.com/xdb/eb7564623d6b",
@@ -32248,6 +32253,7 @@
       "https://github.com/linux-tools/VIVO-IQOO-Neo9-Root-Tools",
       "https://github.com/linux-tools/vivo_iqoo_neo_9_root_research_on_CVE-2025-21479",
       "https://github.com/longg66/cve-2025-21479_iqooneo7speed",
+      "https://github.com/lzg134679/IQOO11Pro-root-unlock_bl",
       "https://github.com/ma4the/omae-wa-cheese-da",
       "https://github.com/nomi-sec/PoC-in-GitHub",
       "https://github.com/packetinside/CISA_BOT",
@@ -33243,9 +33249,6 @@
   },
   {
     "cve": "CVE-2025-21620",
-    "poc": [
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
-    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2025/CVE-2025-21620/poc.py"
     ]
@@ -42309,8 +42312,7 @@
     "poc": [
       "https://github.com/denoland/deno/commit/0d1beed",
       "https://github.com/denoland/deno/commit/4f27d7cdc02e3edfb9d36275341fb8185d6e99ed",
-      "https://github.com/denoland/deno/commit/a4003a5292bd0affefad3ecb24a8732886900f67",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
+      "https://github.com/denoland/deno/commit/a4003a5292bd0affefad3ecb24a8732886900f67"
     ]
   },
   {
@@ -59874,6 +59876,7 @@
       "https://www.exploit-db.com/exploits/52124",
       "https://vulncheck.com/xdb/9d84264cafc0",
       "https://vulncheck.com/xdb/f732acfcd062",
+      "https://github.com/0x45dd/CVE-2025-29927",
       "https://github.com/0xb1lal/CVE-2025-29927",
       "https://github.com/0xcucumbersalad/cve-2025-29927",
       "https://github.com/0xh3g4z1/CVE-2025-29927-Next.js-Middleware-Authorization-Bypass",
@@ -60578,6 +60581,7 @@
   },
   {
     "cve": "CVE-2025-29937",
+    "desc": "This repository is for educational and research purposes.",
     "poc": [
       "https://github.com/yuzu-juice/CVE-2025-29927_demo"
     ]
@@ -71828,6 +71832,7 @@
       "https://github.com/ill-deed/CVE-2025-32463_illdeed",
       "https://github.com/Imahamed/SPR888-Project",
       "https://github.com/jigrit/CVE_Analysis",
+      "https://github.com/jonathan-k05/CVE-2025-32463",
       "https://github.com/junxian428/CVE-2025-32463",
       "https://github.com/justjoeyking/CVE-2025-32463",
       "https://github.com/K1tt3h/CVE-2025-32463-POC",
@@ -98095,8 +98100,7 @@
       "https://github.com/denoland/deno/commit/9d665572d3cd39f997e29e6daac7c1102fc5c04f",
       "https://github.com/denoland/deno/commit/ef315b56c26c9ef5f25284a5100d2ed525a148cf",
       "https://github.com/denoland/deno/pull/22894",
-      "https://github.com/denoland/deno/pull/29213",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214"
+      "https://github.com/denoland/deno/pull/29213"
     ]
   },
   {
@@ -98284,7 +98288,6 @@
       "https://github.com/denoland/deno/commit/2959e083912420988066a001c2b2d6732a1b562f",
       "https://github.com/denoland/deno/commit/946ccda1aa19a00c478a5e6826b75053b050d753",
       "https://github.com/denoland/deno/pull/29079",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
@@ -98292,7 +98295,6 @@
     "cve": "CVE-2025-48935",
     "poc": [
       "https://github.com/denoland/deno/commit/31a97803995bd94629528ba841b2418d3ca01860",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
@@ -108099,8 +108101,7 @@
   {
     "cve": "CVE-2025-52558",
     "poc": [
-      "https://github.com/dgtlmoon/changedetection.io/commit/3d5a544ea674cfce517adcd498877a8d760d0931",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
+      "https://github.com/dgtlmoon/changedetection.io/commit/3d5a544ea674cfce517adcd498877a8d760d0931"
     ]
   },
   {
@@ -138481,7 +138482,6 @@
       "https://github.com/denoland/deno/commit/992e998dfe436cdc9325232759af8be92f11739b",
       "https://github.com/denoland/deno/pull/30872",
       "https://github.com/dellalibera/dellalibera",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
@@ -138491,7 +138491,6 @@
       "https://github.com/denoland/deno/commit/1ab2268c0bcbf9b0468e0e36963f77f8c31c73ec",
       "https://github.com/denoland/deno/pull/30876",
       "https://github.com/dellalibera/dellalibera",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
@@ -138500,7 +138499,6 @@
     "poc": [
       "https://github.com/denoland/deno/commit/8a0990ccd37bafd8768176ca64b906ba2da2d822",
       "https://github.com/denoland/deno/pull/30818",
-      "https://github.com/denoland/deno/blob/v1.39.0/runtime/permissions/prompter.rs#L214",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
@@ -141728,8 +141726,7 @@
     "cve": "CVE-2025-62780",
     "desc": "changedetection.io \u003c= 0.50.34 contains a stored cross site scripting caused by insufficient security checks in the Watch update API, letting attackers execute arbitrary JavaScript when users preview malicious links, exploit requires user interaction",
     "poc": [
-      "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2025/CVE-2025-62780.yaml",
-      "https://github.com/dgtlmoon/changedetection.io/blob/master/changedetectionio/model/Watch.py#L19"
+      "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2025/CVE-2025-62780.yaml"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2025/CVE-2025-62780.yaml"
@@ -179381,6 +179378,7 @@
   },
   {
     "cve": "CVE-2025-9074",
+    "desc": "Proof-of-Concept exploit for CVE-2025-9074",
     "poc": [
       "https://www.exploit-db.com/exploits/52472",
       "https://github.com/0xmrsecurity/Public_Poc",
