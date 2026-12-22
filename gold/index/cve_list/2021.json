@@ -28170,7 +28170,6 @@
   },
   {
     "cve": "CVE-2021-27928",
-    "desc": "Local Privilege Escalation in polkit's pkexec (CVE-2021-4034)",
     "poc": [
       "http://packetstormsecurity.com/files/162177/MariaDB-10.2-Command-Execution.html",
       "https://www.exploit-db.com/exploits/49765",
@@ -61173,7 +61172,6 @@
   },
   {
     "cve": "CVE-2021-4032",
-    "desc": "CVE-2021-4034简单优化，以应对没有安装gcc和make的目标环境",
     "poc": [
       "https://github.com/EstamelGG/CVE-2021-4034-NoGCC"
     ]
@@ -62140,7 +62138,6 @@
   },
   {
     "cve": "CVE-2021-4035",
-    "desc": "vulnerable setup to display an attack chain of log4j CVE-2021-44228 with privilege escalation to root using the polkit exploit CVE-2021-4034",
     "poc": [
       "https://github.com/0xalwayslucky/log4j-polkit-poc"
     ]
@@ -62371,7 +62368,6 @@
   },
   {
     "cve": "CVE-2021-4043",
-    "desc": "CVE-2021-4034",
     "poc": [
       "https://github.com/gpac/gpac/commit/64a2e1b799352ac7d7aad1989bc06e7b0f2b01db",
       "https://packetstorm.news/files/id/180051",
@@ -72293,7 +72289,6 @@
   },
   {
     "cve": "CVE-2021-42550",
-    "desc": "Fastest filesystem scanner for log4shell (CVE-2021-44228, CVE-2021-45046) and other vulnerable (CVE-2017-5645, CVE-2019-17571, CVE-2022-23305, CVE-2022-23307 ... ) instances of log4j library. Excellent performance and low memory footprint.",
     "poc": [
       "http://seclists.org/fulldisclosure/2022/Jul/11",
       "http://packetstormsecurity.com/files/167794/Open-Xchange-App-Suite-7.10.x-Cross-Site-Scripting-Command-Injection.html",
@@ -80987,7 +80982,6 @@
   },
   {
     "cve": "CVE-2021-4428",
-    "desc": "PoC RCE Log4j CVE-2021-4428 para pruebas",
     "poc": [
       "https://github.com/what3words/wordpress-autosuggest-plugin/commit/dd59cbac5f86057d6a73b87007c08b8bfa0c32ac",
       "https://github.com/what3words/wordpress-autosuggest-plugin/pull/20",
@@ -83889,7 +83883,7 @@
   },
   {
     "cve": "CVE-2021-45105",
-    "desc": "Rapidly scan filesystems for Java programs potentially vulnerable to Log4Shell (CVE-2021-44228) or \"that Log4j JNDI exploit\" by inspecting the class paths inside files",
+    "desc": "Log4j self-referential lookups cause uncontrolled recursion and DoS. Fixed in 2.17.0. Differential: recursion on vuln, rejected on fixed",
     "poc": [
       "https://packetstorm.news/files/id/165632",
       "https://vulncheck.com/xdb/12b40dc750b2",

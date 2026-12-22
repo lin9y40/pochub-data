@@ -9641,8 +9641,7 @@
     "poc": [
       "https://github.com/esm-dev/esm.sh/commit/468b6b2a4b4dfec334cf6b33b01fcd4e5cd93bed",
       "https://github.com/esm-dev/esm.sh/commit/fc3b345e73aeaa0b7a05b6f27d91c05fdf5f9b53",
-      "https://github.com/esm-dev/esm.sh/pull/1376",
-      "https://github.com/esm-dev/esm.sh/blob/main/server/router.go#L116"
+      "https://github.com/esm-dev/esm.sh/pull/1376"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-102657.yaml"
@@ -141783,7 +141782,7 @@
   {
     "cve": "CVE-2026-149139",
     "poc": [
-      "https://github.com/AlchemyCMS/alchemy_cms/security/advisories/GHSA-pm72-wq9v-wvfh"
+      "https://github.com/AlchemyCMS/alchemy_cms/blob/4.1-stable/app/controllers/alchemy/admin/pictures_controller.rb#L5"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-149139/poc.py"
@@ -160555,7 +160554,7 @@
   },
   {
     "cve": "CVE-2026-18963",
-    "desc": "Keycloak versions prior to 26.7.2, 26.6.6, and 26.4.15 contain a flaw in the reset-credentials flow that allows an unauthenticated attacker to bypass email verification and take over any user account. Two bugs are chained: (1) the tryAnotherWay handler stores a generic \"true\" selector note not scoped to the execution ID, and (2) ResetCredentialEmail.action() calls context.success() without verifying ACTION_TOKEN_USER_ID.",
+    "desc": "Keycloak 26.7.0 and 26.7.1 ship a broken \"try another way\" credential selector\n          in the reset-credentials (Forgot Password) flow (CVE-2026-18963). When the\n          selector screen is shown it records a sticky note that is not scoped to the\n          current authenticator execution, so an attacker can drive the email reset\n          authenticator to success without ever presenting the token that Keycloak mailed\n          to the account owner. The flow then advances straight to the update-password\n          screen, which lets an unauthenticated attacker set a new password for any\n          account in a realm that has Forgot Password enabled. The issue is fixed in\n          26.7.2.\n\n          This module walks the reset-credentials flow for a chosen victim, reaches the\n          update-password screen without the emailed token, sets an attacker controlled\n          password, and then logs in with it to confirm the takeover.",
     "poc": [
       "https://github.com/0xlyvio/CVE-2026-18963-keycloak",
       "https://github.com/alt3kx/CVE-2026-18963",
@@ -160578,6 +160577,9 @@
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-18963.yaml"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/http/keycloak_reset_credentials_ato.rb"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/52699"
@@ -172483,8 +172485,7 @@
   {
     "cve": "CVE-2026-23644",
     "poc": [
-      "https://github.com/esm-dev/esm.sh/commit/c62ab83c589e7b421a0e1376d2a00a4e48161093",
-      "https://github.com/esm-dev/esm.sh/blob/main/server/router.go#L116"
+      "https://github.com/esm-dev/esm.sh/commit/c62ab83c589e7b421a0e1376d2a00a4e48161093"
     ]
   },
   {
@@ -173336,7 +173337,7 @@
     "poc": [
       "https://github.com/AlchemyCMS/alchemy_cms/commit/55d03ec600fd9e07faae1138b923790028917d26",
       "https://github.com/AlchemyCMS/alchemy_cms/commit/563c4ce45bf5813b7823bf3403ca1fc32cb769e7",
-      "https://github.com/AlchemyCMS/alchemy_cms/security/advisories/GHSA-pm72-wq9v-wvfh",
+      "https://github.com/AlchemyCMS/alchemy_cms/blob/4.1-stable/app/controllers/alchemy/admin/pictures_controller.rb#L5",
       "https://github.com/TheDeepOpc/CVE-2026-23885"
     ]
   },
@@ -188754,10 +188755,7 @@
     ]
   },
   {
-    "cve": "CVE-2026-27730",
-    "poc": [
-      "https://github.com/esm-dev/esm.sh/blob/main/server/router.go#L116"
-    ]
+    "cve": "CVE-2026-27730"
   },
   {
     "cve": "CVE-2026-27732",
@@ -244766,16 +244764,10 @@
     ]
   },
   {
-    "cve": "CVE-2026-44593",
-    "poc": [
-      "https://github.com/esm-dev/esm.sh/blob/main/server/router.go#L116"
-    ]
+    "cve": "CVE-2026-44593"
   },
   {
-    "cve": "CVE-2026-44594",
-    "poc": [
-      "https://github.com/esm-dev/esm.sh/blob/main/server/router.go#L116"
-    ]
+    "cve": "CVE-2026-44594"
   },
   {
     "cve": "CVE-2026-44595",
@@ -271654,7 +271646,7 @@
   },
   {
     "cve": "CVE-2026-53266",
-    "desc": "Emergency Zero-Downtime Linux Kernel Defense \u0026 Attack-Surface Disarmer. Active hotpatching for CVE-2026-143466 (Use-After-Rebirth), CVE-2026-98432 (MPTCP RCE), CVE-2024-1086, CVE-2026-53266 \u0026 Seccomp sandboxing.",
+    "desc": "Tracking CVE-2026-53266, the Linux kernel ebtables SNAT ARP-rewrite page-cache write",
     "poc": [
       "https://github.com/mc493/kshield",
       "https://github.com/suominen/CVE-2026-53266"
@@ -292566,7 +292558,7 @@
       "https://github.com/AlchemyCMS/alchemy_cms/commit/85702d9fe4e247649b1358900c5af853e83b4a3a",
       "https://github.com/AlchemyCMS/alchemy_cms/commit/a082dd0afe188d199f386a5e1db01987d0de807f",
       "https://github.com/AlchemyCMS/alchemy_cms/pull/3982",
-      "https://github.com/AlchemyCMS/alchemy_cms/security/advisories/GHSA-pm72-wq9v-wvfh"
+      "https://github.com/AlchemyCMS/alchemy_cms/blob/4.1-stable/app/controllers/alchemy/admin/pictures_controller.rb#L5"
     ]
   },
   {
@@ -339798,7 +339790,7 @@
   {
     "cve": "CVE-2026-75134",
     "poc": [
-      "https://github.com/Elymaro/CVE/blob/main/WordPress/CVE-2026-75134.md"
+      "https://github.com/Elymaro/CVE"
     ],
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/4860ffa40b8a9a33e1c8a8a8b749aa12ecf7c7e8/nuclei-templates/2026/CVE-2026-75134-seowriting-1cd087ec-2cb1-4853-a10f-a1e31089177b.yaml"
@@ -371746,7 +371738,7 @@
     "poc": [
       "https://github.com/AlchemyCMS/alchemy_cms/commit/5e2cd16a806c9d2df3eb6e3c889402487e0085b6",
       "https://github.com/AlchemyCMS/alchemy_cms/commit/9bdb98496d6f17277ed05dd1abc3188f880aa554",
-      "https://github.com/AlchemyCMS/alchemy_cms/security/advisories/GHSA-pm72-wq9v-wvfh"
+      "https://github.com/AlchemyCMS/alchemy_cms/blob/4.1-stable/app/controllers/alchemy/admin/pictures_controller.rb#L5"
     ]
   },
   {
@@ -397846,13 +397838,13 @@
   {
     "cve": "CVE-2026-97703",
     "poc": [
-      "https://github.com/AlchemyCMS/alchemy_cms/security/advisories/GHSA-pm72-wq9v-wvfh"
+      "https://github.com/AlchemyCMS/alchemy_cms/blob/4.1-stable/app/controllers/alchemy/admin/pictures_controller.rb#L5"
     ]
   },
   {
     "cve": "CVE-2026-97704",
     "poc": [
-      "https://github.com/AlchemyCMS/alchemy_cms/security/advisories/GHSA-pm72-wq9v-wvfh"
+      "https://github.com/AlchemyCMS/alchemy_cms/blob/4.1-stable/app/controllers/alchemy/admin/pictures_controller.rb#L5"
     ]
   },
   {
