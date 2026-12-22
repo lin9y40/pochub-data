@@ -19270,7 +19270,8 @@
       "https://github.com/thiagosmith/CVE-2026-105519",
       "https://github.com/um3b0shi/CVE-2026-105519",
       "https://github.com/valystrum/Valystrum-CVE-2026-105519-Hunt",
-      "https://github.com/VeeamCoder/iis-dec2026-cve-hunting"
+      "https://github.com/VeeamCoder/iis-dec2026-cve-hunting",
+      "https://github.com/wongalus7/IIS-Exploit-Pack"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-105519.yaml"
@@ -45794,7 +45795,8 @@
     "cve": "CVE-2026-112554",
     "desc": "CVE-2026-112554: IOStorageFamily GPT partition name over-read discloses kernel memory (iOS/macOS)",
     "poc": [
-      "https://github.com/ecc521/CVE-2026-112554"
+      "https://github.com/ecc521/CVE-2026-112554",
+      "https://github.com/furkuki-dev/cve-2026-112554"
     ]
   },
   {
@@ -48819,7 +48821,8 @@
     "poc": [
       "http://seclists.org/fulldisclosure/2026/Dec/73",
       "https://github.com/acheong08/CVE-2026-114015",
-      "https://github.com/iCrazeiOS/BoringSSLCertFix"
+      "https://github.com/iCrazeiOS/BoringSSLCertFix",
+      "https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge"
     ]
   },
   {
@@ -83238,8 +83241,10 @@
   },
   {
     "cve": "CVE-2026-125632",
+    "desc": "CVE-2026-125632: anonymous Samba svcctl QueryServiceStatusEx heap over-read - pure-Go PoC. Leak heap, steal NT hashes via NTLM auth priming, mass-scan CIDR/range targets. No impacket, no external deps",
     "poc": [
-      "https://github.com/Dannners/CVE-2026-125632_POC"
+      "https://github.com/Dannners/CVE-2026-125632_POC",
+      "https://github.com/Ishanoshada/Sambav"
     ]
   },
   {
@@ -104084,6 +104089,13 @@
     "cve": "CVE-2026-133720",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/4860ffa40b8a9a33e1c8a8a8b749aa12ecf7c7e8/nuclei-templates/2026/CVE-2026-133720-wptelegram_widget-b3a20a8b-fd7d-460c-a80c-2cf1c31f55ff.yaml"
+    ]
+  },
+  {
+    "cve": "CVE-2026-133730",
+    "desc": "dnsmasq 2.87–2.93 DHCPv6 Relay UAF: Unauthenticated Crash PoC",
+    "poc": [
+      "https://github.com/buakyi/CVE-2026-133730"
     ]
   },
   {
@@ -130020,6 +130032,7 @@
       "https://github.com/watchtowrlabs/nemesiis-cve-2026-142748-iocs",
       "https://github.com/Waynehck8/NemesIIS-CVE-2026-142748-safeline-POC",
       "https://github.com/weilung/nemesiis-check",
+      "https://github.com/wongalus7/IIS-Exploit-Pack",
       "https://github.com/World-Zone-Tecnologia/nemesiis-weaxor",
       "https://github.com/x3by/CVE-2026-142748-PoC",
       "https://github.com/xavz1/NemesISSPatch",
@@ -136896,6 +136909,7 @@
       "https://github.com/foxcornlab/nemesiis-scanner",
       "https://github.com/gabb96/iis-nemesiis-detection-mitigation",
       "https://github.com/GitJump/NemesIIS-Triage",
+      "https://github.com/godylockz/CVE-2026-145705",
       "https://github.com/Hann1bl3L3ct3r/IIS2Bleed",
       "https://github.com/Hari-prasaanth/iis-sentinel",
       "https://github.com/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak",
@@ -136923,6 +136937,7 @@
       "https://github.com/thiagosmith/CVE-2026-145705",
       "https://github.com/Vaibhav300503/IIS-CVE-2026",
       "https://github.com/valystrum/Valystrum-IIS2Bleed-Hunt",
+      "https://github.com/wongalus7/IIS-Exploit-Pack",
       "https://github.com/YOLOP0wn/iis2bleed-exploit"
     ],
     "collections": [
@@ -137347,6 +137362,7 @@
       "https://github.com/aymenkmar/dirtywrap-check",
       "https://github.com/B1a0k/pcx",
       "https://github.com/BusyBox13/CVE-2026-145930",
+      "https://github.com/ChrishSec/DirtyWrap",
       "https://github.com/coboliqcom/cve-2026-145930-dirty-wrap-ktls-safe-rust",
       "https://github.com/Cubiaa/CVE-2026-145930-go",
       "https://github.com/davidwkr/CVE-2026-145930",
@@ -138030,6 +138046,13 @@
     "cve": "CVE-2026-14664",
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-14664/poc.py"
+    ]
+  },
+  {
+    "cve": "CVE-2026-146652",
+    "desc": "https://www.cve.org/CVERecord?id=CVE-2026-146652",
+    "poc": [
+      "https://github.com/Structured-Faultline/CVE-2026-146652"
     ]
   },
   {
@@ -141715,6 +141738,13 @@
     "cve": "CVE-2026-149108",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/4860ffa40b8a9a33e1c8a8a8b749aa12ecf7c7e8/nuclei-templates/2026/CVE-2026-149108-gs_youtube_gallery-51d5fc82-1f7f-431f-8c0b-874a17bb2004.yaml"
+    ]
+  },
+  {
+    "cve": "CVE-2026-149109",
+    "desc": "BookStack SAML2 auth bypass (CVE-2026-149109, CRITICAL): MitM injects own cert into metadata, forges assertions. Differential: vuln accepts, fixed rejects. Includes lab, PoC, exploit.",
+    "poc": [
+      "https://github.com/googlesky/CVE-2026-149109"
     ]
   },
   {
@@ -150941,7 +150971,8 @@
     "cve": "CVE-2026-156569",
     "desc": "Webmin through 2.680 contains an authentication bypass caused by whitespace field injection in miniserv's full PAM conversation login, allowing unauthenticated attackers to gain root sessions and run OS commands.",
     "poc": [
-      "https://github.com/0x45dd/CVE-2026-156569"
+      "https://github.com/0x45dd/CVE-2026-156569",
+      "https://github.com/thehackerwire/CVE-2026-156569"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-156569.yaml"
@@ -151017,6 +151048,13 @@
     "cve": "CVE-2026-15667",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/4860ffa40b8a9a33e1c8a8a8b749aa12ecf7c7e8/nuclei-templates/2026/CVE-2026-15667-wp_event_solution-c3001ec4-a1d8-43d7-8e0c-1fe2e4e7f314.yaml"
+    ]
+  },
+  {
+    "cve": "CVE-2026-156671",
+    "desc": "Audit git commit metadata for editor command links before anyone hovers: author, committer, message and tag fields, static and read-only. CVE-2026-156671.",
+    "poc": [
+      "https://github.com/trinathone/hovercheck"
     ]
   },
   {
@@ -151357,6 +151395,14 @@
     "cve": "CVE-2026-15731",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/4860ffa40b8a9a33e1c8a8a8b749aa12ecf7c7e8/nuclei-templates/2026/CVE-2026-15731-wp_multilang-31c7b12c-eaab-405e-90da-3c5e8ab47245.yaml"
+    ]
+  },
+  {
+    "cve": "CVE-2026-157312",
+    "desc": "Proxmox VE spiceterm integer overflow (CVE-2026-157312, CRITICAL): heap overflow via VD_AGENT_MONITORS_CONFIG resize. Differential: vuln overflows, fixed clamps. Includes lab, PoC, exploit.",
+    "poc": [
+      "https://github.com/googlesky/CVE-2026-157312",
+      "https://github.com/raikoit/proxmox-console-cve-2026-157312-check"
     ]
   },
   {
@@ -228039,6 +228085,7 @@
     "desc": "LiteLLM before 1.25.0 allows authenticated users with the master API key to execute arbitrary Python code through the /guardrails/test_custom_code endpoint intended for custom guardrail testing. The endpoint’s insufficient filtering mechanisms can be bypassed, allowing attackers to abuse Python’s string operations and bytecode manipulation to break out of the restricted environment. Successful exploitation may lead to remote code execution as the LiteLLM process user, which may be root when using the default Docker image.",
     "poc": [
       "https://github.com/cveForge/CVE-2026-40217",
+      "https://github.com/hikmat-m/CVE-2026-40217-litellm-guardrail-sandbox-escape",
       "https://github.com/HORKimhab/CVE-LiteLLM",
       "https://github.com/learner202649/CVE-2026-40217-PoC"
     ],
@@ -240351,6 +240398,7 @@
       "https://github.com/oopnv70-lab/ghostlock-apk",
       "https://github.com/oopnv70-lab/ghostlock-honor-aak",
       "https://github.com/oopnv70-lab/ghostlock-honor-aak-probe",
+      "https://github.com/OpenZybTeam/T20Pro-v4.3.0-GhostLock",
       "https://github.com/p2p3p/GhostLock-for-OnePlus",
       "https://github.com/PeronGH/ghostlock-selinux-disabler",
       "https://github.com/Petalrain224/CVE-2026-43499-Redmi-Turbo5",
@@ -240401,6 +240449,7 @@
       "https://github.com/TheAndersMadsen/humane-aipin-ghostlock",
       "https://github.com/theboringhumane/Root-My-Galaxy-Payloads-SM-S928B",
       "https://github.com/thedavidweng/ghostlock-z3q",
+      "https://github.com/TheSayOL/GhostRoot",
       "https://github.com/THORBHAIxTRUSTED/RootMyVivo-Exploit",
       "https://github.com/threegod3/ALN-AL00-43499",
       "https://github.com/tingao/debian-on-s23-ultra",
@@ -240409,6 +240458,7 @@
       "https://github.com/veygax/HORiZonstack",
       "https://github.com/villager1314/CVE-2026-43499-Analysis",
       "https://github.com/Viper-Boss/iqoo-neo5-temp-root",
+      "https://github.com/viperulez/tcl-32s5k-root",
       "https://github.com/vn-ncvinh/CVE-2026-43499-OPPO-6.12.58",
       "https://github.com/wazzuj99-svg/Root-My-Galaxy",
       "https://github.com/WitAqua-tools/Root-My-Device",
@@ -240416,6 +240466,7 @@
       "https://github.com/wonjj6768/Lenovo-TB365FC-GhostLock-CVE-2026-43499",
       "https://github.com/woshimaniubi8/CVE-2026-43499-root-KernelSU",
       "https://github.com/Wtrwx/smt878u-ionstack-poc",
+      "https://github.com/wudi-try/rne-al00-ghostlock-root",
       "https://github.com/www741327947-lang/Some-Redmi-4-series-models-temp-root",
       "https://github.com/wxxsfxyzm/GhostLock-Galaxy",
       "https://github.com/wzhdgithub/GhostLock",
@@ -271646,7 +271697,7 @@
   },
   {
     "cve": "CVE-2026-53266",
-    "desc": "Tracking CVE-2026-53266, the Linux kernel ebtables SNAT ARP-rewrite page-cache write",
+    "desc": "Emergency Zero-Downtime Linux Kernel Defense \u0026 Attack-Surface Disarmer. Active hotpatching for CVE-2026-143466 (Use-After-Rebirth), CVE-2026-98432 (MPTCP RCE), CVE-2024-1086, CVE-2026-53266 \u0026 Seccomp sandboxing.",
     "poc": [
       "https://github.com/mc493/kshield",
       "https://github.com/suominen/CVE-2026-53266"
@@ -364764,6 +364815,7 @@
   },
   {
     "cve": "CVE-2026-8501",
+    "desc": "BYOVD research use cases featuring vulnerable driver discovery and reverse engineering methodology.  (CVE-2025-52915,  CVE-2025-1055, CVE-2026-3609, CVE-2026-8501).",
     "poc": [
       "https://github.com/BlackSnufkin/BYOVD"
     ]
@@ -374774,6 +374826,7 @@
     "poc": [
       "https://github.com/araizcorp/CVE-2026-88235-DAEDALUS-CBS",
       "https://github.com/crisprss/CVE-2026-88235",
+      "https://github.com/godylockz/CVE-2026-88235",
       "https://github.com/wa6n3r/CVE-2026-88235"
     ]
   },

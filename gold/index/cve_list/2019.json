@@ -4360,6 +4360,7 @@
   },
   {
     "cve": "CVE-2019-1019",
+    "desc": "The Windows Print Spooler privilege escalation vulnerability (CVE-2019-1040/CVE-2019-1019) has been implemented as a Reflective DLL for penetration testing.",
     "poc": [
       "http://packetstormsecurity.com/files/153639/Microsoft-Windows-HTTP-To-SMB-NTLM-Reflection-Privilege-Escalation.html",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/32977.txt",
@@ -8056,7 +8057,7 @@
   },
   {
     "cve": "CVE-2019-11358",
-    "desc": "既知のXSS・プロトタイプ汚染脆弱性（CVE-2015-9251, CVE-2019-11358, CVE-2020-7656, CVE-2020-11022/11023）を修正したIE8互換のjQuery 1.12.4バックポート版",
+    "desc": "A fix for CVE-2019-11358 (prototype pollution in jquery)",
     "poc": [
       "https://github.com/jquery/jquery/commit/753d591aea698e57d6db58c9f722cd0808619b1b",
       "https://seclists.org/bugtraq/2019/Apr/32",
@@ -30387,6 +30388,7 @@
       "https://github.com/qazbnm456/awesome-cve-poc",
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/richardsonjf/King-of-the-hill",
+      "https://github.com/Root200X/CVE-2019-16278_Nostromo-1.9.6---Remote-Code-Execution",
       "https://github.com/SexyBeast233/SecBooks",
       "https://github.com/Sp3c73rSh4d0w/CVE-2019-16278",
       "https://github.com/sunnet-cyber/CVE2019_16278",
@@ -30421,6 +30423,7 @@
   },
   {
     "cve": "CVE-2019-16279",
+    "desc": "Directory transversal to remote code execution",
     "poc": [
       "https://github.com/0xT11/CVE-POC",
       "https://github.com/alphaSeclab/sec-daily-2019",
@@ -31732,6 +31735,7 @@
   },
   {
     "cve": "CVE-2019-16728",
+    "desc": "CVE-2019-16728  Proof of Concept",
     "poc": [
       "https://github.com/imjdl/CVE-2019-16278-PoC"
     ]
@@ -35225,7 +35229,7 @@
   },
   {
     "cve": "CVE-2019-17571",
-    "desc": "Log4j 1.x SocketServer deserializes untrusted log events for RCE. Fixed by disabling SocketServer / migrating to Log4j 2. Differential: gadget executed on vuln, refused on fixed",
+    "desc": "Compiling links of value i find regarding CVE-2021-44228",
     "poc": [
       "https://github.com/0xT11/CVE-POC",
       "https://github.com/7hang/cyber-security-interview",
@@ -42942,6 +42946,7 @@
   },
   {
     "cve": "CVE-2019-2019",
+    "desc": "CVE-2019-2215 poc for Huawei hardened kernel",
     "poc": [
       "https://github.com/0hmsec/NVMS-1000-Directory-Traversal-Bash",
       "https://github.com/0xDTC/Bludit-3.9.2-Auth-Bruteforce-Bypass-CVE-2019-17240",
@@ -53723,6 +53728,7 @@
   },
   {
     "cve": "CVE-2019-5428",
+    "desc": "patches for SNYK-JS-JQUERY-174006, CVE-2019-11358, CVE-2019-5428",
     "poc": [
       "https://github.com/DanielRuf/snyk-js-jquery-174006",
       "https://github.com/DanielRuf/snyk-js-jquery-565129",
