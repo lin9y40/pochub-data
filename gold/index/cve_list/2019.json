@@ -8056,7 +8056,7 @@
   },
   {
     "cve": "CVE-2019-11358",
-    "desc": "A fix for CVE-2019-11358 (prototype pollution in jquery)",
+    "desc": "既知のXSS・プロトタイプ汚染脆弱性（CVE-2015-9251, CVE-2019-11358, CVE-2020-7656, CVE-2020-11022/11023）を修正したIE8互換のjQuery 1.12.4バックポート版",
     "poc": [
       "https://github.com/jquery/jquery/commit/753d591aea698e57d6db58c9f722cd0808619b1b",
       "https://seclists.org/bugtraq/2019/Apr/32",
@@ -35226,7 +35226,7 @@
   },
   {
     "cve": "CVE-2019-17571",
-    "desc": "Compiling links of value i find regarding CVE-2021-44228",
+    "desc": "Log4j 1.x SocketServer deserializes untrusted log events for RCE. Fixed by disabling SocketServer / migrating to Log4j 2. Differential: gadget executed on vuln, refused on fixed",
     "poc": [
       "https://github.com/0xT11/CVE-POC",
       "https://github.com/7hang/cyber-security-interview",
@@ -42357,7 +42357,7 @@
     "cve": "CVE-2019-20009",
     "poc": [
       "https://github.com/LibreDWG/libredwg/issues/176",
-      "https://github.com/LibreDWG/libredwg/blob/0.10/src/bits.c#L1677C11-L1683C17"
+      "https://github.com/LibreDWG/libredwg/security/advisories/GHSA-rhh7-9m95-rh87"
     ]
   },
   {
@@ -42382,14 +42382,14 @@
     "cve": "CVE-2019-20013",
     "poc": [
       "https://github.com/LibreDWG/libredwg/issues/176",
-      "https://github.com/LibreDWG/libredwg/blob/0.10/src/bits.c#L1677C11-L1683C17"
+      "https://github.com/LibreDWG/libredwg/security/advisories/GHSA-rhh7-9m95-rh87"
     ]
   },
   {
     "cve": "CVE-2019-20014",
     "poc": [
       "https://github.com/LibreDWG/libredwg/issues/176",
-      "https://github.com/LibreDWG/libredwg/blob/0.10/src/bits.c#L1677C11-L1683C17"
+      "https://github.com/LibreDWG/libredwg/security/advisories/GHSA-rhh7-9m95-rh87"
     ]
   },
   {
@@ -42944,7 +42944,6 @@
   },
   {
     "cve": "CVE-2019-2019",
-    "desc": "CVE-2019-2215 poc for Huawei hardened kernel",
     "poc": [
       "https://github.com/0hmsec/NVMS-1000-Directory-Traversal-Bash",
       "https://github.com/0xDTC/Bludit-3.9.2-Auth-Bruteforce-Bypass-CVE-2019-17240",
@@ -44335,7 +44334,6 @@
   },
   {
     "cve": "CVE-2019-2107",
-    "desc": "CVE-2019-2107",
     "poc": [
       "https://www.exploit-db.com/exploits/47157",
       "http://seclists.org/fulldisclosure/2019/Jul/18",
@@ -45345,7 +45343,7 @@
     "cve": "CVE-2019-25155",
     "poc": [
       "https://github.com/cure53/DOMPurify/pull/337/files",
-      "https://github.com/cure53/DOMPurify/security/advisories/GHSA-55q2-fjhq-7xh7"
+      "https://github.com/cure53/DOMPurify/security/advisories/GHSA-qm7q-q8h9-jg8q"
     ]
   },
   {
@@ -53727,7 +53725,6 @@
   },
   {
     "cve": "CVE-2019-5428",
-    "desc": "patches for SNYK-JS-JQUERY-174006, CVE-2019-11358, CVE-2019-5428",
     "poc": [
       "https://github.com/DanielRuf/snyk-js-jquery-174006",
       "https://github.com/DanielRuf/snyk-js-jquery-565129",
