@@ -19257,6 +19257,9 @@
       "https://github.com/mrmkollab/Test-CVE-2026-105519",
       "https://github.com/MrMusaaa/cve-2026-105519-recon",
       "https://github.com/Orideum-Inc/VULDEC202026SCAN",
+      "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
+      "https://github.com/owencherry/CVE-2026-142748-Defender",
+      "https://github.com/owencherry/NemesIIS-Shield",
       "https://github.com/rafaelscheel/CVE-2026-105519-checker",
       "https://github.com/raikoit/CVE-2026-142748-nemesiis-check",
       "https://github.com/saiedatef/CVE-2026-142748-NemesIIS-Detections",
@@ -48825,6 +48828,7 @@
       "https://github.com/ice21415/WebKitShield",
       "https://github.com/iCrazeiOS/BoringSSLCertFix",
       "https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge",
+      "https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork",
       "https://github.com/Reukix/Reloc2"
     ]
   },
@@ -50462,7 +50466,9 @@
   },
   {
     "cve": "CVE-2026-114461",
+    "desc": "Detection-only per-CVE triage for Keycloak CVE-2026-127227 (9.6 broker takeover), CVE-2026-117691 (9.1 SAML) and CVE-2026-114461: 26.8.2 is SAML-patched, broker-vulnerable",
     "poc": [
+      "https://github.com/foxcornlab/keycloak-saml-scanner",
       "https://github.com/shinyColumn/CVE-2026-114461"
     ]
   },
@@ -60488,7 +60494,7 @@
   },
   {
     "cve": "CVE-2026-117691",
-    "desc": "Detection-only triage for CVE-2026-117691 (CVSS 9.1): Keycloak SAML HTTP-Redirect binding signature bypass, fixed in 26.8.2",
+    "desc": "Detection-only per-CVE triage for Keycloak CVE-2026-127227 (9.6 broker takeover), CVE-2026-117691 (9.1 SAML) and CVE-2026-114461: 26.8.2 is SAML-patched, broker-vulnerable",
     "poc": [
       "https://github.com/foxcornlab/keycloak-saml-scanner"
     ],
@@ -69024,7 +69030,7 @@
   },
   {
     "cve": "CVE-2026-120506",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815",
     "poc": [
       "https://github.com/al4n4n/achilles-heel"
     ]
@@ -72125,6 +72131,13 @@
     "cve": "CVE-2026-12166",
     "poc": [
       "https://github.com/FzRsLLaSheR/CVE-2026-12166_CVE-2026-12167_CVE-2026-12168"
+    ]
+  },
+  {
+    "cve": "CVE-2026-121669",
+    "desc": "Vulnerability research write-ups: CVE-2026-121669 (PowerShell), CVE-2026-12478 (libsoup), CVE-2026-28962 (Apple WebKit)",
+    "poc": [
+      "https://github.com/Popy21/security-research"
     ]
   },
   {
@@ -80475,7 +80488,7 @@
   },
   {
     "cve": "CVE-2026-12478",
-    "desc": "Vulnerability research write-ups — CVE-2026-12478 (libsoup), Apple WebKit, Google VRP",
+    "desc": "Vulnerability research write-ups: CVE-2026-121669 (PowerShell), CVE-2026-12478 (libsoup), CVE-2026-28962 (Apple WebKit)",
     "poc": [
       "https://github.com/Popy21/security-research"
     ]
@@ -89098,6 +89111,7 @@
       "https://github.com/BlackHatExploitation/CVE-2026-127227",
       "https://github.com/Dancan254/keycloak-cve-2026-127227",
       "https://github.com/dinosn/CVE-2026-127227",
+      "https://github.com/foxcornlab/keycloak-saml-scanner",
       "https://github.com/moldabekov/cve-2026-127227",
       "https://github.com/Snizi/CVE-2026-127227-Exploitation-Guide",
       "https://github.com/techdevfun/brokerreach"
@@ -96538,7 +96552,7 @@
   },
   {
     "cve": "CVE-2026-130526",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815",
     "poc": [
       "https://github.com/al4n4n/achilles-heel",
       "https://github.com/Fland0ru/CVE-2026-130526-Exploit"
@@ -108355,7 +108369,7 @@
   },
   {
     "cve": "CVE-2026-134815",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815",
     "poc": [
       "https://github.com/steveukx/git-js/commit/c8ee6bb4dd0c1259af31da821dc68d74ff5d6f10",
       "https://github.com/al4n4n/achilles-heel",
@@ -129953,6 +129967,9 @@
       "https://github.com/orkun51/NemesIIS-CVE-2026-142748-Detection-and-Patch",
       "https://github.com/OrnisLab/iis-advisories",
       "https://github.com/owais2003/iishell-CVE-2026-142748",
+      "https://github.com/owencherry/ASPNET-CVE-2026-142748-Hardening",
+      "https://github.com/owencherry/CVE-2026-142748-Defender",
+      "https://github.com/owencherry/NemesIIS-Shield",
       "https://github.com/painoob/NemesIIS-CVE-2026-142748",
       "https://github.com/Pandora401/CVE-2026-142748",
       "https://github.com/pap4yo/NemesIIS-POC",
@@ -130318,6 +130335,7 @@
       "https://github.com/xplicit-dev/CVE-2026-143204-UAR-Android",
       "https://github.com/xplicit-dev/RebirthRoot",
       "https://github.com/ylh440104/UAR-Android-CVE-2026-143204",
+      "https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-umh",
       "https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged"
     ]
   },
@@ -135972,6 +135990,13 @@
     "desc": "Diff AppleAVD between the last iOS 27.2.x build and iOS 27.3 (CVE-2026-145441) on a macOS Actions runner",
     "poc": [
       "https://github.com/spencerzach70-sketch/cve-2026-145441-appleavd"
+    ]
+  },
+  {
+    "cve": "CVE-2026-145459",
+    "desc": "Backport of the CVE-2026-145459 MobileBackup malicious SQLite database fix to older iOS versions",
+    "poc": [
+      "https://github.com/iCrazeiOS/MobileBackupFix"
     ]
   },
   {
@@ -145448,6 +145473,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-151084",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815",
+    "poc": [
+      "https://github.com/al4n4n/achilles-heel"
+    ]
+  },
+  {
     "cve": "CVE-2026-151096",
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-151096/poc.py"
@@ -150988,7 +151020,8 @@
     "desc": "Webmin through 2.680 contains an authentication bypass caused by whitespace field injection in miniserv's full PAM conversation login, allowing unauthenticated attackers to gain root sessions and run OS commands.",
     "poc": [
       "https://github.com/0x45dd/CVE-2026-156569",
-      "https://github.com/thehackerwire/CVE-2026-156569"
+      "https://github.com/thehackerwire/CVE-2026-156569",
+      "https://github.com/YuzuSa1t/CVE-2026-156569-webmin"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-156569.yaml"
@@ -151813,6 +151846,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-158251",
+    "desc": "Proxmox VE SDN subnet command injection (CVE-2026-158251, CRITICAL): shell metacharacters in subnet ID reach ifupdown2/SNAT. Differential: vuln injects, fixed quotes. Includes lab, PoC, exploit.",
+    "poc": [
+      "https://github.com/googlesky/CVE-2026-158251"
+    ]
+  },
+  {
     "cve": "CVE-2026-15826",
     "desc": "The User Profile Builder plugin for WordPress version 3.16.4 is vulnerable to an authentication bypass via type confusion. Profile Builder's automatic-login-after-registration handler passes the return value of wp_insert_user() through absint() before testing it with is_wp_error(), so the error check runs against the already-coerced integer. A registration submitted with a 61-70 character username passes the plugin's own validation but is rejected by WordPress core, because the user_login column is VARCHAR(60), and wp_insert_user() returns a WP_Error object. absint() coerces that object to the integer 1, is_wp_error(1) is false, and the plugin binds a transient-backed autologin nonce to user ID 1. Consuming that nonce calls wp_set_auth_cookie(1) and logs the unauthenticated attacker in as the site's Administrator.",
     "poc": [
@@ -151849,6 +151889,13 @@
       "https://github.com/django/django/commit/9e4a3f186b6b07b483bfd9195ea06734663fcd06",
       "https://github.com/django/django/commit/ba80833fa656dd09660b97c4429331067db1b080",
       "https://github.com/django/django/commit/d2e59b77fe18de318a8272c2a7bbc798d84d1d0d"
+    ]
+  },
+  {
+    "cve": "CVE-2026-158336",
+    "desc": "Twenty invitation takeover (CVE-2026-158336, CRITICAL): unverified email claims pending invitation. Differential: vuln takes over, fixed rejects. Includes lab, PoC, exploit.",
+    "poc": [
+      "https://github.com/googlesky/CVE-2026-158336"
     ]
   },
   {
@@ -189886,6 +189933,7 @@
   },
   {
     "cve": "CVE-2026-27978",
+    "desc": "Some Proof-of-Concept (POCs) for CVE-2025-29927, CVE-2026-27978, and CVE-2026-29057 in Next.js.",
     "poc": [
       "https://github.com/vercel/next.js/commit/a27a11d78e748a8c7ccfd14b7759ad2b9bf097d8",
       "https://github.com/Nayekah/Next.js-Proof-of-Concept",
@@ -193782,6 +193830,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-28962",
+    "desc": "Vulnerability research write-ups: CVE-2026-121669 (PowerShell), CVE-2026-12478 (libsoup), CVE-2026-28962 (Apple WebKit)",
+    "poc": [
+      "https://github.com/Popy21/security-research"
+    ]
+  },
+  {
     "cve": "CVE-2026-2897",
     "poc": [
       "https://github.com/I4m6da/CVE/issues/4#issue-3890421022"
@@ -194066,6 +194121,7 @@
   },
   {
     "cve": "CVE-2026-29057",
+    "desc": "Some Proof-of-Concept (POCs) for CVE-2025-29927, CVE-2026-27978, and CVE-2026-29057 in Next.js.",
     "poc": [
       "https://github.com/vercel/next.js/commit/dc98c04f376c6a1df76ec3e0a2d07edf4abdabd6",
       "https://github.com/learnerxuan/CVE-2026-29057-POC",
@@ -240456,6 +240512,7 @@
       "https://github.com/soralis0912/CVE-2026-43499-warhol-root",
       "https://github.com/soralis0912/Root-My-Device",
       "https://github.com/sorrow404Null/CVE-2026-43499-RMX5200",
+      "https://github.com/ssaasec-eng/GhostLock-PD1950",
       "https://github.com/starman2k01/echo-show-15-ghostlock",
       "https://github.com/stellaqwq/ghostlock-root5-pd2118c",
       "https://github.com/suominen/ghostlock",
@@ -271714,7 +271771,7 @@
   },
   {
     "cve": "CVE-2026-53266",
-    "desc": "Tracking CVE-2026-53266, the Linux kernel ebtables SNAT ARP-rewrite page-cache write",
+    "desc": "Emergency Zero-Downtime Linux Kernel Defense \u0026 Attack-Surface Disarmer. Active hotpatching for CVE-2026-143466 (Use-After-Rebirth), CVE-2026-98432 (MPTCP RCE), CVE-2024-1086, CVE-2026-53266 \u0026 Seccomp sandboxing.",
     "poc": [
       "https://github.com/mc493/kshield",
       "https://github.com/suominen/CVE-2026-53266"
@@ -312916,6 +312973,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-64366",
+    "desc": "Clean-room CVE-2026-64366 shell-domain harness for Android arm64: Wacom kfifo OOB write",
+    "poc": [
+      "https://github.com/AwesomeHyper/CVE-2026-64366"
+    ]
+  },
+  {
     "cve": "CVE-2026-6437",
     "poc": [
       "https://github.com/kubernetes-sigs/aws-efs-csi-driver/security/advisories/GHSA-mph4-q2vm-w2pw"
@@ -313065,9 +313129,10 @@
   },
   {
     "cve": "CVE-2026-64560",
-    "desc": "CVE-2026-64560 toolkit: Go single-binary toolchain + realme RMX5010 (A16, SM8750) target port",
+    "desc": "Xiaomi Pad 8 (yupei) HyperOS 4.0.12.0 免解BL临时root实战：CVE-2026-98260 移植成功，含 CVE-2026-64560 失败统计、解锁路线调研与工具链",
     "poc": [
       "https://github.com/000999888111/op13-cve-2026-64560",
+      "https://github.com/1745761934/yupei-temp-root-notes",
       "https://github.com/a23bc/op13-cve-2026-64560",
       "https://github.com/aucai/Redmi-K90-CVE-2026-64560",
       "https://github.com/Become-ILLUSORY/cve-2026-64560-a16",
@@ -353625,8 +353690,9 @@
   },
   {
     "cve": "CVE-2026-80521",
-    "desc": "container escape POCs for CVE-2026-80521 and CVE-2026-52910",
+    "desc": "Clean-room af_unix SCC GC race exploit for CVE-2026-80521 (GPL-2.0-only)",
     "poc": [
+      "https://github.com/AwesomeHyper/CVE-2026-80521",
       "https://github.com/Markakd/Container_escape",
       "https://github.com/rifkyards/Container_escape-CVE-2026-80521-CVE-2026-52910"
     ]
@@ -353682,6 +353748,13 @@
     "cve": "CVE-2026-8073",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/4860ffa40b8a9a33e1c8a8a8b749aa12ecf7c7e8/nuclei-templates/2026/CVE-2026-8073-kirki-b073edd0-3f40-423e-976e-996b29caf66e.yaml"
+    ]
+  },
+  {
+    "cve": "CVE-2026-80770",
+    "desc": "Clean-room CVE-2026-80770 harness for Android arm64: hid-nintendo failed-probe joycon_ctlr devres UAF",
+    "poc": [
+      "https://github.com/AwesomeHyper/CVE-2026-80770"
     ]
   },
   {
@@ -378398,6 +378471,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-90329",
+    "desc": "CVE-2026-90329 - HID failed-probe hidraw UAF to a self-contained SELinux window (Android arm64): clean-room Rust harness.",
+    "poc": [
+      "https://github.com/AwesomeHyper/CVE-2026-90329"
+    ]
+  },
+  {
     "cve": "CVE-2026-90436",
     "desc": "This module exploits CVE-2026-90436 in the Apache Axis 1 plugin\n          included with Atlassian Confluence Data Center. An unauthenticated\n          SOAP Fault can construct a Spring application context before\n          Confluence validates the SOAP token. The application context loads\n          XML from this module and starts a command through ProcessBuilder.\n\n          The Remote API (XML-RPC \u0026 SOAP) setting must be enabled, and the\n          target must be able to reach the module's Spring XML service.\n          Confluence Data Center 1.x through 9.x is affected. Version 9.2.28\n          fixes the 9.2 branch, while later 9.x branches remain affected.\n          Confluence 10 removed the affected remote API.",
     "poc": [
@@ -397336,12 +397416,14 @@
   },
   {
     "cve": "CVE-2026-97360",
+    "desc": "CVE-2024-23692 | HFS 2.3m/2.4-RC07 RCE vulnerability fix",
     "poc": [
       "https://github.com/wgetnz/hfs2"
     ]
   },
   {
     "cve": "CVE-2026-97362",
+    "desc": "CVE-2024-23692 | HFS 2.3m/2.4-RC07 RCE vulnerability fix",
     "poc": [
       "https://github.com/wgetnz/hfs2"
     ]
@@ -397562,7 +397644,7 @@
   },
   {
     "cve": "CVE-2026-97631",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815, CVE-2026-136716",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097, CVE-2026-120506, CVE-2026-97631, CVE-2026-134815",
     "poc": [
       "https://github.com/microsoft/mu_basecore/pull/1989",
       "https://github.com/microsoft/mu_basecore/pull/1990",
@@ -398241,6 +398323,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-97935",
+    "desc": "CVE-2026-97935 Named histogram trigger UAF → arbitrary kernel write harness for Android",
+    "poc": [
+      "https://github.com/AwesomeHyper/CVE-2026-97935"
+    ]
+  },
+  {
     "cve": "CVE-2026-9794",
     "desc": "CVE-2026-9794 — Keycloak SAML ECP client enumeration vulnerability research",
     "poc": [
@@ -398388,8 +398477,9 @@
   },
   {
     "cve": "CVE-2026-98260",
-    "desc": "CVE-2026-98260: Xiaomi 17 Ultra (nezha) temporary root + KernelSU PoC - scripts, docs and logs only; exploit built from upstream source",
+    "desc": "Xiaomi Pad 8 (yupei) HyperOS 4.0.12.0 免解BL临时root实战：CVE-2026-98260 移植成功，含 CVE-2026-64560 失败统计、解锁路线调研与工具链",
     "poc": [
+      "https://github.com/1745761934/yupei-temp-root-notes",
       "https://github.com/4627488/cve-2026-98260-nezha",
       "https://github.com/addxemmm/CVE-2026-98260-pudding-android",
       "https://github.com/al123xiaaaa/CVE-2026-98260-GT7Pro-RMX5010",
