@@ -48874,9 +48874,10 @@
   },
   {
     "cve": "CVE-2026-114015",
-    "desc": "IOS MITM exploit. Bypass certificate verification",
+    "desc": "CVE-2026-114015 (boringfail) browser \u0026 TLS stack checker.",
     "poc": [
       "http://seclists.org/fulldisclosure/2026/Dec/73",
+      "https://github.com/0x24a/boringfail-checker",
       "https://github.com/acheong08/CVE-2026-114015",
       "https://github.com/huami1314/mloc",
       "https://github.com/ice21415/WebKitShield",
@@ -48884,7 +48885,11 @@
       "https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge",
       "https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork",
       "https://github.com/Mr-xn/mitmcap-CVE-2026-114015",
-      "https://github.com/Reukix/Reloc2"
+      "https://github.com/Officeyutong/cve-2026-114015-fix",
+      "https://github.com/Reukix/Reloc2",
+      "https://github.com/sionnx/CVE-2026-114015-openwrt-mitmcap",
+      "https://github.com/taisuii/cve-2026-114015-capture",
+      "https://github.com/Victor-Tau/cve-2026-114015-x-app-report"
     ]
   },
   {
@@ -78257,7 +78262,7 @@
   },
   {
     "cve": "CVE-2026-123903",
-    "desc": "VMware vCenter contains an authentication bypass vulnerability in the VMware Directory Service, letting attackers bypass authentication, exploit requires no special privileges.",
+    "desc": "This module exploits a failed LDAP SASL SRP bind that leaves the claimed\n          identity's access information on a vmdir connection. A read-only proof\n          compares protected directory reads before and after an invalid SRP proof.\n          The ADD_ADMIN action creates an SSO account and adds it to Administrators.\n          DELETE_CREDS removes that account after verification and skips credential\n          database storage. ADD_ADMIN sends the new password during account creation\n          and verification. Use SSL true and RPORT 636 for LDAPS; the current LDAP\n          client encrypts the connection without verifying the server certificate.\n          VMware fixes the affected vCenter branches in 8.0 U3m, 9.0.2.0300, and 9.1.2.",
     "poc": [
       "https://github.com/BanroxArt/vcenter-sso-audit",
       "https://github.com/dinosn/CVE-2026-123903",
@@ -78266,6 +78271,9 @@
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-123903.yaml"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/vmware/vcenter_ldap_sasl_auth_bypass.rb"
     ],
     "collections": [
       "https://github.com/Byungju/cve-research-lab/blob/3f6600e15593743daafcc84cdda338c7a914587e/tool/CVE-2026-123903/exploit.py"
@@ -116488,6 +116496,7 @@
     "cve": "CVE-2026-136858",
     "desc": "JetBrains TeamCity \u003c 2026.3, 2026.2.3, 2026.1.7 contains an authentication bypass caused by improper validation during agent registration, letting attackers take over authorized build agents, exploit requires agent registration process.",
     "poc": [
+      "https://github.com/Fl0sec/CVE-2026-136858",
       "https://github.com/foxcornlab/teamcity-scanner",
       "https://github.com/pr0metheusunbound/teamcity-agent-check"
     ],
@@ -128978,7 +128987,7 @@
   },
   {
     "cve": "CVE-2026-142383",
-    "desc": "Fortinet FortiWeb 7.2.12, 7.4.10 through 7.4.13, 7.6.5 through 7.6.9, and 8.0.2 through 8.0.5 allow an unauthenticated client to bypass the GUI API authentication guard through path confusion and forged request headers.",
+    "desc": "This module exploits path confusion in the Fortinet FortiWeb management interface\n          to create a local administrator. CVE-2025-64446 affects 8.0.0-8.0.1,\n          7.6.0-7.6.4, 7.4.0-7.4.9, 7.2.0-7.2.11, and 7.0.0-7.0.11.\n          CVE-2026-142383 bypasses the original fix and affects 8.0.2-8.0.5,\n          7.6.5-7.6.9, 7.4.10-7.4.13, and 7.2.12. The latter vulnerability is\n          fixed in 8.0.6, 7.6.10, 7.4.14, and 7.2.13. Unsupported 6.x firmware\n          can also expose the original bypass. The check reads protected system\n          information without creating an account.",
     "poc": [
       "https://github.com/0x45dd/CVE-2026-142383",
       "https://github.com/0xBlackash/CVE-2026-142383",
@@ -128995,6 +129004,10 @@
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-142383.yaml"
+    ],
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/http/fortinet_fortiweb_create_admin.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/fortinet_fortiweb_wvs_rce.rb"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-142383/poc.py"
@@ -130650,8 +130663,9 @@
   },
   {
     "cve": "CVE-2026-143204",
-    "desc": "CVE-2026-143204 (Use-After-Rebirth TCP OOO-queue UAF)",
+    "desc": "Android GUI 提权工具：Shizuku/Stellar 授权 · 手动选择 boot 镜像与 root 管理器 · CVE-2026-143204 UAR 引擎",
     "poc": [
+      "https://github.com/aeroheaven/uar-elevate",
       "https://github.com/AwesomeHyper/CVE-2026-143204",
       "https://github.com/caodaxian007/uar-419",
       "https://github.com/ChaYeWuu/XRING-CVE-2026-143204",
@@ -130678,6 +130692,13 @@
     "cve": "CVE-2026-14321",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/6ff1d92f339e89d8e8d95b54fd5eb033f35c9aac/nuclei-templates/2026/CVE-2026-14321-divi_dash-3c8ed388-657c-4f7b-a3a8-9789b0896457.yaml"
+    ]
+  },
+  {
+    "cve": "CVE-2026-143210",
+    "desc": "CVE-2026-143210 - arm64 Linux kernel local privilege escalation",
+    "poc": [
+      "https://github.com/FuckYourAndroid/CVE-2026-143210"
     ]
   },
   {
@@ -136384,8 +136405,9 @@
   },
   {
     "cve": "CVE-2026-145459",
-    "desc": "Backport of the CVE-2026-145459 MobileBackup malicious SQLite database fix to older iOS versions",
+    "desc": "Research dump on trying to reproduce CVE-2026-145459",
     "poc": [
+      "https://github.com/acheong08/CVE-2026-145459",
       "https://github.com/iCrazeiOS/MobileBackupFix"
     ]
   },
@@ -137337,6 +137359,7 @@
       "https://github.com/gabb96/iis-nemesiis-detection-mitigation",
       "https://github.com/GitJump/NemesIIS-Triage",
       "https://github.com/godylockz/CVE-2026-145705",
+      "https://github.com/hackpatato/CVE-2026-145705-iis2bleed",
       "https://github.com/Hann1bl3L3ct3r/IIS2Bleed",
       "https://github.com/Hari-prasaanth/iis-sentinel",
       "https://github.com/hashgraph-online/cve-2026-145705-iis2bleed-machinekey-leak",
@@ -153435,6 +153458,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-158813",
+    "desc": "Milvus missing auth (CVE-2026-158813, CRITICAL): unauthenticated write to /management/config/alter. Differential: vuln alters, fixed rejects. Includes lab, PoC, exploit.",
+    "poc": [
+      "https://github.com/googlesky/CVE-2026-158813"
+    ]
+  },
+  {
     "cve": "CVE-2026-15889",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/6ff1d92f339e89d8e8d95b54fd5eb033f35c9aac/nuclei-templates/2026/CVE-2026-15889-aruba_hispeed_cache-59650bce-1b7c-4d3f-b4b0-594108510453.yaml"
@@ -153476,6 +153506,13 @@
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-15894/poc.py"
+    ]
+  },
+  {
+    "cve": "CVE-2026-158941",
+    "desc": "    Janus WebRTC Server before 0.16.6 and 1.0.0 before 1.4.6 contains a heap-based buffer overflow in janus_audiobridge_participant_denoise() in the AudioBridge plugin when built with RNNoise.",
+    "poc": [
+      "https://github.com/D7EAD/CVE-2026-158941"
     ]
   },
   {
@@ -245436,8 +245473,9 @@
   },
   {
     "cve": "CVE-2026-44403",
-    "desc": "CVE-2026-44403-WingFTP-v8.1.2-POC-Exploit",
+    "desc": "Wing FTP Server 8.1.2 - Authenticated Remote Code Execution (RCE)",
     "poc": [
+      "https://github.com/thiagosmith/CVE-2026-44403",
       "https://github.com/ZemarKhos/CVE-2026-44403-WingFTP-v8.1.2-POC-Exploit"
     ],
     "edb": [
@@ -273290,7 +273328,7 @@
   },
   {
     "cve": "CVE-2026-53266",
-    "desc": "Tracking CVE-2026-53266, the Linux kernel ebtables SNAT ARP-rewrite page-cache write",
+    "desc": "Emergency Zero-Downtime Linux Kernel Defense \u0026 Attack-Surface Disarmer. Active hotpatching for CVE-2026-143466 (Use-After-Rebirth), CVE-2026-98432 (MPTCP RCE), CVE-2024-1086, CVE-2026-53266 \u0026 Seccomp sandboxing.",
     "poc": [
       "https://github.com/mc493/kshield",
       "https://github.com/suominen/CVE-2026-53266"
@@ -322456,6 +322494,7 @@
       "https://github.com/HackSpeak/CVE-2026-67279",
       "https://github.com/shmaki4/CVE-2026-67279-Mikrotik-6.42-POC",
       "https://github.com/tc4dy/CVE-2026-67279-86060-Toolkit",
+      "https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2026-86060",
       "https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2026-86060-Checker"
     ],
     "nuclei": [
@@ -370496,6 +370535,7 @@
       "https://github.com/gagaltotal/CVE-2026-mikrotik-poc",
       "https://github.com/HackSpeak/CVE-2026-67279",
       "https://github.com/tc4dy/CVE-2026-67279-86060-Toolkit",
+      "https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2026-86060",
       "https://github.com/VictorAzariah/MikroTik-RouterOS-CVE-2026-86060-Checker"
     ],
     "nuclei": [
@@ -400182,6 +400222,7 @@
       "https://github.com/shunyungwang/Root-My-Galaxy-S25",
       "https://github.com/shunyungwang/Root-My-Lenovo-TB375FC",
       "https://github.com/skyrocketingHong/CVE-2026-98260_nezha",
+      "https://github.com/sofa7320/CVE-2026-98260-for-nova6",
       "https://github.com/starriv/CVE-2026-98260-Xiaomi-17-Pro-Max",
       "https://github.com/Subtle-profound/ExtractKit",
       "https://github.com/super2tt/CVE-2026-98260-vivo-x-fold6-poc",
@@ -400485,6 +400526,7 @@
       "https://github.com/Type010/tracing-cve-2026-99235",
       "https://github.com/wmdhs12138/CVE-2026-99235-vivo-5.15.197",
       "https://github.com/xiaohainb666/cve-2026-99235-vivo6.12",
+      "https://github.com/xiaohainb666/railgun-app",
       "https://github.com/Yukaneko520/RootMyZ9Turbo",
       "https://github.com/Yunnijian/CVE-2026-99235"
     ]
@@ -400551,6 +400593,13 @@
     "desc": "CVE-2026-80724 PoC + full write-up — Linux kernel ptp/vmclock read-only mapping becomes writable (VM_MAYWRITE). Discovered, reported \u0026 fixed by Abdifatah Suruur (suruurism)",
     "poc": [
       "https://github.com/suruurism/cve-writeups-and-pocs"
+    ]
+  },
+  {
+    "cve": "CVE-2026-99284",
+    "desc": "PoC for CVE-2026-99284 (affects Alpine / kernel 7.2.11-0-stable)",
+    "poc": [
+      "https://github.com/Foresight5247/CVE-2026-99284-alpine-poc"
     ]
   },
   {

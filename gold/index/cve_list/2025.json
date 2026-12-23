@@ -32171,7 +32171,7 @@
   },
   {
     "cve": "CVE-2025-21479",
-    "desc": "IQOO11Pro手机指定版本获取临时root权限以及解锁BL：CVE-2026-143204、CVE-2026-43499、CVE-2025-21479",
+    "desc": "Support OriginOS 4~ OriginOS 6(Some firmware requires manual, individual adaptation), using CVE-2025-21479，CVE-2026-43499",
     "poc": [
       "https://vulncheck.com/xdb/5b9d22c7580d",
       "https://vulncheck.com/xdb/eb7564623d6b",
@@ -34790,6 +34790,7 @@
   },
   {
     "cve": "CVE-2025-22441",
+    "desc": "Writeup and exploit for CVE-2025-22441: Privilege escalation from installed app to SystemUI process on Android due to pass of untrusted ApplicationInfo to LoadedApk",
     "poc": [
       "https://github.com/michalbednarski/ResourcePoison",
       "https://github.com/nomi-sec/PoC-in-GitHub"
@@ -42626,6 +42627,7 @@
   },
   {
     "cve": "CVE-2025-24085",
+    "desc": "Glass Cage is a zero-click PNG-based RCE chain in iOS 18.2.1, bypassing LockDown mode protection by exploiting ImageIO (CVE-2025-43300), then WebKit(CVE-2025-24201) and Core Media(CVE-2025-24085) to achieve sandbox escape, kernel-level access, and device bricking. Triggered via iMessage, it enables full compromise with no user interaction.",
     "poc": [
       "https://github.com/cisagov/vulnrichment/issues/194",
       "https://www.exploit-db.com/exploits/52316",
@@ -42943,6 +42945,7 @@
   },
   {
     "cve": "CVE-2025-24201",
+    "desc": "Glass Cage is a zero-click PNG-based RCE chain in iOS 18.2.1, bypassing LockDown mode protection by exploiting ImageIO (CVE-2025-43300), then WebKit(CVE-2025-24201) and Core Media(CVE-2025-24085) to achieve sandbox escape, kernel-level access, and device bricking. Triggered via iMessage, it enables full compromise with no user interaction.",
     "poc": [
       "https://github.com/cisagov/vulnrichment/issues/194",
       "http://seclists.org/fulldisclosure/2025/Apr/16",
@@ -67664,6 +67667,7 @@
   },
   {
     "cve": "CVE-2025-31700",
+    "desc": "Dahua IP camera CVE research toolkit (CVE-2021-33044/33045, CVE-2025-31700/31701)",
     "poc": [
       "https://github.com/umair-aziz025/dahua-cve-research"
     ]
@@ -78670,7 +78674,7 @@
   },
   {
     "cve": "CVE-2025-36911",
-    "desc": "Security research tool demonstrating CVE-2025-36911 (WhisperPair) in Google Fast Pair devices.",
+    "desc": "A security research tool that identifies and demonstrates the CVE-2025-36911: Fast Pair Pairing Mode Bypass vulnerability",
     "poc": [
       "https://github.com/aalex954/whisperpair-poc-tool",
       "https://github.com/ap425q/whisper-pair",
@@ -84394,7 +84398,7 @@
   },
   {
     "cve": "CVE-2025-43300",
-    "desc": "iOS WhatsApp Zero-Click Forensic Scanner (CVE-2025-55177 \u0026 CVE-2025-43300)",
+    "desc": "This is POC for IOS 0click CVE-2025-43300",
     "poc": [
       "https://github.com/arcamone1/ntf-rules/commit/1cb67becaf0baa54bf97e8be2be9924970cf365e",
       "https://github.com/arcamone1/ntf-rules/commit/30e407adaf4358f18b87a4a96905d6de917eac5b",
@@ -147093,7 +147097,7 @@
   },
   {
     "cve": "CVE-2025-64446",
-    "desc": "This auxiliary module exploits an authentication bypass via path traversal vulnerability in the Fortinet\n          FortiWeb management interface to create a new local administrator user account. This vulnerability affects the\n          following versions:\n\n          * FortiWeb 8.0.0 through 8.0.1 (Patched in 8.0.2 and above)\n          * FortiWeb 7.6.0 through 7.6.4 (Patched in 7.6.5 and above)\n          * FortiWeb 7.4.0 through 7.4.9 (Patched in 7.4.10 and above)\n          * FortiWeb 7.2.0 through 7.2.11 (Patched in 7.2.12 and above)\n          * FortiWeb 7.0.0 through 7.0.11 (Patched in 7.0.12 and above)",
+    "desc": "This module exploits path confusion in the Fortinet FortiWeb management interface\n          to create a local administrator. CVE-2025-64446 affects 8.0.0-8.0.1,\n          7.6.0-7.6.4, 7.4.0-7.4.9, 7.2.0-7.2.11, and 7.0.0-7.0.11.\n          CVE-2026-142383 bypasses the original fix and affects 8.0.2-8.0.5,\n          7.6.5-7.6.9, 7.4.10-7.4.13, and 7.2.12. The latter vulnerability is\n          fixed in 8.0.6, 7.6.10, 7.4.14, and 7.2.13. Unsupported 6.x firmware\n          can also expose the original bypass. The check reads protected system\n          information without creating an account.",
     "poc": [
       "https://www.exploit-db.com/exploits/52502",
       "https://www.exploit-db.com/exploits/52495",
@@ -147126,7 +147130,8 @@
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/http/fortinet_fortiweb_create_admin.rb",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/fortinet_fortiweb_rce.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/fortinet_fortiweb_rce.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/fortinet_fortiweb_wvs_rce.rb"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/52495",
@@ -151910,8 +151915,16 @@
   },
   {
     "cve": "CVE-2025-66177",
+    "desc": "CVE-2025-66177 Metasploit exploit for Hikvision NVR firmware v4.72 and v4.83",
     "poc": [
       "https://github.com/ang3lL/CVE-2025-66177"
+    ]
+  },
+  {
+    "cve": "CVE-2025-66178",
+    "desc": "This module chains the FortiWeb management API authentication bypass\n          CVE-2026-142383 (or CVE-2025-64446 on older releases) with an OS command\n          injection in the web vulnerability scanner's history-delete endpoint.\n          It creates a temporary administrator, logs in, and executes a Unix\n          command payload as root. Cleanup removes the temporary account and\n          Python bootstrap. The appliance must provide curl and a Python 3\n          interpreter named python. No existing scan history is required.\n\n          The observed WVS command injection and fixed-release behavior strongly\n          support attribution to CVE-2025-66178. The advisory lists 8.0.0-8.0.2,\n          7.6.0-7.6.6, 7.4.0-7.4.11, 7.2.0-7.2.12, and 7.0.0-7.0.12 as\n          affected. The complete chain has been tested on the unmodified 7.6.5\n          build1080 and 8.0.1 build0047 Hyper-V appliances. The history command\n          injection was verified fixed on 8.0.3 build0086; a static comparison\n          of that build's CGI has not been obtained.",
+    "msf": [
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/fortinet_fortiweb_wvs_rce.rb"
     ]
   },
   {
