@@ -48821,8 +48821,11 @@
     "poc": [
       "http://seclists.org/fulldisclosure/2026/Dec/73",
       "https://github.com/acheong08/CVE-2026-114015",
+      "https://github.com/huami1314/mloc",
+      "https://github.com/ice21415/WebKitShield",
       "https://github.com/iCrazeiOS/BoringSSLCertFix",
-      "https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge"
+      "https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge",
+      "https://github.com/Reukix/Reloc2"
     ]
   },
   {
@@ -83244,7 +83247,8 @@
     "desc": "CVE-2026-125632: anonymous Samba svcctl QueryServiceStatusEx heap over-read - pure-Go PoC. Leak heap, steal NT hashes via NTLM auth priming, mass-scan CIDR/range targets. No impacket, no external deps",
     "poc": [
       "https://github.com/Dannners/CVE-2026-125632_POC",
-      "https://github.com/Ishanoshada/Sambav"
+      "https://github.com/Ishanoshada/Sambav",
+      "https://github.com/its-mr-monday/cve-2026-125632"
     ]
   },
   {
@@ -130313,7 +130317,8 @@
       "https://github.com/villager1314/CVE-2026-143204-Analysis",
       "https://github.com/xplicit-dev/CVE-2026-143204-UAR-Android",
       "https://github.com/xplicit-dev/RebirthRoot",
-      "https://github.com/ylh440104/UAR-Android-CVE-2026-143204"
+      "https://github.com/ylh440104/UAR-Android-CVE-2026-143204",
+      "https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged"
     ]
   },
   {
@@ -130434,7 +130439,8 @@
       "https://github.com/wnstify/cve-2026-143466-addrform-block",
       "https://github.com/xplicit-dev/CVE-2026-143466-UAR-Android",
       "https://github.com/xplicit-dev/RebirthRoot",
-      "https://github.com/ylh440104/UAR-Android-CVE-2026-143466"
+      "https://github.com/ylh440104/UAR-Android-CVE-2026-143466",
+      "https://github.com/zxcvbnm23333/CVE-2026-143204-honor-6.6.139-unprivileged"
     ]
   },
   {
@@ -147272,6 +147278,10 @@
   },
   {
     "cve": "CVE-2026-152979",
+    "desc": "Whose credentials does an MCP server use when the caller has no login? A 24-case local test of mcp-atlassian before and after CVE-2026-152979.",
+    "poc": [
+      "https://github.com/neerazz/mcp-login-check"
+    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2d16ebcdee9607229a15f17d7e2ce486f65afe1a/2026/CVE-2026-152979/poc.py"
     ]
@@ -151135,8 +151145,10 @@
   },
   {
     "cve": "CVE-2026-156799",
+    "desc": "a vague CVE-2026-156799 inspired proof of concept...",
     "poc": [
-      "https://gist.github.com/luckythandel/c32837d9b9028c36180a2b67fb86c4a1"
+      "https://gist.github.com/luckythandel/c32837d9b9028c36180a2b67fb86c4a1",
+      "https://github.com/t3rm1nal666/CVE-2026-156799"
     ]
   },
   {
@@ -151377,6 +151389,13 @@
     "cve": "CVE-2026-15727",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/4860ffa40b8a9a33e1c8a8a8b749aa12ecf7c7e8/nuclei-templates/2026/CVE-2026-15727-wp_bulk_delete-39d325d4-073c-47b6-8ea4-30637417f0d7.yaml"
+    ]
+  },
+  {
+    "cve": "CVE-2026-157272",
+    "desc": "CMSSW ECAL CondDB command injection",
+    "poc": [
+      "https://github.com/YonLiud/CVE-2026-157272"
     ]
   },
   {
@@ -240285,6 +240304,7 @@
       "https://github.com/caodaxian007/zybaibangos-ghostlock",
       "https://github.com/caoyang202245-ui/jad-al80-research",
       "https://github.com/caspy123/CVE-2026-43499",
+      "https://github.com/cat-huahua/honor30pro-dehuawei",
       "https://github.com/CatXiaoShi/cve-2026-43499",
       "https://github.com/ccp-p/ghostlock-cve-2026-43499-4.19-k40",
       "https://github.com/chjwoo7/ghostlock-a55x",
@@ -271688,7 +271708,7 @@
   },
   {
     "cve": "CVE-2026-53266",
-    "desc": "Tracking CVE-2026-53266, the Linux kernel ebtables SNAT ARP-rewrite page-cache write",
+    "desc": "Emergency Zero-Downtime Linux Kernel Defense \u0026 Attack-Surface Disarmer. Active hotpatching for CVE-2026-143466 (Use-After-Rebirth), CVE-2026-98432 (MPTCP RCE), CVE-2024-1086, CVE-2026-53266 \u0026 Seccomp sandboxing.",
     "poc": [
       "https://github.com/mc493/kshield",
       "https://github.com/suominen/CVE-2026-53266"
@@ -345739,6 +345759,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-77229",
+    "desc": "Camunda 8 insecure deserialization (CVE-2026-77229, CRITICAL): Kryo JavaSerializer ignores allowlist. Differential: vuln deserializes, fixed rejects. Includes lab, PoC, exploit.",
+    "poc": [
+      "https://github.com/googlesky/CVE-2026-77229"
+    ]
+  },
+  {
     "cve": "CVE-2026-7723",
     "poc": [
       "https://github.com/PrefectHQ/prefect/commit/f8afecadf88ea5f73694dafa3a365b9d8fae1ad6",
@@ -387859,7 +387886,9 @@
   },
   {
     "cve": "CVE-2026-93603",
+    "desc": "vm2 sandbox escape (CVE-2026-93603, CRITICAL): nullish this-receiver on non-strict host function. Differential: vuln delivers host global, fixed returns undefined. Includes lab, PoC, exploit.",
     "poc": [
+      "https://github.com/googlesky/CVE-2026-93603",
       "https://github.com/patriksimek/vm2/blob/master/lib/setup-sandbox.js#L71"
     ]
   },
