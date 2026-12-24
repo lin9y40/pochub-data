@@ -1,10 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-CGC2-RCRH-QR5X",
-  "content_hash": "6ad66e8c847eee0b7ba3ebcdbe7ca70b84ca67312c94bbd0b7e9fe75aea1e7b0",
+  "content_hash": "98bb2f4ec978c4ee2b63255b61e3f6472bef46d0365d56b00b21518de8934611",
   "ids": {
     "ghsa": [
-      "GHSA-CGC2-RCRH-QR5X",
       "GHSA-CGC2-RCRH-QR5X"
     ]
   },
@@ -14,6 +13,12 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "poc": 1,
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "poc": 1,
       "weaponized": 1
@@ -82,7 +87,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=webapps,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "msf:exploit/multi/http/ghostcms_auth_rce_cve_2026_29053",
@@ -114,7 +124,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-F3GW-9WW9-JMC3",
-  "content_hash": "7156e01498b2d2ca20323f3658e8641fa73bee354ac54cf467f28686b7d86fec",
+  "content_hash": "4a0440763ed945a6a5796b510c6722239a53e79469b7dfec4256e2c78beca89e",
   "ids": {
     "ghsa": [
       "GHSA-F3GW-9WW9-JMC3"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -78,7 +83,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=webapps,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

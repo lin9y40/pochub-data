@@ -1,11 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-8PJX-JJ86-J47P",
-  "content_hash": "2b8e9db9c106cad45ae04f87b525d003c7ac02907f90fcb52a15a9095517f1b0",
+  "content_hash": "7f7198ec7b608e99443fca06b2bf242854b671f5c4b26097a4a00ee430d8e473",
   "ids": {
     "ghsa": [
-      "GHSA-8PJX-JJ86-J47P",
-      "GHSA-8PJX-JJ86-J47P",
       "GHSA-8PJX-JJ86-J47P"
     ]
   },
@@ -15,6 +13,13 @@
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "detection": 1,
+      "poc": 1,
+      "tool": 1
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "detection": 1,
       "poc": 1
@@ -91,7 +96,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=webapps,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "detections": [
@@ -131,10 +141,15 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
-  "other": [
+  "related_tools": [
     {
       "aid": "msf:auxiliary/scanner/http/grafana_plugin_traversal",
       "kind": "module",
@@ -165,7 +180,13 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "tool",
+      "label_basis": "msf.type=auxiliary,check=false",
+      "label_rule": "R-MSF-04",
+      "evidence_level": "structured",
+      "scope": "generic",
+      "tool_kind": "scanner"
     }
   ],
   "repro": {

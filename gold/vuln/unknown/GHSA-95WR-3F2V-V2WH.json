@@ -1,18 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-95WR-3F2V-V2WH",
-  "content_hash": "3807e8ca122a28b16815543b094ff8335e0a3f1b017da59cc5bb82cb6eab9d0e",
+  "content_hash": "0ceb0b013e83abce8956d42a7d22b7894f5eb8b1d072788af8b834463a559adc",
   "ids": {
     "ghsa": [
       "GHSA-95WR-3F2V-V2WH"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 1
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 1
     },
@@ -49,7 +54,7 @@
       "nuclei": 1
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -90,7 +95,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

@@ -1,10 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-R75F-5X8P-QVMC",
-  "content_hash": "2ab3cfc1310dae22aa5961e1112ba29b13fc2ca3760d76925322d3976132bd25",
+  "content_hash": "95e280ab0b6df228370c92a311f7010309179cab0216b1d058af0e8717841b67",
   "ids": {
     "ghsa": [
-      "GHSA-R75F-5X8P-QVMC",
       "GHSA-R75F-5X8P-QVMC"
     ]
   },
@@ -14,6 +13,11 @@
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 2
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 2
     },
@@ -99,7 +103,12 @@
         "exfil",
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "msf.type=auxiliary,check=true",
+      "label_rule": "R-MSF-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "nuclei:CVE-2026-42208",
@@ -137,7 +146,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

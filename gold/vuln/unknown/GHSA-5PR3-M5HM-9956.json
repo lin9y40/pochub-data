@@ -1,18 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-5PR3-M5HM-9956",
-  "content_hash": "4b761759eaa4c6343b5716121692fab3ac7bec0885de0a5dbe269bfa6be22e6b",
+  "content_hash": "4c5bc32d24f429bb1c764e41f4d4508e4d1be7c0e85b84f0d3f37c70e5d40c53",
   "ids": {
     "ghsa": [
       "GHSA-5PR3-M5HM-9956"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 1
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 1
     },
@@ -49,7 +54,7 @@
       "nuclei": 1
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -90,7 +95,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

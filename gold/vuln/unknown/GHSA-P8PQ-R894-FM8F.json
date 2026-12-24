@@ -1,18 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-P8PQ-R894-FM8F",
-  "content_hash": "52845230b6ef10283c9f5f552b07fe58018374fddd2a5b2d6701bea1c01f8057",
+  "content_hash": "3a6e30c7fc6b52247026cbf250cd8b1f918cef96e8be0f6890e7b8a22c23483a",
   "ids": {
     "ghsa": [
       "GHSA-P8PQ-R894-FM8F"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 1
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 1
     },
@@ -49,7 +54,7 @@
       "nuclei": 1
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -90,7 +95,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

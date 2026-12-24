@@ -1,18 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-PVMM-55R5-G3MM",
-  "content_hash": "dc53c4dbcf76a8d86e27a2148c4d2abfea1dd01b7f74598386bd5ccdf75024ce",
+  "content_hash": "5ca8c486d8d267858896ee8537c2059e5af0863e52a43ad1f2fbffd820a0f354",
   "ids": {
     "ghsa": [
       "GHSA-PVMM-55R5-G3MM"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 1
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 1
     },
@@ -49,7 +54,7 @@
       "nuclei": 1
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -90,7 +95,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

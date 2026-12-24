@@ -1,18 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-73G7-86QR-JRG3",
-  "content_hash": "2512da8a50708078a28c99fefafea309e520dd43f0d8173766500bd2f64095e6",
+  "content_hash": "5c17fcaff3c48a67bb8e113bb13c41063975dd2d5d126ba7c1e37aaefb1ac8ef",
   "ids": {
     "ghsa": [
       "GHSA-73G7-86QR-JRG3"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 1
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 1
     },
@@ -49,7 +54,7 @@
       "nuclei": 1
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -90,7 +95,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

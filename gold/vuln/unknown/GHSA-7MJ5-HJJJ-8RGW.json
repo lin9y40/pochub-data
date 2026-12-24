@@ -1,20 +1,25 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-7MJ5-HJJJ-8RGW",
-  "content_hash": "ff06498766200defdaca1c6c5661bd297b068fdf7f1d9a493a721633d80f4f50",
+  "content_hash": "2eb28c9d580bbd35931f9e4c3a29d901cc528d7663ebbf3ed87a34c4b2e4c555",
   "ids": {
     "ghsa": [
       "GHSA-7MJ5-HJJJ-8RGW"
     ]
   },
   "published": null,
-  "poc_observed": "2024-12-13",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "poc",
-    "maturity_level": 3,
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
-      "poc": 1
+      "unknown": 1
     },
     "buckets": {
       "poc": 1
@@ -22,7 +27,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": true,
+      "has_poc": false,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -43,24 +48,24 @@
     "scanners": [],
     "scanner_counts": {},
     "timeline": {
-      "first_public_exploit_at": "2024-12-13"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/jacklosingheart/cve-2024-55875",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "poc",
+      "maturity": "unknown",
       "form": "repo",
       "native_url": "https://github.com/JAckLosingHeart/CVE-2024-55875",
-      "title": "JAckLosingHeart/CVE-2024-55875 exploit repository",
+      "title": "CVE-2024-55875",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "poc",
+        "maturity": "unknown",
         "form": "repo",
         "relation": [
           "exploits"
@@ -72,13 +77,21 @@
         }
       },
       "confidence": "unverified",
-      "released": "2024-12-13T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "vuln-specific",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc-named",
+      "label_hint_rule": "H-POC-NAME",
+      "label_hint_basis": "路径/名称/URL 字面含 CVE-2024-55875（无利用意图词）"
     }
   ],
   "repro": {

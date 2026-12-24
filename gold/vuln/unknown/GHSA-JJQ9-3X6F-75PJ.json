@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-JJQ9-3X6F-75PJ",
-  "content_hash": "422823e87873838a9a89c3032476de8ee3b40614ef6cc8c86be89afdab01f228",
+  "content_hash": "e745802de9aa3b03bfa32be108b571ba56673cd9eb18f84b205cb67759750813",
   "ids": {
     "ghsa": [
       "GHSA-JJQ9-3X6F-75PJ"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "unknown",
     "maturity_level": -1,
+    "max_label": "tool",
+    "label_counts": {
+      "tool": 1
+    },
+    "max_label_actionable": "",
     "counts": {},
     "buckets": {
       "msf": 1
@@ -45,7 +50,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "related_tools": [
     {
       "aid": "msf:auxiliary/gather/wp_planyo_lfi_cve_2026_3576",
       "kind": "module",
@@ -76,7 +81,13 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "tool",
+      "label_basis": "msf.type=auxiliary,check=false",
+      "label_rule": "R-MSF-04",
+      "evidence_level": "structured",
+      "scope": "generic",
+      "tool_kind": "scanner"
     }
   ],
   "repro": {

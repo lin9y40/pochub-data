@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-6QV6-Q77G-7QM6",
-  "content_hash": "56beae2603a7229c14c31290261a23a6ae04f055067a01af19c75c8df3c5a451",
+  "content_hash": "1a9a3bad53fde8b1abe3e134d36c354b8715ec8e563956392af2c472bacea50b",
   "ids": {
     "ghsa": [
       "GHSA-6QV6-Q77G-7QM6"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -78,7 +83,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=remote,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

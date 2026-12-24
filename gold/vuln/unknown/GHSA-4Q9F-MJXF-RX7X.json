@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-4Q9F-MJXF-RX7X",
-  "content_hash": "0458fc8af3844c0f295f92a80d6b39619af3307d50c0f9b62981693edce12ace",
+  "content_hash": "1886c5987571b8d453036e3f9a00fd7e8ceac122492c1b764f3a3d1604ee8006",
   "ids": {
     "ghsa": [
       "GHSA-4Q9F-MJXF-RX7X"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "unknown",
     "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
       "unknown": 1
     },
@@ -47,7 +52,7 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/pvharmo2/gha-lab-a7f6217d26",
       "kind": "repo",
@@ -79,7 +84,16 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc-named",
+      "label_hint_rule": "H-POC-NAME",
+      "label_hint_basis": "路径/名称/URL 字面含 CVE-2026-27938（无利用意图词）"
     }
   ],
   "repro": {

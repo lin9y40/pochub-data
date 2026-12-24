@@ -1,18 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-HV99-77CW-HVPR",
-  "content_hash": "9ac1fceafebeeefbe401bb37e9407eca45a19b35ff97b32e6200b1e6eec476d6",
+  "content_hash": "e2f631b94b7f021a8f59e2ddc4b1dbce4a0d4fbf5c7f811cd26390da3f43482a",
   "ids": {
     "ghsa": [
       "GHSA-HV99-77CW-HVPR"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 1
+    },
+    "max_label_actionable": "",
     "counts": {
       "detection": 1
     },
@@ -50,7 +55,7 @@
       "nuclei": 1
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -93,7 +98,12 @@
         "exfil",
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "generic"
     }
   ],
   "repro": {

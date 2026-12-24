@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-PW56-C55X-CM9M",
-  "content_hash": "934f349057f19edefe13a73627e68b261862043771c7aff5d845b5d1ac6c29f6",
+  "content_hash": "41f188fd8eaee5a7e517743e8837c62889d26a055a484a79f85428237798d34b",
   "ids": {
     "ghsa": [
       "GHSA-PW56-C55X-CM9M"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -78,7 +83,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

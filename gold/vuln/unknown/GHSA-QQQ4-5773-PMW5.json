@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-QQQ4-5773-PMW5",
-  "content_hash": "01c5c5f82cead2d7b3472a816af5c625853fb1e7576ab23e25154249fa1a69a9",
+  "content_hash": "d4c88af286cf5ab4fab4941deec4bda3d95efb0ef6625b33763d07df42997179",
   "ids": {
     "ghsa": [
       "GHSA-QQQ4-5773-PMW5"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "unknown",
     "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
       "unknown": 1
     },
@@ -47,7 +52,7 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/0x5t4l1n/cve-2026-45152",
       "kind": "repo",
@@ -79,7 +84,16 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 command injection"
     }
   ],
   "repro": {

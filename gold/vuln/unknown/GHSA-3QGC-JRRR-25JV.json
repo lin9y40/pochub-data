@@ -1,10 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-3QGC-JRRR-25JV",
-  "content_hash": "75a60b047b21acdb7662eb0e788a96fed6910dc1649c233b44b8274ad8431b72",
+  "content_hash": "a6728f2cd54fac1b0683512004607bc1ee3a2d3e35174f9ca60fb028b365b26e",
   "ids": {
     "ghsa": [
-      "GHSA-3QGC-JRRR-25JV",
       "GHSA-3QGC-JRRR-25JV"
     ]
   },
@@ -14,6 +13,11 @@
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 2
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 2
     },
@@ -79,7 +83,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=webapps,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "edb:52331",
@@ -111,7 +120,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=webapps,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

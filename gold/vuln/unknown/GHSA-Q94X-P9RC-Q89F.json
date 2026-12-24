@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-Q94X-P9RC-Q89F",
-  "content_hash": "4f257ff73cb3210013e57c7386894d878738fb3678bd02434e9ffbe8f94722fa",
+  "content_hash": "ff70541a59a2246413526fe42b6196e6e06745c4f20fb6ea17e249d29a3657c9",
   "ids": {
     "ghsa": [
       "GHSA-Q94X-P9RC-Q89F"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "unknown",
     "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
       "unknown": 1
     },
@@ -47,7 +52,7 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/squeeze440/pasteguard-poc",
       "kind": "repo",
@@ -79,7 +84,16 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 poc"
     }
   ],
   "repro": {

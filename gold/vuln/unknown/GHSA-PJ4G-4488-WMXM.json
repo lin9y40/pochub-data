@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-PJ4G-4488-WMXM",
-  "content_hash": "59a68c8aeecef7fe2d9c2cfae69501dc8a657f23bb19d239a138c289c819ef31",
+  "content_hash": "c1dff7408e5f150f48e3150112656021f95c04c5f12ea32c30676c81190f4765",
   "ids": {
     "ghsa": [
       "GHSA-PJ4G-4488-WMXM"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "unknown",
     "maturity_level": -1,
+    "max_label": "tool",
+    "label_counts": {
+      "tool": 1
+    },
+    "max_label_actionable": "",
     "counts": {},
     "buckets": {
       "msf": 1
@@ -45,7 +50,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "related_tools": [
     {
       "aid": "msf:auxiliary/scanner/http/rpyc_rce",
       "kind": "module",
@@ -76,7 +81,13 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "tool",
+      "label_basis": "msf.type=auxiliary,check=false",
+      "label_rule": "R-MSF-04",
+      "evidence_level": "structured",
+      "scope": "generic",
+      "tool_kind": "scanner"
     }
   ],
   "repro": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-VFFH-X6R8-XX99",
-  "content_hash": "e96353fbb19584c00fcc559408423296eb219dd5eab2cedd28d852c389ac6a5a",
+  "content_hash": "d3e84e1a3c9d56ca9ff382126d3e7a498cd4cf649616d5a2623b2a4798d23c75",
   "ids": {
     "ghsa": [
       "GHSA-VFFH-X6R8-XX99"
@@ -11,10 +11,15 @@
   "poc_observed": "2026-08-19",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "poc",
-    "maturity_level": 3,
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
-      "poc": 1
+      "unknown": 1
     },
     "buckets": {
       "poc": 1
@@ -22,7 +27,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": true,
+      "has_poc": false,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -47,12 +52,12 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/bsdrip/cve-2026-40179-poc",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "poc",
+      "maturity": "unknown",
       "form": "repo",
       "native_url": "https://github.com/bsdrip/CVE-2026-40179-PoC",
       "title": "CVE-2026-40179-PoC",
@@ -60,7 +65,7 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "poc",
+        "maturity": "unknown",
         "form": "repo",
         "relation": [
           "exploits"
@@ -79,7 +84,16 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 poc"
     }
   ],
   "repro": {

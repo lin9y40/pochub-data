@@ -1,12 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-RR6P-3PFG-562J",
-  "content_hash": "ad5c387f315a69c3830fbc252e1efb1e13701d9ee5a384616f0044daf9121edd",
+  "content_hash": "6752f83a91391b4a75201a7c30abf56ff63c5dcaa3c9ad76dfb53db5aa2ab5cb",
   "ids": {
     "ghsa": [
-      "GHSA-RR6P-3PFG-562J",
-      "GHSA-RR6P-3PFG-562J",
-      "GHSA-RR6P-3PFG-562J",
       "GHSA-RR6P-3PFG-562J"
     ]
   },
@@ -16,6 +13,13 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "detection": 1,
+      "poc": 2,
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "detection": 1,
       "poc": 2,
@@ -93,7 +97,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=webapps,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "edb:52429",
@@ -125,7 +134,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=webapps,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "msf:exploit/multi/http/xwiki_unauth_rce_cve_2025_24893",
@@ -157,7 +171,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "detections": [
@@ -197,7 +216,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

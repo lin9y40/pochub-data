@@ -1,19 +1,24 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2021-49104",
-  "content_hash": "e530967633dd882f301139a7636c3f6da6c379c7b134662b566d6931e9a4375f",
+  "content_hash": "d0a9f222017f29a8dbcfde3225e7d95448d2485b9b8238b03ea7cd9239dcf1ab",
   "ids": {
     "cnvd": [
-      "CNVD-2021-49104",
       "CNVD-2021-49104"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "detection": 1,
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "detection": 1,
       "poc": 1
@@ -47,7 +52,7 @@
     "scanners": [],
     "scanner_counts": {},
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -83,7 +88,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "collections.path 含 CVE + 代码扩展名",
+      "label_rule": "R-COLL-04",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     }
   ],
   "detections": [
@@ -122,7 +132,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "collections 仓级默认 detection（扫描器模板仓）",
+      "label_rule": "R-COLL-02",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     }
   ],
   "repro": {

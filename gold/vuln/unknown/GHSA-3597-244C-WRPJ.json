@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-3597-244C-WRPJ",
-  "content_hash": "dae909ac4b52c5810d8866555cc4478123c6d87136f9e2e46cb8214d2708128f",
+  "content_hash": "5da6b34204254a55d98fe559277112aa0eec001a1f9b621e406b0cc3c21e8b54",
   "ids": {
     "ghsa": [
       "GHSA-3597-244C-WRPJ"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -78,7 +83,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

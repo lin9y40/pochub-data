@@ -1,20 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-JFH8-C2JP-5V3Q",
-  "content_hash": "28306bb18970676c16b1dfb2726772144458ecd67046af7b1f867301949c1b4c",
+  "content_hash": "087f74f7219aa9b2e5a44d1f85121ccbdc031d385765a13a228d68410ff87acb",
   "ids": {
     "ghsa": [
-      "GHSA-JFH8-C2JP-5V3Q",
-      "GHSA-JFH8-C2JP-5V3Q",
       "GHSA-JFH8-C2JP-5V3Q"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 3
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 3
     },
@@ -51,7 +54,7 @@
       "nuclei": 3
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -92,7 +95,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "nuclei:mobileiron-log4j-rce",
@@ -130,7 +138,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "nuclei:vmware-vcenter-log4j-rce",
@@ -168,7 +181,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

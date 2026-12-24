@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-P77F-P47G-H72P",
-  "content_hash": "6473458f27c5cfe1ac5cc1604baddef3b30481d3950a2a26d4d0b32ef18717f1",
+  "content_hash": "921274dc11199988b6476e257a02aa076f46a09c4ca4568da72e6d84a610d549",
   "ids": {
     "ghsa": [
       "GHSA-P77F-P47G-H72P"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "unknown",
     "maturity_level": -1,
+    "max_label": "tool",
+    "label_counts": {
+      "tool": 1
+    },
+    "max_label_actionable": "",
     "counts": {},
     "buckets": {
       "msf": 1
@@ -45,7 +50,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "related_tools": [
     {
       "aid": "msf:auxiliary/gather/4gaboards_users_info_disclosure_cve_2026_53959",
       "kind": "module",
@@ -76,7 +81,13 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "tool",
+      "label_basis": "msf.type=auxiliary,check=false",
+      "label_rule": "R-MSF-04",
+      "evidence_level": "structured",
+      "scope": "generic",
+      "tool_kind": "scanner"
     }
   ],
   "repro": {

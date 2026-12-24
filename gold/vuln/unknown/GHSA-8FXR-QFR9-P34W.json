@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-8FXR-QFR9-P34W",
-  "content_hash": "6fc8732630bec2500469bad9d5a7502f9d708f5468277cbf1347dff53de9c0b8",
+  "content_hash": "455c1b64999dc46e3653e965a203dce88e2eeaff34df59dc170fdaa7eadc6b5b",
   "ids": {
     "ghsa": [
       "GHSA-8FXR-QFR9-P34W"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -78,7 +83,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

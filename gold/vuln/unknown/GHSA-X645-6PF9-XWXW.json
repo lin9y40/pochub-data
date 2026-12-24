@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-X645-6PF9-XWXW",
-  "content_hash": "a8722720469dc44e916832215361b16b441bca29fa2b775c31899d00c05096e0",
+  "content_hash": "3de4a3bc7a22d2a5bd09cf66d82a5f03a84c39589f706fe6bdb174ad0df1d31c",
   "ids": {
     "ghsa": [
       "GHSA-X645-6PF9-XWXW"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -84,7 +89,12 @@
       "warnings": [
         "obfuscated",
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

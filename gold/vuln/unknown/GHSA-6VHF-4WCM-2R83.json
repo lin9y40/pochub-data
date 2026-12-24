@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-6VHF-4WCM-2R83",
-  "content_hash": "e45aeba8f5782b5fe4f3395315da64359b29bbce862c4f2194c3ccbcfdb2e697",
+  "content_hash": "3ae8627d738f252d3b971dbb1f6ae3aff0e95af9c53e2737757cae350aae318b",
   "ids": {
     "ghsa": [
       "GHSA-6VHF-4WCM-2R83"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "unknown",
     "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
       "unknown": 1
     },
@@ -47,7 +52,7 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/squeeze440/gortex-poc",
       "kind": "repo",
@@ -79,7 +84,16 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 poc"
     }
   ],
   "repro": {

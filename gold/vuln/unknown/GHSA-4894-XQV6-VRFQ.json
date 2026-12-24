@@ -1,10 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-4894-XQV6-VRFQ",
-  "content_hash": "7465180c019ceee09ac27f5a1e578940eaf029f6ebc6cd91c6dae962c87e0260",
+  "content_hash": "0d7483396cb8b607bf5e1e84a4ae57c438d3536f9e8cddfb7e95c32dc9935661",
   "ids": {
     "ghsa": [
-      "GHSA-4894-XQV6-VRFQ",
       "GHSA-4894-XQV6-VRFQ"
     ]
   },
@@ -14,6 +13,12 @@
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "detection": 1,
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "detection": 1,
       "poc": 1
@@ -88,7 +93,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=webapps,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "detections": [
@@ -128,7 +138,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

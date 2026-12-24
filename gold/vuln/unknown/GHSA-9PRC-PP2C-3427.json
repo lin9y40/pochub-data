@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-9PRC-PP2C-3427",
-  "content_hash": "742776cf11f2ce1ab69b738b5ab9fa9773c27878d7b6570d3eebab8e5e46bba2",
+  "content_hash": "a942b898b9ed91fafce38641b72a9586c2aba7dfdf0dfe1b2f3d3c2f6971560f",
   "ids": {
     "ghsa": [
       "GHSA-9PRC-PP2C-3427"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "unknown",
     "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
       "unknown": 1
     },
@@ -47,7 +52,7 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/pvharmo2/gha-lab-360f77d0d4",
       "kind": "repo",
@@ -79,7 +84,16 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc-named",
+      "label_hint_rule": "H-POC-NAME",
+      "label_hint_basis": "路径/名称/URL 字面含 CVE-2026-39866（无利用意图词）"
     }
   ],
   "repro": {

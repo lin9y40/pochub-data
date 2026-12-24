@@ -1,21 +1,24 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2021-09650",
-  "content_hash": "12a0fb02e24dd027b33a48c3e608810a748804b217e375aeb23440b733cdaa9e",
+  "content_hash": "76375d2f4c8891319d282a948bbf1b6eae791894c433a106f7ca6327d47215d2",
   "ids": {
     "cnvd": [
-      "CNVD-2021-09650",
-      "CNVD-2021-09650",
-      "CNVD-2021-09650",
       "CNVD-2021-09650"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "detection": 2,
+      "poc": 2
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "detection": 2,
       "poc": 2
@@ -49,7 +52,7 @@
     "scanners": [],
     "scanner_counts": {},
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -85,7 +88,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "collections.path 含 CVE + 代码扩展名",
+      "label_rule": "R-COLL-04",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     },
     {
       "aid": "file:github.com/lal0ne/vulnerability@c46db51e7782106f58fff99d724f5aad97e778bf/锐捷/EWEB/CNVD-2021-09650/RG_NBR_rce.py",
@@ -118,7 +126,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "collections.path 含 CVE + 代码扩展名",
+      "label_rule": "R-COLL-04",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     }
   ],
   "detections": [
@@ -157,7 +170,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "collections 仓级默认 detection（扫描器模板仓）",
+      "label_rule": "R-COLL-02",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     },
     {
       "aid": "file:github.com/zan8in/afrog@24679a24f0e657617ea0e77d8c10634a0808f81b/pocs/afrog-pocs/CNVD/2021/CNVD-2021-09650.yaml",
@@ -194,7 +212,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "collections 仓级默认 detection（扫描器模板仓）",
+      "label_rule": "R-COLL-02",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     }
   ],
   "repro": {

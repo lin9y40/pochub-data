@@ -1,10 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-7WG5-6864-V489",
-  "content_hash": "b5e07826b280c36d61a40c7a997e1bf74777459f95b54eb8d281cc1d44460c4c",
+  "content_hash": "6cbac8441c329e01315284a2764a782b1b3a2109c5cc7640c995bcb093c84c9f",
   "ids": {
     "ghsa": [
-      "GHSA-7WG5-6864-V489",
       "GHSA-7WG5-6864-V489"
     ]
   },
@@ -14,6 +13,11 @@
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 2
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 2
     },
@@ -96,7 +100,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "msf.type=auxiliary,check=true",
+      "label_rule": "R-MSF-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "nuclei:CVE-2024-45309",
@@ -134,7 +143,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

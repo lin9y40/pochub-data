@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-43MQ-6XMG-29VM",
-  "content_hash": "0487322ce17180cf993687c1b4c676ac705937dac0415cb7a3ea2f42f40d547b",
+  "content_hash": "272b840b4f7a985a69c3d3efa9ffb28e5d912cccb9cb60c95d848cd039c35fbb",
   "ids": {
     "ghsa": [
       "GHSA-43MQ-6XMG-29VM"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -84,7 +89,12 @@
       "warnings": [
         "exfil",
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

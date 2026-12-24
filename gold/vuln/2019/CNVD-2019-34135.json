@@ -1,20 +1,24 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2019-34135",
-  "content_hash": "5c822a56c045c0ab4aad9b82839bb521c23632592210351ff1bd738038e979ec",
+  "content_hash": "30c96e8708aa54ec172056b0b672541cb1679c8c51e205211f5ec0a8d8099a5a",
   "ids": {
     "cnvd": [
-      "CNVD-2019-34135",
-      "CNVD-2019-34135",
       "CNVD-2019-34135"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "detection": 2,
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "detection": 2,
       "poc": 1
@@ -48,7 +52,7 @@
     "scanners": [],
     "scanner_counts": {},
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -84,7 +88,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "collections.path 含 CVE + 代码扩展名",
+      "label_rule": "R-COLL-04",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     }
   ],
   "detections": [
@@ -123,7 +132,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "collections 仓级默认 detection（扫描器模板仓）",
+      "label_rule": "R-COLL-02",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     },
     {
       "aid": "file:github.com/zan8in/afrog@a079101767ffe02047f468d2bd5bfd31bc289f28/pocs/afrog-pocs/CNVD/2019/CNVD-2019-34135.yaml",
@@ -160,7 +174,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "collections 仓级默认 detection（扫描器模板仓）",
+      "label_rule": "R-COLL-02",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     }
   ],
   "repro": {

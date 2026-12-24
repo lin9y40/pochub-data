@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-R4MG-4433-C7G3",
-  "content_hash": "a6e9b5046ab3a0a3a276f4e81f7e10ec34ce21e4523a21c3b26686d614e4ba75",
+  "content_hash": "eecd54dd035df47a1f3355f9565f3433326b6b87a749e25829a065e2a578be36",
   "ids": {
     "ghsa": [
       "GHSA-R4MG-4433-C7G3"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "exploit",
     "maturity_level": 4,
+    "max_label": "exploit",
+    "label_counts": {
+      "exploit": 1
+    },
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -78,7 +83,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "exploit",
+      "label_basis": "msf.type=exploit",
+      "label_rule": "R-MSF-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

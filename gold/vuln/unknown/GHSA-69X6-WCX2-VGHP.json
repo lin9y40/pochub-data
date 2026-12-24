@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-69X6-WCX2-VGHP",
-  "content_hash": "8e5d55a0f3d1eb62ee4418afcba158b4f0ce082dbbfcb7d05125d0c960607440",
+  "content_hash": "96c70ffcd086a96a436d636a611d1165f7ce380f45af1cd17dfe8a8884c5987f",
   "ids": {
     "ghsa": [
       "GHSA-69X6-WCX2-VGHP"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -78,7 +83,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=webapps,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

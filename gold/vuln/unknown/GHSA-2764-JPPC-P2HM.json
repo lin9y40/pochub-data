@@ -1,19 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-2764-JPPC-P2HM",
-  "content_hash": "21ce6e741b5a6b6c067091ead3ba1ae6845809b51714d6731c106911157eea70",
+  "content_hash": "0511c23a15ef657cc6dec9c878f1cfb8519c3206269f2ce8564095a02a08b1dc",
   "ids": {
     "ghsa": [
-      "GHSA-2764-JPPC-P2HM",
       "GHSA-2764-JPPC-P2HM"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 2
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 2
     },
@@ -51,7 +55,7 @@
       "nuclei": 2
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -94,7 +98,12 @@
         "exfil",
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "nuclei:codimd-unauth-file-upload",
@@ -134,7 +143,12 @@
         "exfil",
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "generic"
     }
   ],
   "repro": {

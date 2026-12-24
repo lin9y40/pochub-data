@@ -1,19 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNNVD-200705-315",
-  "content_hash": "9ebd7422d60c5cd2e1b255f68b89443e16d434a039ed6e5509c5b7a56896262e",
+  "content_hash": "9167f51da64dca59e92f628ebc0169a696a74edbe053a3fbf1c570550504cbbd",
   "ids": {
     "cnnvd": [
-      "CNNVD-200705-315",
       "CNNVD-200705-315"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 2
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 2
     },
@@ -52,7 +56,7 @@
       "nuclei": 1
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -92,7 +96,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "collections 仓级默认 detection（扫描器模板仓）",
+      "label_rule": "R-COLL-02",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     },
     {
       "aid": "nuclei:resin-cnnvd-200705-315",
@@ -130,7 +139,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     }
   ],
   "repro": {

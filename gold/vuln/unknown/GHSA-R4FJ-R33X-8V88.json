@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-R4FJ-R33X-8V88",
-  "content_hash": "b42301df6ba00e87d0cbe5f3bf2f96ae04ccb4b7b2670b8f0b52659be128d2f9",
+  "content_hash": "c0aa1c1073f204b1b9590032f6e25e5b16e4933428b2e6e18ad87c00929a66c5",
   "ids": {
     "ghsa": [
       "GHSA-R4FJ-R33X-8V88"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "unknown",
     "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
       "unknown": 1
     },
@@ -47,7 +52,7 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/pvharmo2/gha-lab-85f022290a",
       "kind": "repo",
@@ -79,7 +84,16 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 command injection"
     }
   ],
   "repro": {

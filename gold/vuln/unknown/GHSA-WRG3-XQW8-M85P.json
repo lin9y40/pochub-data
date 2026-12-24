@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-WRG3-XQW8-M85P",
-  "content_hash": "2138bf090251e0238fb1454a89749e2fe8ba9485d27fdc84d4e247f5ca753d7a",
+  "content_hash": "93ac82b60a8b725ac0e46e3daeeb384244d1800ac376e53fc81f0903e3237501",
   "ids": {
     "ghsa": [
       "GHSA-WRG3-XQW8-M85P"
@@ -11,10 +11,15 @@
   "poc_observed": "2026-09-04",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "poc",
-    "maturity_level": 3,
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
-      "poc": 1
+      "unknown": 1
     },
     "buckets": {
       "poc": 1
@@ -22,7 +27,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": true,
+      "has_poc": false,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -49,20 +54,20 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/pvharmo2/gha-lab-ba981941f0",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "poc",
+      "maturity": "unknown",
       "form": "repo",
       "native_url": "https://github.com/pvharmo2/gha-lab-ba981941f0",
-      "title": "pvharmo2/gha-lab-ba981941f0 exploit repository",
+      "title": "gha-lab-ba981941f0",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "poc",
+        "maturity": "unknown",
         "form": "repo",
         "relation": [
           "exploits"
@@ -73,24 +78,34 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2026-09-04T00:00:00Z",
+      "released": "2026-09-04T07:51:12Z",
+      "pushed": "2026-09-04T08:07:27Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
       "warnings": [
         "exfil",
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-tool",
+      "label_hint_rule": "H-TOOL-WORD",
+      "label_hint_basis": "命中工具词 benchmark（toolkit）"
     }
   ],
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 0
+    "artifacts_with_usage_doc": 1
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

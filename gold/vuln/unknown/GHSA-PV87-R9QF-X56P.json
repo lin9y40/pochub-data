@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-PV87-R9QF-X56P",
-  "content_hash": "dfd2f6fee3561621321689366c50e089f572eff026b96c359f6c7a05eaf70a93",
+  "content_hash": "ee00480f3cabbe3ccd34438aac235b1ee105cdd2203735b294658bb6e7a78f3a",
   "ids": {
     "ghsa": [
       "GHSA-PV87-R9QF-X56P"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 1
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 1
     },
@@ -91,7 +96,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "msf.type=auxiliary,check=true",
+      "label_rule": "R-MSF-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

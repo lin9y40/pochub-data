@@ -1,19 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-2Q47-568G-9H4F",
-  "content_hash": "b122a05861b78bb48b532669e9f246790b1934b7786da649da7bfc9fc9f83253",
+  "content_hash": "387286196af66e1ace452b1ac7731cd14553497d538a475f172efe204e317ee1",
   "ids": {
     "ghsa": [
-      "GHSA-2Q47-568G-9H4F",
       "GHSA-2Q47-568G-9H4F"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 2
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 2
     },
@@ -50,7 +54,7 @@
       "nuclei": 2
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -91,7 +95,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "nuclei:CVE-2026-53576",
@@ -129,7 +138,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

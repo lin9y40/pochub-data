@@ -1,25 +1,29 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2021-14536",
-  "content_hash": "308c465f25cd7dfd1d167d84e3bdb9192285f40c49ec55d9a692f929dd0ccdba",
+  "content_hash": "05224b5dc86859c44108c394ee40d07d2ed3b8a68fd8056ad86b561340c345c6",
   "ids": {
     "cnvd": [
-      "CNVD-2021-14536",
-      "CNVD-2021-14536",
-      "CNVD-2021-14536",
-      "CNVD-2021-14536",
       "CNVD-2021-14536"
     ]
   },
   "published": null,
-  "poc_observed": "2021-03-11",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "detection": 3,
+      "poc": 1,
+      "unknown": 1
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "detection": 3,
-      "poc": 2
+      "poc": 1,
+      "unknown": 1
     },
     "buckets": {
       "collections": 3,
@@ -58,7 +62,7 @@
       "nuclei": 1
     },
     "timeline": {
-      "first_public_exploit_at": "2021-03-11"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -94,39 +98,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
-    },
-    {
-      "aid": "repo:github.com/1n7erface/poclist",
-      "kind": "repo",
-      "artifact_level": "repository",
-      "maturity": "poc",
-      "form": "repo",
-      "native_url": "https://github.com/1n7erface/PocList",
-      "title": "1n7erface/PocList exploit repository",
-      "source": "poc-in-github",
-      "source_domain": "github.com",
-      "source_credibility": "community",
-      "tags": {
-        "maturity": "poc",
-        "form": "repo",
-        "relation": [
-          "exploits"
-        ],
-        "repro": {
-          "env_available": false,
-          "has_docker": false,
-          "has_usage_doc": false
-        }
-      },
-      "confidence": "unverified",
-      "released": "2021-03-11T00:00:00Z",
-      "evidence": "PoC-in-GitHub: name / description 正则命中",
-      "relation": "exploits",
-      "link_confidence": "unverified",
-      "warnings": [
-        "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "collections.path 含 CVE + 代码扩展名",
+      "label_rule": "R-COLL-04",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     }
   ],
   "detections": [
@@ -165,7 +142,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "collections 仓级默认 detection（扫描器模板仓）",
+      "label_rule": "R-COLL-02",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     },
     {
       "aid": "file:github.com/zan8in/afrog@54010d0c99a63bf38678a09a6262d5554037ec41/pocs/afrog-pocs/CNVD/2021/CNVD-2021-14536.yaml",
@@ -202,7 +184,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "collections 仓级默认 detection（扫描器模板仓）",
+      "label_rule": "R-COLL-02",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     },
     {
       "aid": "nuclei:ruijie-password-leak",
@@ -240,7 +227,51 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "other": [
+    {
+      "aid": "repo:github.com/1n7erface/poclist",
+      "kind": "repo",
+      "artifact_level": "repository",
+      "maturity": "unknown",
+      "form": "repo",
+      "native_url": "https://github.com/1n7erface/PocList",
+      "title": "PocList",
+      "source": "poc-in-github",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "unknown",
+        "form": "repo",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "PoC-in-GitHub: name / description 正则命中",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "generic",
+      "unknown_reason": "pending_code_check"
     }
   ],
   "repro": {

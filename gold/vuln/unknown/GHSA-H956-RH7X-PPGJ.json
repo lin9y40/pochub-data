@@ -1,18 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-H956-RH7X-PPGJ",
-  "content_hash": "636b7ff527929790cc2c012fd9da4d59f30ffdc05dbd7af5f22f4a2960c56c30",
+  "content_hash": "906fed95ae0d83f357290b3bebb18a43399ecdbe52c053eb0345c498a323ac25",
   "ids": {
     "ghsa": [
       "GHSA-H956-RH7X-PPGJ"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -47,7 +52,7 @@
       "nuclei": 1
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -84,7 +89,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "nuclei.protocol=code",
+      "label_rule": "R-NUC-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

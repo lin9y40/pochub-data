@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-Q3C8-9R63-7M6R",
-  "content_hash": "85e6efee8ff5430fa931a8c19da01b8797b126969194ad03f829416ecaf32735",
+  "content_hash": "2d4c23c31c190aa8e91daed366cbeb6951c4e0735abf26cec27eeee26b37ba74",
   "ids": {
     "ghsa": [
       "GHSA-Q3C8-9R63-7M6R"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "unknown",
     "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
       "unknown": 1
     },
@@ -49,7 +54,7 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/attack-phantom/php-cve-2026-150630-150691-repro",
       "kind": "repo",
@@ -85,7 +90,16 @@
       "warnings": [
         "suspicious",
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 exploit"
     }
   ],
   "repro": {

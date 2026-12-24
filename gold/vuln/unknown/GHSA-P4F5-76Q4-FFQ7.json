@@ -1,10 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-P4F5-76Q4-FFQ7",
-  "content_hash": "ee90e61d303f7b40aa094bef69c5e32d612fe5b13e19eaec6b4dd7445bfe8443",
+  "content_hash": "1e7e334fd267b351c77c6a0a1ade1c30c84b4b28fc7075110b5e44d3d70ec73c",
   "ids": {
     "ghsa": [
-      "GHSA-P4F5-76Q4-FFQ7",
       "GHSA-P4F5-76Q4-FFQ7"
     ]
   },
@@ -14,6 +13,12 @@
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 1,
+      "unknown": 1
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 1,
       "unknown": 1
@@ -58,45 +63,6 @@
     },
     "code_audited": false
   },
-  "exploits": [
-    {
-      "aid": "repo:github.com/numoru-ia/vite-host-check",
-      "kind": "repo",
-      "artifact_level": "repository",
-      "maturity": "unknown",
-      "form": "repo",
-      "native_url": "https://github.com/numoru-ia/vite-host-check",
-      "title": "vite-host-check",
-      "source": "poc-in-github",
-      "source_domain": "github.com",
-      "source_credibility": "community",
-      "tags": {
-        "maturity": "unknown",
-        "form": "repo",
-        "relation": [
-          "exploits"
-        ],
-        "risk": [
-          "suspicious"
-        ],
-        "repro": {
-          "env_available": false,
-          "has_docker": false,
-          "has_usage_doc": true
-        }
-      },
-      "confidence": "unverified",
-      "released": "2026-12-18T17:23:36Z",
-      "pushed": "2026-12-18T17:23:41Z",
-      "evidence": "PoC-in-GitHub: name / description 正则命中",
-      "relation": "exploits",
-      "link_confidence": "unverified",
-      "warnings": [
-        "suspicious",
-        "code_audited=false"
-      ]
-    }
-  ],
   "detections": [
     {
       "aid": "nuclei:CVE-2026-140097",
@@ -134,7 +100,60 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
+    }
+  ],
+  "other": [
+    {
+      "aid": "repo:github.com/numoru-ia/vite-host-check",
+      "kind": "repo",
+      "artifact_level": "repository",
+      "maturity": "unknown",
+      "form": "repo",
+      "native_url": "https://github.com/numoru-ia/vite-host-check",
+      "title": "vite-host-check",
+      "source": "poc-in-github",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "unknown",
+        "form": "repo",
+        "relation": [
+          "exploits"
+        ],
+        "risk": [
+          "suspicious"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "unverified",
+      "released": "2026-12-18T17:23:36Z",
+      "pushed": "2026-12-18T17:23:41Z",
+      "evidence": "PoC-in-GitHub: name / description 正则命中",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "suspicious",
+        "code_audited=false"
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc-named",
+      "label_hint_rule": "H-POC-NAME",
+      "label_hint_basis": "路径/名称/URL 字面含 CVE-2026-140097（无利用意图词）"
     }
   ],
   "repro": {

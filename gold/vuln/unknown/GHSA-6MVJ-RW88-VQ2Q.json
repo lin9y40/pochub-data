@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-6MVJ-RW88-VQ2Q",
-  "content_hash": "2456edf7c3eac6a807e73a40a7c2b552247f319717bfe7c963819cc3260907d3",
+  "content_hash": "e28ce920c525665ee9748379948fdee5c0d94e5a62d6b1e9b4e08333c7b048f2",
   "ids": {
     "ghsa": [
       "GHSA-6MVJ-RW88-VQ2Q"
@@ -11,10 +11,15 @@
   "poc_observed": "2026-12-17",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "poc",
-    "maturity_level": 3,
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
-      "poc": 1
+      "unknown": 1
     },
     "buckets": {
       "poc": 1
@@ -22,12 +27,12 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": true,
+      "has_poc": false,
       "has_repro_env": false,
       "has_weaponized": false
     },
     "derived": {
-      "danger": true,
+      "danger": false,
       "detection_ready": false,
       "exploit_ready": false,
       "fix_available": false,
@@ -37,7 +42,6 @@
       "weaponized_ready": false
     },
     "risk": {
-      "destructive": 1,
       "suspicious": 1
     },
     "sources": [
@@ -50,12 +54,12 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/cybertuz/cve-2026-151113",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "poc",
+      "maturity": "unknown",
       "form": "repo",
       "native_url": "https://github.com/CyberTuz/CVE-2026-151113",
       "title": "CVE-2026-151113",
@@ -63,14 +67,13 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "poc",
+        "maturity": "unknown",
         "form": "repo",
         "relation": [
           "exploits"
         ],
         "risk": [
-          "suspicious",
-          "destructive"
+          "suspicious"
         ],
         "repro": {
           "env_available": false,
@@ -86,9 +89,17 @@
       "link_confidence": "unverified",
       "warnings": [
         "suspicious",
-        "destructive",
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 poc"
     }
   ],
   "repro": {

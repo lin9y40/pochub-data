@@ -1,10 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-GW42-F939-FHVM",
-  "content_hash": "60e2ef5696d5c94b8f13f9cc22c887053db93a7e7b983973efc1fd78d715c721",
+  "content_hash": "d564dfc27d90f89f1e3a9e84e368138ee9b09556b8c45d71e51cb62e872f1559",
   "ids": {
     "ghsa": [
-      "GHSA-GW42-F939-FHVM",
       "GHSA-GW42-F939-FHVM"
     ]
   },
@@ -14,6 +13,12 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "detection": 1,
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "detection": 1,
       "weaponized": 1
@@ -88,7 +93,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "detections": [
@@ -128,7 +138,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

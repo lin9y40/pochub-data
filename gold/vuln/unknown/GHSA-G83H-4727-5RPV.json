@@ -1,18 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-G83H-4727-5RPV",
-  "content_hash": "a1d3ec5b8e8f8b49eef7d1399977c2bf0d67b02bbcf079847b3680a800019d71",
+  "content_hash": "83079e99f408fe5c79b2864452ccf2641d246182df9221b8898b76a9b35f2363",
   "ids": {
     "ghsa": [
       "GHSA-G83H-4727-5RPV"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "",
     "counts": {
       "poc": 1
     },
@@ -47,11 +52,11 @@
       "nuclei": 1
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "nuclei:CVE-2024-9487",
       "kind": "template",
@@ -84,7 +89,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "nuclei.protocol=code",
+      "label_rule": "R-NUC-01",
+      "evidence_level": "structured",
+      "scope": "generic"
     }
   ],
   "repro": {

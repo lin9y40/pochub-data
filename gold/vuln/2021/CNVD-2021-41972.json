@@ -1,19 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2021-41972",
-  "content_hash": "dcb97bc9d979b98ff1919f8484642e9dded6d3891311183b30c9a14ed2425c60",
+  "content_hash": "72158de977c86c490bfd58e04b3b19d7ef7fe505842c7be2b121820330071c77",
   "ids": {
     "cnvd": [
-      "CNVD-2021-41972",
       "CNVD-2021-41972"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 2
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 2
     },
@@ -50,7 +54,7 @@
       "nuclei": 2
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -91,7 +95,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     },
     {
       "aid": "nuclei:CVE-2021-4473",
@@ -129,7 +138,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

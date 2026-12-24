@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-FXRQ-FR7H-9RQQ",
-  "content_hash": "53ebb257c529c28145a10729eb0f37c3627b6d2dfa5e47d3d8a6f8cf5559c09f",
+  "content_hash": "8c93d1c966d6f50a82563d24ee7a3ebc3543cc481d228f569c32125c7154bd0b",
   "ids": {
     "ghsa": [
       "GHSA-FXRQ-FR7H-9RQQ"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -78,7 +83,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

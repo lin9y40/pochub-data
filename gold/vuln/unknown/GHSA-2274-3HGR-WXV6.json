@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-2274-3HGR-WXV6",
-  "content_hash": "dcf072f0fb17c81f31e4b32e23d0d575637ea78af9af57ab576189600733d5fa",
+  "content_hash": "a6ab2ff56ab85b87cfe32db0240c66dfa90fb2c135f542a7222580fe2189efc6",
   "ids": {
     "ghsa": [
       "GHSA-2274-3HGR-WXV6"
@@ -11,10 +11,15 @@
   "poc_observed": "2026-05-01",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "poc",
-    "maturity_level": 3,
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
-      "poc": 1
+      "unknown": 1
     },
     "buckets": {
       "poc": 1
@@ -22,12 +27,12 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": true,
+      "has_poc": false,
       "has_repro_env": false,
       "has_weaponized": false
     },
     "derived": {
-      "danger": true,
+      "danger": false,
       "detection_ready": false,
       "exploit_ready": false,
       "fix_available": false,
@@ -36,9 +41,7 @@
       "suspicious": false,
       "weaponized_ready": false
     },
-    "risk": {
-      "destructive": 1
-    },
+    "risk": {},
     "sources": [
       "poc-in-github"
     ],
@@ -49,12 +52,12 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/boliu83/cve-2026-31431-algif-aead-remediator",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "poc",
+      "maturity": "unknown",
       "form": "repo",
       "native_url": "https://github.com/boliu83/cve-2026-31431-algif-aead-remediator",
       "title": "cve-2026-31431-algif-aead-remediator",
@@ -62,13 +65,10 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "poc",
+        "maturity": "unknown",
         "form": "repo",
         "relation": [
           "exploits"
-        ],
-        "risk": [
-          "destructive"
         ],
         "repro": {
           "env_available": false,
@@ -83,9 +83,17 @@
       "relation": "exploits",
       "link_confidence": "unverified",
       "warnings": [
-        "destructive",
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc-named",
+      "label_hint_rule": "H-POC-NAME",
+      "label_hint_basis": "路径/名称/URL 字面含 CVE-2026-31431（无利用意图词）"
     }
   ],
   "repro": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-3645-FXCV-HQR4",
-  "content_hash": "120e62e94e2697112b40ff7620ab9ad6b303fec74310209ebd9c94e03b56c592",
+  "content_hash": "9ace26eba36c682e15d9a815ac482cfb1149eb6f191c2541d3cb938003e7a507",
   "ids": {
     "ghsa": [
       "GHSA-3645-FXCV-HQR4"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -78,7 +83,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

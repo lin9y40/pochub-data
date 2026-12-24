@@ -1,10 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-XQC2-XF4C-X3H3",
-  "content_hash": "8b4c7ba9c8b5060ed8cd48b3467f20b5d553c436a6b63ccb9bc18260760391df",
+  "content_hash": "df893d9a837d7823bf6866561b846b50ddec31341dd09160cabfe9370605d6d5",
   "ids": {
     "ghsa": [
-      "GHSA-XQC2-XF4C-X3H3",
       "GHSA-XQC2-XF4C-X3H3"
     ]
   },
@@ -12,11 +11,15 @@
   "poc_observed": "2026-11-08",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "poc",
-    "maturity_level": 3,
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 2
+    },
+    "max_label_actionable": "",
     "counts": {
-      "poc": 1,
-      "unknown": 1
+      "unknown": 2
     },
     "buckets": {
       "poc": 2
@@ -24,7 +27,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": true,
+      "has_poc": false,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -49,12 +52,12 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/briskets/cve-2026-126187-poc",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "poc",
+      "maturity": "unknown",
       "form": "repo",
       "native_url": "https://github.com/briskets/CVE-2026-126187-poc",
       "title": "CVE-2026-126187-poc",
@@ -62,7 +65,7 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "poc",
+        "maturity": "unknown",
         "form": "repo",
         "relation": [
           "exploits"
@@ -81,7 +84,16 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 exploit"
     },
     {
       "aid": "repo:github.com/tahucryptsi/poc-cve-2026-126187-rsc-usecache-rce",
@@ -114,7 +126,16 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 poc"
     }
   ],
   "repro": {

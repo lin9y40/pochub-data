@@ -1,19 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-MH22-PRQR-VF42",
-  "content_hash": "0a9285bf6b853e9a71f9c32b0e29125ecaabef9623caca92da2cd09760769550",
+  "content_hash": "dc7aadf27d69e78eb332b216f76e76cc14ab0ed4c343aad22cb282bceeecfd7e",
   "ids": {
     "ghsa": [
-      "GHSA-MH22-PRQR-VF42",
       "GHSA-MH22-PRQR-VF42"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 2
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 2
     },
@@ -50,7 +54,7 @@
       "nuclei": 2
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -91,7 +95,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "nuclei:CVE-2026-63219",
@@ -129,7 +138,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

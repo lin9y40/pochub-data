@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-XPM2-RR5M-X96Q",
-  "content_hash": "65ac26285964f03f9bbb8a927841bd376a63dcb31a73b86817f96106ec354472",
+  "content_hash": "c007dff6ba7a074269f088d56735b25b93f14302c215e8db7657d6a46662a39e",
   "ids": {
     "ghsa": [
       "GHSA-XPM2-RR5M-X96Q"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -78,7 +83,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=webapps,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

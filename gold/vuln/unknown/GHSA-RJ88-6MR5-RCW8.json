@@ -1,11 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-RJ88-6MR5-RCW8",
-  "content_hash": "cd9b5965b4821273a2c4b759a5e9cc452dd2651f30805f3553521297b3fe3b81",
+  "content_hash": "3d03b8c0f27fd2e1ef09f1069c783b25cc4733a388ef983726e49d77493234a9",
   "ids": {
     "ghsa": [
-      "GHSA-RJ88-6MR5-RCW8",
-      "GHSA-RJ88-6MR5-RCW8",
       "GHSA-RJ88-6MR5-RCW8"
     ]
   },
@@ -15,6 +13,13 @@
   "supply": {
     "max_maturity": "exploit",
     "maturity_level": 4,
+    "max_label": "exploit",
+    "label_counts": {
+      "detection": 1,
+      "exploit": 1,
+      "tool": 1
+    },
+    "max_label_actionable": "exploit",
     "counts": {
       "detection": 1,
       "exploit": 1
@@ -89,7 +94,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "exploit",
+      "label_basis": "msf.type=exploit",
+      "label_rule": "R-MSF-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "detections": [
@@ -129,10 +139,15 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
-  "other": [
+  "related_tools": [
     {
       "aid": "msf:auxiliary/scanner/misc/cups_browsed_info_disclosure",
       "kind": "module",
@@ -163,7 +178,13 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "tool",
+      "label_basis": "msf.type=auxiliary,check=false",
+      "label_rule": "R-MSF-04",
+      "evidence_level": "structured",
+      "scope": "generic",
+      "tool_kind": "scanner"
     }
   ],
   "repro": {

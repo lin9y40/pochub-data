@@ -1,12 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-F82V-JWR5-MFFW",
-  "content_hash": "1dc8c787cc1abb979c4fe9b26449ce8ac1bf815dd15b19e3f80222ad06bfd9b1",
+  "content_hash": "e795363080320738ca03cb4a11ef86bf149c3cdacf8b9616461d97185e6badf2",
   "ids": {
     "ghsa": [
-      "GHSA-F82V-JWR5-MFFW",
-      "GHSA-F82V-JWR5-MFFW",
-      "GHSA-F82V-JWR5-MFFW",
       "GHSA-F82V-JWR5-MFFW"
     ]
   },
@@ -16,6 +13,12 @@
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "detection": 3,
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "detection": 3,
       "poc": 1
@@ -94,7 +97,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=webapps,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "detections": [
@@ -135,7 +143,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "msf.type=auxiliary,check=true",
+      "label_rule": "R-MSF-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "nuclei:CVE-2025-29927",
@@ -173,7 +186,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "nuclei:CVE-2025-29927-HEADLESS",
@@ -211,7 +229,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

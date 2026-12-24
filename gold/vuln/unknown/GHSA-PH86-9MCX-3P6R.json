@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-PH86-9MCX-3P6R",
-  "content_hash": "9bcd8f64fb9494f6db9a409a5bd107a14b548f40e8a99b22cb94282394e02ca6",
+  "content_hash": "e5b25fceac5c79ddc7013eb3a53beac2729ef4ec703eabb109827a4020f5632b",
   "ids": {
     "ghsa": [
       "GHSA-PH86-9MCX-3P6R"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "unknown",
     "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
       "unknown": 1
     },
@@ -49,7 +54,7 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/aayushbankar/cve-2026-28576",
       "kind": "repo",
@@ -85,7 +90,16 @@
       "warnings": [
         "exfil",
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-tool",
+      "label_hint_rule": "H-TOOL-WORD",
+      "label_hint_basis": "命中工具词 dashboard（dashboard）"
     }
   ],
   "repro": {

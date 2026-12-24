@@ -1,11 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-MH86-878H-43C9",
-  "content_hash": "4846a92ea5998f86173f52f5c21938ca54f460c182c3ee095d3934dcd47bc562",
+  "content_hash": "0a9f023093dea6a274760941c47eb31c502c0cb89c0e29ea3182c4492959a442",
   "ids": {
     "ghsa": [
-      "GHSA-MH86-878H-43C9",
-      "GHSA-MH86-878H-43C9",
       "GHSA-MH86-878H-43C9"
     ]
   },
@@ -15,6 +13,12 @@
   "supply": {
     "max_maturity": "exploit",
     "maturity_level": 4,
+    "max_label": "exploit",
+    "label_counts": {
+      "detection": 2,
+      "exploit": 1
+    },
+    "max_label_actionable": "exploit",
     "counts": {
       "detection": 2,
       "exploit": 1
@@ -89,7 +93,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "exploit",
+      "label_basis": "edb.type=webapps,verified=1",
+      "label_rule": "R-EDB-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "detections": [
@@ -129,7 +138,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "nuclei:CVE-2022-31137",
@@ -167,7 +181,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

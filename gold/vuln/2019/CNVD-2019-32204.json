@@ -1,18 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2019-32204",
-  "content_hash": "c510fb3bbef677fc42656bf25a63ae4401f54e81b58f7895b6d32b8a2ff5333c",
+  "content_hash": "9570a80d6379ace439c2908f47ce3927f5125628751299870c32f21e4c7a8a1e",
   "ids": {
     "cnvd": [
       "CNVD-2019-32204"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -43,7 +48,7 @@
     "scanners": [],
     "scanner_counts": {},
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -79,7 +84,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "collections.path 含 CVE + 代码扩展名",
+      "label_rule": "R-COLL-04",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     }
   ],
   "repro": {

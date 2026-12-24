@@ -1,25 +1,24 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2022-10270",
-  "content_hash": "9fbd0985de20354e45b2ab4e39d695e6971d1724e8003dfc2e28057a9b63029f",
+  "content_hash": "e79769b23e8d88b99eb1bde9542bbd7501e5fcdf92b8929288c88eeb8dd06e9d",
   "ids": {
     "cnvd": [
-      "CNVD-2022-10270",
-      "CNVD-2022-10270",
-      "CNVD-2022-10270",
-      "CNVD-2022-10270",
-      "CNVD-2022-10270",
-      "CNVD-2022-10270",
-      "CNVD-2022-10270",
       "CNVD-2022-10270"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "detection": 2,
+      "poc": 6
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "detection": 2,
       "poc": 6
@@ -59,7 +58,7 @@
       "nuclei": 1
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -95,7 +94,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "collections.path 含 CVE + 代码扩展名",
+      "label_rule": "R-COLL-04",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     },
     {
       "aid": "file:github.com/lal0ne/vulnerability@13ea83190a8bfddeaf97db3325295b6f952367f4/SunloginClient/CNVD-2022-10270/find/port.go",
@@ -128,7 +132,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "collections.path 含 CVE + 代码扩展名",
+      "label_rule": "R-COLL-04",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     },
     {
       "aid": "file:github.com/lal0ne/vulnerability@3bd944ecb9d732e882d5c12439b878d2b5a9a0a0/SunloginClient/CNVD-2022-10270/find/root.go",
@@ -161,7 +170,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "collections.path 含 CVE + 代码扩展名",
+      "label_rule": "R-COLL-04",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     },
     {
       "aid": "file:github.com/lal0ne/vulnerability@69f1bffe42b918771c4c88a43ebaf01c7df97482/SunloginClient/CNVD-2022-10270/rce/web.go",
@@ -194,7 +208,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "collections.path 含 CVE + 代码扩展名",
+      "label_rule": "R-COLL-04",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     },
     {
       "aid": "file:github.com/lal0ne/vulnerability@78c746405546cf4ba34f58077e2219bc34418208/SunloginClient/CNVD-2022-10270/config/config.go",
@@ -227,7 +246,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "collections.path 含 CVE + 代码扩展名",
+      "label_rule": "R-COLL-04",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     },
     {
       "aid": "file:github.com/lal0ne/vulnerability@92686b40ca016e799e53e1415dadc056153003aa/SunloginClient/CNVD-2022-10270/main.go",
@@ -260,7 +284,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "collections.path 含 CVE + 代码扩展名",
+      "label_rule": "R-COLL-04",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     }
   ],
   "detections": [
@@ -299,7 +328,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "collections 仓级默认 detection（扫描器模板仓）",
+      "label_rule": "R-COLL-02",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
     },
     {
       "aid": "nuclei:CVE-2022-48323",
@@ -337,7 +371,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

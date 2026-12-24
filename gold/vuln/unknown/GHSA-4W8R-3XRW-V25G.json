@@ -1,11 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-4W8R-3XRW-V25G",
-  "content_hash": "24cd4e22ff5401466fbf30ce6180475273eb869e189f72da6043777ae036782a",
+  "content_hash": "36f1071a7bf42efb51f5665264075dce06418c40752bf203901505d974bfc549",
   "ids": {
     "ghsa": [
-      "GHSA-4W8R-3XRW-V25G",
-      "GHSA-4W8R-3XRW-V25G",
       "GHSA-4W8R-3XRW-V25G"
     ]
   },
@@ -15,6 +13,13 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "detection": 1,
+      "poc": 1,
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "detection": 1,
       "poc": 1,
@@ -92,7 +97,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=webapps,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "msf:exploit/linux/http/craftcms_unauth_rce_cve_2023_41892",
@@ -124,7 +134,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "detections": [
@@ -164,7 +179,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

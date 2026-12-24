@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-CWH8-W64C-4J5H",
-  "content_hash": "eb4b55797b84b4ba54a7528292283038d027081779a8291642996237cf241b99",
+  "content_hash": "d85e1e9bbd4a75dc2a94f2ae9e4885d8811258896824c19e0a7ff5c693fad7c5",
   "ids": {
     "ghsa": [
       "GHSA-CWH8-W64C-4J5H"
@@ -11,10 +11,15 @@
   "poc_observed": "2026-08-10",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "poc",
-    "maturity_level": 3,
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
-      "poc": 1
+      "unknown": 1
     },
     "buckets": {
       "poc": 1
@@ -22,12 +27,12 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": true,
+      "has_poc": false,
       "has_repro_env": false,
       "has_weaponized": false
     },
     "derived": {
-      "danger": true,
+      "danger": false,
       "detection_ready": false,
       "exploit_ready": false,
       "fix_available": false,
@@ -36,9 +41,7 @@
       "suspicious": false,
       "weaponized_ready": false
     },
-    "risk": {
-      "exfil": 1
-    },
+    "risk": {},
     "sources": [
       "poc-in-github"
     ],
@@ -49,12 +52,12 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/boreas37/cve-2026-64824-poc",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "poc",
+      "maturity": "unknown",
       "form": "repo",
       "native_url": "https://github.com/Boreas37/CVE-2026-64824-PoC",
       "title": "CVE-2026-64824-PoC",
@@ -62,13 +65,10 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "poc",
+        "maturity": "unknown",
         "form": "repo",
         "relation": [
           "exploits"
-        ],
-        "risk": [
-          "exfil"
         ],
         "repro": {
           "env_available": false,
@@ -83,9 +83,17 @@
       "relation": "exploits",
       "link_confidence": "unverified",
       "warnings": [
-        "exfil",
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 poc"
     }
   ],
   "repro": {

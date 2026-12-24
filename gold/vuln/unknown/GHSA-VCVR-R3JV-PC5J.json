@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-VCVR-R3JV-PC5J",
-  "content_hash": "c7151be128304924550eb8e3613165a3f2aa5c6d12deb09ccbe63c59f98090a9",
+  "content_hash": "87a60b2277d03a1dcdab9e8d4d5f2f99f122942414444bc559183ed140a1c82d",
   "ids": {
     "ghsa": [
       "GHSA-VCVR-R3JV-PC5J"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "unknown",
     "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
       "unknown": 1
     },
@@ -47,7 +52,7 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/hassham1/cve-2026-94545-nextjs-og-poc",
       "kind": "repo",
@@ -79,7 +84,16 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-tool",
+      "label_hint_rule": "H-TOOL-WORD",
+      "label_hint_basis": "命中工具词 scanner（scanner）"
     }
   ],
   "repro": {

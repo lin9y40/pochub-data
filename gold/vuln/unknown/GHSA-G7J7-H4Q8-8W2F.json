@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-G7J7-H4Q8-8W2F",
-  "content_hash": "7de4dd2c18958e3b16404f410e29574e97a59f86e005f2d2a8f5779f832a236b",
+  "content_hash": "f711b1b700e8bc6594f9eb765a61a08dea9d5b7c23675092ad795e773a1918d1",
   "ids": {
     "ghsa": [
       "GHSA-G7J7-H4Q8-8W2F"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 1
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 1
     },
@@ -91,7 +96,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "msf.type=auxiliary,check=true",
+      "label_rule": "R-MSF-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

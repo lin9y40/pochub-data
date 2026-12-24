@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "RUSTSEC-2026-0305",
-  "content_hash": "dddce2ec1136b9db9c0bfb7db01cb89a5d22494bd05d793ecc89be4db3fa568a",
+  "content_hash": "e39b0b4448b4aae7582c8f4aab20efdb3d0d4f015862cec5d0b949ba0c5c512b",
   "ids": {
     "osv": [
       "RUSTSEC-2026-0305"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "unknown",
     "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
       "unknown": 1
     },
@@ -47,7 +52,7 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/lion9453/cve-2026-96889-nextjs-rce",
       "kind": "repo",
@@ -79,7 +84,16 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 poc"
     }
   ],
   "repro": {

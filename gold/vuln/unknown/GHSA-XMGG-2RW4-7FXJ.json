@@ -1,10 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-XMGG-2RW4-7FXJ",
-  "content_hash": "eaa7580f496b8266f0697b2631c15910dbc90d3d9cf4e0634ea32aa6579e49e2",
+  "content_hash": "d7375d7d876bae9fc24a33eb7be6cef60474aaa0885a5cbf59fa6cffa3b538ce",
   "ids": {
     "ghsa": [
-      "GHSA-XMGG-2RW4-7FXJ",
       "GHSA-XMGG-2RW4-7FXJ"
     ]
   },
@@ -14,6 +13,12 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "poc": 1,
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "poc": 1,
       "weaponized": 1
@@ -82,7 +87,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=webapps,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "msf:exploit/linux/http/hustoj_problem_import_rce",
@@ -114,7 +124,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-5GPC-65P8-FFWP",
-  "content_hash": "4e94a071a1137587987214eeed272e250d609dfc2211d152e30eddf6e2373f4c",
+  "content_hash": "b6692e5b34afb7628625439b05651fbf0ca0e71097e94c6ff57940ce300324e9",
   "ids": {
     "ghsa": [
       "GHSA-5GPC-65P8-FFWP"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -78,7 +83,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

@@ -1,10 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-9J26-99JH-V26Q",
-  "content_hash": "be3015eb36eca5c6fab6cc38f66f2708d3d0999c0ef23af1a6d62ff8dcc78188",
+  "content_hash": "c4e146092e9307eb909a3ea5fcc601e22378aee50d7803a76d6b919baedca515",
   "ids": {
     "ghsa": [
-      "GHSA-9J26-99JH-V26Q",
       "GHSA-9J26-99JH-V26Q"
     ]
   },
@@ -14,6 +13,12 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "detection": 1,
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "detection": 1,
       "weaponized": 1
@@ -93,7 +98,12 @@
       "warnings": [
         "obfuscated",
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "detections": [
@@ -133,7 +143,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

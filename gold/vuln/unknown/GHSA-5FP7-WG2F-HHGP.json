@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-5FP7-WG2F-HHGP",
-  "content_hash": "be0ec372fbf113bbc03fe278f806fdc2694261dd72ae8fa2ad0ac646b2b2d98c",
+  "content_hash": "7c5e1389690b68f54f87b89b6d7b644fc1633b4ec3e6e6cf82716357990cfa36",
   "ids": {
     "ghsa": [
       "GHSA-5FP7-WG2F-HHGP"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "unknown",
     "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
       "unknown": 1
     },
@@ -47,7 +52,7 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/yousif-iq/rabbitmq-c-research",
       "kind": "repo",
@@ -79,7 +84,16 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 proof-of-concept"
     }
   ],
   "repro": {

@@ -1,11 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-WGPV-6J63-X5PH",
-  "content_hash": "2a228e0c24f271ac824fa1022c51a0b637de095074ac65dc4a756717fcf1f133",
+  "content_hash": "408d90238b447e29e8058459365a5a1bd2aca2cac733698b38fb0c2db575db11",
   "ids": {
     "ghsa": [
-      "GHSA-WGPV-6J63-X5PH",
-      "GHSA-WGPV-6J63-X5PH",
       "GHSA-WGPV-6J63-X5PH"
     ]
   },
@@ -15,6 +13,12 @@
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "detection": 2,
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "detection": 2,
       "poc": 1
@@ -93,7 +97,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=webapps,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "detections": [
@@ -134,7 +143,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "msf.type=auxiliary,check=true",
+      "label_rule": "R-MSF-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "nuclei:CVE-2025-58434",
@@ -172,7 +186,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

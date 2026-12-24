@@ -1,10 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-59M3-FJ8C-996G",
-  "content_hash": "21455058db6ccd0a5d180a190e575555adf168e74cfd122ee7fdba76c43f7d11",
+  "content_hash": "58c59c05cefbc998ef40afcec4a49b11b370c7d46b48175405ab5455f3a35c6b",
   "ids": {
     "ghsa": [
-      "GHSA-59M3-FJ8C-996G",
       "GHSA-59M3-FJ8C-996G"
     ]
   },
@@ -14,6 +13,12 @@
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 1,
+      "tool": 1
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 1
     },
@@ -93,10 +98,15 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
-  "other": [
+  "related_tools": [
     {
       "aid": "msf:auxiliary/gather/docmost_fileread_cve_2025_57231",
       "kind": "module",
@@ -127,7 +137,13 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "tool",
+      "label_basis": "msf.type=auxiliary,check=false",
+      "label_rule": "R-MSF-04",
+      "evidence_level": "structured",
+      "scope": "generic",
+      "tool_kind": "scanner"
     }
   ],
   "repro": {

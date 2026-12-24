@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-3HJV-C53M-58JJ",
-  "content_hash": "42d96a39070d27d1487f7845ff4a78c7980bf6e618d4a819c755938042d2853a",
+  "content_hash": "6f55652d606c10f55f054ea4e6a5f14b1bb9eadda212e23b9510af21a0cb8159",
   "ids": {
     "ghsa": [
       "GHSA-3HJV-C53M-58JJ"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -78,7 +83,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

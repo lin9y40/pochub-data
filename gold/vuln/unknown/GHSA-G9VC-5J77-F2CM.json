@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-G9VC-5J77-F2CM",
-  "content_hash": "4d6e38cef3ca5b4f911af0b54b75df04a23c589cc04e1491f03948d41de0d638",
+  "content_hash": "dea3122d98cb0ad8f9d35f3dd4cb4d8c2ef37cb89ebdb121179060739c0885bc",
   "ids": {
     "ghsa": [
       "GHSA-G9VC-5J77-F2CM"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "unknown",
     "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
       "unknown": 1
     },
@@ -49,7 +54,7 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/squeeze440/linux-entra-sso-poc",
       "kind": "repo",
@@ -85,7 +90,16 @@
       "warnings": [
         "exfil",
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 poc"
     }
   ],
   "repro": {

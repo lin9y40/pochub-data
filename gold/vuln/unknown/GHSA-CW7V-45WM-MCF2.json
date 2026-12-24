@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-CW7V-45WM-MCF2",
-  "content_hash": "29632aafc3b0d36f1ff7d5e00d5b61d5f5f62811f867ec8d4d8a63bfea9c60f5",
+  "content_hash": "9176ef11d24b95d168d8fcc0f043aa2707d3efac296ccb6c5909136ade3453d4",
   "ids": {
     "ghsa": [
       "GHSA-CW7V-45WM-MCF2"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "unknown",
     "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
       "unknown": 1
     },
@@ -27,7 +32,7 @@
       "has_weaponized": false
     },
     "derived": {
-      "danger": true,
+      "danger": false,
       "detection_ready": false,
       "exploit_ready": false,
       "fix_available": false,
@@ -36,9 +41,7 @@
       "suspicious": false,
       "weaponized_ready": false
     },
-    "risk": {
-      "exfil": 1
-    },
+    "risk": {},
     "sources": [
       "poc-in-github"
     ],
@@ -49,7 +52,7 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/0x5t4l1n/cve-2026-29905",
       "kind": "repo",
@@ -67,9 +70,6 @@
         "relation": [
           "exploits"
         ],
-        "risk": [
-          "exfil"
-        ],
         "repro": {
           "env_available": false,
           "has_docker": false,
@@ -83,9 +83,17 @@
       "relation": "exploits",
       "link_confidence": "unverified",
       "warnings": [
-        "exfil",
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc-named",
+      "label_hint_rule": "H-POC-NAME",
+      "label_hint_basis": "路径/名称/URL 字面含 CVE-2026-29905（无利用意图词）"
     }
   ],
   "repro": {

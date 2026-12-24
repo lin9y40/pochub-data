@@ -1,18 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-F53P-382V-8PJ7",
-  "content_hash": "a979f6b09e90000f9373c80129c4e0bec9a43d2cccbf372a0d765d21049a99a3",
+  "content_hash": "354dd16c2e147f7cde0d5c218ce8fe14c96d834bc188a1b19bc3586f2f186115",
   "ids": {
     "ghsa": [
       "GHSA-F53P-382V-8PJ7"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -49,7 +54,7 @@
       "nuclei": 1
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -90,7 +95,12 @@
       "warnings": [
         "obfuscated",
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "nuclei.tags=rce,payloads=true",
+      "label_rule": "R-NUC-02",
+      "evidence_level": "rule",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

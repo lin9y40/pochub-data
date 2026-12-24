@@ -1,10 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-673Q-MJM6-R5XR",
-  "content_hash": "48e08bdb0e132ff906584d5ce97cc056fb83645e82b09f8e851548768e5c66cd",
+  "content_hash": "4312b2e6fdf4eda17b024a9322a4d65e26af958c926de6cb35481bb029b96c56",
   "ids": {
     "ghsa": [
-      "GHSA-673Q-MJM6-R5XR",
       "GHSA-673Q-MJM6-R5XR"
     ]
   },
@@ -12,11 +11,15 @@
   "poc_observed": "2026-11-08",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "poc",
-    "maturity_level": 3,
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 2
+    },
+    "max_label_actionable": "",
     "counts": {
-      "poc": 1,
-      "unknown": 1
+      "unknown": 2
     },
     "buckets": {
       "poc": 2
@@ -24,7 +27,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": true,
+      "has_poc": false,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -49,12 +52,12 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/briskets/cve-2026-126187-poc",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "poc",
+      "maturity": "unknown",
       "form": "repo",
       "native_url": "https://github.com/briskets/CVE-2026-126187-poc",
       "title": "CVE-2026-126187-poc",
@@ -62,7 +65,7 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "poc",
+        "maturity": "unknown",
         "form": "repo",
         "relation": [
           "exploits"
@@ -81,7 +84,16 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 exploit"
     },
     {
       "aid": "repo:github.com/rudsarkar/ghsa-673q-mjm6-r5xr",
@@ -114,7 +126,16 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 poc"
     }
   ],
   "repro": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-76F7-9V52-V2FW",
-  "content_hash": "379dec492e614773beea618ef2a9d1b121ba4b5e1272e03a6255edae4bff8956",
+  "content_hash": "e713e06063621c9ce3be38f35fe00cb59da3dc29f9ac45064ba888816bf6c4e4",
   "ids": {
     "ghsa": [
       "GHSA-76F7-9V52-V2FW"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -78,7 +83,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

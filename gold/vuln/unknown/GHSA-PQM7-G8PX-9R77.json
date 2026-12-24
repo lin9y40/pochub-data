@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-PQM7-G8PX-9R77",
-  "content_hash": "f0bc21d21714c14f90347ed3ce04f3b82b2f60f618af04417ac5a734157b2990",
+  "content_hash": "928ee171cd666a8fcb281d953df9836464020477558015f0a24d62a1b0ba1997",
   "ids": {
     "ghsa": [
       "GHSA-PQM7-G8PX-9R77"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "exploit",
     "maturity_level": 4,
+    "max_label": "exploit",
+    "label_counts": {
+      "exploit": 1
+    },
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -78,7 +83,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "exploit",
+      "label_basis": "msf.type=exploit",
+      "label_rule": "R-MSF-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

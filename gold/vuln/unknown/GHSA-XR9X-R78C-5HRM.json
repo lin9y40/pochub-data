@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-XR9X-R78C-5HRM",
-  "content_hash": "3ff9fa8ad4a3a7d2c758b9d15398c523a7c752f32204df052ef390ee6ef5c87b",
+  "content_hash": "fca82e763fd0f6c3a2b7df7b11e224152b4af4b28322cd4d68e5c7ff71da182c",
   "ids": {
     "ghsa": [
       "GHSA-XR9X-R78C-5HRM"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "exploit",
     "maturity_level": 4,
+    "max_label": "exploit",
+    "label_counts": {
+      "exploit": 1
+    },
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -78,7 +83,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "exploit",
+      "label_basis": "msf.type=exploit",
+      "label_rule": "R-MSF-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

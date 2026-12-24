@@ -1,20 +1,25 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2024-30128",
-  "content_hash": "4043bb64c47e5a60de2362185196dbdf55a4de661c84540d4bbda576fed35186",
+  "content_hash": "eee516b67dcf61a5d34db05fe3f88c93cda48c6d87c38ca38e9cd410883ae9c5",
   "ids": {
     "cnvd": [
       "CNVD-2024-30128"
     ]
   },
   "published": null,
-  "poc_observed": "2024-06-15",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "poc",
-    "maturity_level": 3,
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
-      "poc": 1
+      "unknown": 1
     },
     "buckets": {
       "poc": 1
@@ -22,7 +27,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": true,
+      "has_poc": false,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -43,27 +48,28 @@
     "scanners": [],
     "scanner_counts": {},
     "timeline": {
-      "first_public_exploit_at": "2024-06-15"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/phtcloud-dev/cve-2024-36837",
       "kind": "repo",
-      "artifact_level": "repository",
-      "maturity": "poc",
+      "artifact_level": "file",
+      "maturity": "unknown",
       "form": "repo",
       "native_url": "https://github.com/phtcloud-dev/CVE-2024-36837",
-      "title": "phtcloud-dev/CVE-2024-36837 exploit repository",
+      "title": "CVE-2024-36837",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "poc",
+        "maturity": "unknown",
         "form": "repo",
         "relation": [
-          "exploits"
+          "exploits",
+          "references"
         ],
         "repro": {
           "env_available": false,
@@ -72,13 +78,21 @@
         }
       },
       "confidence": "unverified",
-      "released": "2024-06-15T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "trickest Reference 段仓库根（需 code check 终判）",
+      "label_rule": "R-TRK-REPO",
+      "evidence_level": "rule",
+      "scope": "vuln-specific",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc-named",
+      "label_hint_rule": "H-POC-NAME",
+      "label_hint_basis": "路径/名称/URL 字面含 CVE-2024-36837（无利用意图词）"
     }
   ],
   "repro": {

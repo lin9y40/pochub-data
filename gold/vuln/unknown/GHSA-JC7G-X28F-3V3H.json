@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-JC7G-X28F-3V3H",
-  "content_hash": "a1eced8b6ebecb07dd4ca799372eec15c8c3026e2f9baa69f73b2ab7d497fbbb",
+  "content_hash": "3720f5fcb2c75b233099f28f60ef369a5d464f4b5bca04a01a659767101e9309",
   "ids": {
     "ghsa": [
       "GHSA-JC7G-X28F-3V3H"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "detection",
     "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 1
+    },
+    "max_label_actionable": "detection",
     "counts": {
       "detection": 1
     },
@@ -91,7 +96,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "msf.type=auxiliary,check=true",
+      "label_rule": "R-MSF-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

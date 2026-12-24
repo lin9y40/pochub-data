@@ -1,18 +1,23 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-CVP8-5R8G-FHVQ",
-  "content_hash": "10ae64abaced9ca9f302a230266818459b76c6bf3b26d33b597f8c625b5c4fed",
+  "content_hash": "c25335178120c2af4808a3b5d35b9562d922c82b3b252ba5cceabbbc1d730186",
   "ids": {
     "ghsa": [
       "GHSA-CVP8-5R8G-FHVQ"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-21",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "poc",
     "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -47,7 +52,7 @@
       "nuclei": 1
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-21"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -84,7 +89,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "nuclei.protocol=code",
+      "label_rule": "R-NUC-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

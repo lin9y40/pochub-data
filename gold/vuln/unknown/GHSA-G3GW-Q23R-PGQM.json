@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-G3GW-Q23R-PGQM",
-  "content_hash": "58f8cf20f8528874af91440af37882f9bde21a4a28adfde9e41dbbf20384218a",
+  "content_hash": "ce3a8dc0297c6309ad554b50204651de0fd3995f151363f49b246f9f041a5a53",
   "ids": {
     "ghsa": [
       "GHSA-G3GW-Q23R-PGQM"
@@ -11,10 +11,15 @@
   "poc_observed": "2026-02-22",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "writeup",
-    "maturity_level": 1,
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
     "counts": {
-      "writeup": 1
+      "unknown": 1
     },
     "buckets": {
       "poc": 1
@@ -47,12 +52,12 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "other": [
     {
       "aid": "repo:github.com/dxleryt/cve-2026-26331",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "writeup",
+      "maturity": "unknown",
       "form": "repo",
       "native_url": "https://github.com/dxlerYT/CVE-2026-26331",
       "title": "CVE-2026-26331",
@@ -60,7 +65,7 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "writeup",
+        "maturity": "unknown",
         "form": "repo",
         "relation": [
           "exploits"
@@ -79,7 +84,16 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 proof of concept"
     }
   ],
   "repro": {

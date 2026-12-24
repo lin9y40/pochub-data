@@ -1,11 +1,9 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-6P93-P743-35GF",
-  "content_hash": "1ab4a52cb1c7b84d6c48e1d55ff37a2c4685847a0b34c0b2bba99b685463c7c9",
+  "content_hash": "06d45e93fec1ef0f8a25727a5130b582d191596c59162c5f571a7308af2323f9",
   "ids": {
     "ghsa": [
-      "GHSA-6P93-P743-35GF",
-      "GHSA-6P93-P743-35GF",
       "GHSA-6P93-P743-35GF"
     ]
   },
@@ -15,6 +13,13 @@
   "supply": {
     "max_maturity": "weaponized",
     "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "detection": 1,
+      "poc": 1,
+      "weaponized": 1
+    },
+    "max_label_actionable": "weaponized",
     "counts": {
       "detection": 1,
       "poc": 1,
@@ -92,7 +97,12 @@
       "link_confidence": "verified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=webapps,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     },
     {
       "aid": "msf:exploit/linux/http/cacti_unauthenticated_cmd_injection",
@@ -124,7 +134,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "detections": [
@@ -164,7 +179,12 @@
       "warnings": [
         "safe-to-run",
         "code_audited=false"
-      ]
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-7XFX-47QG-GRP6",
-  "content_hash": "9d3651c99ffb2db9f7d420ef81a20baf2cbf5685198eff039e989518c9a1d002",
+  "content_hash": "108ffdf1028b34a20985e77364d4f22d0d8e65030ef74f2e15a53349568f02cc",
   "ids": {
     "ghsa": [
       "GHSA-7XFX-47QG-GRP6"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "exploit",
     "maturity_level": 4,
+    "max_label": "exploit",
+    "label_counts": {
+      "exploit": 1
+    },
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -78,7 +83,12 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "exploit",
+      "label_basis": "msf.type=exploit",
+      "label_rule": "R-MSF-02",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
     }
   ],
   "repro": {

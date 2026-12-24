@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-XFJ7-QF8W-2GCR",
-  "content_hash": "3fc057b7a6503d731e5751ca6d16b97e96828910046d2a68f3e83c729fac776a",
+  "content_hash": "adb3214427b2e0b784b2f20b0194839d45b0581683769d3fbd258d1acdaca6ed",
   "ids": {
     "ghsa": [
       "GHSA-XFJ7-QF8W-2GCR"
@@ -13,6 +13,11 @@
   "supply": {
     "max_maturity": "post-exploitation",
     "maturity_level": 2,
+    "max_label": "tool",
+    "label_counts": {
+      "tool": 1
+    },
+    "max_label_actionable": "",
     "counts": {
       "post-exploitation": 1
     },
@@ -47,7 +52,7 @@
     },
     "code_audited": false
   },
-  "exploits": [
+  "related_tools": [
     {
       "aid": "msf:post/linux/gather/rancher_audit_log_leak",
       "kind": "module",
@@ -78,7 +83,13 @@
       "link_confidence": "unverified",
       "warnings": [
         "code_audited=false"
-      ]
+      ],
+      "label": "tool",
+      "label_basis": "msf.type=post",
+      "label_rule": "R-MSF-05",
+      "evidence_level": "structured",
+      "scope": "generic",
+      "tool_kind": "post-exploitation"
     }
   ],
   "repro": {
