@@ -1,14 +1,14 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2021-14536",
-  "content_hash": "05224b5dc86859c44108c394ee40d07d2ed3b8a68fd8056ad86b561340c345c6",
+  "content_hash": "8cd5dcba4a7c308837ba942223c465d2f10ccc566991807d716ba70320d42031",
   "ids": {
     "cnvd": [
       "CNVD-2021-14536"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-24",
+  "poc_observed": "2021-03-11",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "poc",
@@ -22,8 +22,7 @@
     "max_label_actionable": "poc",
     "counts": {
       "detection": 3,
-      "poc": 1,
-      "unknown": 1
+      "poc": 2
     },
     "buckets": {
       "collections": 3,
@@ -62,7 +61,7 @@
       "nuclei": 1
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-24"
+      "first_public_exploit_at": "2021-03-11"
     },
     "code_audited": false
   },
@@ -240,15 +239,15 @@
       "aid": "repo:github.com/1n7erface/poclist",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/1n7erface/PocList",
-      "title": "PocList",
+      "title": "1n7erface/PocList exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"
@@ -260,6 +259,7 @@
         }
       },
       "confidence": "unverified",
+      "released": "2021-03-11T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -267,11 +267,14 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
+      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
+      "label_rule": "R-LEG-04",
       "evidence_level": "heuristic",
       "scope": "generic",
-      "unknown_reason": "pending_code_check"
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 exploit"
     }
   ],
   "repro": {

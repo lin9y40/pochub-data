@@ -1,26 +1,27 @@
 {
   "label": {
-    "detection": 61407,
-    "exploit": 30207,
-    "poc": 87409,
-    "reference": 47290,
+    "detection": 65514,
+    "exploit": 30209,
+    "poc": 85240,
+    "reference": 78570,
     "repro": 72906,
-    "tool": 1855,
-    "unknown": 58036,
+    "tool": 1857,
+    "unknown": 152257,
     "weaponized": 1733,
-    "writeup": 32632
+    "writeup": 21445
   },
   "label_hint": {
-    "probable-poc": 12717,
-    "probable-poc-named": 24447,
-    "probable-tool": 3121,
-    "probable-writeup": 359
+    "probable-poc": 124612,
+    "probable-poc-named": 6680,
+    "probable-tool": 4258,
+    "probable-writeup": 968
   },
   "label_hint_rule": {
-    "H-LIST-WORD": 359,
-    "H-POC-NAME": 24447,
-    "H-POC-WORD": 12717,
-    "H-TOOL-WORD": 3121
+    "H-LIST-WORD": 968,
+    "H-POC-LEGACY": 20723,
+    "H-POC-NAME": 6680,
+    "H-POC-WORD": 103889,
+    "H-TOOL-WORD": 4258
   },
   "label_rule": {
     "R-COLL-01": 901,
@@ -31,6 +32,10 @@
     "R-EDB-02": 11565,
     "R-EDB-03": 6846,
     "R-EDB-05": 1066,
+    "R-LEG-01": 4107,
+    "R-LEG-02": 7789,
+    "R-LEG-03": 52865,
+    "R-LEG-04": 122506,
     "R-MSF-01": 1733,
     "R-MSF-02": 1007,
     "R-MSF-03": 194,
@@ -41,27 +46,42 @@
     "R-NUC-02": 53,
     "R-NUC-03": 13683,
     "R-NUC-04": 207,
-    "R-REPO-PENDING": 39911,
-    "R-TRK-COMMIT": 37571,
+    "R-REPO-CODE-UNKNOWN": 75,
+    "R-REPO-EXPLOIT": 105,
+    "R-REPO-LIST": 21,
+    "R-REPO-PENDING": 13601,
+    "R-REPO-POC": 28,
+    "R-REPO-REF": 27,
+    "R-REPO-TOOL": 153,
+    "R-REPO-TOOL-NOINTENT": 66,
+    "R-REPO-WEAPON": 3,
+    "R-REPO-WRITEUP": 42,
+    "R-TRK-COMMIT": 20497,
     "R-TRK-EXP-DOMAIN": 23091,
-    "R-TRK-FILE": 4639,
-    "R-TRK-ISSUE": 32632,
-    "R-TRK-RELEASE": 9719,
-    "R-TRK-REPO": 18125
+    "R-TRK-FILE": 2470,
+    "R-TRK-ISSUE": 13655,
+    "R-TRK-RELEASE": 9715,
+    "R-TRK-REPO": 11128
   },
   "scope": {
-    "generic": 158123,
-    "mention-only": 4166,
-    "multi-vuln": 5194,
-    "vuln-specific": 225992
+    "generic": 248407,
+    "mention-only": 1791,
+    "multi-vuln": 4658,
+    "vuln-specific": 254875
   },
   "tool_kind": {
+    "aggregator": 5,
+    "collector": 1,
+    "dashboard": 58,
     "evasion": 13,
-    "framework": 207,
+    "framework": 287,
     "post-exploitation": 437,
-    "scanner": 1198
+    "scanner": 1263,
+    "toolkit": 10
   },
   "unknown_reason": {
-    "pending_code_check": 58036
+    "code_unknown": 75,
+    "conflict": 4947,
+    "pending_code_check": 147235
   }
 }
