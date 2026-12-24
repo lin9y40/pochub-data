@@ -5267,6 +5267,13 @@
     ]
   },
   {
+    "cve": "GHSA-PFWX-XJP4-QXCJ",
+    "desc": "Atomic Server 0.29.0 to 0.40.2 contains a broken access control vulnerability caused by an unauthenticated request with attacker-controlled public key in /setup invite, letting attackers create Agents with write access to the entire Drive, exploit requires fresh unclaimed deployment.",
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-69157.yaml"
+    ]
+  },
+  {
     "cve": "GHSA-PG2F-HFWM-M7G5",
     "desc": "yanyutao0402 ChanCMS \u003c= 3.1.2 contains an insecure deserialization caused by manipulation of the \\\"targetUrl\\\" argument in getArticle function of app/modules/cms/controller/collect.js, letting remote attackers execute arbitrary code, exploit requires crafted input.",
     "nuclei": [
@@ -7373,6 +7380,13 @@
     "desc": "Crawl4AI through 0.8.6 ships a Docker API server that exposes an unauthenticated /crawl endpoint. The computed field type of JsonCssExtractionStrategy evaluates a user supplied expression inside an AST based sandbox that does not restrict attribute access on generator frame objects. A generator expression can therefore reach gi_frame.f_back, walk the caller chain to f_builtins, recover __import__ and execute arbitrary operating system commands as the user running the container.",
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-53753.yaml"
+    ]
+  },
+  {
+    "cve": "RUSTSEC-2026-0279",
+    "desc": "Rojo before 7.7.0 does not validate Host and Origin headers on its local development server, allowing a malicious webpage to reach the unauthenticated sync API through DNS rebinding and read or modify project files or launch local programs.",
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-97875.yaml"
     ]
   },
   {
