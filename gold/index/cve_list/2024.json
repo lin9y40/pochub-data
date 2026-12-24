@@ -8464,6 +8464,7 @@
   },
   {
     "cve": "CVE-2024-1086",
+    "desc": "HTB OneTwoSeven full walkthrough: deterministic creds, chroot symlink escape, rewrite-rule bypass RCE, CVE-2024-1086 to root",
     "poc": [
       "https://vulncheck.com/xdb/0a100c0c61b0",
       "https://vulncheck.com/xdb/478090f824f3",
@@ -28184,6 +28185,7 @@
   },
   {
     "cve": "CVE-2024-2024",
+    "desc": "Kernel exploit for Xbox SystemOS using CVE-2024-30088",
     "poc": [
       "https://github.com/0nin0hanz0/CVE-2024-24919-PoC",
       "https://github.com/ambionics/cnext-exploits",
@@ -29194,6 +29196,7 @@
   },
   {
     "cve": "CVE-2024-2093",
+    "desc": "Checker - CVE-2024-3094",
     "poc": [
       "https://github.com/vektor-inc/vk-all-in-one-expansion-unit/pull/1072",
       "https://github.com/ATonysan/CVE-2024-20931_weblogic",
@@ -29674,6 +29677,7 @@
   },
   {
     "cve": "CVE-2024-21338",
+    "desc": "Windows AppLocker Driver (appid.sys) LPE",
     "poc": [
       "https://www.exploit-db.com/exploits/52275",
       "https://www.exploit-db.com/exploits/51946",
@@ -29988,6 +29992,7 @@
   },
   {
     "cve": "CVE-2024-21413",
+    "desc": "Bu betik, Microsoft Outlook'ta keşfedilen ve CVSS değeri 9.8 olan önemli bir güvenlik açığı olan CVE-2024-21413 için bir kavram kanıtı (PoC) sunmaktadır. MonikerLink hatası olarak adlandırılan bu güvenlik açığı, yerel NTLM bilgilerinin potansiyel sızıntısı ve uzaktan kod çalıştırma olasılığı dahil olmak üzere geniş kapsamlı etkilere sahiptir.",
     "poc": [
       "https://vulncheck.com/xdb/353be747e705",
       "https://vulncheck.com/xdb/b6b3113ab043",
@@ -37592,6 +37597,7 @@
   },
   {
     "cve": "CVE-2024-23879",
+    "desc": "Nuclei template for CVE-2024-23897 (Jenkins LFI Vulnerability)",
     "poc": [
       "https://github.com/kaanatmacaa/CVE-2024-23897"
     ]
@@ -37923,6 +37929,7 @@
   },
   {
     "cve": "CVE-2024-23898",
+    "desc": "Workaround for disabling the CLI to mitigate SECURITY-3314/CVE-2024-23897 and SECURITY-3315/CVE-2024-23898",
     "poc": [
       "https://github.com/davidmgaviria/CVE2_Jenkins_RCE",
       "https://github.com/davidmgaviria/davidmgaviria",
@@ -39208,6 +39215,7 @@
   },
   {
     "cve": "CVE-2024-24401",
+    "desc": "Auto exploitation tool for CVE-2024-24401",
     "poc": [
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/JIBEG-UNIX/CVE-2024-24401",
@@ -45497,7 +45505,7 @@
   },
   {
     "cve": "CVE-2024-26229",
-    "desc": "Beacon Object File that exploits the Windows CSC (Client-Side Caching) driver for local privilege escalation.",
+    "desc": "CVE-2024-26229 Beacon Object File version",
     "poc": [
       "https://github.com/0xGunrunner/CVE-2024-26229-BOF",
       "https://github.com/0XJ175/DRive",
@@ -56233,6 +56241,7 @@
   },
   {
     "cve": "CVE-2024-29849",
+    "desc": "Veeam Backup Enterprise Manager Authentication Bypass (CVE-2024-29849)",
     "poc": [
       "https://github.com/nomi-sec/PoC-in-GitHub",
       "https://github.com/sinsinology/CVE-2024-29849"
@@ -75623,6 +75632,7 @@
   },
   {
     "cve": "CVE-2024-34897",
+    "desc": "[CVE-2024-23897] Jenkins CI Authenticated Arbitrary File Read Through the CLI Leads to Remote Code Execution (RCE)",
     "poc": [
       "https://github.com/murataydemir/CVE-2024-23897"
     ]
@@ -112411,6 +112421,7 @@
   },
   {
     "cve": "CVE-2024-43468",
+    "desc": "CVE-2024-43468 SCCM SQL Injection Exploit (mTLS unextractable client cert from MacOS keychain version)",
     "poc": [
       "https://github.com/cyb3r-w0lf/nuclei-template-collection",
       "https://github.com/nikallass/CVE-2024-43468_mTLS_go",
@@ -130050,6 +130061,7 @@
   },
   {
     "cve": "CVE-2024-4711",
+    "desc": "CVE-2024-40711-exp",
     "poc": [
       "https://github.com/realstatus/CVE-2024-40711-Exp"
     ],
@@ -135055,6 +135067,7 @@
   },
   {
     "cve": "CVE-2024-4890",
+    "desc": "PoC exploit for CVE-2024-4890: Sudo privilege escalation via neecdrestart (\u003e=3.8). Ethical lab-only. Scripts in Python and C.",
     "poc": [
       "https://github.com/nekr0ff/needrestart-sudo-escalate-cve-2024-4890",
       "https://github.com/nekr0ff/needrestart-sudo-escalate-cve-2024-48990"
@@ -135780,6 +135793,7 @@
   },
   {
     "cve": "CVE-2024-49138",
+    "desc": "SOC investigation of CVE-2024-49138 exploitation involving brute-force activity, PowerShell execution, malicious payload analysis, privilege escalation, and incident response.",
     "poc": [
       "https://vulncheck.com/xdb/622cd13afd39",
       "https://packetstorm.news/files/id/190585",
@@ -140183,6 +140197,7 @@
   },
   {
     "cve": "CVE-2024-50629",
+    "desc": "N-day Exploit for Synology BeeStation RCE by DEVCORE (Pwn2Own 2024)",
     "poc": [
       "https://github.com/kiddo-pwn/CVE-2024-50629_50631"
     ]
@@ -160082,6 +160097,7 @@
   },
   {
     "cve": "CVE-2024-57610",
+    "desc": "Lack of Rate Limiting in Sylius v2.0.2",
     "poc": [
       "https://github.com/H3T76/CVE-2024-57610",
       "https://github.com/H4ckM3-png/CVE-2024-57610",
@@ -164293,7 +164309,7 @@
   },
   {
     "cve": "CVE-2024-6387",
-    "desc": "SSH RCE PoC CVE-2024-6387",
+    "desc": "HASSH fingerprints for identifying OpenSSH servers potentially vulnerable to CVE-2024-6387 (regreSSHion).",
     "poc": [
       "https://github.com/openela-main/openssh/commit/e1f438970e5a337a17070a637c1b9e19697cad09",
       "https://github.com/AlmaLinux/updates/issues/629",
@@ -169692,6 +169708,7 @@
   },
   {
     "cve": "CVE-2024-7479",
+    "desc": "Proof of concept for CVE-2024-7479",
     "poc": [
       "https://github.com/fortra/CVE-2024-7479",
       "https://github.com/GhostTroops/TOP",
@@ -169705,6 +169722,7 @@
   },
   {
     "cve": "CVE-2024-7481",
+    "desc": "Proof of concept for CVE-2024-7479",
     "poc": [
       "https://github.com/fortra/CVE-2024-7479",
       "https://github.com/nomi-sec/PoC-in-GitHub",
@@ -175847,6 +175865,7 @@
   },
   {
     "cve": "CVE-2024-8926",
+    "desc": "一個測試CVE-2024-4577和CVE-2024-8926的安全滲透工具",
     "poc": [
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/Night-have-dreams/php-cgi-Injector",

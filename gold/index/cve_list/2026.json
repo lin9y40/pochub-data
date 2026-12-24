@@ -1387,7 +1387,7 @@
   },
   {
     "cve": "CVE-2026-0828",
-    "desc": "BYOVD research performed by KOSEC. Includes vulnerable drivers and writeups (CVE-2026-0828).",
+    "desc": "The PoC for CVE-2025-70795 / CVE-2026-0828 and updated driver",
     "poc": [
       "https://github.com/ANYLNK/STProcessMonitorBYOVD",
       "https://github.com/DeathShotXD/0xKern3lCrush",
@@ -23802,6 +23802,7 @@
   },
   {
     "cve": "CVE-2026-107081",
+    "desc": "SQL Injection via identifier injection in SLiMS 9.8.0 admin AJAX endpoints (tableName/tableFields). Any authenticated staff can dump password hashes.",
     "poc": [
       "https://github.com/slims/slims9_bulian/issues/391",
       "https://github.com/Primandito/CVE-2026-107081"
@@ -23809,6 +23810,7 @@
   },
   {
     "cve": "CVE-2026-107082",
+    "desc": "SQL Injection via opac_hide / promoted GET parameters in SLiMS 9.8.0 admin bibliography module. CVE-2026-107082.",
     "poc": [
       "https://github.com/slims/slims9_bulian/issues/392",
       "https://github.com/Primandito/CVE-2026-107082"
@@ -23816,6 +23818,7 @@
   },
   {
     "cve": "CVE-2026-107083",
+    "desc": "SQL Injection via unquoted numeric concatenation in SLiMS 9.8.0 admin modules (subscription.php \u0026 dl_detail.php). CVE-2026-107083.",
     "poc": [
       "https://github.com/slims/slims9_bulian/issues/393",
       "https://github.com/Primandito/CVE-2026-107083"
@@ -23823,6 +23826,7 @@
   },
   {
     "cve": "CVE-2026-107084",
+    "desc": "CSRF in SLiMS 9.8.0 loan history maintenance allowing unauthorized data loss (TRUNCATE). CVE-2026-107084.",
     "poc": [
       "https://github.com/slims/slims9_bulian/issues/394",
       "https://github.com/Primandito/CVE-2026-107084"
@@ -48886,6 +48890,7 @@
       "https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork",
       "https://github.com/Mr-xn/mitmcap-CVE-2026-114015",
       "https://github.com/Officeyutong/cve-2026-114015-fix",
+      "https://github.com/Reukix/mitmhub",
       "https://github.com/Reukix/Reloc2",
       "https://github.com/sionnx/CVE-2026-114015-openwrt-mitmcap",
       "https://github.com/taisuii/cve-2026-114015-capture",
@@ -70705,6 +70710,7 @@
     "cve": "CVE-2026-12118",
     "desc": "POC for CVE-2026-12118",
     "poc": [
+      "https://github.com/overflowed7/CVE-2026-12118-PoC",
       "https://github.com/uday952/CVE-2026-12118-POC-"
     ],
     "collections": [
@@ -121820,6 +121826,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-138269",
+    "desc": "Read-only SQL billing audit for WHMCS: signs of CVE-2026-138269 (invoices marked paid without payment), duplicate payments, plans ordered twice, refunded services still active, SSL paid but not issued, PayPal Basic clients before 2027, duplicate clients, unbilled services, cron, promo codes, tax, fraud. One paste runs 179 checks.",
+    "poc": [
+      "https://github.com/DesignMaster-Solutions/whmcs-audit-queries"
+    ]
+  },
+  {
     "cve": "CVE-2026-138274",
     "poc": [
       "https://github.com/buobo/bo-s-CVE/blob/main/DIR-513/formTcpipSetup.md"
@@ -130505,6 +130518,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-14284",
+    "desc": "Keras Lambda from_config code execution (CVE-2026-14284, CRITICAL): unset safe_mode treated as falsy. Differential: vuln executes bytecode, fixed refuses. Includes lab, PoC, exploit.",
+    "poc": [
+      "https://github.com/googlesky/CVE-2026-14284"
+    ]
+  },
+  {
     "cve": "CVE-2026-14287",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/6ff1d92f339e89d8e8d95b54fd5eb033f35c9aac/nuclei-templates/2026/CVE-2026-14287-tenweb_speed_optimizer-4fbcd1a5-1518-431a-88af-bf9aebafc0df.yaml"
@@ -136408,7 +136428,8 @@
     "desc": "Research dump on trying to reproduce CVE-2026-145459",
     "poc": [
       "https://github.com/acheong08/CVE-2026-145459",
-      "https://github.com/iCrazeiOS/MobileBackupFix"
+      "https://github.com/iCrazeiOS/MobileBackupFix",
+      "https://github.com/tc4dy/CVE-2026-145459-MobileBackup-Toolkit"
     ]
   },
   {
@@ -150291,6 +150312,12 @@
     ]
   },
   {
+    "cve": "CVE-2026-155101",
+    "poc": [
+      "https://github.com/Dannners/CVE-2026-155101_POC"
+    ]
+  },
+  {
     "cve": "CVE-2026-15511",
     "poc": [
       "https://github.com/luminarydawn/cve/tree/main/Command%20Injection%20in%20Comfast%20CF-WR631AX%20V3%20%E2%80%94%20WiFi%20Portal%20Image%20Upload%20(CWE-78)"
@@ -151042,6 +151069,13 @@
     "desc": "CVE-2026-15583 - Grafana MCP Server - High 8.6 - Unauthenticated POST /mcp - Unauthenticated Token Exfiltration (X-Grafana-URL Confused Deputy)",
     "poc": [
       "https://github.com/abraxas/CVE-2026-15583"
+    ]
+  },
+  {
+    "cve": "CVE-2026-155832",
+    "desc": "NocoBase privilege escalation (CVE-2026-155832, CRITICAL): member account escalates to admin via blockTemplates:link. Differential: vuln allows, fixed rejects. Includes lab, PoC, exploit.",
+    "poc": [
+      "https://github.com/googlesky/CVE-2026-155832"
     ]
   },
   {
@@ -160272,6 +160306,13 @@
     "cve": "CVE-2026-18387",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/6ff1d92f339e89d8e8d95b54fd5eb033f35c9aac/nuclei-templates/2026/CVE-2026-18387-groundhogg-04881aac-9d3b-48c0-b095-e91797df46e3.yaml"
+    ]
+  },
+  {
+    "cve": "CVE-2026-18389",
+    "desc": "PoC for arbitrary code execution in Red Hat's VS Code extension (CVE-2026-18389).",
+    "poc": [
+      "https://github.com/aastikgakhar/CVE-2026-18389"
     ]
   },
   {
@@ -186711,6 +186752,7 @@
   },
   {
     "cve": "CVE-2026-26831",
+    "desc": "Advisory for textract ⌯⌲ 15 000 weekly downloads",
     "poc": [
       "https://github.com/dbashford/textract/blob/master/lib/util.js",
       "https://github.com/zebbernCVE/CVE-2026-26831"
@@ -200523,10 +200565,11 @@
   },
   {
     "cve": "CVE-2026-31309",
+    "desc": "Improper Access Control in Mysterium Node before v1.36.0 (9.8 CVSS)",
     "poc": [
       "https://github.com/mysteriumnetwork/node/commit/bc099fcaff59fee9c8a8f8e07ffff5b3c5df2bb9",
       "https://github.com/mysteriumnetwork/node/",
-      "https://github.com/sch8ill/CVE-2026-31309"
+      "https://github.com/Sch8ill/CVE-2026-31309"
     ]
   },
   {
@@ -273328,7 +273371,7 @@
   },
   {
     "cve": "CVE-2026-53266",
-    "desc": "Tracking CVE-2026-53266, the Linux kernel ebtables SNAT ARP-rewrite page-cache write",
+    "desc": "Emergency Zero-Downtime Linux Kernel Defense \u0026 Attack-Surface Disarmer. Active hotpatching for CVE-2026-143466 (Use-After-Rebirth), CVE-2026-98432 (MPTCP RCE), CVE-2024-1086, CVE-2026-53266 \u0026 Seccomp sandboxing.",
     "poc": [
       "https://github.com/mc493/kshield",
       "https://github.com/suominen/CVE-2026-53266"
@@ -323446,6 +323489,12 @@
     "cve": "CVE-2026-67456",
     "poc": [
       "https://github.com/NVIDIA/product-security/tree/main/2026/5901"
+    ]
+  },
+  {
+    "cve": "CVE-2026-67467",
+    "poc": [
+      "https://github.com/Dannners/CVE-2026-67467_POC"
     ]
   },
   {
