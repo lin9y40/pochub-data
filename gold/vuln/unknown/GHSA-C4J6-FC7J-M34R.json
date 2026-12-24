@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-C4J6-FC7J-M34R",
-  "content_hash": "4fa2ee860e4b0fdc88b54738ecfaacdeabd7e2ac85b7d0a2d67466477751e46d",
+  "content_hash": "01934c0a1cdc0f6154c576de6ae19c049621b60cd19008a69d0a000c831935f2",
   "ids": {
     "ghsa": [
       "GHSA-C4J6-FC7J-M34R"
@@ -11,8 +11,8 @@
   "poc_observed": "2026-05-13",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "detection",
-    "maturity_level": 2,
+    "max_maturity": "poc",
+    "maturity_level": 3,
     "max_label": "detection",
     "label_counts": {
       "detection": 1,
@@ -21,7 +21,7 @@
     "max_label_actionable": "detection",
     "counts": {
       "detection": 1,
-      "unknown": 1
+      "poc": 1
     },
     "buckets": {
       "nuclei": 1,
@@ -30,12 +30,12 @@
     "flags": {
       "has_detection": true,
       "has_exploit": false,
-      "has_poc": false,
+      "has_poc": true,
       "has_repro_env": false,
       "has_weaponized": false
     },
     "derived": {
-      "danger": false,
+      "danger": true,
       "detection_ready": true,
       "exploit_ready": false,
       "fix_available": false,
@@ -45,6 +45,7 @@
       "weaponized_ready": false
     },
     "risk": {
+      "exfil": 1,
       "safe-to-run": 1
     },
     "sources": [
@@ -112,7 +113,7 @@
       "aid": "repo:github.com/panchocosil/verify-ghsa-c4j6-fc7j-m34r",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/panchocosil/verify-ghsa-c4j6-fc7j-m34r",
       "title": "verify-ghsa-c4j6-fc7j-m34r",
@@ -120,10 +121,13 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"
+        ],
+        "risk": [
+          "exfil"
         ],
         "repro": {
           "env_available": false,
@@ -138,17 +142,16 @@
       "relation": "exploits",
       "link_confidence": "unverified",
       "warnings": [
+        "exfil",
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
-      "evidence_level": "heuristic",
+      "label_basis": "命中工具词 detection",
+      "label_rule": "R-REPO-TOOL",
+      "evidence_level": "rule",
       "scope": "multi-vuln",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc-named",
-      "label_hint_rule": "H-POC-NAME",
-      "label_hint_basis": "路径/名称/URL 字面含 CVE-2026-44578（无利用意图词）"
+      "tool_kind": "scanner",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-P4F5-76Q4-FFQ7",
-  "content_hash": "1e7e334fd267b351c77c6a0a1ade1c30c84b4b28fc7075110b5e44d3d70ec73c",
+  "content_hash": "5c05e706fea89ad115d2bd5e6f1145cb59d5f2119d88ac993b0d7fcf43722209",
   "ids": {
     "ghsa": [
       "GHSA-P4F5-76Q4-FFQ7"
@@ -146,14 +146,14 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
+      "label_basis": "根目录无代码但有子目录，无法判定",
+      "label_rule": "R-REPO-CODE-UNKNOWN",
       "evidence_level": "heuristic",
       "scope": "multi-vuln",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc-named",
-      "label_hint_rule": "H-POC-NAME",
-      "label_hint_basis": "路径/名称/URL 字面含 CVE-2026-140097（无利用意图词）"
+      "unknown_reason": "code_unknown",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 exploit"
     }
   ],
   "repro": {

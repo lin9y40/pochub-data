@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-G6VW-C6RX-J9PH",
-  "content_hash": "d3748c8830dc236ac4dc6844fd7ebf84888c1dfb5e3da7da2b6f1ec23ed62fe3",
+  "content_hash": "1068042756de10bd3518e03c41135e692b1ef53a0d32cc3fcc926ad8595037f6",
   "ids": {
     "ghsa": [
       "GHSA-G6VW-C6RX-J9PH"
@@ -92,14 +92,14 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
+      "label_basis": "根目录无代码但有子目录，无法判定",
+      "label_rule": "R-REPO-CODE-UNKNOWN",
       "evidence_level": "heuristic",
       "scope": "multi-vuln",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc-named",
-      "label_hint_rule": "H-POC-NAME",
-      "label_hint_basis": "路径/名称/URL 字面含 CVE-2026-85259（无利用意图词）"
+      "unknown_reason": "code_unknown",
+      "label_hint": "probable-tool",
+      "label_hint_rule": "H-TOOL-WORD",
+      "label_hint_basis": "命中工具词 inventory（dashboard）"
     }
   ],
   "repro": {
