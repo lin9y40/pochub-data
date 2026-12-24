@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-G7CV-RXG3-HMPX",
-  "content_hash": "7d834b5259caa3ee9c26b81f58562955558e731e6e753062c82f9657e75b1e6b",
+  "content_hash": "94e20ac7e34744d7572a844649857804f8e93eebc2be3ca644534f67123bc966",
   "ids": {
     "ghsa": [
       "GHSA-G7CV-RXG3-HMPX"
@@ -11,15 +11,16 @@
   "poc_observed": "2026-05-12",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "unknown",
-    "maturity_level": -1,
+    "max_maturity": "poc",
+    "maturity_level": 3,
     "max_label": "",
     "label_counts": {
       "unknown": 2
     },
     "max_label_actionable": "",
     "counts": {
-      "unknown": 2
+      "poc": 1,
+      "unknown": 1
     },
     "buckets": {
       "poc": 2
@@ -27,12 +28,12 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": false,
+      "has_poc": true,
       "has_repro_env": false,
       "has_weaponized": false
     },
     "derived": {
-      "danger": false,
+      "danger": true,
       "detection_ready": false,
       "exploit_ready": false,
       "fix_available": false,
@@ -41,7 +42,9 @@
       "suspicious": false,
       "weaponized_ready": false
     },
-    "risk": {},
+    "risk": {
+      "destructive": 1
+    },
     "sources": [
       "poc-in-github"
     ],
@@ -99,7 +102,7 @@
       "aid": "repo:github.com/yomisana/are-you-get-tanstack-attack",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/Yomisana/are-you-get-tanstack-attack",
       "title": "are-you-get-tanstack-attack",
@@ -107,10 +110,13 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"
+        ],
+        "risk": [
+          "destructive"
         ],
         "repro": {
           "env_available": false,
@@ -125,17 +131,16 @@
       "relation": "exploits",
       "link_confidence": "unverified",
       "warnings": [
+        "destructive",
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
-      "evidence_level": "heuristic",
+      "label_basis": "命中工具词 scanner",
+      "label_rule": "R-REPO-TOOL",
+      "evidence_level": "rule",
       "scope": "multi-vuln",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc-named",
-      "label_hint_rule": "H-POC-NAME",
-      "label_hint_basis": "路径/名称/URL 字面含 CVE-2026-45321（无利用意图词）"
+      "tool_kind": "scanner",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {
