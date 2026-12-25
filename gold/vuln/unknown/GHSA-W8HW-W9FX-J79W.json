@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-W8HW-W9FX-J79W",
-  "content_hash": "812cf55e3fd66be102c907a60cbd6875814b5bf61c0d5a43a6f2413346464701",
+  "content_hash": "60c971b078f478bbf47ba040de64829801ea1a3c76a942d9237b79d4427c45aa",
   "ids": {
     "ghsa": [
       "GHSA-W8HW-W9FX-J79W"
@@ -17,19 +17,20 @@
     "label_counts": {
       "detection": 1,
       "exploit": 2,
-      "unknown": 2
+      "unknown": 3
     },
     "max_label_actionable": "exploit",
     "counts": {
       "detection": 1,
       "exploit": 2,
+      "poc": 1,
       "unknown": 2
     },
     "buckets": {
       "edb": 1,
       "msf": 1,
       "nuclei": 1,
-      "poc": 2
+      "poc": 3
     },
     "flags": {
       "has_detection": true,
@@ -49,7 +50,8 @@
       "weaponized_ready": false
     },
     "risk": {
-      "safe-to-run": 1
+      "safe-to-run": 1,
+      "suspicious": 1
     },
     "sources": [
       "exploitdb",
@@ -273,12 +275,56 @@
       "label_hint": "probable-poc",
       "label_hint_rule": "H-POC-WORD",
       "label_hint_basis": "命中利用意图词 poc"
+    },
+    {
+      "aid": "repo:github.com/jakeloai/jlf-php2shell",
+      "kind": "repo",
+      "artifact_level": "repository",
+      "maturity": "poc",
+      "form": "repo",
+      "native_url": "https://github.com/jakeloai/jlf-php2shell",
+      "title": "jlf-php2shell",
+      "source": "poc-in-github",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "repo",
+        "relation": [
+          "exploits"
+        ],
+        "risk": [
+          "suspicious"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "unverified",
+      "released": "2026-12-24T21:02:12Z",
+      "pushed": "2026-12-24T21:42:27Z",
+      "evidence": "PoC-in-GitHub: name / description 正则命中",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "suspicious",
+        "code_audited=false"
+      ],
+      "label": "unknown",
+      "label_basis": "命中工具词 test suite",
+      "label_rule": "R-REPO-TOOL",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "tool_kind": "toolkit",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 4
+    "artifacts_with_usage_doc": 5
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
