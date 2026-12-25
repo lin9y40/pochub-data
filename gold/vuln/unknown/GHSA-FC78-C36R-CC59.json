@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-FC78-C36R-CC59",
-  "content_hash": "e54af61495be02a8873db2bc3ac0faa881ddc817ff830d55c82fe7e1019330f8",
+  "content_hash": "d7f03d9fbcb7d48dbfd354f19f3da5c381d30af90c0c2c530e779af1c9cd3a6d",
   "ids": {
     "ghsa": [
       "GHSA-FC78-C36R-CC59"
@@ -11,15 +11,15 @@
   "poc_observed": "2026-09-02",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "unknown",
-    "maturity_level": -1,
+    "max_maturity": "poc",
+    "maturity_level": 3,
     "max_label": "",
     "label_counts": {
       "unknown": 1
     },
     "max_label_actionable": "",
     "counts": {
-      "unknown": 1
+      "poc": 1
     },
     "buckets": {
       "poc": 1
@@ -27,7 +27,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": false,
+      "has_poc": true,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -57,7 +57,7 @@
       "aid": "repo:github.com/pvharmo2/gha-lab-40e23db109",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/pvharmo2/gha-lab-40e23db109",
       "title": "gha-lab-40e23db109",
@@ -65,7 +65,7 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"
@@ -86,14 +86,12 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
-      "evidence_level": "heuristic",
+      "label_basis": "命中工具词 harness",
+      "label_rule": "R-REPO-TOOL",
+      "evidence_level": "rule",
       "scope": "multi-vuln",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc-named",
-      "label_hint_rule": "H-POC-NAME",
-      "label_hint_basis": "路径/名称/URL 字面含 CVE-2024-4254（无利用意图词）"
+      "tool_kind": "toolkit",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {
