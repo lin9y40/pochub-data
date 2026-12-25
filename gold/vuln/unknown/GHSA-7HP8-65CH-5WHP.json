@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-7HP8-65CH-5WHP",
-  "content_hash": "f67f83e1d092f77604df8f1df6acdc16e98f4f5caed4bbb62f6dc6c864171a14",
+  "content_hash": "95b6da57f3ebe85cda4365ac0bae09cd5b185b4c95f6bdd8bb3b17213f1538a6",
   "ids": {
     "ghsa": [
       "GHSA-7HP8-65CH-5WHP"
@@ -22,8 +22,7 @@
     "max_label_actionable": "poc",
     "counts": {
       "detection": 1,
-      "poc": 1,
-      "unknown": 2
+      "poc": 3
     },
     "buckets": {
       "edb": 1,
@@ -155,15 +154,15 @@
       "aid": "repo:github.com/dinosn/cve-2026-87902-wordpress-lfi-lab",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/dinosn/cve-2026-87902-wordpress-lfi-lab",
-      "title": "cve-2026-87902-wordpress-lfi-lab",
+      "title": "dinosn/cve-2026-87902-wordpress-lfi-lab exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"
@@ -171,12 +170,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-09-23T05:20:08Z",
-      "pushed": "2026-09-23T05:20:12Z",
+      "released": "2026-09-23T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -184,28 +182,28 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
+      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
+      "label_rule": "R-LEG-04",
       "evidence_level": "heuristic",
-      "scope": "multi-vuln",
+      "scope": "vuln-specific",
       "unknown_reason": "pending_code_check",
-      "label_hint": "probable-tool",
-      "label_hint_rule": "H-TOOL-WORD",
-      "label_hint_basis": "命中工具词 scanner（scanner）"
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 exploit"
     },
     {
       "aid": "repo:github.com/hassham1/cve-2026-87902",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/Hassham1/CVE-2026-87902",
-      "title": "CVE-2026-87902",
+      "title": "Hassham1/CVE-2026-87902 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"
@@ -213,12 +211,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-09-23T11:54:00Z",
-      "pushed": "2026-09-23T12:21:41Z",
+      "released": "2026-09-23T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -226,20 +223,20 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
+      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
+      "label_rule": "R-LEG-04",
       "evidence_level": "heuristic",
-      "scope": "multi-vuln",
+      "scope": "vuln-specific",
       "unknown_reason": "pending_code_check",
       "label_hint": "probable-poc",
       "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 poc"
+      "label_hint_basis": "命中利用意图词 exploit"
     }
   ],
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 3
+    "artifacts_with_usage_doc": 1
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

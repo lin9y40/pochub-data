@@ -7,7 +7,6 @@
   },
   {
     "cve": "GHSA-2274-3HGR-WXV6",
-    "desc": "Kubernetes DaemonSet to detect and remediate CVE-2026-31431 (GHSA-2274-3hgr-wxv6) — algif_aead LPE via modprobe blacklist",
     "poc": [
       "https://github.com/boliu83/cve-2026-31431-algif-aead-remediator"
     ]
@@ -516,6 +515,13 @@
     ]
   },
   {
+    "cve": "GHSA-36QX-FR4F-26G5",
+    "desc": "Next.js 12.2.0 to \u003c 15.5.16 and 16.2.5 contains a broken access control caused by middleware not running on locale-less data routes, letting attackers access protected page data without authorization, exploit requires Pages Router with i18n and middleware/proxy-based authorization.",
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-44573.yaml"
+    ]
+  },
+  {
     "cve": "GHSA-3796-3F93-CFVX",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-232af4821f"
@@ -591,7 +597,6 @@
   },
   {
     "cve": "GHSA-3G6G-GQ4R-XJM9",
-    "desc": "Security-research lab: controlled reproduction of GHSA-3g6g-gq4r-xjm9 / CVE-2026-35580 (GitHub Actions workflow_dispatch input shell injection) against a pinned snapshot of NationalSecurityAgency/emissary",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-ed7a1740c4"
     ]
@@ -632,7 +637,6 @@
   },
   {
     "cve": "GHSA-3J55-5Q6X-2H48",
-    "desc": "Security-research lab: reproduction of CVE-2026-29075 (GHSA-3j55-5q6x-2h48) in mesa/mesa benchmarks.yml pull_request_target workflow — single-commit snapshot for authorized vulnerability reproduction.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-ca4fa82ac5"
     ]
@@ -662,6 +666,13 @@
     "cve": "GHSA-3MVX-QW4R-FCQF",
     "edb": [
       "https://www.exploit-db.com/exploits/52485"
+    ]
+  },
+  {
+    "cve": "GHSA-3Q6C-WFXW-7HJ6",
+    "desc": "NukeViet CMS 4.5.00 through 4.5.12 and 4.6.00 through 4.6.01 contain a reflected cross-site scripting vulnerability in the search function of the news module. The q parameter is URL-decoded again after it has been sanitized, so a multi-encoded double quote survives the filter and breaks out of the value attribute of the search input.",
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-94599.yaml"
     ]
   },
   {
@@ -997,7 +1008,6 @@
   },
   {
     "cve": "GHSA-4Q9F-MJXF-RX7X",
-    "desc": "Security-research reproduction of CVE-2026-27938 / GHSA-4q9f-mjxf-rx7x (GitHub Actions expression injection in release workflows) — snapshot of wp-graphql/wp-graphql at b216fe22f3a119f256511ec7353f536fee6886ac",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-a7f6217d26"
     ]
@@ -1431,7 +1441,6 @@
   },
   {
     "cve": "GHSA-5JXF-VMQR-5G82",
-    "desc": "Security-research lab reproducing CVE-2026-39382 (GHSA-5jxf-vmqr-5g82): command injection in dbt-labs reusable workflow open-issue-in-repo.yml, driven by a dbt-core-style docs-issue.yml caller",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-4a8fad8536"
     ]
@@ -1567,7 +1576,6 @@
   },
   {
     "cve": "GHSA-63MX-J37W-GH59",
-    "desc": "Authorized security-research lab reproducing CVE-2026-44246 (GHSA-63mx-j37w-gh59): prompt injection via verbatim issue title/body inlining into the claude-code-action triage agent in nnU-Net's issue-triage workflow. Snapshot of MIC-DKFZ/nnUNet @ 9a1db0dd1c74894fa17e79014be4097f546a51be.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-733c168b88"
     ]
@@ -1639,7 +1647,6 @@
   },
   {
     "cve": "GHSA-673Q-MJM6-R5XR",
-    "desc": "CVE-2026-126187 Unauthenticated RCE in React Server Components - PoC and Docker lab for GHSA-xqc2-xf4c-x3h3 / GHSA-673q-mjm6-r5xr",
     "poc": [
       "https://github.com/briskets/CVE-2026-126187-poc",
       "https://github.com/rudSarkar/GHSA-673q-mjm6-r5xr"
@@ -2526,7 +2533,6 @@
   },
   {
     "cve": "GHSA-88GF-V88M-P95V",
-    "desc": "CVE-2026-117425 — Windows path traversal in the MkDocs serve live-reload server (GHSA-88gf-v88m-p95v, CWE-22, arbitrary file read)",
     "poc": [
       "https://github.com/0x5t4l1n/CVE-2026-117425"
     ]
@@ -2844,7 +2850,6 @@
   },
   {
     "cve": "GHSA-9C4J-CJW3-R3XX",
-    "desc": "Independent public PoC for CVE-2026-79987 — Craft CMS 5.9.0–5.10.12 authenticated RCE. Patch-analysis n-day implementation, verified on vanilla lab. Advisory: GHSA-9c4j-cjw3-r3xx",
     "poc": [
       "https://github.com/y3g1/CraftCMS-CVE-2026-79987"
     ]
@@ -2891,7 +2896,6 @@
   },
   {
     "cve": "GHSA-9FPX-FR6J-2VH6",
-    "desc": "PoC for CVE-2026-33050 / GHSA-9fpx-fr6j-2vh6 - GeoNode OS command injection via uploaded vector layer name",
     "poc": [
       "https://github.com/comradezephyr/CVE-2026-33050"
     ]
@@ -2956,7 +2960,6 @@
   },
   {
     "cve": "GHSA-9PRC-PP2C-3427",
-    "desc": "Authorized security-research lab: reproduction of CVE-2026-39866 (GHSA-9prc-pp2c-3427) — workflow_dispatch input template injection in .github/workflows/release_update.yml of LawnchairLauncher/lawnchair @ b089bae8c007f36a8ce0346725182a107d97cd05. Snapshot pinned to the vulnerable commit; owner-gated sign-info step retargeted for the lab.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-360f77d0d4"
     ]
@@ -3359,7 +3362,6 @@
   },
   {
     "cve": "GHSA-CW7V-45WM-MCF2",
-    "desc": "CVE-2026-29905 — Kirby CMS persistent DoS via malformed image upload (GHSA-cw7v-45wm-mcf2, CWE-20).",
     "poc": [
       "https://github.com/0x5t4l1n/CVE-2026-29905"
     ]
@@ -3373,7 +3375,6 @@
   },
   {
     "cve": "GHSA-CWH8-W64C-4J5H",
-    "desc": "CVE-2026-64824 — Home Assistant backup-restore symlink path traversal → root RCE. First working PoC, verified on real HA 2026.5.4 (sitecustomize.py overwrite). GHSA-cwh8-w64c-4j5h",
     "poc": [
       "https://github.com/Boreas37/CVE-2026-64824-PoC"
     ]
@@ -3495,7 +3496,6 @@
   },
   {
     "cve": "GHSA-F84P-CVGM-XGJJ",
-    "desc": "CVE-2026-42290 — protobuf.js pbts command injection via unsanitized file paths (GHSA-f84p-cvgm-xgjj, CWE-78). Verified PoC.",
     "poc": [
       "https://github.com/0x5t4l1n/CVE-2026-42290"
     ]
@@ -3562,7 +3562,6 @@
   },
   {
     "cve": "GHSA-FG23-3346-88F5",
-    "desc": "CVE-2026-50181 / GHSA-fg23-3346-88f5: Langroid path traversal advisory landing page",
     "poc": [
       "https://github.com/chaitanyagarware/CVE-2026-50181"
     ]
@@ -3756,7 +3755,6 @@
   },
   {
     "cve": "GHSA-G3GW-Q23R-PGQM",
-    "desc": "Proof of Concept for an arbitrary command injection vulnerability in yt-dlp’s --netrc-cmd option (GHSA-g3gw-q23r-pgqm / CVE-2026-26331). Demonstrates shell command execution via maliciously crafted URLs in affected versions (≥ 2023.06.21, \u003c 2026.02.21).",
     "poc": [
       "https://github.com/dxlerYT/CVE-2026-26331"
     ]
@@ -3817,7 +3815,6 @@
   },
   {
     "cve": "GHSA-G7CV-RXG3-HMPX",
-    "desc": "Shell script to detect TanStack npm supply chain attack indicators (CVE-2026-45321 / GHSA-g7cv-rxg3-hmpx)",
     "poc": [
       "https://github.com/fabriziosalmi/tanstack-compromise-checker",
       "https://github.com/Yomisana/are-you-get-tanstack-attack"
@@ -4179,6 +4176,13 @@
     "cve": "GHSA-H9GR-83JQ-F3XC",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-e4a85583c3"
+    ]
+  },
+  {
+    "cve": "GHSA-H9JM-VFR6-PPCP",
+    "desc": "Versity Gateway \u003c 1.7.0 contains an LDAP injection caused by unescaped access-key ID interpolation in LdapIAMService.buildSearchFilter(), letting unauthenticated attackers recover LDAP user secrets and authenticate as victims, exploit requires LDAP IAM configuration.",
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-64854.yaml"
     ]
   },
   {
@@ -4819,7 +4823,6 @@
   },
   {
     "cve": "GHSA-M6JG-WR9M-CG2F",
-    "desc": "CVE-2026-55062 — uniget CLI path traversal via hook filename (GHSA-m6jg-wr9m-cg2f, CWE-22).",
     "poc": [
       "https://github.com/0x5t4l1n/CVE-2026-55062"
     ]
@@ -5217,7 +5220,6 @@
   },
   {
     "cve": "GHSA-P8WG-VRV2-V86F",
-    "desc": "CVE-2026-106445 — Handlebars 4.0.0–4.7.9 RCE via Function.prototype.constructor bypass (GHSA-p8wg-vrv2-v86f). PoCbit PoC + Docker lab (4.7.9), check/exploit HTTP client, GHSA template chain. Fixed 4.7.10. https://pocbit.org/pocs/cve-2026-106445",
     "poc": [
       "https://github.com/murrez/CVE-2026-106445"
     ]
@@ -5310,7 +5312,6 @@
   },
   {
     "cve": "GHSA-PH86-9MCX-3P6R",
-    "desc": "CVE-2026-28576 (GHSA-ph86-9mcx-3p6r) — Android Contacts Provider SQL Injection via targetSdk-gated ENFORCE_STRICT_SQL_CHECKS. Zero-permission boolean-oracle PoC + Red Team app with consent-gated dashboard exfiltration.",
     "poc": [
       "https://github.com/Aayushbankar/cve-2026-28576"
     ]
@@ -5528,7 +5529,6 @@
   },
   {
     "cve": "GHSA-Q58J-G3F4-H26H",
-    "desc": "Security-research lab: reproduction of CVE-2026-41249 (GHSA-q58j-g3f4-h26h) — pull_request_target pwn request in .github/workflows/static.yml, snapshot of coreshop/CoreShop@cc1e3f54",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-5bce203f66"
     ]
@@ -5706,7 +5706,6 @@
   },
   {
     "cve": "GHSA-QMCQ-XW74-W667",
-    "desc": "CVE-2026-55061 — uniget CLI argument injection via EDITOR/UNIGET_EDITOR (GHSA-qmcq-xw74-w667, CWE-88).",
     "poc": [
       "https://github.com/0x5t4l1n/CVE-2026-55061"
     ]
@@ -5768,7 +5767,6 @@
   },
   {
     "cve": "GHSA-QQQ4-5773-PMW5",
-    "desc": "CVE-2026-45152 — uniget command injection via unsafe check execution (GHSA-qqq4-5773-pmw5, CWE-78).",
     "poc": [
       "https://github.com/0x5t4l1n/CVE-2026-45152"
     ]
@@ -5782,7 +5780,6 @@
   },
   {
     "cve": "GHSA-QRGM-P9W5-RRFW",
-    "desc": "This is a PoC of the CVE-2026-44011 found by precicom-vincent-tl. For more details check: https://github.com/advisories/GHSA-qrgm-p9w5-rrfw",
     "poc": [
       "https://github.com/0xyngtg/CraftCMS-CVE-2026-44011-PoC-RCE"
     ]
@@ -5871,7 +5868,6 @@
   },
   {
     "cve": "GHSA-R4FJ-R33X-8V88",
-    "desc": "Research lab reproduction of CVE-2026-34243 (GHSA-r4fj-r33x-8v88): command injection via issue_comment.body in .github/workflows/comment.yaml — snapshot of njzjz/wenxian@ca4e04de86aa970c0e3cb1c7f2bd103d339fbe51",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-85f022290a"
     ]
@@ -5892,7 +5888,6 @@
   },
   {
     "cve": "GHSA-R4RV-85JG-W4MF",
-    "desc": "CVE-2026-59924 — Mistune include-directive path traversal / arbitrary file read (GHSA-r4rv-85jg-w4mf, CWE-22). Verified PoC.",
     "poc": [
       "https://github.com/0x5t4l1n/CVE-2026-59924"
     ]
@@ -6036,7 +6031,6 @@
   },
   {
     "cve": "GHSA-RJ9J-8772-4H6C",
-    "desc": "PoC for CVE-2026-68582 / GHSA-rj9j-8772-4h6c — Vikunja link-share BOLA",
     "poc": [
       "https://github.com/comradezephyr/CVE-2026-68582-PoC"
     ]
@@ -6090,7 +6084,6 @@
   },
   {
     "cve": "GHSA-RQFM-PW34-R7J6",
-    "desc": "Notepad++ CVE-2026-52886 — session.xml backupFilePath starts_with() path traversal (GHSA-rqfm-pw34-r7j6)",
     "poc": [
       "https://github.com/v3s9er/CVE-2026-52886"
     ]
@@ -6139,7 +6132,6 @@
   },
   {
     "cve": "GHSA-RRMM-9V76-H3P4",
-    "desc": "PoC for CVE-2026-44848: Portainer missing authorization on Docker plugin endpoints -\u003e host RCE (GHSA-rrmm-9v76-h3p4). Stdlib-only Python.",
     "poc": [
       "https://github.com/Boreas37/CVE-2026-44848-PoC"
     ]
@@ -6316,14 +6308,12 @@
   },
   {
     "cve": "GHSA-VCVR-R3JV-PC5J",
-    "desc": "CVE-2026-94545 / GHSA-vcvr-r3jv-pc5j — Next.js next/og ImageResponse SVG injection (Satori, GHSA-wx4j-mvgx-mqwp): isolated Docker validation lab with vulnerable (16.3.5) vs patched (16.3.6) controls, non-destructive Python scanner with pixel-level PNG evidence, and root-cause analysis of the upstream Satori fix. Authorized security research only.",
     "poc": [
       "https://github.com/Hassham1/CVE-2026-94545-nextjs-og-poc"
     ]
   },
   {
     "cve": "GHSA-VFFH-X6R8-XX99",
-    "desc": "A minimal, dependency-light proof of concept for CVE-2026-40179 (GHSA-vffh-x6r8-xx99): stored cross-site scripting in the Prometheus web UI, delivered through an unauthenticated remote_write endpoint.",
     "poc": [
       "https://github.com/bsdrip/CVE-2026-40179-PoC"
     ]
@@ -6952,7 +6942,6 @@
   },
   {
     "cve": "GHSA-WX4J-MVGX-MQWP",
-    "desc": "CVE-2026-94545 / GHSA-vcvr-r3jv-pc5j — Next.js next/og ImageResponse SVG injection (Satori, GHSA-wx4j-mvgx-mqwp): isolated Docker validation lab with vulnerable (16.3.5) vs patched (16.3.6) controls, non-destructive Python scanner with pixel-level PNG evidence, and root-cause analysis of the upstream Satori fix. Authorized security research only.",
     "poc": [
       "https://github.com/Hassham1/CVE-2026-94545-nextjs-og-poc"
     ]
@@ -7025,7 +7014,6 @@
   },
   {
     "cve": "GHSA-X692-Q9X7-8C3F",
-    "desc": "CVE-2026-17544 — PHP bcmath bccomp() OOB write (stack smashing). Verified: crash on 8.4.23/8.5.8, fixed in 8.4.24. GHSA-x692-q9x7-8c3f",
     "poc": [
       "https://github.com/Boreas37/CVE-2026-17544-PoC"
     ]
@@ -7101,7 +7089,6 @@
   },
   {
     "cve": "GHSA-XFMP-2HF9-GFJP",
-    "desc": "This is a lightweight Python helper script designed to automate the generation of sqlmap-compatible PoC files for the authenticated error-based SQL injection vulnerability in WeGIA (≤ 3.6.1), identified as GHSA-xfmp-2hf9-gfjp.",
     "poc": [
       "https://github.com/Ch35h1r3c47/CVE-2026-23723-POC"
     ]
@@ -7114,7 +7101,6 @@
   },
   {
     "cve": "GHSA-XH9W-5859-X97J",
-    "desc": "Authorized security-research reproduction of CVE-2026-27701 / GHSA-xh9w-5859-x97j (live-codes/livecodes @ 8017e01): untrusted PR title interpolated into i18n-update-pull github-script block.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-25b7988758"
     ]
@@ -7227,7 +7213,7 @@
   },
   {
     "cve": "GHSA-XQC2-XF4C-X3H3",
-    "desc": "CVE-2026-126187 Unauthenticated RCE in React Server Components - PoC and Docker lab for GHSA-xqc2-xf4c-x3h3 / GHSA-673q-mjm6-r5xr",
+    "desc": "PoC: unauth RCE via Next.js use-cache typed-array framing desync (CVE-2026-126187 / GHSA-xqc2-xf4c-x3h3) | docker compose lab",
     "poc": [
       "https://github.com/briskets/CVE-2026-126187-poc",
       "https://github.com/TahuCryptsi/poc-cve-2026-126187-rsc-usecache-rce"
@@ -7276,9 +7262,15 @@
   },
   {
     "cve": "GHSA-XRH9-W7QX-3GCC",
-    "desc": "Proof of Concept for a Server-Side Template Injection (SSTI) vulnerability in Calibre’s Templite engine (GHSA-xrh9-w7qx-3gcc). Demonstrates arbitrary Python code execution via user-supplied HTML export templates in affected versions (≤ 9.1.0).",
     "poc": [
       "https://github.com/dxlerYT/CVE-2026-25731"
+    ]
+  },
+  {
+    "cve": "GHSA-XV5J-CWGJ-22R4",
+    "desc": "CircleCI MCP Server 0.16.1 to \u003c 0.19.2 contains a remote code execution caused by improper Host and Origin checks allowing unauthenticated network-adjacent callers to invoke /mcp tools with organization Personal API Token, letting attackers execute code in CI environment with access to secrets, exploit requires MCP_BIND_HOST set to non-loopback and REQUIRE_REQUEST_TOKEN=false.",
+    "nuclei": [
+      "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-95858.yaml"
     ]
   },
   {
@@ -7311,7 +7303,6 @@
   },
   {
     "cve": "GHSA-XW9Q-2MV6-9FR8",
-    "desc": "CVE-2026-50131 / GHSA-xw9q-2mv6-9fr8: Fedify incomplete SSRF mitigation advisory landing page",
     "poc": [
       "https://github.com/chaitanyagarware/CVE-2026-50131"
     ]
@@ -7393,7 +7384,6 @@
   },
   {
     "cve": "RUSTSEC-2026-0305",
-    "desc": "Lab PoC for CVE-2026-96889: Next.js Image Optimization SVG typed as AVIF reaches librsvg UAF (RUSTSEC-2026-0305). Unauthenticated RCE on glibc Linux.",
     "poc": [
       "https://github.com/lion9453/CVE-2026-96889-nextjs-rce"
     ]

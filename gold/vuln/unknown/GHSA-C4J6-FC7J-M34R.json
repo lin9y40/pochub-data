@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-C4J6-FC7J-M34R",
-  "content_hash": "01934c0a1cdc0f6154c576de6ae19c049621b60cd19008a69d0a000c831935f2",
+  "content_hash": "95b4d4e8fb918486811288d53a03a1b3dfb7442faceae221adb36f4bc636a9eb",
   "ids": {
     "ghsa": [
       "GHSA-C4J6-FC7J-M34R"
@@ -116,7 +116,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/panchocosil/verify-ghsa-c4j6-fc7j-m34r",
-      "title": "verify-ghsa-c4j6-fc7j-m34r",
+      "title": "panchocosil/verify-ghsa-c4j6-fc7j-m34r exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -132,12 +132,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-05-13T05:49:11Z",
-      "pushed": "2026-05-13T17:48:22Z",
+      "released": "2026-05-13T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -157,7 +156,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 2
+    "artifacts_with_usage_doc": 1
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

@@ -1,14 +1,14 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GO-2026-6857",
-  "content_hash": "796fbc2b03d21f976e6302fd2506425c5a7b535e7ae8baf6452de1f28e66645f",
+  "content_hash": "045f853957190bf38f5dd275d8bd4a939d203b58385615a7851e1bdaa934c80e",
   "ids": {
     "osv": [
       "GO-2026-6857"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-11",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "unknown",
@@ -48,7 +48,7 @@
     "scanners": [],
     "scanner_counts": {},
     "timeline": {
-      "first_public_exploit_at": "2026-12-11"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -77,8 +77,6 @@
         }
       },
       "confidence": "unverified",
-      "released": "2026-12-11T02:23:54Z",
-      "pushed": "2026-12-11T02:23:58Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -89,7 +87,7 @@
       "label_basis": "尚未 code check",
       "label_rule": "R-REPO-PENDING",
       "evidence_level": "heuristic",
-      "scope": "multi-vuln",
+      "scope": "generic",
       "unknown_reason": "pending_code_check",
       "label_hint": "probable-tool",
       "label_hint_rule": "H-TOOL-WORD",

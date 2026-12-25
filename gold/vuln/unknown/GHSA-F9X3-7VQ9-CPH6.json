@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-F9X3-7VQ9-CPH6",
-  "content_hash": "88e92467f502d4529295ef8a10f9c3ada84ee5784e6d9a415b07e5a4fd8b6791",
+  "content_hash": "d7c20b5b8eb3bf5c3748eb9f365953fe0c4882acc094bd2ca3bd42293a6d136a",
   "ids": {
     "ghsa": [
       "GHSA-F9X3-7VQ9-CPH6"
@@ -11,8 +11,8 @@
   "poc_observed": "2026-10-20",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "detection",
-    "maturity_level": 2,
+    "max_maturity": "poc",
+    "maturity_level": 3,
     "max_label": "detection",
     "label_counts": {
       "detection": 1,
@@ -21,7 +21,8 @@
     "max_label_actionable": "detection",
     "counts": {
       "detection": 1,
-      "unknown": 2
+      "poc": 1,
+      "unknown": 1
     },
     "buckets": {
       "nuclei": 1,
@@ -30,7 +31,7 @@
     "flags": {
       "has_detection": true,
       "has_exploit": false,
-      "has_poc": false,
+      "has_poc": true,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -132,8 +133,6 @@
         }
       },
       "confidence": "unverified",
-      "released": "2026-11-29T16:28:16Z",
-      "pushed": "2026-11-29T17:37:48Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -144,7 +143,7 @@
       "label_basis": "尚未 code check",
       "label_rule": "R-REPO-PENDING",
       "evidence_level": "heuristic",
-      "scope": "multi-vuln",
+      "scope": "generic",
       "unknown_reason": "pending_code_check",
       "label_hint": "probable-poc",
       "label_hint_rule": "H-POC-WORD",
@@ -154,15 +153,15 @@
       "aid": "repo:github.com/hakaioffsec/cve-2026-114509-poc",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/hakaioffsec/CVE-2026-114509-PoC",
-      "title": "CVE-2026-114509-PoC",
+      "title": "hakaioffsec/CVE-2026-114509-PoC exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"
@@ -170,12 +169,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-10-20T01:52:25Z",
-      "pushed": "2026-10-23T19:12:32Z",
+      "released": "2026-10-20T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -183,20 +181,20 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
+      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
+      "label_rule": "R-LEG-04",
       "evidence_level": "heuristic",
-      "scope": "multi-vuln",
+      "scope": "vuln-specific",
       "unknown_reason": "pending_code_check",
-      "label_hint": "probable-tool",
-      "label_hint_rule": "H-TOOL-WORD",
-      "label_hint_basis": "命中工具词 framework（framework）"
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 exploit"
     }
   ],
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 3
+    "artifacts_with_usage_doc": 2
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-8VV3-6QPC-GPW6",
-  "content_hash": "0009cc4bb1a68dbf2b8241d384eedf4f6cb3984733618247bd3facfb8ae9a077",
+  "content_hash": "a9f6e2f589f01130bc2ee0adf6664a747adf3fff8ac0d05d4a4590de0d39cd9d",
   "ids": {
     "ghsa": [
       "GHSA-8VV3-6QPC-GPW6"
@@ -82,8 +82,6 @@
         }
       },
       "confidence": "unverified",
-      "released": "2026-12-24T07:48:38Z",
-      "pushed": "2026-12-24T07:51:42Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -95,7 +93,7 @@
       "label_basis": "尚未 code check",
       "label_rule": "R-REPO-PENDING",
       "evidence_level": "heuristic",
-      "scope": "multi-vuln",
+      "scope": "generic",
       "unknown_reason": "pending_code_check",
       "label_hint": "probable-poc",
       "label_hint_rule": "H-POC-WORD",

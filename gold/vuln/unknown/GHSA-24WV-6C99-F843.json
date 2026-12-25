@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-24WV-6C99-F843",
-  "content_hash": "5a4292cffa94f62c6ad25b02858ef46ede3bf1bd3e9b754bbfa44877976ac169",
+  "content_hash": "165097ac4b53c72b2f33828df60fe4a5ec326797443e0efcace0b2b8cfc02254",
   "ids": {
     "ghsa": [
       "GHSA-24WV-6C99-F843"
@@ -157,7 +157,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/dollarboysushil/CVE-2025-49132-Pterodactyl-Panel-Unauthenticated-Remote-Code-Execution-RCE-",
-      "title": "dollarboysushil/CVE-2025-49132-Pterodactyl-Panel-Unauthenticated-Remote-Code-Execution-RCE- exploit repository",
+      "title": "CVE-2025-49132-Pterodactyl-Panel-Unauthenticated-Remote-Code-Execution-RCE-",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -170,11 +170,12 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2026-02-11T00:00:00Z",
+      "released": "2026-02-11T12:18:28Z",
+      "pushed": "2026-02-11T12:19:38Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -182,10 +183,10 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
       "evidence_level": "heuristic",
-      "scope": "vuln-specific",
+      "scope": "multi-vuln",
       "unknown_reason": "pending_code_check",
       "label_hint": "probable-poc",
       "label_hint_rule": "H-POC-WORD",
@@ -195,7 +196,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 2
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

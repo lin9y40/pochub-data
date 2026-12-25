@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-QQQ4-5773-PMW5",
-  "content_hash": "d4c88af286cf5ab4fab4941deec4bda3d95efb0ef6625b33763d07df42997179",
+  "content_hash": "0b7caa7c26bb7f0113fff0f03c7b05c9f8daea225011b5620ed6521bef6b9700",
   "ids": {
     "ghsa": [
       "GHSA-QQQ4-5773-PMW5"
@@ -11,15 +11,15 @@
   "poc_observed": "2026-11-22",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "unknown",
-    "maturity_level": -1,
+    "max_maturity": "poc",
+    "maturity_level": 3,
     "max_label": "",
     "label_counts": {
       "unknown": 1
     },
     "max_label_actionable": "",
     "counts": {
-      "unknown": 1
+      "poc": 1
     },
     "buckets": {
       "poc": 1
@@ -27,7 +27,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": false,
+      "has_poc": true,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -57,15 +57,15 @@
       "aid": "repo:github.com/0x5t4l1n/cve-2026-45152",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/0x5t4l1n/CVE-2026-45152",
-      "title": "CVE-2026-45152",
+      "title": "0x5t4l1n/CVE-2026-45152 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"
@@ -73,12 +73,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-11-22T14:31:10Z",
-      "pushed": "2026-12-18T20:53:47Z",
+      "released": "2026-11-22T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -86,20 +85,20 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
+      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
+      "label_rule": "R-LEG-04",
       "evidence_level": "heuristic",
-      "scope": "multi-vuln",
+      "scope": "vuln-specific",
       "unknown_reason": "pending_code_check",
       "label_hint": "probable-poc",
       "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 command injection"
+      "label_hint_basis": "命中利用意图词 exploit"
     }
   ],
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

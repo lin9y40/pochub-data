@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-PHRQ-PC6R-F6GH",
-  "content_hash": "fb182f20faadb2045214414d70cc70d257356eed458a56f818f736aa89d82e42",
+  "content_hash": "e5601c6dfbcf53240fefed4fbfc99ea22a177a1e7b5fa3029386580944e631eb",
   "ids": {
     "ghsa": [
       "GHSA-PHRQ-PC6R-F6GH"
@@ -11,8 +11,8 @@
   "poc_observed": "2026-06-06",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "detection",
-    "maturity_level": 2,
+    "max_maturity": "poc",
+    "maturity_level": 3,
     "max_label": "detection",
     "label_counts": {
       "detection": 1,
@@ -21,7 +21,7 @@
     "max_label_actionable": "detection",
     "counts": {
       "detection": 1,
-      "unknown": 1
+      "poc": 1
     },
     "buckets": {
       "nuclei": 1,
@@ -30,7 +30,7 @@
     "flags": {
       "has_detection": true,
       "has_exploit": false,
-      "has_poc": false,
+      "has_poc": true,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -112,15 +112,15 @@
       "aid": "repo:github.com/gumbraise/cve-2026-30849-poc",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/Gumbraise/CVE-2026-30849-PoC",
-      "title": "CVE-2026-30849-PoC",
+      "title": "Gumbraise/CVE-2026-30849-PoC exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"
@@ -128,12 +128,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-06-06T14:06:01Z",
-      "pushed": "2026-06-06T14:14:00Z",
+      "released": "2026-06-06T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -141,10 +140,10 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
+      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
+      "label_rule": "R-LEG-04",
       "evidence_level": "heuristic",
-      "scope": "multi-vuln",
+      "scope": "vuln-specific",
       "unknown_reason": "pending_code_check",
       "label_hint": "probable-poc",
       "label_hint_rule": "H-POC-WORD",
@@ -154,7 +153,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 2
+    "artifacts_with_usage_doc": 1
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

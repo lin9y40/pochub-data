@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2020-10487",
-  "content_hash": "a214805448278b0de9748a8e09db4a3a3bde98c1a8b4719b82b6837ab5936811",
+  "content_hash": "a13c4f76781bd4fbbd9963527053c2896236a15aae77f386fae7eba375661a34",
   "ids": {
     "cnvd": [
       "CNVD-2020-10487"
@@ -143,14 +143,11 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
-      "evidence_level": "heuristic",
+      "label_basis": "显式声明 exploit + 可执行入口 usage",
+      "label_rule": "R-REPO-EXPLOIT",
+      "evidence_level": "rule",
       "scope": "generic",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "unknown_reason": "conflict"
     },
     {
       "aid": "repo:github.com/bkfish/cnvd-2020-10487-tomcat-ajp-lfi-scanner",

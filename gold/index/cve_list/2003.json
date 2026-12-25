@@ -3,6 +3,7 @@
     "cve": "CVE-2003-0001",
     "poc": [
       "https://www.exploit-db.com/exploits/26076",
+      "http://www.oracle.com/technetwork/topics/security/cpujan2015-1972971.html",
       "https://www.exploit-db.com/exploits/22131",
       "https://www.exploit-db.com/exploits/3555",
       "https://github.com/CVEDB/awesome-cve-repo",
@@ -59,7 +60,8 @@
   {
     "cve": "CVE-2003-0015",
     "poc": [
-      "https://www.exploit-db.com/exploits/22187"
+      "https://www.exploit-db.com/exploits/22187",
+      "http://security.e-matters.de/advisories/012003.html"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22187"
@@ -75,6 +77,12 @@
     ]
   },
   {
+    "cve": "CVE-2003-0025",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
     "cve": "CVE-2003-0027",
     "desc": "This module targets a directory traversal vulnerability in the\n        kcms_server component from the Kodak Color Management System. By\n        utilizing the ToolTalk Database Server\\'s TT_ISBUILD procedure, an\n        attacker can bypass existing directory traversal validation and\n        read arbitrary files.\n\n        Vulnerable systems include Solaris 2.5 - 9 SPARC and x86. Both\n        kcms_server and rpc.ttdbserverd must be running on the target\n        host.",
     "poc": [
@@ -82,6 +90,18 @@
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/sunrpc/solaris_kcms_readfile.rb"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0028",
+    "poc": [
+      "http://www.linuxsecurity.com/advisories/engarde_advisory-3024.html"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0033",
+    "poc": [
+      "http://www.linuxsecurity.com/advisories/engarde_advisory-2944.html"
     ]
   },
   {
@@ -130,15 +150,36 @@
   {
     "cve": "CVE-2003-0056",
     "poc": [
-      "https://www.exploit-db.com/exploits/22197"
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
+      "https://www.exploit-db.com/exploits/22197",
+      "http://www.net-security.org/advisory.php?id=2010"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22197"
     ]
   },
   {
+    "cve": "CVE-2003-0062",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0073",
+    "poc": [
+      "http://www.linuxsecurity.com/advisories/engarde_advisory-2873.html"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0075",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
     "cve": "CVE-2003-0078",
     "poc": [
+      "http://www.linuxsecurity.com/advisories/engarde_advisory-2874.html",
       "https://www.exploit-db.com/exploits/22264",
       "https://github.com/chnzzh/OpenSSL-CVE-lib"
     ],
@@ -193,13 +234,27 @@
   {
     "cve": "CVE-2003-0091",
     "poc": [
+      "http://packetstormsecurity.org/0304-advisories/sa2003-02.txt",
       "http://packetstormsecurity.org/0304-advisories/sa2003-02.txt"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0096",
+    "poc": [
+      "https://github.com/trend-anz/Deep-Security-CVE-to-IPS-Mapper"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0097",
+    "poc": [
+      "http://www.slackware.com/changelog/current.php?cpu=i386"
     ]
   },
   {
     "cve": "CVE-2003-0100",
     "poc": [
-      "https://www.exploit-db.com/exploits/22271"
+      "https://www.exploit-db.com/exploits/22271",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22271"
@@ -218,6 +273,7 @@
     "cve": "CVE-2003-0102",
     "poc": [
       "https://www.exploit-db.com/exploits/22325",
+      "http://www.redhat.com/support/errata/RHSA-2003-086.html",
       "https://www.exploit-db.com/exploits/22324",
       "https://github.com/being1943/my_rss_reader"
     ],
@@ -227,8 +283,21 @@
     ]
   },
   {
+    "cve": "CVE-2003-0105",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0106",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
     "cve": "CVE-2003-0107",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22274",
       "https://www.exploit-db.com/exploits/22273"
     ],
@@ -252,6 +321,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/22368",
       "https://www.exploit-db.com/exploits/22367",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22365",
       "https://www.exploit-db.com/exploits/51",
       "https://www.exploit-db.com/exploits/22366",
@@ -289,10 +359,17 @@
   {
     "cve": "CVE-2003-0113",
     "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A926",
       "https://www.exploit-db.com/exploits/22530"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22530"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0114",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A963"
     ]
   },
   {
@@ -316,8 +393,15 @@
     ]
   },
   {
+    "cve": "CVE-2003-0119",
+    "poc": [
+      "http://www-1.ibm.com/services/continuity/recover1.nsf/4699c03b46f2d4f68525678c006d45ae/85256a3400529a8685256cde0008ddde?OpenDocument"
+    ]
+  },
+  {
     "cve": "CVE-2003-0121",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22338"
     ],
     "edb": [
@@ -401,7 +485,8 @@
   {
     "cve": "CVE-2003-0128",
     "poc": [
-      "https://www.exploit-db.com/exploits/22370"
+      "https://www.exploit-db.com/exploits/22370",
+      "http://www.coresecurity.com/common/showdoc.php?idx=309\u0026idxseccion=10"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22370"
@@ -410,7 +495,8 @@
   {
     "cve": "CVE-2003-0129",
     "poc": [
-      "https://www.exploit-db.com/exploits/22369"
+      "https://www.exploit-db.com/exploits/22369",
+      "http://www.coresecurity.com/common/showdoc.php?idx=309\u0026idxseccion=10"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22369"
@@ -419,6 +505,7 @@
   {
     "cve": "CVE-2003-0130",
     "poc": [
+      "http://www.coresecurity.com/common/showdoc.php?idx=309\u0026idxseccion=10",
       "https://www.exploit-db.com/exploits/22371"
     ],
     "edb": [
@@ -426,9 +513,17 @@
     ]
   },
   {
+    "cve": "CVE-2003-0131",
+    "poc": [
+      "http://www.linuxsecurity.com/advisories/immunix_advisory-3066.html",
+      "https://github.com/chnzzh/OpenSSL-CVE-lib"
+    ]
+  },
+  {
     "cve": "CVE-2003-0132",
     "poc": [
       "https://www.exploit-db.com/exploits/11",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/9",
       "https://github.com/shlin168/go-nvd"
     ],
@@ -438,8 +533,22 @@
     ]
   },
   {
+    "cve": "CVE-2003-0140",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0141",
+    "poc": [
+      "http://www.kb.cert.org/vuls/id/705761",
+      "http://www.coresecurity.com/common/showdoc.php?idx=309\u0026idxseccion=10"
+    ]
+  },
+  {
     "cve": "CVE-2003-0143",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22342"
     ],
     "edb": [
@@ -458,9 +567,30 @@
     ]
   },
   {
+    "cve": "CVE-2003-0147",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A466",
+      "https://github.com/chnzzh/OpenSSL-CVE-lib"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0148",
+    "poc": [
+      "http://www.nai.com/us/promos/mcafee/epo_vulnerabilities.asp",
+      "https://github.com/Alman368/MNDefender"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0149",
+    "poc": [
+      "http://www.nai.com/us/promos/mcafee/epo_vulnerabilities.asp"
+    ]
+  },
+  {
     "cve": "CVE-2003-0150",
     "poc": [
-      "https://www.exploit-db.com/exploits/22340"
+      "https://www.exploit-db.com/exploits/22340",
+      "http://www.linuxsecurity.com/advisories/engarde_advisory-3046.html"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22340"
@@ -528,6 +658,12 @@
     ]
   },
   {
+    "cve": "CVE-2003-0170",
+    "poc": [
+      "http://www-1.ibm.com/services/continuity/recover1.nsf/MSS/MSS-OAR-E01-2003.0469.1"
+    ]
+  },
+  {
     "cve": "CVE-2003-0171",
     "poc": [
       "https://www.exploit-db.com/exploits/15"
@@ -551,8 +687,12 @@
     "cve": "CVE-2003-0190",
     "desc": "This module uses a malformed packet or timing attack to enumerate users on\n          an OpenSSH server.\n\n          The default action sends a malformed (corrupted) SSH_MSG_USERAUTH_REQUEST\n          packet using public key authentication (must be enabled) to enumerate users.\n\n          On some versions of OpenSSH under some configurations, OpenSSH will return a\n          \"permission denied\" error for an invalid user faster than for a valid user,\n          creating an opportunity for a timing attack to enumerate users.\n\n          Testing note: invalid users were logged, while valid users were not. YMMV.",
     "poc": [
+      "http://www.redhat.com/support/errata/RHSA-2003-222.html",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/25",
+      "http://lab.mediaservice.net/advisory/2003-01-openssh.txt",
       "https://www.exploit-db.com/exploits/26",
+      "https://cert-portal.siemens.com/productcert/pdf/ssa-412672.pdf",
       "https://www.exploit-db.com/exploits/3303",
       "https://github.com/0xdea/advisories",
       "https://github.com/0xdea/exploits",
@@ -584,6 +724,12 @@
     ]
   },
   {
+    "cve": "CVE-2003-0197",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
     "cve": "CVE-2003-0201",
     "desc": "This exploits the buffer overflow found in Samba versions\n          2.2.0 to 2.2.8. This particular module is capable of\n          exploiting the flaw on x86 Linux systems that do not\n          have the noexec stack option set.",
     "poc": [
@@ -593,6 +739,7 @@
       "https://www.exploit-db.com/exploits/16880",
       "https://www.exploit-db.com/exploits/22469",
       "https://www.exploit-db.com/exploits/16876",
+      "http://www.digitaldefense.net/labs/advisories/DDI-1013.txt",
       "https://www.exploit-db.com/exploits/22468",
       "https://www.exploit-db.com/exploits/55",
       "https://www.exploit-db.com/exploits/16861",
@@ -671,6 +818,7 @@
   {
     "cve": "CVE-2003-0203",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22278"
     ],
     "edb": [
@@ -678,12 +826,25 @@
     ]
   },
   {
+    "cve": "CVE-2003-0208",
+    "poc": [
+      "http://www.securiteam.com/securitynews/5XP0B0U9PE.html"
+    ]
+  },
+  {
     "cve": "CVE-2003-0209",
     "poc": [
-      "https://www.exploit-db.com/exploits/18"
+      "https://www.exploit-db.com/exploits/18",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/18"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0210",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20030423-ACS.shtml"
     ]
   },
   {
@@ -727,12 +888,31 @@
     ]
   },
   {
+    "cve": "CVE-2003-0216",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20030424-catos.shtml"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0218",
+    "poc": [
+      "http://monkeyd.sourceforge.net/Changelog.txt"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0219",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
     "cve": "CVE-2003-0220",
     "desc": "This module exploits a stack buffer overflow in Kerio Personal Firewall\n          administration authentication process. This module has only been tested\n          against Kerio Personal Firewall 2 (2.1.4).",
     "poc": [
       "https://www.exploit-db.com/exploits/1537",
       "https://www.exploit-db.com/exploits/28",
       "https://www.exploit-db.com/exploits/22417",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/16465",
       "https://www.exploit-db.com/exploits/22418",
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
@@ -760,6 +940,7 @@
   {
     "cve": "CVE-2003-0226",
     "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A933",
       "https://www.exploit-db.com/exploits/22670",
       "https://www.exploit-db.com/exploits/35"
     ],
@@ -771,7 +952,9 @@
   {
     "cve": "CVE-2003-0227",
     "poc": [
-      "https://www.exploit-db.com/exploits/56"
+      "https://www.exploit-db.com/exploits/56",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A936",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A966"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/56"
@@ -798,10 +981,41 @@
   {
     "cve": "CVE-2003-0232",
     "poc": [
-      "https://www.exploit-db.com/exploits/65"
+      "https://www.exploit-db.com/exploits/65",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A303"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/65"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0235",
+    "poc": [
+      "http://www.coresecurity.com/common/showdoc.php?idx=309\u0026idxseccion=10"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0236",
+    "poc": [
+      "http://www.coresecurity.com/common/showdoc.php?idx=309\u0026idxseccion=10"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0237",
+    "poc": [
+      "http://www.coresecurity.com/common/showdoc.php?idx=309\u0026idxseccion=10"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0238",
+    "poc": [
+      "http://www.coresecurity.com/common/showdoc.php?idx=309\u0026idxseccion=10"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0239",
+    "poc": [
+      "http://www.coresecurity.com/common/showdoc.php?idx=309\u0026idxseccion=10"
     ]
   },
   {
@@ -831,6 +1045,42 @@
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/38"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0249",
+    "poc": [
+      "https://github.com/fkie-cad/nvd-json-data-feeds"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0255",
+    "poc": [
+      "http://www.linuxsecurity.com/advisories/engarde_advisory-3258.html"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0257",
+    "poc": [
+      "http://www-1.ibm.com/services/continuity/recover1.nsf/MSS/MSS-OAR-E01-2003.0660.1"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0258",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20030507-vpn3k.shtml"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0259",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20030507-vpn3k.shtml"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0260",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20030507-vpn3k.shtml"
     ]
   },
   {
@@ -921,7 +1171,8 @@
   {
     "cve": "CVE-2003-0274",
     "poc": [
-      "https://www.exploit-db.com/exploits/22573"
+      "https://www.exploit-db.com/exploits/22573",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22573"
@@ -971,6 +1222,7 @@
     "cve": "CVE-2003-0281",
     "poc": [
       "https://www.exploit-db.com/exploits/21566",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "http://seclists.org/lists/bugtraq/2002/Jun/0212.html",
       "https://www.exploit-db.com/exploits/21565",
       "https://www.exploit-db.com/exploits/29"
@@ -1012,8 +1264,15 @@
     ]
   },
   {
+    "cve": "CVE-2003-0284",
+    "poc": [
+      "https://github.com/0xCyberY/CVE-T4PDF"
+    ]
+  },
+  {
     "cve": "CVE-2003-0286",
     "poc": [
+      "http://packetstormsecurity.org/0305-exploits/snitz_exec.txt",
       "http://packetstormsecurity.org/0305-exploits/snitz_exec.txt"
     ]
   },
@@ -1059,6 +1318,13 @@
     ]
   },
   {
+    "cve": "CVE-2003-0301",
+    "poc": [
+      "https://github.com/GuiMatosInfra/explorer2sectool",
+      "https://github.com/xaitax/SploitScan"
+    ]
+  },
+  {
     "cve": "CVE-2003-0303",
     "poc": [
       "https://www.exploit-db.com/exploits/22605"
@@ -1077,18 +1343,34 @@
     ]
   },
   {
+    "cve": "CVE-2003-0305",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20030515-saa.shtml",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A5608"
+    ]
+  },
+  {
     "cve": "CVE-2003-0306",
     "poc": [
-      "https://www.exploit-db.com/exploits/32"
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
+      "https://www.exploit-db.com/exploits/32",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A3095"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/32"
     ]
   },
   {
+    "cve": "CVE-2003-0308",
+    "poc": [
+      "https://bugs.gentoo.org/show_bug.cgi?id=235770"
+    ]
+  },
+  {
     "cve": "CVE-2003-0309",
     "poc": [
-      "https://www.exploit-db.com/exploits/22575"
+      "https://www.exploit-db.com/exploits/22575",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A948"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22575"
@@ -1171,6 +1453,12 @@
     ]
   },
   {
+    "cve": "CVE-2003-0330",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
     "cve": "CVE-2003-0332",
     "poc": [
       "https://www.exploit-db.com/exploits/22620"
@@ -1186,6 +1474,12 @@
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/19885"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0337",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
     ]
   },
   {
@@ -1211,6 +1505,7 @@
     "desc": "This module exploits a vulnerability in Internet Explorer's\n          handling of the OBJECT type attribute.",
     "poc": [
       "https://www.exploit-db.com/exploits/16581",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A922",
       "https://www.exploit-db.com/exploits/22726",
       "https://www.exploit-db.com/exploits/37",
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
@@ -1227,6 +1522,7 @@
   {
     "cve": "CVE-2003-0347",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/23094"
     ],
     "edb": [
@@ -1239,6 +1535,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16355",
       "https://www.exploit-db.com/exploits/22837",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A938",
       "https://www.exploit-db.com/exploits/48",
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
@@ -1280,6 +1577,13 @@
       "https://www.exploit-db.com/exploits/16749",
       "https://www.exploit-db.com/exploits/22917",
       "https://www.exploit-db.com/exploits/66"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0353",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A961",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A962"
     ]
   },
   {
@@ -1342,7 +1646,8 @@
   {
     "cve": "CVE-2003-0377",
     "poc": [
-      "https://www.exploit-db.com/exploits/22639"
+      "https://www.exploit-db.com/exploits/22639",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22639"
@@ -1367,6 +1672,12 @@
     ]
   },
   {
+    "cve": "CVE-2003-0386",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9894"
+    ]
+  },
+  {
     "cve": "CVE-2003-0388",
     "poc": [
       "https://www.exploit-db.com/exploits/22781"
@@ -1379,6 +1690,7 @@
     "cve": "CVE-2003-0390",
     "poc": [
       "https://www.exploit-db.com/exploits/22538",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22537"
     ],
     "edb": [
@@ -1423,6 +1735,12 @@
     ]
   },
   {
+    "cve": "CVE-2003-0399",
+    "poc": [
+      "http://www.s21sec.com/es/avisos/s21sec-017-en.txt"
+    ]
+  },
+  {
     "cve": "CVE-2003-0400",
     "poc": [
       "https://www.exploit-db.com/exploits/22472",
@@ -1446,6 +1764,7 @@
     "cve": "CVE-2003-0407",
     "poc": [
       "https://www.exploit-db.com/exploits/22659",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22658"
     ],
     "edb": [
@@ -1456,6 +1775,7 @@
   {
     "cve": "CVE-2003-0408",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22661"
     ],
     "edb": [
@@ -1474,6 +1794,7 @@
   {
     "cve": "CVE-2003-0411",
     "poc": [
+      "http://www.ciac.org/ciac/bulletins/n-103.shtml",
       "https://www.exploit-db.com/exploits/22664"
     ],
     "edb": [
@@ -1481,12 +1802,25 @@
     ]
   },
   {
+    "cve": "CVE-2003-0412",
+    "poc": [
+      "http://www.ciac.org/ciac/bulletins/n-103.shtml"
+    ]
+  },
+  {
     "cve": "CVE-2003-0413",
     "poc": [
-      "https://www.exploit-db.com/exploits/22665"
+      "https://www.exploit-db.com/exploits/22665",
+      "http://www.ciac.org/ciac/bulletins/n-103.shtml"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22665"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0414",
+    "poc": [
+      "http://www.ciac.org/ciac/bulletins/n-103.shtml"
     ]
   },
   {
@@ -1539,6 +1873,7 @@
   {
     "cve": "CVE-2003-0446",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22783"
     ],
     "edb": [
@@ -1557,6 +1892,7 @@
   {
     "cve": "CVE-2003-0449",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22773"
     ],
     "edb": [
@@ -1573,9 +1909,31 @@
     ]
   },
   {
+    "cve": "CVE-2003-0456",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0459",
+    "poc": [
+      "http://www.redhat.com/support/errata/RHSA-2003-236.html"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0461",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A304",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A997",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9330"
+    ]
+  },
+  {
     "cve": "CVE-2003-0462",
     "poc": [
-      "https://www.exploit-db.com/exploits/22840"
+      "http://www.redhat.com/support/errata/RHSA-2003-239.html",
+      "https://www.exploit-db.com/exploits/22840",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A309"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22840"
@@ -1620,6 +1978,7 @@
     "cve": "CVE-2003-0471",
     "desc": "Alt-N WebAdmin is prone to a buffer overflow condition. This\n          is due to insufficient bounds checking on the USER\n          parameter. Successful exploitation could result in code\n          execution with SYSTEM level privileges.",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22834",
       "https://www.exploit-db.com/exploits/16776",
       "https://www.exploit-db.com/exploits/1210",
@@ -1634,6 +1993,13 @@
       "https://www.exploit-db.com/exploits/16776",
       "https://www.exploit-db.com/exploits/22833",
       "https://www.exploit-db.com/exploits/22834"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0476",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
+      "http://www.redhat.com/support/errata/RHSA-2003-368.html"
     ]
   },
   {
@@ -1673,8 +2039,15 @@
     ]
   },
   {
+    "cve": "CVE-2003-0485",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
     "cve": "CVE-2003-0486",
     "poc": [
+      "http://www.phpbb.com/phpBB/viewtopic.php?t=112052",
       "https://www.exploit-db.com/exploits/44"
     ],
     "edb": [
@@ -1759,6 +2132,8 @@
   {
     "cve": "CVE-2003-0501",
     "poc": [
+      "http://www.redhat.com/support/errata/RHSA-2003-239.html",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22813"
     ],
     "edb": [
@@ -1766,8 +2141,15 @@
     ]
   },
   {
+    "cve": "CVE-2003-0504",
+    "poc": [
+      "http://www.security-corporation.com/articles-20030702-005.html"
+    ]
+  },
+  {
     "cve": "CVE-2003-0508",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22846"
     ],
     "edb": [
@@ -1778,6 +2160,7 @@
     "cve": "CVE-2003-0509",
     "poc": [
       "https://www.exploit-db.com/exploits/25923",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/25922"
     ],
     "edb": [
@@ -1797,10 +2180,17 @@
   {
     "cve": "CVE-2003-0511",
     "poc": [
-      "https://www.exploit-db.com/exploits/22962"
+      "https://www.exploit-db.com/exploits/22962",
+      "http://www.cisco.com/warp/public/707/cisco-sa-20030728-ap1x00.shtml"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22962"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0512",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sn-20030724-ios-enum.shtml"
     ]
   },
   {
@@ -1822,6 +2212,12 @@
     ]
   },
   {
+    "cve": "CVE-2003-0522",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
     "cve": "CVE-2003-0523",
     "poc": [
       "https://www.exploit-db.com/exploits/22866"
@@ -1831,8 +2227,15 @@
     ]
   },
   {
+    "cve": "CVE-2003-0524",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
     "cve": "CVE-2003-0526",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22919"
     ],
     "edb": [
@@ -1843,6 +2246,8 @@
     "cve": "CVE-2003-0533",
     "desc": "This module exploits a stack buffer overflow in the LSASS service, this vulnerability\n          was originally found by eEye. When re-exploiting a Windows XP system, you will need\n          need to run this module twice. DCERPC request fragmentation can be performed by setting\n          'FragSize' parameter.",
     "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A919",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/293",
       "https://www.exploit-db.com/exploits/295",
       "https://www.exploit-db.com/exploits/16368",
@@ -1865,7 +2270,8 @@
   {
     "cve": "CVE-2003-0536",
     "poc": [
-      "https://www.exploit-db.com/exploits/22459"
+      "https://www.exploit-db.com/exploits/22459",
+      "http://sourceforge.net/tracker/index.php?func=detail\u0026aid=440666\u0026group_id=20971\u0026atid=120971"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22459"
@@ -1875,7 +2281,8 @@
     "cve": "CVE-2003-0540",
     "poc": [
       "https://www.exploit-db.com/exploits/22981",
-      "https://www.exploit-db.com/exploits/22982"
+      "https://www.exploit-db.com/exploits/22982",
+      "http://www.linuxsecurity.com/advisories/engarde_advisory-3517.html"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22981",
@@ -1883,9 +2290,17 @@
     ]
   },
   {
+    "cve": "CVE-2003-0542",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9458",
+      "http://www.securityfocus.com/bid/9504"
+    ]
+  },
+  {
     "cve": "CVE-2003-0543",
     "poc": [
       "https://www.exploit-db.com/exploits/146",
+      "http://www.linuxsecurity.com/advisories/engarde_advisory-3693.html",
       "https://github.com/chnzzh/OpenSSL-CVE-lib"
     ],
     "edb": [
@@ -1895,14 +2310,64 @@
   },
   {
     "cve": "CVE-2003-0544",
+    "poc": [
+      "http://www.linuxsecurity.com/advisories/engarde_advisory-3693.html",
+      "https://github.com/chnzzh/OpenSSL-CVE-lib"
+    ],
     "edb": [
       "https://www.exploit-db.com/exploits/23199"
     ]
   },
   {
     "cve": "CVE-2003-0545",
+    "poc": [
+      "https://github.com/chnzzh/OpenSSL-CVE-lib",
+      "https://github.com/nuclearcat/cedarkey"
+    ],
     "edb": [
       "https://www.exploit-db.com/exploits/23199"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0547",
+    "poc": [
+      "http://www.redhat.com/support/errata/RHSA-2003-258.html"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0548",
+    "poc": [
+      "http://www.redhat.com/support/errata/RHSA-2003-258.html"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0549",
+    "poc": [
+      "http://www.redhat.com/support/errata/RHSA-2003-258.html"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0550",
+    "poc": [
+      "http://www.redhat.com/support/errata/RHSA-2003-239.html"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0551",
+    "poc": [
+      "http://www.redhat.com/support/errata/RHSA-2003-239.html"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0552",
+    "poc": [
+      "http://www.redhat.com/support/errata/RHSA-2003-239.html"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0553",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
     ]
   },
   {
@@ -1933,6 +2398,7 @@
   {
     "cve": "CVE-2003-0560",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22889",
       "https://www.exploit-db.com/exploits/22888"
     ],
@@ -1945,6 +2411,7 @@
     "cve": "CVE-2003-0561",
     "poc": [
       "https://www.exploit-db.com/exploits/22871",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22872",
       "https://www.exploit-db.com/exploits/22891"
     ],
@@ -1964,21 +2431,49 @@
     ]
   },
   {
+    "cve": "CVE-2003-0564",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A914"
+    ]
+  },
+  {
     "cve": "CVE-2003-0567",
     "poc": [
       "https://www.exploit-db.com/exploits/59",
+      "http://www.cisco.com/warp/public/707/cisco-sa-20030717-blocked.shtml",
       "https://www.exploit-db.com/exploits/60",
+      "http://www.cert.org/advisories/CA-2003-17.html",
       "https://www.exploit-db.com/exploits/62"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/59",
       "https://www.exploit-db.com/exploits/60",
       "https://www.exploit-db.com/exploits/62"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0575",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0577",
+    "poc": [
+      "https://github.com/mudongliang/LinuxFlaw",
+      "https://github.com/oneoy/cve-"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0578",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
     ]
   },
   {
     "cve": "CVE-2003-0579",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22912"
     ],
     "edb": [
@@ -1986,8 +2481,27 @@
     ]
   },
   {
+    "cve": "CVE-2003-0580",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0581",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0583",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
     "cve": "CVE-2003-0584",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22924",
       "https://www.exploit-db.com/exploits/22923"
     ],
@@ -1997,8 +2511,15 @@
     ]
   },
   {
+    "cve": "CVE-2003-0585",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
     "cve": "CVE-2003-0586",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22925"
     ],
     "edb": [
@@ -2015,6 +2536,13 @@
     ]
   },
   {
+    "cve": "CVE-2003-0594",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A917",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9826"
+    ]
+  },
+  {
     "cve": "CVE-2003-0595",
     "poc": [
       "https://www.exploit-db.com/exploits/22926"
@@ -2028,6 +2556,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/64",
       "https://www.exploit-db.com/exploits/117",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/66",
       "https://www.exploit-db.com/exploits/97",
       "https://www.exploit-db.com/exploits/69",
@@ -2062,12 +2591,24 @@
     ]
   },
   {
+    "cve": "CVE-2003-0610",
+    "poc": [
+      "http://www.nai.com/us/promos/mcafee/epo_vulnerabilities.asp"
+    ]
+  },
+  {
     "cve": "CVE-2003-0611",
     "poc": [
       "https://www.exploit-db.com/exploits/72"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/72"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0612",
+    "poc": [
+      "http://packages.debian.org/changelogs/pool/non-free/c/crafty/crafty_19.15-1/changelog.txt"
     ]
   },
   {
@@ -2080,8 +2621,23 @@
     ]
   },
   {
+    "cve": "CVE-2003-0615",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A307",
+      "http://www.kb.cert.org/vuls/id/246409"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0616",
+    "poc": [
+      "http://www.nai.com/us/promos/mcafee/epo_vulnerabilities.asp"
+    ]
+  },
+  {
     "cve": "CVE-2003-0619",
     "poc": [
+      "http://www.redhat.com/support/errata/RHSA-2003-239.html",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/68"
     ],
     "edb": [
@@ -2100,6 +2656,7 @@
   {
     "cve": "CVE-2003-0621",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/23312"
     ],
     "edb": [
@@ -2107,8 +2664,21 @@
     ]
   },
   {
+    "cve": "CVE-2003-0622",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0623",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
     "cve": "CVE-2003-0624",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/23315"
     ],
     "edb": [
@@ -2125,6 +2695,18 @@
     ]
   },
   {
+    "cve": "CVE-2003-0641",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0642",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
     "cve": "CVE-2003-0645",
     "poc": [
       "https://www.exploit-db.com/exploits/75"
@@ -2136,7 +2718,8 @@
   {
     "cve": "CVE-2003-0647",
     "poc": [
-      "https://www.exploit-db.com/exploits/77"
+      "https://www.exploit-db.com/exploits/77",
+      "http://www.cisco.com/warp/public/707/cisco-sn-20030730-ios-2gb-get.shtml"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/77"
@@ -2163,6 +2746,7 @@
   {
     "cve": "CVE-2003-0655",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22979"
     ],
     "edb": [
@@ -2184,6 +2768,12 @@
     "edb": [
       "https://www.exploit-db.com/exploits/122",
       "https://www.exploit-db.com/exploits/23255"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0661",
+    "poc": [
+      "https://github.com/beniah2/Nmap-scanning-project"
     ]
   },
   {
@@ -2245,12 +2835,31 @@
     ]
   },
   {
+    "cve": "CVE-2003-0682",
+    "poc": [
+      "https://github.com/phx/cvescan"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0685",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
     "cve": "CVE-2003-0686",
     "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A469",
       "https://www.exploit-db.com/exploits/89"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/89"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0693",
+    "poc": [
+      "http://lists.grok.org.uk/pipermail/full-disclosure/2003-September/010135.html"
     ]
   },
   {
@@ -2293,6 +2902,18 @@
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/smtp/sendmail_prescan.rb"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0697",
+    "poc": [
+      "http://www-1.ibm.com/services/continuity/recover1.nsf/mss/MSS-OAR-E01-2003.1605.1"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0699",
+    "poc": [
+      "http://www.redhat.com/support/errata/RHSA-2003-239.html"
     ]
   },
   {
@@ -2342,6 +2963,7 @@
     "cve": "CVE-2003-0717",
     "poc": [
       "https://www.exploit-db.com/exploits/23247",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/135",
       "https://www.exploit-db.com/exploits/111",
       "https://www.exploit-db.com/exploits/385"
@@ -2356,6 +2978,7 @@
   {
     "cve": "CVE-2003-0718",
     "poc": [
+      "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2004/ms04-030",
       "https://www.exploit-db.com/exploits/585"
     ],
     "edb": [
@@ -2367,6 +2990,8 @@
     "desc": "This module exploits a buffer overflow in the Microsoft\n          Windows SSL PCT protocol stack. This code is based on Johnny\n          Cyberpunk's THC release and has been tested against Windows\n          2000 and Windows XP. To use this module, specify the remote\n          port of any SSL service, or the port and protocol of an\n          application that uses SSL. The only application protocol\n          supported at this time is SMTP. You only have one chance to\n          select the correct target, if you are attacking IIS, you may\n          want to try one of the other exploits first (WebDAV). If\n          WebDAV does not work, this more than likely means that this\n          is either Windows 2000 SP4+ or Windows XP (IIS 5.0 vs IIS\n          5.1). Using the wrong target may not result in an immediate\n          crash of the remote system.",
     "poc": [
       "https://www.exploit-db.com/exploits/16334",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A951",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A903",
       "https://www.exploit-db.com/exploits/275",
       "https://github.com/nitishbadole/oscp-note-2",
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
@@ -2383,10 +3008,18 @@
   {
     "cve": "CVE-2003-0720",
     "poc": [
-      "https://www.exploit-db.com/exploits/99"
+      "https://www.exploit-db.com/exploits/99",
+      "http://www.idefense.com/advisory/09.10.03.txt"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/99"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0721",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
+      "http://www.idefense.com/advisory/09.10.03.txt"
     ]
   },
   {
@@ -2419,6 +3052,7 @@
   {
     "cve": "CVE-2003-0725",
     "poc": [
+      "http://lists.immunitysec.com/pipermail/dailydave/2003-August/000030.html",
       "https://www.exploit-db.com/exploits/86"
     ],
     "edb": [
@@ -2473,8 +3107,21 @@
     ]
   },
   {
+    "cve": "CVE-2003-0731",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20030813-cmf.shtml"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0732",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20030813-cmf.shtml"
+    ]
+  },
+  {
     "cve": "CVE-2003-0735",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/23013"
     ],
     "edb": [
@@ -2484,6 +3131,7 @@
   {
     "cve": "CVE-2003-0736",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/23015",
       "https://www.exploit-db.com/exploits/23017",
       "https://www.exploit-db.com/exploits/23016",
@@ -2497,8 +3145,27 @@
     ]
   },
   {
+    "cve": "CVE-2003-0737",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0738",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0739",
+    "poc": [
+      "http://www.vmware.com/support/kb/enduser/std_adp.php?p_faqid=1106"
+    ]
+  },
+  {
     "cve": "CVE-2003-0740",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/91"
     ],
     "edb": [
@@ -2509,6 +3176,24 @@
     "cve": "CVE-2003-0742",
     "poc": [
       "https://github.com/Live-Hack-CVE/CVE-2003-0742"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0743",
+    "poc": [
+      "https://github.com/Farrhouq/Inpt-report"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0744",
+    "poc": [
+      "http://leafnode.sourceforge.net/leafnode-SA-2003-01.txt"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0746",
+    "poc": [
+      "http://www.kb.cert.org/vuls/id/377804"
     ]
   },
   {
@@ -2568,7 +3253,8 @@
   {
     "cve": "CVE-2003-0758",
     "poc": [
-      "https://www.exploit-db.com/exploits/23112"
+      "https://www.exploit-db.com/exploits/23112",
+      "http://www.coresecurity.com/common/showdoc.php?idx=309\u0026idxseccion=10"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/23112"
@@ -2577,7 +3263,8 @@
   {
     "cve": "CVE-2003-0759",
     "poc": [
-      "https://www.exploit-db.com/exploits/106"
+      "https://www.exploit-db.com/exploits/106",
+      "http://www.coresecurity.com/common/showdoc.php?idx=309\u0026idxseccion=10"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/106"
@@ -2633,6 +3320,7 @@
   {
     "cve": "CVE-2003-0767",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/95"
     ],
     "edb": [
@@ -2652,6 +3340,7 @@
   {
     "cve": "CVE-2003-0770",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/22499",
       "https://www.exploit-db.com/exploits/22500"
     ],
@@ -2673,6 +3362,7 @@
     "cve": "CVE-2003-0780",
     "poc": [
       "https://www.exploit-db.com/exploits/23138",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/98"
     ],
     "edb": [
@@ -2690,14 +3380,22 @@
     ]
   },
   {
+    "cve": "CVE-2003-0784",
+    "poc": [
+      "http://www-1.ibm.com/support/search.wss?rs=0\u0026q=IY20943\u0026apar=only"
+    ]
+  },
+  {
     "cve": "CVE-2003-0789",
     "poc": [
+      "http://www.securityfocus.com/bid/9504",
       "https://github.com/Live-Hack-CVE/CVE-2003-0789"
     ]
   },
   {
     "cve": "CVE-2003-0795",
     "poc": [
+      "http://www.redhat.com/support/errata/RHSA-2003-307.html",
       "https://www.exploit-db.com/exploits/23375"
     ],
     "edb": [
@@ -2743,6 +3441,14 @@
     ]
   },
   {
+    "cve": "CVE-2003-0807",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A969",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A995",
+      "https://github.com/Farrhouq/Inpt-report"
+    ]
+  },
+  {
     "cve": "CVE-2003-0809",
     "poc": [
       "https://www.exploit-db.com/exploits/23122"
@@ -2755,8 +3461,11 @@
     "cve": "CVE-2003-0812",
     "desc": "This module exploits a stack buffer overflow in the NetApi32 NetAddAlternateComputerName\n          function using the Workstation service in Windows XP.",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
+      "http://www.kb.cert.org/vuls/id/567620",
       "https://www.exploit-db.com/exploits/119",
       "https://www.exploit-db.com/exploits/123",
+      "http://www.cisco.com/warp/public/707/cisco-sa-20040129-ms03-049.shtml",
       "https://www.exploit-db.com/exploits/16378",
       "https://www.exploit-db.com/exploits/130",
       "https://github.com/kmukoo101/CVEye",
@@ -2775,8 +3484,16 @@
     ]
   },
   {
+    "cve": "CVE-2003-0813",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A900"
+    ]
+  },
+  {
     "cve": "CVE-2003-0816",
     "poc": [
+      "http://www.safecenter.net/UMBRELLAWEBV4/NAFfileJPU/NAFfileJPU-Content.htm",
+      "http://www.safecenter.net/liudieyu/BackMyParent/BackMyParent-content.htm",
       "https://www.exploit-db.com/exploits/23131",
       "https://www.exploit-db.com/exploits/23790"
     ],
@@ -2822,6 +3539,12 @@
       "https://www.exploit-db.com/exploits/121",
       "https://www.exploit-db.com/exploits/16356",
       "https://www.exploit-db.com/exploits/20951"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0824",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A308"
     ]
   },
   {
@@ -2920,7 +3643,8 @@
   {
     "cve": "CVE-2003-0845",
     "poc": [
-      "https://www.exploit-db.com/exploits/23221"
+      "https://www.exploit-db.com/exploits/23221",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/23221"
@@ -2938,6 +3662,7 @@
   {
     "cve": "CVE-2003-0848",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/23228"
     ],
     "edb": [
@@ -2958,6 +3683,13 @@
     ]
   },
   {
+    "cve": "CVE-2003-0851",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20030930-ssl.shtml",
+      "https://github.com/chnzzh/OpenSSL-CVE-lib"
+    ]
+  },
+  {
     "cve": "CVE-2003-0853",
     "poc": [
       "https://www.exploit-db.com/exploits/23274"
@@ -2975,6 +3707,12 @@
     "edb": [
       "https://www.exploit-db.com/exploits/115",
       "https://www.exploit-db.com/exploits/23274"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0858",
+    "poc": [
+      "http://www.redhat.com/support/errata/RHSA-2003-307.html"
     ]
   },
   {
@@ -3061,6 +3799,18 @@
     ]
   },
   {
+    "cve": "CVE-2003-0906",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A959"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0907",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A904"
+    ]
+  },
+  {
     "cve": "CVE-2003-0908",
     "poc": [
       "https://www.exploit-db.com/exploits/271"
@@ -3072,10 +3822,42 @@
   {
     "cve": "CVE-2003-0910",
     "poc": [
+      "http://www.eeye.com/html/Research/Advisories/AD20040413D.html",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A911",
       "https://www.exploit-db.com/exploits/23989"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/23989"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0925",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9692"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0927",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9691"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0935",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9802"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0936",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0946",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
     ]
   },
   {
@@ -3117,7 +3899,9 @@
     "cve": "CVE-2003-0961",
     "poc": [
       "https://www.exploit-db.com/exploits/131",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/129",
+      "http://www.redhat.com/support/errata/RHSA-2003-368.html",
       "https://github.com/antiscammerarmy/ShadowBrokersFiles",
       "https://github.com/AnyMaster/EQGRP",
       "https://github.com/bensongithub/EQGRP",
@@ -3157,6 +3941,13 @@
     ]
   },
   {
+    "cve": "CVE-2003-0962",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9415",
+      "https://github.com/f-secure-foundry/advisories"
+    ]
+  },
+  {
     "cve": "CVE-2003-0963",
     "poc": [
       "https://www.exploit-db.com/exploits/143"
@@ -3168,27 +3959,86 @@
   {
     "cve": "CVE-2003-0967",
     "poc": [
-      "https://www.exploit-db.com/exploits/23391"
+      "https://www.exploit-db.com/exploits/23391",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/23391"
     ]
   },
   {
+    "cve": "CVE-2003-0968",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0971",
+    "poc": [
+      "https://github.com/ADVAN-ELAA-8QM-PRC1/platform-external-wycheproof",
+      "https://github.com/aosp-caf-upstream/platform_external_wycheproof",
+      "https://github.com/C2SP/wycheproof/blob/master/testvectors_v1/mldsa_44_verify_test.json",
+      "https://github.com/DennissimOS/platform_external_wycheproof",
+      "https://github.com/ep-infosec/50_google_wycheproof",
+      "https://github.com/hannob/pgpbugs",
+      "https://github.com/jquepi/wycheproof",
+      "https://github.com/jquepi/wycheproof11",
+      "https://github.com/khadas/android_external_wycheproof",
+      "https://github.com/madhan1229/clone-prod",
+      "https://github.com/MIPS/external-wycheproof",
+      "https://github.com/MrE-Fog/wycheproof",
+      "https://github.com/MrE-Fog/wycheproof-2",
+      "https://github.com/MrE-Fog/wycheproofz",
+      "https://github.com/msft-mirror-aosp/platform.external.wycheproof",
+      "https://github.com/TinkerBoard-Android/rockchip-android-external-wycheproof",
+      "https://github.com/TinkerBoard2-Android/external-wycheproof",
+      "https://github.com/TinkerEdgeR-Android/external_wycheproof"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0972",
+    "poc": [
+      "http://groups.yahoo.com/group/gnu-screen/message/3118"
+    ]
+  },
+  {
     "cve": "CVE-2003-0974",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/23404",
       "https://www.exploit-db.com/exploits/23405"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/23404",
       "https://www.exploit-db.com/exploits/23405"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0982",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20031210-ACNS-auth.shtml"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0983",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20031210-unity.shtml"
+    ]
+  },
+  {
+    "cve": "CVE-2003-0984",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9406",
+      "http://www.linuxsecurity.com/advisories/engarde_advisory-3904.html"
     ]
   },
   {
     "cve": "CVE-2003-0985",
     "poc": [
       "https://www.exploit-db.com/exploits/145",
+      "http://isec.pl/vulnerabilities/isec-0013-mremap.txt",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
+      "http://www.linuxsecurity.com/advisories/engarde_advisory-3904.html",
       "https://www.exploit-db.com/exploits/141",
       "https://www.exploit-db.com/exploits/142"
     ],
@@ -3199,10 +4049,18 @@
     ]
   },
   {
+    "cve": "CVE-2003-0986",
+    "poc": [
+      "http://www.redhat.com/support/errata/RHSA-2004-017.html",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9707"
+    ]
+  },
+  {
     "cve": "CVE-2003-0990",
     "desc": "This module exploits a command execution vulnerability in the\n          PGP plugin of SquirrelMail. This flaw was found while quickly\n          grepping the code after release of some information at\n          http://www.wslabi.com/. Later, iDefense published an advisory ....\n\n          Reading an email in SquirrelMail with the PGP plugin activated\n          is enough to compromise the underlying server.\n\n          Only \"cmd/unix/generic\" payloads were tested.",
     "poc": [
       "https://www.exploit-db.com/exploits/16888",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
@@ -3210,6 +4068,36 @@
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/16888"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1001",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20031215-fwsm.shtml"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1002",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20031215-fwsm.shtml"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1003",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20031215-pix.shtml"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1004",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20031215-pix.shtml"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1005",
+    "poc": [
+      "http://www.auscert.org.au/render.html?it=3704"
     ]
   },
   {
@@ -3231,6 +4119,12 @@
     ]
   },
   {
+    "cve": "CVE-2003-1018",
+    "poc": [
+      "http://www-1.ibm.com/services/continuity/recover1.nsf/mss/MSS-OAR-E01-20"
+    ]
+  },
+  {
     "cve": "CVE-2003-1025",
     "poc": [
       "https://www.exploit-db.com/exploits/23423",
@@ -3245,10 +4139,26 @@
   {
     "cve": "CVE-2003-1026",
     "poc": [
-      "https://www.exploit-db.com/exploits/151"
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
+      "https://www.exploit-db.com/exploits/151",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A643"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/151"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1027",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
+      "http://www.safecenter.net/UMBRELLAWEBV4/HijackClickV2"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1028",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
+      "http://www.safecenter.net/UMBRELLAWEBV4/threadid10008"
     ]
   },
   {
@@ -3293,12 +4203,39 @@
     ]
   },
   {
+    "cve": "CVE-2003-1033",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1034",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1040",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9423",
+      "http://www.redhat.com/support/errata/RHSA-2004-065.html"
+    ]
+  },
+  {
     "cve": "CVE-2003-1041",
     "poc": [
-      "https://www.exploit-db.com/exploits/23504"
+      "https://www.exploit-db.com/exploits/23504",
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A956",
+      "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2004/ms04-023"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/23504"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1048",
+    "poc": [
+      "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2004/ms04-025"
     ]
   },
   {
@@ -3355,6 +4292,12 @@
     ]
   },
   {
+    "cve": "CVE-2003-1067",
+    "poc": [
+      "http://www.oracle.com/technetwork/topics/security/cpujan2014-1972949.html"
+    ]
+  },
+  {
     "cve": "CVE-2003-1071",
     "poc": [
       "https://www.exploit-db.com/exploits/22120"
@@ -3366,6 +4309,7 @@
   {
     "cve": "CVE-2003-1073",
     "poc": [
+      "http://isec.pl/vulnerabilities/isec-0008-sun-at.txt",
       "https://www.exploit-db.com/exploits/22203"
     ],
     "edb": [
@@ -3440,15 +4384,23 @@
   {
     "cve": "CVE-2003-1092",
     "poc": [
-      "https://www.exploit-db.com/exploits/22326"
+      "https://www.exploit-db.com/exploits/22326",
+      "http://www.kb.cert.org/vuls/id/100937"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22326"
     ]
   },
   {
+    "cve": "CVE-2003-1094",
+    "poc": [
+      "http://www.securityfocus.com/bid/8320"
+    ]
+  },
+  {
     "cve": "CVE-2003-1096",
     "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sn-20030802-leap.shtml",
       "https://www.exploit-db.com/exploits/23212"
     ],
     "edb": [
@@ -3465,12 +4417,37 @@
     ]
   },
   {
+    "cve": "CVE-2003-1099",
+    "poc": [
+      "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A5788"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1105",
+    "poc": [
+      "https://github.com/GuiMatosInfra/explorer2sectool",
+      "https://github.com/xaitax/SploitScan"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1109",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20030221-protos.shtml"
+    ]
+  },
+  {
     "cve": "CVE-2003-1118",
     "poc": [
       "https://www.exploit-db.com/exploits/8"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/8"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1121",
+    "poc": [
+      "https://exchange.xforce.ibmcloud.com/vulnerabilities/11921"
     ]
   },
   {
@@ -3498,6 +4475,12 @@
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/23476"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1132",
+    "poc": [
+      "http://www.cisco.com/warp/public/707/cisco-sa-20030430-dns.shtml"
     ]
   },
   {
@@ -3589,7 +4572,8 @@
   {
     "cve": "CVE-2003-1143",
     "poc": [
-      "https://www.exploit-db.com/exploits/23314"
+      "https://www.exploit-db.com/exploits/23314",
+      "http://aluigi.altervista.org/adv/ssboom-adv.txt"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/23314"
@@ -3639,6 +4623,12 @@
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/23307"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1154",
+    "poc": [
+      "http://www.computerworld.co.nz/cw.nsf/0/BF9E8E6E2D313E5FCC256DD70016473F?OpenDocument\u0026More="
     ]
   },
   {
@@ -3806,6 +4796,18 @@
     ]
   },
   {
+    "cve": "CVE-2003-1184",
+    "poc": [
+      "http://sourceforge.net/project/shownotes.php?release_id=51589"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1185",
+    "poc": [
+      "http://sourceforge.net/project/shownotes.php?release_id=51589"
+    ]
+  },
+  {
     "cve": "CVE-2003-1187",
     "poc": [
       "https://www.exploit-db.com/exploits/23333"
@@ -3905,6 +4907,12 @@
     ]
   },
   {
+    "cve": "CVE-2003-1209",
+    "poc": [
+      "http://monkeyd.sourceforge.net/Changelog.txt"
+    ]
+  },
+  {
     "cve": "CVE-2003-1210",
     "poc": [
       "https://www.exploit-db.com/exploits/22597"
@@ -3923,8 +4931,15 @@
     ]
   },
   {
+    "cve": "CVE-2003-1215",
+    "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2"
+    ]
+  },
+  {
     "cve": "CVE-2003-1216",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/137"
     ],
     "edb": [
@@ -3938,6 +4953,24 @@
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/23445"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1224",
+    "poc": [
+      "http://dev2dev.bea.com/pub/advisory/22"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1225",
+    "poc": [
+      "http://dev2dev.bea.com/pub/advisory/22"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1226",
+    "poc": [
+      "http://dev2dev.bea.com/pub/advisory/22"
     ]
   },
   {
@@ -3971,6 +5004,12 @@
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/26492"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1234",
+    "poc": [
+      "http://www.pine.nl/press/pine-cert-20030101.txt"
     ]
   },
   {
@@ -4091,6 +5130,12 @@
     ]
   },
   {
+    "cve": "CVE-2003-1262",
+    "poc": [
+      "http://www.linuxsecurity.com/content/view/104480/104/"
+    ]
+  },
+  {
     "cve": "CVE-2003-1263",
     "poc": [
       "https://www.exploit-db.com/exploits/22118",
@@ -4165,12 +5210,14 @@
   {
     "cve": "CVE-2003-1299",
     "poc": [
+      "http://packetstormsecurity.org/0305-exploits/baby.txt",
       "http://packetstormsecurity.org/0305-exploits/baby.txt"
     ]
   },
   {
     "cve": "CVE-2003-1300",
     "poc": [
+      "http://packetstormsecurity.org/0305-exploits/baby.txt",
       "http://packetstormsecurity.org/0305-exploits/baby.txt"
     ]
   },
@@ -4213,7 +5260,8 @@
   {
     "cve": "CVE-2003-1310",
     "poc": [
-      "https://www.exploit-db.com/exploits/22980"
+      "https://www.exploit-db.com/exploits/22980",
+      "http://www.securityfocus.com/bid/8329"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22980"
@@ -4250,6 +5298,7 @@
   {
     "cve": "CVE-2003-1318",
     "poc": [
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/3138"
     ],
     "edb": [
@@ -4268,6 +5317,7 @@
   {
     "cve": "CVE-2003-1325",
     "poc": [
+      "http://packetstormsecurity.org/0304-exploits/hl-headnut.c",
       "https://www.exploit-db.com/exploits/1483",
       "http://packetstormsecurity.org/0304-exploits/hl-headnut.c"
     ],
@@ -4289,6 +5339,7 @@
     "desc": "This module exploits a stack buffer overflow in mIRC 6.1. By\n          submitting an overly long and specially crafted URL to\n          the 'irc' protocol, an attacker can overwrite the buffer\n          and control program execution.",
     "poc": [
       "https://www.exploit-db.com/exploits/16530",
+      "http://www.securiteam.com/windowsntfocus/6M00B0U8KE.html",
       "https://www.exploit-db.com/exploits/112",
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
@@ -4304,6 +5355,7 @@
     "cve": "CVE-2003-1339",
     "poc": [
       "https://www.exploit-db.com/exploits/133",
+      "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "http://seclists.org/bugtraq/2003/Dec/0195.html",
       "https://www.exploit-db.com/exploits/136",
       "https://www.exploit-db.com/exploits/133"
@@ -4311,6 +5363,12 @@
     "edb": [
       "https://www.exploit-db.com/exploits/133",
       "https://www.exploit-db.com/exploits/136"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1340",
+    "poc": [
+      "http://securityreason.com/securityalert/3185"
     ]
   },
   {
@@ -4367,7 +5425,8 @@
   {
     "cve": "CVE-2003-1348",
     "poc": [
-      "https://www.exploit-db.com/exploits/22202"
+      "https://www.exploit-db.com/exploits/22202",
+      "http://securityreason.com/securityalert/3227"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22202"
@@ -4405,6 +5464,7 @@
   {
     "cve": "CVE-2003-1358",
     "poc": [
+      "http://securityreason.com/securityalert/3236",
       "https://www.exploit-db.com/exploits/22248"
     ],
     "edb": [
@@ -4414,12 +5474,19 @@
   {
     "cve": "CVE-2003-1359",
     "poc": [
+      "http://securityreason.com/securityalert/3236",
       "https://www.exploit-db.com/exploits/22246",
       "https://www.exploit-db.com/exploits/22247"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22246",
       "https://www.exploit-db.com/exploits/22247"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1360",
+    "poc": [
+      "http://securityreason.com/securityalert/3236"
     ]
   },
   {
@@ -4486,6 +5553,12 @@
     ]
   },
   {
+    "cve": "CVE-2003-1376",
+    "poc": [
+      "http://securityreason.com/securityalert/3265"
+    ]
+  },
+  {
     "cve": "CVE-2003-1378",
     "poc": [
       "https://www.exploit-db.com/exploits/22280",
@@ -4499,6 +5572,7 @@
   {
     "cve": "CVE-2003-1381",
     "poc": [
+      "http://securityreason.com/securityalert/3258",
       "https://www.exploit-db.com/exploits/22291"
     ],
     "edb": [
@@ -4544,6 +5618,7 @@
   {
     "cve": "CVE-2003-1397",
     "poc": [
+      "http://securityreason.com/securityalert/3255",
       "https://www.exploit-db.com/exploits/22240"
     ],
     "edb": [
@@ -4645,6 +5720,20 @@
     ]
   },
   {
+    "cve": "CVE-2003-1418",
+    "desc": "Resolución de la Maquina Vacaciones de Dockerlabs.es \"El pinguino de Mario\"",
+    "poc": [
+      "http://www.oracle.com/technetwork/security-advisory/cpuoct2017-3236626.html",
+      "https://github.com/EzeTauil/Maquina-Vacaciones",
+      "https://github.com/jyotiramkharat007-hash/Task-3",
+      "https://github.com/KINGSABRI/nessus-search",
+      "https://github.com/LuCyanXsecurity/Mr-Robot-1",
+      "https://github.com/Nitheesh-S7/Security-Assessment",
+      "https://github.com/santhoshkite/AccuKnox-Security-assignment",
+      "https://github.com/TheWatchDog13/OIBSIP_domain_taskno7"
+    ]
+  },
+  {
     "cve": "CVE-2003-1419",
     "poc": [
       "https://www.exploit-db.com/exploits/22287"
@@ -4697,6 +5786,12 @@
     ]
   },
   {
+    "cve": "CVE-2003-1432",
+    "poc": [
+      "https://github.com/CyberSecAI/cve_dedup"
+    ]
+  },
+  {
     "cve": "CVE-2003-1435",
     "poc": [
       "https://www.exploit-db.com/exploits/22266"
@@ -4733,9 +5828,16 @@
     ]
   },
   {
+    "cve": "CVE-2003-1448",
+    "poc": [
+      "http://www.immunitysec.com/downloads/advantages_of_block_based_analysis.html"
+    ]
+  },
+  {
     "cve": "CVE-2003-1450",
     "poc": [
-      "https://www.exploit-db.com/exploits/22259"
+      "https://www.exploit-db.com/exploits/22259",
+      "http://www.linuxsecurity.com/content/view/104622/104/"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22259"
@@ -4863,12 +5965,30 @@
     ]
   },
   {
+    "cve": "CVE-2003-1483",
+    "poc": [
+      "https://github.com/CyberSecAI/cve_dedup"
+    ]
+  },
+  {
     "cve": "CVE-2003-1488",
     "poc": [
       "https://www.exploit-db.com/exploits/22534"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22534"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1495",
+    "poc": [
+      "http://www-1.ibm.com/services/continuity/recover1.nsf/MSS/MSS-OAR-E01-2003.1357.1"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1497",
+    "poc": [
+      "http://securityreason.com/securityalert/3298"
     ]
   },
   {
@@ -4919,6 +6039,7 @@
   {
     "cve": "CVE-2003-1511",
     "poc": [
+      "http://www.geocities.com/gzhangx/websrv/docs/security.html",
       "https://www.exploit-db.com/exploits/23257"
     ],
     "edb": [
@@ -4984,7 +6105,8 @@
   {
     "cve": "CVE-2003-1520",
     "poc": [
-      "https://www.exploit-db.com/exploits/23269"
+      "https://www.exploit-db.com/exploits/23269",
+      "http://www.fuzzymonkey.org/newfuzzy/software/data/03My_Classifieds_MySQL//README.html#changes"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/23269"
@@ -5015,6 +6137,12 @@
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/22182"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1531",
+    "poc": [
+      "http://www.security-corporation.com/index.php?id=advisories\u0026a=013-FR"
     ]
   },
   {
@@ -5072,6 +6200,12 @@
     ]
   },
   {
+    "cve": "CVE-2003-1543",
+    "poc": [
+      "http://www.geocities.com/gzhangx/websrv/docs/security.html"
+    ]
+  },
+  {
     "cve": "CVE-2003-1545",
     "poc": [
       "https://www.exploit-db.com/exploits/22422"
@@ -5092,6 +6226,7 @@
   {
     "cve": "CVE-2003-1550",
     "poc": [
+      "http://www.security-corporation.com/index.php?id=advisories\u0026a=013-FR",
       "https://www.exploit-db.com/exploits/22389"
     ],
     "edb": [
@@ -5117,9 +6252,43 @@
     ]
   },
   {
+    "cve": "CVE-2003-1556",
+    "poc": [
+      "http://securityreason.com/securityalert/3796"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1559",
+    "poc": [
+      "http://securityreason.com/securityalert/3989"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1560",
+    "poc": [
+      "http://securityreason.com/securityalert/4004"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1561",
+    "poc": [
+      "http://securityreason.com/securityalert/4004"
+    ]
+  },
+  {
     "cve": "CVE-2003-1562",
     "poc": [
+      "https://cert-portal.siemens.com/productcert/pdf/ssa-412672.pdf",
       "https://github.com/Live-Hack-CVE/CVE-2003-1562"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1564",
+    "poc": [
+      "http://www.reddit.com/r/programming/comments/65843/time_to_upgrade_libxml2",
+      "https://github.com/akaganeite/CVE4PP",
+      "https://github.com/n0-traces/cve_monitor",
+      "https://github.com/ponypot/cve"
     ]
   },
   {
@@ -5134,8 +6303,15 @@
   {
     "cve": "CVE-2003-1567",
     "poc": [
+      "https://github.com/CamillaMagistrello/gmpScan",
       "https://github.com/elzerjp/nuclei-CiscoRV320Dump-CVE-2019-1653",
       "https://github.com/hibahmad30/MetasploitVulnAnalysis"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1570",
+    "poc": [
+      "http://www.vupen.com/english/advisories/2009/0881"
     ]
   },
   {
@@ -5151,6 +6327,7 @@
   {
     "cve": "CVE-2003-1573",
     "poc": [
+      "http://seclists.org/bugtraq/2003/Dec/0249.html",
       "http://seclists.org/bugtraq/2003/Dec/0249.html"
     ]
   },
@@ -5167,9 +6344,23 @@
     ]
   },
   {
+    "cve": "CVE-2003-1603",
+    "poc": [
+      "http://apps.gehealthcare.com/servlet/ClientServlet/2337093-100.pdf?REQ=RAA\u0026DIRECTION=2337093-100\u0026FILENAME=2337093-100.pdf\u0026FILEREV=1\u0026DOCREV_ORG=1",
+      "http://www.forbes.com/sites/thomasbrewster/2015/07/10/vulnerable-breasts/"
+    ]
+  },
+  {
     "cve": "CVE-2003-1604",
     "poc": [
-      "https://github.com/Live-Hack-CVE/CVE-2015-8787"
+      "https://github.com/Live-Hack-CVE/CVE-2015-8787",
+      "https://github.com/sriramkandukuri/cve-fix-reporter"
+    ]
+  },
+  {
+    "cve": "CVE-2003-1605",
+    "poc": [
+      "https://github.com/akaganeite/CVE4PP"
     ]
   },
   {
@@ -5181,6 +6372,26 @@
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/49176"
+    ]
+  },
+  {
+    "cve": "CVE-2003-5001",
+    "poc": [
+      "https://vuldb.com/?id.219935",
+      "https://github.com/fkie-cad/nvd-json-data-feeds"
+    ]
+  },
+  {
+    "cve": "CVE-2003-5002",
+    "poc": [
+      "https://github.com/fkie-cad/nvd-json-data-feeds"
+    ]
+  },
+  {
+    "cve": "CVE-2003-5003",
+    "poc": [
+      "https://vuldb.com/?id.219935",
+      "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   }
 ]

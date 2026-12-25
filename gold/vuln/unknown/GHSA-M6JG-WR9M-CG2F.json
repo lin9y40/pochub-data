@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-M6JG-WR9M-CG2F",
-  "content_hash": "c36e5cac1d8b8a36d127b151fa6caa12a42785a4cc704836e24453210c73f58f",
+  "content_hash": "9f8df20ef21b4a84c4d626c3e2902d9ecd2bec01c338dcd6ae3e740b10f71af2",
   "ids": {
     "ghsa": [
       "GHSA-M6JG-WR9M-CG2F"
@@ -11,15 +11,15 @@
   "poc_observed": "2026-11-22",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "unknown",
-    "maturity_level": -1,
+    "max_maturity": "poc",
+    "maturity_level": 3,
     "max_label": "",
     "label_counts": {
       "unknown": 1
     },
     "max_label_actionable": "",
     "counts": {
-      "unknown": 1
+      "poc": 1
     },
     "buckets": {
       "poc": 1
@@ -27,7 +27,7 @@
     "flags": {
       "has_detection": false,
       "has_exploit": false,
-      "has_poc": false,
+      "has_poc": true,
       "has_repro_env": false,
       "has_weaponized": false
     },
@@ -57,15 +57,15 @@
       "aid": "repo:github.com/0x5t4l1n/cve-2026-55062",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/0x5t4l1n/CVE-2026-55062",
-      "title": "CVE-2026-55062",
+      "title": "0x5t4l1n/CVE-2026-55062 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"
@@ -73,12 +73,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-11-22T14:35:51Z",
-      "pushed": "2026-12-18T20:54:08Z",
+      "released": "2026-11-22T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -99,7 +98,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

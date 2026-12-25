@@ -1,14 +1,14 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-WRVW-HG22-4M67",
-  "content_hash": "248a108ef53f1fc523cdfe476b8db9a4b1779800e76e8ffcfbd3e56580e527c3",
+  "content_hash": "8dbb61fc5c7f6c65244a85e73bc9e3d9974f03adfbccef2cdb78a59d093d9e6d",
   "ids": {
     "ghsa": [
       "GHSA-WRVW-HG22-4M67"
     ]
   },
   "published": null,
-  "poc_observed": "2022-01-13",
+  "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
     "max_maturity": "unknown",
@@ -48,7 +48,7 @@
     "scanners": [],
     "scanner_counts": {},
     "timeline": {
-      "first_public_exploit_at": "2022-01-13"
+      "first_public_exploit_at": "2026-12-24"
     },
     "code_audited": false
   },
@@ -77,8 +77,6 @@
         }
       },
       "confidence": "unverified",
-      "released": "2022-01-13T03:33:54Z",
-      "pushed": "2022-02-17T18:41:51Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -89,7 +87,7 @@
       "label_basis": "尚未 code check",
       "label_rule": "R-REPO-PENDING",
       "evidence_level": "heuristic",
-      "scope": "multi-vuln",
+      "scope": "generic",
       "unknown_reason": "pending_code_check",
       "label_hint": "probable-poc",
       "label_hint_rule": "H-POC-WORD",
