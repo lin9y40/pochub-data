@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-R4RV-85JG-W4MF",
-  "content_hash": "7733bea3c9252f961294c0e1bd633e2e59a14271178ba156d4f5b5ed37b34947",
+  "content_hash": "d87e5be69174618e845b9c41c22cfccef19226b9bd337a1b37059768c4bbf8f2",
   "ids": {
     "ghsa": [
       "GHSA-R4RV-85JG-W4MF"
@@ -85,11 +85,11 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
+      "label_basis": "根目录无代码但有子目录，无法判定",
+      "label_rule": "R-REPO-CODE-UNKNOWN",
       "evidence_level": "heuristic",
-      "scope": "vuln-specific",
-      "unknown_reason": "pending_code_check",
+      "scope": "multi-vuln",
+      "unknown_reason": "code_unknown",
       "label_hint": "probable-poc",
       "label_hint_rule": "H-POC-WORD",
       "label_hint_basis": "命中利用意图词 exploit"

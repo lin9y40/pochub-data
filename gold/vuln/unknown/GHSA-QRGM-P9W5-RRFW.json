@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-QRGM-P9W5-RRFW",
-  "content_hash": "92985f0d012ce97d4854a10ad7040d7f2d8708fbb3063716bc28fa5bb82d6ee2",
+  "content_hash": "696b6d5a81cccb31a821e39c7d39024b190e967ebdc59eb9975a25db303ce74f",
   "ids": {
     "ghsa": [
       "GHSA-QRGM-P9W5-RRFW"
@@ -85,14 +85,11 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
-      "evidence_level": "heuristic",
-      "scope": "vuln-specific",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "label_basis": "显式声明 exploit + 可执行入口 usage",
+      "label_rule": "R-REPO-EXPLOIT",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {

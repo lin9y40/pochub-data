@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-6WMF-4RV5-P3RP",
-  "content_hash": "0d0dd90fdaa38bc0035c814384ee3dbb2acdbc07d22fb1539eeef5793d8e8d7f",
+  "content_hash": "8cc32b461d687c753d37b771aa03a548b12dcef2bf08e77eed7acb71f37286b4",
   "ids": {
     "ghsa": [
       "GHSA-6WMF-4RV5-P3RP"
@@ -17,19 +17,20 @@
     "label_counts": {
       "detection": 2,
       "exploit": 2,
-      "unknown": 2
+      "unknown": 3
     },
     "max_label_actionable": "exploit",
     "counts": {
       "detection": 2,
       "exploit": 2,
-      "poc": 2
+      "poc": 2,
+      "unknown": 1
     },
     "buckets": {
       "edb": 1,
       "msf": 1,
       "nuclei": 2,
-      "poc": 2
+      "poc": 3
     },
     "flags": {
       "has_detection": true,
@@ -241,7 +242,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/fmdiscioglu/php-cve-2026-109619-checker",
-      "title": "fmdiscioglu/php-cve-2026-109619-checker exploit repository",
+      "title": "php-cve-2026-109619-checker",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -254,11 +255,12 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2026-10-21T00:00:00Z",
+      "released": "2026-10-21T14:35:46Z",
+      "pushed": "2026-10-21T14:35:53Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -266,14 +268,14 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
       "evidence_level": "heuristic",
-      "scope": "vuln-specific",
+      "scope": "multi-vuln",
       "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "label_hint": "probable-tool",
+      "label_hint_rule": "H-TOOL-WORD",
+      "label_hint_basis": "命中工具词 scanner（scanner）"
     },
     {
       "aid": "repo:github.com/jakeloai/jlf-php2shell",
@@ -318,12 +320,54 @@
       "scope": "multi-vuln",
       "tool_kind": "toolkit",
       "unknown_reason": "conflict"
+    },
+    {
+      "aid": "repo:github.com/nullbyter19/cve-2026-109619-php2shell",
+      "kind": "repo",
+      "artifact_level": "repository",
+      "maturity": "unknown",
+      "form": "repo",
+      "native_url": "https://github.com/nullbyter19/CVE-2026-109619-PHP2Shell",
+      "title": "CVE-2026-109619-PHP2Shell",
+      "source": "poc-in-github",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "unknown",
+        "form": "repo",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "unverified",
+      "released": "2026-11-18T21:59:21Z",
+      "pushed": "2026-12-25T17:14:32Z",
+      "evidence": "PoC-in-GitHub: name / description 正则命中",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 exploit"
     }
   ],
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 4
+    "artifacts_with_usage_doc": 6
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-PH86-9MCX-3P6R",
-  "content_hash": "23e689f176ddc40bafecee978e0eaf8d52b01d68eaa2d90ec47612095aee4b4c",
+  "content_hash": "230d80628e859362eb5cbeb6fdd2e6d2aeb2ace74dd2da5c049fed261be322f3",
   "ids": {
     "ghsa": [
       "GHSA-PH86-9MCX-3P6R"
@@ -91,11 +91,11 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
+      "label_basis": "根目录无代码但有子目录，无法判定",
+      "label_rule": "R-REPO-CODE-UNKNOWN",
       "evidence_level": "heuristic",
-      "scope": "vuln-specific",
-      "unknown_reason": "pending_code_check",
+      "scope": "multi-vuln",
+      "unknown_reason": "code_unknown",
       "label_hint": "probable-poc",
       "label_hint_rule": "H-POC-WORD",
       "label_hint_basis": "命中利用意图词 exploit"
