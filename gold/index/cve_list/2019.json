@@ -18361,12 +18361,6 @@
     ]
   },
   {
-    "cve": "CVE-2019-11561",
-    "poc": [
-      "https://github.com/RiieCco/write-ups/tree/master/CVE-2018-10233"
-    ]
-  },
-  {
     "cve": "CVE-2019-11563",
     "poc": [
       "https://www.exploit-db.com/exploits/46779",
@@ -23928,7 +23922,7 @@
     "cve": "CVE-2019-12823",
     "poc": [
       "https://github.com/craftcms/cms/commit/6432eca59b93bcea2ca2616199e5d419447e613f",
-      "https://github.com/craftcms/cms/security/advisories/GHSA-j2r3-x468-c6j5"
+      "https://github.com/craftcms/cms/blob/master/CHANGELOG-v3.md"
     ]
   },
   {
@@ -31081,7 +31075,7 @@
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/33197.txt",
       "https://www.exploit-db.com/exploits/47343",
       "http://packetstormsecurity.com/files/154276/Craft-CMS-2.7.9-3.2.5-Information-Disclosure.html",
-      "https://github.com/craftcms/cms/security/advisories/GHSA-j2r3-x468-c6j5"
+      "https://github.com/craftcms/cms/blob/master/CHANGELOG-v3.md"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/47343"
@@ -40177,7 +40171,7 @@
     "poc": [
       "http://packetstormsecurity.com/files/155012/Craft-CMS-Rate-Limiting-Brute-Force.html",
       "http://packetstormsecurity.com/files/155012/Craft-CMS-Rate-Limiting-Brute-Force.html",
-      "https://github.com/craftcms/cms/security/advisories/GHSA-j2r3-x468-c6j5",
+      "https://github.com/craftcms/cms/blob/master/CHANGELOG-v3.md",
       "https://github.com/cyb3r-w0lf/nuclei-template-collection"
     ]
   },
@@ -42007,7 +42001,6 @@
       "https://github.com/alphaSeclab/sec-daily-2019",
       "https://github.com/bikesandspokes-cmd/BBS",
       "https://github.com/emtee40/SMTShell",
-      "https://github.com/flankerhqd/vendor-android-cves/tree/master/SMT-CVE-2019-16253",
       "https://github.com/judybridges300698/awesome-shizuku",
       "https://github.com/k0mraid3/K0mraid3s-System-Shell-PREBUILT",
       "https://github.com/MrHyperIon101/shizuku-apps",
@@ -44579,7 +44572,7 @@
       "https://github.com/cezapata/appconfiguration-sample",
       "https://github.com/CGCL-codes/LibHunter",
       "https://github.com/CGCL-codes/PHunter",
-      "https://github.com/netty/netty/security/advisories/GHSA-vwpp-qxcc-3mcw",
+      "https://github.com/netty/netty/compare/netty-4.1.41.Final...netty-4.1.42.Final",
       "https://github.com/poc-effectiveness/PoCAdaptation/tree/main/Adapted/CVE-2019-10219",
       "https://github.com/ytono/gcp-arcade"
     ]
@@ -47730,7 +47723,7 @@
     "cve": "CVE-2019-17496",
     "poc": [
       "https://github.com/craftcms/cms/commit/0ee66d29281af2b6c4f866e1437842c61983a672",
-      "https://github.com/craftcms/cms/security/advisories/GHSA-j2r3-x468-c6j5"
+      "https://github.com/craftcms/cms/blob/master/CHANGELOG-v3.md"
     ]
   },
   {
@@ -48562,7 +48555,7 @@
   },
   {
     "cve": "CVE-2019-17571",
-    "desc": "Compiling links of value i find regarding CVE-2021-44228",
+    "desc": "Log4j 1.x SocketServer deserializes untrusted log events for RCE. Fixed by disabling SocketServer / migrating to Log4j 2. Differential: gadget executed on vuln, refused on fixed",
     "poc": [
       "https://www.oracle.com/security-alerts/cpuapr2022.html",
       "https://www.oracle.com/security-alerts/cpuApr2021.html",
@@ -51293,24 +51286,6 @@
     ]
   },
   {
-    "cve": "CVE-2019-18794",
-    "poc": [
-      "https://github.com/staufnic/CVE/tree/master/CVE-2019-18794"
-    ]
-  },
-  {
-    "cve": "CVE-2019-18795",
-    "poc": [
-      "https://github.com/staufnic/CVE/tree/master/CVE-2019-18794"
-    ]
-  },
-  {
-    "cve": "CVE-2019-18796",
-    "poc": [
-      "https://github.com/staufnic/CVE/tree/master/CVE-2019-18794"
-    ]
-  },
-  {
     "cve": "CVE-2019-18797",
     "poc": [
       "https://github.com/sass/libsass/issues/3000"
@@ -52824,21 +52799,13 @@
     "cve": "CVE-2019-19036",
     "poc": [
       "https://usn.ubuntu.com/4414-1/",
-      "https://github.com/bobfuzzer/CVE/tree/master/CVE-2019-19036",
       "https://github.com/DelspoN/CVE"
-    ]
-  },
-  {
-    "cve": "CVE-2019-19037",
-    "poc": [
-      "https://github.com/bobfuzzer/CVE/tree/master/CVE-2019-19036"
     ]
   },
   {
     "cve": "CVE-2019-19039",
     "poc": [
-      "https://usn.ubuntu.com/4414-1/",
-      "https://github.com/bobfuzzer/CVE/tree/master/CVE-2019-19036"
+      "https://usn.ubuntu.com/4414-1/"
     ]
   },
   {
@@ -54007,15 +53974,13 @@
   {
     "cve": "CVE-2019-19318",
     "poc": [
-      "https://usn.ubuntu.com/4414-1/",
-      "https://github.com/bobfuzzer/CVE/tree/master/CVE-2019-19036"
+      "https://usn.ubuntu.com/4414-1/"
     ]
   },
   {
     "cve": "CVE-2019-19319",
     "poc": [
-      "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0b29669c065f60501e7289e1950fa2a618962358",
-      "https://github.com/bobfuzzer/CVE/tree/master/CVE-2019-19036"
+      "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0b29669c065f60501e7289e1950fa2a618962358"
     ]
   },
   {
@@ -54373,7 +54338,6 @@
       "https://usn.ubuntu.com/4369-1/",
       "https://usn.ubuntu.com/4367-1/",
       "https://usn.ubuntu.com/4414-1/",
-      "https://github.com/bobfuzzer/CVE/tree/master/CVE-2019-19036",
       "https://github.com/kdn111/linux-kernel-exploitation",
       "https://github.com/khanhdn111/linux-kernel-exploitation",
       "https://github.com/khanhdz-06/linux-kernel-exploitation",
@@ -54388,12 +54352,6 @@
       "https://github.com/ssr-111/linux-kernel-exploitation",
       "https://github.com/wkhnh06/linux-kernel-exploitation",
       "https://github.com/xairy/linux-kernel-exploitation"
-    ]
-  },
-  {
-    "cve": "CVE-2019-19378",
-    "poc": [
-      "https://github.com/bobfuzzer/CVE/tree/master/CVE-2019-19036"
     ]
   },
   {
@@ -54526,20 +54484,12 @@
   {
     "cve": "CVE-2019-19447",
     "poc": [
-      "https://github.com/bobfuzzer/CVE/tree/master/CVE-2019-19036",
       "https://github.com/Trinadh465/linux-4.19.72_CVE-2019-19447"
-    ]
-  },
-  {
-    "cve": "CVE-2019-19448",
-    "poc": [
-      "https://github.com/bobfuzzer/CVE/tree/master/CVE-2019-19036"
     ]
   },
   {
     "cve": "CVE-2019-19449",
     "poc": [
-      "https://github.com/bobfuzzer/CVE/tree/master/CVE-2019-19036",
       "https://github.com/bygregonline/devsec-fastapi-report",
       "https://github.com/robertsirc/sle-bci-demo"
     ]
@@ -54949,12 +54899,6 @@
     "desc": "Chevereto - 1.0.0 Free - 1.1.4 Free, 3.13.4 Core, Remote Code Execution",
     "poc": [
       "https://github.com/jra89/CVE-2019-19511"
-    ]
-  },
-  {
-    "cve": "CVE-2019-19513",
-    "poc": [
-      "https://github.com/staufnic/CVE/tree/master/CVE-2019-18794"
     ]
   },
   {
@@ -56523,14 +56467,12 @@
   {
     "cve": "CVE-2019-19813",
     "poc": [
-      "https://usn.ubuntu.com/4414-1/",
-      "https://github.com/bobfuzzer/CVE/tree/master/CVE-2019-19036"
+      "https://usn.ubuntu.com/4414-1/"
     ]
   },
   {
     "cve": "CVE-2019-19814",
     "poc": [
-      "https://github.com/bobfuzzer/CVE/tree/master/CVE-2019-19036",
       "https://github.com/bygregonline/devsec-fastapi-report",
       "https://github.com/robertsirc/sle-bci-demo"
     ]
@@ -56538,15 +56480,13 @@
   {
     "cve": "CVE-2019-19815",
     "poc": [
-      "https://github.com/torvalds/linux/commit/4969c06a0d83c9c3dc50b8efcdc8eeedfce896f6#diff-41a7fa4590d2af87e82101f2b4dadb56",
-      "https://github.com/bobfuzzer/CVE/tree/master/CVE-2019-19036"
+      "https://github.com/torvalds/linux/commit/4969c06a0d83c9c3dc50b8efcdc8eeedfce896f6#diff-41a7fa4590d2af87e82101f2b4dadb56"
     ]
   },
   {
     "cve": "CVE-2019-19816",
     "poc": [
-      "https://usn.ubuntu.com/4414-1/",
-      "https://github.com/bobfuzzer/CVE/tree/master/CVE-2019-19036"
+      "https://usn.ubuntu.com/4414-1/"
     ]
   },
   {
@@ -57252,8 +57192,7 @@
     "poc": [
       "https://github.com/torvalds/linux/commit/453393369dc9806d2455151e329c599684762428",
       "https://github.com/torvalds/linux/commit/a66477b0efe511d98dde3e4aaeb189790e6f0a39",
-      "https://github.com/torvalds/linux/commit/ac1e516d5a4c56bf0cb4a3dfc0672f689131cfd4",
-      "https://github.com/bobfuzzer/CVE/tree/master/CVE-2019-19036"
+      "https://github.com/torvalds/linux/commit/ac1e516d5a4c56bf0cb4a3dfc0672f689131cfd4"
     ]
   },
   {
@@ -57734,7 +57673,7 @@
     "cve": "CVE-2019-20009",
     "poc": [
       "https://github.com/LibreDWG/libredwg/issues/176",
-      "https://github.com/LibreDWG/libredwg/security/advisories/GHSA-vj62-wp5x-vw7v"
+      "https://github.com/LibreDWG/libredwg/blob/0.10/src/bits.c#L1677C11-L1683C17"
     ]
   },
   {
@@ -57759,14 +57698,14 @@
     "cve": "CVE-2019-20013",
     "poc": [
       "https://github.com/LibreDWG/libredwg/issues/176",
-      "https://github.com/LibreDWG/libredwg/security/advisories/GHSA-vj62-wp5x-vw7v"
+      "https://github.com/LibreDWG/libredwg/blob/0.10/src/bits.c#L1677C11-L1683C17"
     ]
   },
   {
     "cve": "CVE-2019-20014",
     "poc": [
       "https://github.com/LibreDWG/libredwg/issues/176",
-      "https://github.com/LibreDWG/libredwg/security/advisories/GHSA-vj62-wp5x-vw7v"
+      "https://github.com/LibreDWG/libredwg/blob/0.10/src/bits.c#L1677C11-L1683C17"
     ]
   },
   {
@@ -59552,7 +59491,7 @@
       "https://github.com/cezapata/appconfiguration-sample",
       "https://github.com/CGCL-codes/LibHunter",
       "https://github.com/CGCL-codes/PHunter",
-      "https://github.com/netty/netty/security/advisories/GHSA-vwpp-qxcc-3mcw",
+      "https://github.com/netty/netty/compare/netty-4.1.41.Final...netty-4.1.42.Final",
       "https://github.com/poc-effectiveness/PoCAdaptation/tree/main/Adapted/CVE-2019-10219",
       "https://github.com/yahoo/cubed"
     ]
@@ -59562,7 +59501,7 @@
     "poc": [
       "https://github.com/netty/netty/issues/9861",
       "https://github.com/cezapata/appconfiguration-sample",
-      "https://github.com/netty/netty/security/advisories/GHSA-vwpp-qxcc-3mcw",
+      "https://github.com/netty/netty/compare/netty-4.1.41.Final...netty-4.1.42.Final",
       "https://github.com/yahoo/cubed"
     ]
   },
@@ -61415,7 +61354,7 @@
     "cve": "CVE-2019-20839",
     "poc": [
       "https://github.com/LibVNC/libvncserver/commit/3fd03977c9b35800d73a865f167338cb4d05b0c1",
-      "https://github.com/LibVNC/libvncserver/security/advisories/GHSA-h6cx-vwvv-2xf4",
+      "https://github.com/LibVNC/libvncserver/compare/LibVNCServer-0.9.12...LibVNCServer-0.9.13",
       "https://github.com/Patecatl848/Ramin-fp-BugHntr",
       "https://github.com/raminfp/raminfp"
     ]
@@ -61424,7 +61363,7 @@
     "cve": "CVE-2019-20840",
     "poc": [
       "https://github.com/LibVNC/libvncserver/commit/0cf1400c61850065de590d403f6d49e32882fd76",
-      "https://github.com/LibVNC/libvncserver/security/advisories/GHSA-h6cx-vwvv-2xf4"
+      "https://github.com/LibVNC/libvncserver/compare/LibVNCServer-0.9.12...LibVNCServer-0.9.13"
     ]
   },
   {
@@ -70606,7 +70545,6 @@
   },
   {
     "cve": "CVE-2019-2618",
-    "desc": "weblogic 漏洞扫描工具。目前包含对以下漏洞的检测能力：CVE-2014-4210、CVE-2016-0638、CVE-2016-3510、CVE-2017-3248、CVE-2017-3506、CVE-2017-10271、CVE-2018-2628、CVE-2018-2893、CVE-2018-2894、CVE-2018-3191、CVE-2018-3245、CVE-2018-3252、CVE-2019-2618、CVE-2019-2725、CVE-2019-2729、CVE-2019-2890、CVE-2020-2551、CVE-2020-14750、CVE-2020-14882、CVE-2020-14883",
     "poc": [
       "https://www.oracle.com/technetwork/security-advisory/cpuapr2019-5072813.html",
       "https://github.com/0xn0ne/weblogicScanner",
@@ -72652,7 +72590,6 @@
   },
   {
     "cve": "CVE-2019-2890",
-    "desc": "weblogic 漏洞扫描工具。目前包含对以下漏洞的检测能力：CVE-2014-4210、CVE-2016-0638、CVE-2016-3510、CVE-2017-3248、CVE-2017-3506、CVE-2017-10271、CVE-2018-2628、CVE-2018-2893、CVE-2018-2894、CVE-2018-3191、CVE-2018-3245、CVE-2018-3252、CVE-2019-2618、CVE-2019-2725、CVE-2019-2729、CVE-2019-2890、CVE-2020-2551、CVE-2020-14750、CVE-2020-14882、CVE-2020-14883",
     "poc": [
       "https://www.oracle.com/technetwork/security-advisory/cpuoct2019-5072832.html",
       "https://github.com/0xMrNiko/Awesome-Red-Teaming",
@@ -82403,18 +82340,6 @@
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/50070"
-    ]
-  },
-  {
-    "cve": "CVE-2019-6451",
-    "poc": [
-      "https://github.com/cvereveal/CVEs/tree/master/CVE-2019-6451"
-    ]
-  },
-  {
-    "cve": "CVE-2019-6452",
-    "poc": [
-      "https://github.com/cvereveal/CVEs/tree/master/CVE-2019-6451"
     ]
   },
   {
@@ -94379,12 +94304,6 @@
     ]
   },
   {
-    "cve": "CVE-2019-9659",
-    "poc": [
-      "https://github.com/RiieCco/write-ups/tree/master/CVE-2018-10233"
-    ]
-  },
-  {
     "cve": "CVE-2019-9660",
     "poc": [
       "https://github.com/yzmcms/yzmcms/issues/12",
@@ -95523,8 +95442,7 @@
   {
     "cve": "CVE-2019-9871",
     "poc": [
-      "https://github.com/BlueFootedBird/Senior-Design",
-      "https://github.com/cvereveal/CVEs/tree/master/CVE-2019-6451"
+      "https://github.com/BlueFootedBird/Senior-Design"
     ]
   },
   {
