@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-6WMF-4RV5-P3RP",
-  "content_hash": "8cc32b461d687c753d37b771aa03a548b12dcef2bf08e77eed7acb71f37286b4",
+  "content_hash": "6634aeecdcdf264ddae251f00ebb449453aa28435b297a1421ad98ae812b4ff4",
   "ids": {
     "ghsa": [
       "GHSA-6WMF-4RV5-P3RP"
@@ -242,7 +242,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/fmdiscioglu/php-cve-2026-109619-checker",
-      "title": "php-cve-2026-109619-checker",
+      "title": "fmdiscioglu/php-cve-2026-109619-checker exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -255,12 +255,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-10-21T14:35:46Z",
-      "pushed": "2026-10-21T14:35:53Z",
+      "released": "2026-10-21T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -268,14 +267,14 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
+      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
+      "label_rule": "R-LEG-04",
       "evidence_level": "heuristic",
-      "scope": "multi-vuln",
+      "scope": "vuln-specific",
       "unknown_reason": "pending_code_check",
-      "label_hint": "probable-tool",
-      "label_hint_rule": "H-TOOL-WORD",
-      "label_hint_basis": "命中工具词 scanner（scanner）"
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 exploit"
     },
     {
       "aid": "repo:github.com/jakeloai/jlf-php2shell",
@@ -345,8 +344,6 @@
         }
       },
       "confidence": "unverified",
-      "released": "2026-11-18T21:59:21Z",
-      "pushed": "2026-12-25T17:14:32Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -357,7 +354,7 @@
       "label_basis": "尚未 code check",
       "label_rule": "R-REPO-PENDING",
       "evidence_level": "heuristic",
-      "scope": "multi-vuln",
+      "scope": "generic",
       "unknown_reason": "pending_code_check",
       "label_hint": "probable-poc",
       "label_hint_rule": "H-POC-WORD",
@@ -367,7 +364,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 6
+    "artifacts_with_usage_doc": 5
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

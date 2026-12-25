@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "RUSTSEC-2026-0367",
-  "content_hash": "90ae48cc70411faab6eded687665921614377c08e012b09bb33bdcffa96e4630",
+  "content_hash": "4eda6eb81acf5564710e54593625eb6eed86a16f513e2f8a1138121bcff2c9d0",
   "ids": {
     "osv": [
       "RUSTSEC-2026-0367"
@@ -84,14 +84,14 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
+      "label_basis": "根目录无代码但有子目录，无法判定",
+      "label_rule": "R-REPO-CODE-UNKNOWN",
       "evidence_level": "heuristic",
-      "scope": "generic",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 rce"
+      "scope": "multi-vuln",
+      "unknown_reason": "code_unknown",
+      "label_hint": "probable-tool",
+      "label_hint_rule": "H-TOOL-WORD",
+      "label_hint_basis": "命中工具词 scanner（scanner）"
     }
   ],
   "repro": {

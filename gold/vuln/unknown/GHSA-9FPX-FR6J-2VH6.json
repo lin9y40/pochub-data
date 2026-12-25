@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-9FPX-FR6J-2VH6",
-  "content_hash": "d0abd440f4dc5ed917ad3c70926b035d06919e272e800247cd6226f2b43e4dd0",
+  "content_hash": "ebd174861952e98b3cb2c0739d3cb151b2df93a2e71b9048d7423f0346597795",
   "ids": {
     "ghsa": [
       "GHSA-9FPX-FR6J-2VH6"
@@ -91,14 +91,11 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
-      "evidence_level": "heuristic",
-      "scope": "vuln-specific",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "label_basis": "显式声明 exploit + 可执行入口 usage",
+      "label_rule": "R-REPO-EXPLOIT",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {

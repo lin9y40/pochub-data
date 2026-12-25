@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-VFFH-X6R8-XX99",
-  "content_hash": "07cfa02da939c8ee47c99833bbb9de69fef425edd188ba1504a5fcb9f0dd8503",
+  "content_hash": "b1bd2374c924cffb93fd880d8ad91e486b0d255afe7420923e773afbd69c7f86",
   "ids": {
     "ghsa": [
       "GHSA-VFFH-X6R8-XX99"
@@ -85,14 +85,11 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
-      "evidence_level": "heuristic",
-      "scope": "vuln-specific",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "label_basis": "显式声明 exploit + 可执行入口 usage",
+      "label_rule": "R-REPO-EXPLOIT",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {

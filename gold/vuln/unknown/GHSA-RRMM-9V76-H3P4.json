@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-RRMM-9V76-H3P4",
-  "content_hash": "16ccb83ae2b08dfdeaf3c71905ac68286aaa3381626a0fe09b226bf49bfd0e24",
+  "content_hash": "46fa8a53c70cca3498105fc4d2f498eb06e90c23dadc4074aceb0582125e5f96",
   "ids": {
     "ghsa": [
       "GHSA-RRMM-9V76-H3P4"
@@ -85,14 +85,11 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
-      "evidence_level": "heuristic",
-      "scope": "vuln-specific",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "label_basis": "显式声明 exploit + 可执行入口 usage",
+      "label_rule": "R-REPO-EXPLOIT",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {

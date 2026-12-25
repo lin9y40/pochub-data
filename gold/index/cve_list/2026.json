@@ -224,7 +224,6 @@
   },
   {
     "cve": "CVE-2026-0073",
-    "desc": "An automated exploit for CVE-2026-0073 (Android ADB TLS Auth Bypass). Features a built-in mDNS/Zeroconf scanner to instantly discover randomized Wireless Debugging ports on Android 13+ and establishes a fully interactive raw PTY shell.",
     "poc": [
       "https://packetstorm.news/files/id/237655",
       "https://packetstorm.news/files/id/232804",
@@ -6670,7 +6669,6 @@
   },
   {
     "cve": "CVE-2026-100833",
-    "desc": "Early Attestation Considered Very Harmful (CVE-2026-100833 of CVSS 9.6, CVE-2026-108265 of CVSS 9.1, CVE-2026-108266 of CVSS 9.1, CVE-2026-108267 of CVSS 9.1, CVE-2026-108268 of CVSS 9.1, CVE-2026-108269 of CVSS 9.1, CVE-2026-100835 of CVSS 9.1, CVE-2026-92701 of CVSS 9.1, CVE-2026-92702 of CVSS 9.1, CVE-2026-33697 of CVSS 7.5, and more to come)",
     "poc": [
       "https://github.com/edgelesssys/contrast/security/advisories/GHSA-f5p4-p5q5-jv3h",
       "https://github.com/muhammad-usama-sardar/intra-handshake-fail"
@@ -6698,7 +6696,6 @@
   },
   {
     "cve": "CVE-2026-100835",
-    "desc": "Early Attestation Considered Very Harmful (CVE-2026-100833 of CVSS 9.6, CVE-2026-108265 of CVSS 9.1, CVE-2026-108266 of CVSS 9.1, CVE-2026-108267 of CVSS 9.1, CVE-2026-108268 of CVSS 9.1, CVE-2026-108269 of CVSS 9.1, CVE-2026-100835 of CVSS 9.1, CVE-2026-92701 of CVSS 9.1, CVE-2026-92702 of CVSS 9.1, CVE-2026-33697 of CVSS 7.5, and more to come)",
     "poc": [
       "https://github.com/edgelesssys/contrast/security/advisories/GHSA-f5p4-p5q5-jv3h",
       "https://github.com/muhammad-usama-sardar/intra-handshake-fail",
@@ -8153,7 +8150,7 @@
   },
   {
     "cve": "CVE-2026-101107",
-    "desc": "ソフトバンク Airターミナル6(A775)におけるCVE-2026-101107のPoC",
+    "desc": "Airターミナル6 CVE-2026-101107のPoC＆解析メモ",
     "poc": [
       "https://github.com/code-raisan/CVE-2026-101107-PoC-SBA6RCE-SAFETY",
       "https://github.com/ogatomo21/CVE-2026-101107"
@@ -27165,9 +27162,6 @@
   },
   {
     "cve": "CVE-2026-105101",
-    "poc": [
-      "https://github.com/BlackHatExploitation/uz801-backdoor-research"
-    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/6949eeb534650731e2da720d641defc030826612/2026/CVE-2026-105101/vulnerable-app/app.py",
       "https://github.com/fankh/vulnerability-poc/blob/6949eeb534650731e2da720d641defc030826612/2026/CVE-2026-105101/poc.py",
@@ -27183,9 +27177,6 @@
   },
   {
     "cve": "CVE-2026-105102",
-    "poc": [
-      "https://github.com/BlackHatExploitation/bdcom-router-vulns"
-    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/6949eeb534650731e2da720d641defc030826612/2026/CVE-2026-105102/poc.py",
       "https://github.com/fankh/vulnerability-poc/blob/6949eeb534650731e2da720d641defc030826612/2026/CVE-2026-105102/vulnerable-app/README.md",
@@ -27201,9 +27192,6 @@
   },
   {
     "cve": "CVE-2026-105103",
-    "poc": [
-      "https://github.com/BlackHatExploitation/uz801-backdoor-research"
-    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/6949eeb534650731e2da720d641defc030826612/2026/CVE-2026-105103/vulnerable-app/README.md",
       "https://github.com/fankh/vulnerability-poc/blob/6949eeb534650731e2da720d641defc030826612/2026/CVE-2026-105103/docker-compose.yml",
@@ -27219,9 +27207,6 @@
   },
   {
     "cve": "CVE-2026-105104",
-    "poc": [
-      "https://github.com/BlackHatExploitation/uz801-backdoor-research"
-    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/6949eeb534650731e2da720d641defc030826612/2026/CVE-2026-105104/patched-app/README.md",
       "https://github.com/fankh/vulnerability-poc/blob/6949eeb534650731e2da720d641defc030826612/2026/CVE-2026-105104/patched-app/app.py",
@@ -27272,12 +27257,6 @@
     ]
   },
   {
-    "cve": "CVE-2026-105108",
-    "poc": [
-      "https://github.com/BlackHatExploitation/bdcom-router-vulns"
-    ]
-  },
-  {
     "cve": "CVE-2026-10511",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/6ff1d92f339e89d8e8d95b54fd5eb033f35c9aac/nuclei-templates/2026/CVE-2026-10511-jupiterx_core-7736342c-21e8-42e6-8af8-31c69ff7781e.yaml"
@@ -27285,9 +27264,6 @@
   },
   {
     "cve": "CVE-2026-105110",
-    "poc": [
-      "https://github.com/BlackHatExploitation/innbox_root"
-    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/6949eeb534650731e2da720d641defc030826612/2026/CVE-2026-105110/patched-app/app.py",
       "https://github.com/fankh/vulnerability-poc/blob/6949eeb534650731e2da720d641defc030826612/2026/CVE-2026-105110/patched-app/requirements.txt",
@@ -41028,7 +41004,6 @@
   },
   {
     "cve": "CVE-2026-108265",
-    "desc": "Early Attestation Considered Very Harmful (CVE-2026-100833 of CVSS 9.6, CVE-2026-108265 of CVSS 9.1, CVE-2026-108266 of CVSS 9.1, CVE-2026-108267 of CVSS 9.1, CVE-2026-108268 of CVSS 9.1, CVE-2026-108269 of CVSS 9.1, CVE-2026-100835 of CVSS 9.1, CVE-2026-92701 of CVSS 9.1, CVE-2026-92702 of CVSS 9.1, CVE-2026-33697 of CVSS 7.5, and more to come)",
     "poc": [
       "https://github.com/Privasys/enclave-os-mini/commit/9f541c849ef733d2df2851a666f359d01dcdcb8e",
       "https://github.com/Privasys/enclave-os-mini/releases/tag/wasm-v0.40.0",
@@ -41038,7 +41013,6 @@
   },
   {
     "cve": "CVE-2026-108266",
-    "desc": "Early Attestation Considered Very Harmful (CVE-2026-100833 of CVSS 9.6, CVE-2026-108265 of CVSS 9.1, CVE-2026-108266 of CVSS 9.1, CVE-2026-108267 of CVSS 9.1, CVE-2026-108268 of CVSS 9.1, CVE-2026-108269 of CVSS 9.1, CVE-2026-100835 of CVSS 9.1, CVE-2026-92701 of CVSS 9.1, CVE-2026-92702 of CVSS 9.1, CVE-2026-33697 of CVSS 7.5, and more to come)",
     "poc": [
       "https://github.com/Privasys/rustls/commit/ab630583b58fee84260cbbfe2f4a8b45d8bde200",
       "https://github.com/Privasys/rustls/releases/tag/privasys-v0.8.1",
@@ -41048,7 +41022,6 @@
   },
   {
     "cve": "CVE-2026-108267",
-    "desc": "Early Attestation Considered Very Harmful (CVE-2026-100833 of CVSS 9.6, CVE-2026-108265 of CVSS 9.1, CVE-2026-108266 of CVSS 9.1, CVE-2026-108267 of CVSS 9.1, CVE-2026-108268 of CVSS 9.1, CVE-2026-108269 of CVSS 9.1, CVE-2026-100835 of CVSS 9.1, CVE-2026-92701 of CVSS 9.1, CVE-2026-92702 of CVSS 9.1, CVE-2026-33697 of CVSS 7.5, and more to come)",
     "poc": [
       "https://github.com/Privasys/go/commit/00a7d21ba53bba0ea09ac7a67eb2c6714e651700",
       "https://github.com/Privasys/go/releases/tag/privasys-v0.5.1-go1.26.5",
@@ -41058,7 +41031,6 @@
   },
   {
     "cve": "CVE-2026-108268",
-    "desc": "Early Attestation Considered Very Harmful (CVE-2026-100833 of CVSS 9.6, CVE-2026-108265 of CVSS 9.1, CVE-2026-108266 of CVSS 9.1, CVE-2026-108267 of CVSS 9.1, CVE-2026-108268 of CVSS 9.1, CVE-2026-108269 of CVSS 9.1, CVE-2026-100835 of CVSS 9.1, CVE-2026-92701 of CVSS 9.1, CVE-2026-92702 of CVSS 9.1, CVE-2026-33697 of CVSS 7.5, and more to come)",
     "poc": [
       "https://github.com/Privasys/enclave-os-virtual/commit/9a6be91e29f2b6738d0b77c33cd1ad5cd3d8a347",
       "https://github.com/Privasys/enclave-os-virtual/releases/tag/tdx-gpu-v0.6.27",
@@ -41069,7 +41041,6 @@
   },
   {
     "cve": "CVE-2026-108269",
-    "desc": "Early Attestation Considered Very Harmful (CVE-2026-100833 of CVSS 9.6, CVE-2026-108265 of CVSS 9.1, CVE-2026-108266 of CVSS 9.1, CVE-2026-108267 of CVSS 9.1, CVE-2026-108268 of CVSS 9.1, CVE-2026-108269 of CVSS 9.1, CVE-2026-100835 of CVSS 9.1, CVE-2026-92701 of CVSS 9.1, CVE-2026-92702 of CVSS 9.1, CVE-2026-33697 of CVSS 7.5, and more to come)",
     "poc": [
       "https://github.com/Privasys/ra-tls-clients/commit/b8de9bcadd0f81ca8882d15095fc0d9c50e40148",
       "https://github.com/Privasys/ra-tls-clients/releases/tag/v0.5.0",
@@ -43879,12 +43850,6 @@
     "cve": "CVE-2026-108801",
     "poc": [
       "https://gist.github.com/stoic-crawler/db2649f1df9c4b8a231122eafc92fc9d"
-    ]
-  },
-  {
-    "cve": "CVE-2026-108802",
-    "poc": [
-      "https://github.com/Bob-wentao/security-report-for-ruoyi-dictionary-preview-stored-xss"
     ]
   },
   {
@@ -47948,7 +47913,6 @@
   },
   {
     "cve": "CVE-2026-10961",
-    "desc": "PHP2Shell (CVE-2026-109618 / CVE-2026-109619) Docker lab and PoC. Use-After-Free in PHP's session.upload_progress.",
     "poc": [
       "https://issues.chromium.org/issues/508281950",
       "https://github.com/0k1dok1/CVE-2026-109618-CHECK",
@@ -48971,7 +48935,7 @@
       "https://github.com/segfo/php2shell-poc",
       "https://github.com/seguridadentrerios/CVE-2026-109618-CVE-2026-109619",
       "https://github.com/semihyesilyurt/CVE-2026-109618-PoC",
-      "https://github.com/Senturkselim/Am-I-Infected",
+      "https://github.com/Senturkselim/am-i-infected",
       "https://github.com/seppegadeyne/php2shell-runcloud-builds",
       "https://github.com/serkanburat/php74-patched-windows",
       "https://github.com/Shadow-Pixxxel/php-advanced-hunting",
@@ -49030,7 +48994,7 @@
       "https://github.com/swap18plus/php2shell_CVE-2026-109618-and-CVE-2026-109619",
       "https://github.com/sweetpotatohack/CVE-2026-109618",
       "https://github.com/swguan325/php80-scl-el7-rebuild",
-      "https://github.com/SwordSec/php2shell-guard",
+      "https://github.com/Swordsec/php2shell-guard",
       "https://github.com/sxyrxyy/php2shell-cve-2026-109618-check",
       "https://github.com/syhunt/php2shell-protection",
       "https://github.com/syrex1013/CVE-2026-109618",
@@ -49842,7 +49806,7 @@
       "https://github.com/securin-public/php2shell-checker",
       "https://github.com/segfo/php2shell-poc",
       "https://github.com/seguridadentrerios/CVE-2026-109618-CVE-2026-109619",
-      "https://github.com/Senturkselim/Am-I-Infected",
+      "https://github.com/Senturkselim/am-i-infected",
       "https://github.com/serkanburat/php74-patched-windows",
       "https://github.com/Shadow-Pixxxel/php-advanced-hunting",
       "https://github.com/shadowofleaf96/php2shell-php7-mitigation-kit",
@@ -49885,7 +49849,7 @@
       "https://github.com/swap18plus/php2shell_CVE-2026-109618-and-CVE-2026-109619",
       "https://github.com/sweetpotatohack/CVE-2026-109619",
       "https://github.com/swguan325/php80-scl-el7-rebuild",
-      "https://github.com/SwordSec/php2shell-guard",
+      "https://github.com/Swordsec/php2shell-guard",
       "https://github.com/sxyrxyy/php2shell-cve-2026-109618-check",
       "https://github.com/syhunt/php2shell-protection",
       "https://github.com/syrex1013/CVE-2026-109619",
@@ -64046,7 +64010,6 @@
       "https://datatracker.ietf.org/doc/draft-intra-handshake-fail/",
       "https://www.vulncheck.com/advisories/ccc-attestation-sig-attested-tls-poc-through-commit-731ca82-attestation-relay-attack",
       "https://github.com/CCC-Attestation/attested-tls-poc/pull/58",
-      "https://github.com/CCC-Attestation/attested-tls-poc",
       "https://github.com/muhammad-usama-sardar/intra-handshake.fail"
     ]
   },
@@ -74114,7 +74077,7 @@
   },
   {
     "cve": "CVE-2026-114938",
-    "desc": "Spring Boot starter on Amazon Corretto 21 patched against Java4Shell (CVE-2026-114938)",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500, CVE-2026-134401, CVE-2026-132825, CVE-2026-114938, CVE-2026-104007",
     "poc": [
       "https://github.com/Azure/azure-functions-java-worker/issues/909",
       "https://vulncheck.com/xdb/c18cf026c48e",
@@ -76190,7 +76153,7 @@
   },
   {
     "cve": "CVE-2026-115560",
-    "desc": "Universal PHP security scanner \u0026 native EOL patches (PHP 5.2–8.1) for CVE-2026-109618, CVE-2026-109619 \u0026 CVE-2026-115560 across FastPanel, cPanel, Plesk, aaPanel, ISPmanager, DirectAdmin \u0026 System PHP.",
+    "desc": "PHP 5.6.40 RPM packages with security backports addressing 12 CVEs for EL6 (RHEL/CentOS 6) and EL7 (RHEL/CentOS 7), based on Remi Collet's PHP 5.6 security backports and additional security patches.",
     "poc": [
       "https://github.com/aarsaputra/php2shell/commit/9d0adfddf79eba9b2557a82d4d4fa84f1a7f3c34",
       "https://github.com/andycungkrinx91/php-patch-collection/commit/650660913ed433c38f37a03b9558c0f062ab75b5",
@@ -97793,8 +97756,7 @@
     "cve": "CVE-2026-120597",
     "desc": "Welcart e-Commerce Plugin up to 2.12.6 contains a stored XSS caused by improper escaping of the ResponseCd argument in ESCOTT_MAIN::error_page_message, letting remote attackers execute scripts, exploit requires crafted input.",
     "poc": [
-      "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2026/CVE-2026-120597.yaml",
-      "https://github.com/bevennyamande/welcart-poc"
+      "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2026/CVE-2026-120597.yaml"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-120597.yaml"
@@ -114247,7 +114209,6 @@
   },
   {
     "cve": "CVE-2026-124851",
-    "desc": "Tracking the Zstandard CVE-2026-124851 streaming decoder information leak",
     "poc": [
       "https://cert-portal.siemens.com/productcert/html/ssa-457936.html",
       "https://github.com/suominen/CVE-2026-124851"
@@ -130040,7 +130001,6 @@
     "poc": [
       "https://github.com/ionut-arm/mbedtls/blob/f4ac7593826a506fc509c83cad73786acab1d442/library/ssl_tls13_generic.c#L430-L436",
       "https://www.vulncheck.com/advisories/ccc-attestation-sig-attested-tls-poc-through-commit-731ca82-toctou-via-handshake-only-attestation",
-      "https://github.com/CCC-Attestation/attested-tls-poc",
       "https://github.com/CCC-Attestation/formal-spec-id-crisis"
     ]
   },
@@ -131668,14 +131628,12 @@
   {
     "cve": "CVE-2026-129357",
     "poc": [
-      "https://github.com/aymencdm/magma_pocs/blob/main/01-rbac-poc.sh",
       "https://github.com/googlesky/CVE-2026-129357"
     ]
   },
   {
     "cve": "CVE-2026-129358",
     "poc": [
-      "https://github.com/aymencdm/magma_pocs/blob/main/01-rbac-poc.sh",
       "https://github.com/googlesky/CVE-2026-129358"
     ]
   },
@@ -253125,7 +253083,6 @@
   },
   {
     "cve": "CVE-2026-2406",
-    "desc": "CVE-2026-24061's poc : a critical authentication bypass in telnetd leading to RCE as root Affects systems with telnetd versions containing the vulnerability from 2015 onwards.",
     "poc": [
       "https://github.com/0p5cur/CVE-2026-24061-POC",
       "https://github.com/0x7556/CVE-2026-24061",
@@ -284400,7 +284357,6 @@
   },
   {
     "cve": "CVE-2026-3143",
-    "desc": " Logic bug in the kernel's authencesn cryptographic template that escalate privilege",
     "poc": [
       "https://github.com/0xN7y/CVE-2026-31431",
       "https://github.com/361way/CVE-2026-31431",
@@ -292060,7 +292016,6 @@
   },
   {
     "cve": "CVE-2026-32746",
-    "desc": "scanner/exploiter CVE-2026-24061 \u0026 CVE-2026-32746",
     "poc": [
       "https://packetstorm.news/files/id/220575",
       "https://packetstorm.news/files/id/217407",
@@ -298504,7 +298459,6 @@
   },
   {
     "cve": "CVE-2026-33697",
-    "desc": "Early Attestation Considered Very Harmful (CVE-2026-100833 of CVSS 9.6, CVE-2026-108265 of CVSS 9.1, CVE-2026-108266 of CVSS 9.1, CVE-2026-108267 of CVSS 9.1, CVE-2026-108268 of CVSS 9.1, CVE-2026-108269 of CVSS 9.1, CVE-2026-100835 of CVSS 9.1, CVE-2026-92701 of CVSS 9.1, CVE-2026-92702 of CVSS 9.1, CVE-2026-33697 of CVSS 7.5, and more to come)",
     "poc": [
       "https://github.com/muhammad-usama-sardar/intra-handshake-fail",
       "https://github.com/pduggusa/dugganusa-ietf",
@@ -335915,7 +335869,6 @@
   },
   {
     "cve": "CVE-2026-43502",
-    "desc": "Tracking PinTheft (CVE-2026-43494, CVE-2026-43502), the RDS zerocopy double-free privilege escalation",
     "poc": [
       "https://cert-portal.siemens.com/productcert/html/ssa-784472.html",
       "https://github.com/NebuSec/CyberMeowfia/tree/main/security-research/Linux-CVE-2026-43502-openSUSE-6.4.0-150600",
@@ -376200,7 +376153,6 @@
   },
   {
     "cve": "CVE-2026-53266",
-    "desc": "Emergency Zero-Downtime Linux Kernel Defense \u0026 Attack-Surface Disarmer. Active hotpatching for CVE-2026-143466 (Use-After-Rebirth), CVE-2026-98432 (MPTCP RCE), CVE-2024-1086, CVE-2026-53266 \u0026 Seccomp sandboxing.",
     "poc": [
       "https://github.com/mc493/kshield",
       "https://github.com/mc493/linux-kernel-zero-day-mitigation-zero-downtime-kernel-defense-",
@@ -440084,8 +440036,7 @@
   {
     "cve": "CVE-2026-64845",
     "poc": [
-      "https://github.com/kubesphere/kubesphere/issues/6660",
-      "https://github.com/ashikmd7/kubeSphere/blob/main/CertificateSigningRequest%20Controller%20Authorization%20Bypass/README.md"
+      "https://github.com/kubesphere/kubesphere/issues/6660"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/6949eeb534650731e2da720d641defc030826612/2026/CVE-2026-64845/vulnerable-app/app.py",
@@ -445964,7 +445915,6 @@
     "poc": [
       "https://x.com/Fried_rice/status/2080059356322918777",
       "https://github.com/redis/redis/pull/15081",
-      "https://github.com/berabuddies/redis-poc",
       "https://github.com/redis/redis/security/advisories/GHSA-hgj8-vff2-7cjf",
       "https://github.com/Ssss4562/redis-strike"
     ]
@@ -461738,7 +461688,6 @@
   {
     "cve": "CVE-2026-71208",
     "poc": [
-      "https://github.com/ashikmd7/kubeSphere/blob/main/CertificateSigningRequest%20Controller%20Authorization%20Bypass/README.md",
       "https://github.com/kubesphere/kubesphere"
     ]
   },
@@ -472805,8 +472754,7 @@
   {
     "cve": "CVE-2026-73517",
     "poc": [
-      "https://github.com/kubesphere/kubesphere/issues/6661",
-      "https://github.com/ashikmd7/kubeSphere/blob/main/CertificateSigningRequest%20Controller%20Authorization%20Bypass/README.md"
+      "https://github.com/kubesphere/kubesphere/issues/6661"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/6949eeb534650731e2da720d641defc030826612/2026/CVE-2026-73517/vulnerable-app/app.py",
@@ -519383,7 +519331,6 @@
   },
   {
     "cve": "CVE-2026-8501",
-    "desc": "BYOVD research use cases featuring vulnerable driver discovery and reverse engineering methodology.  (CVE-2025-52915,  CVE-2025-1055, CVE-2026-3609, CVE-2026-8501).",
     "poc": [
       "https://github.com/BlackSnufkin/BYOVD"
     ]
@@ -538385,21 +538332,9 @@
     ]
   },
   {
-    "cve": "CVE-2026-89009",
-    "poc": [
-      "https://github.com/camdsmith/wavlink-sync_server-rce/blob/main/README.md"
-    ]
-  },
-  {
     "cve": "CVE-2026-8901",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/6ff1d92f339e89d8e8d95b54fd5eb033f35c9aac/nuclei-templates/2026/CVE-2026-8901-crm_integration_freshworks_any_form-a4c8cf71-e9b0-4241-b975-f52aeb823318.yaml"
-    ]
-  },
-  {
-    "cve": "CVE-2026-89010",
-    "poc": [
-      "https://github.com/camdsmith/wavlink-sync_server-rce/blob/main/README.md"
     ]
   },
   {
@@ -540613,12 +540548,6 @@
     ]
   },
   {
-    "cve": "CVE-2026-90490",
-    "poc": [
-      "https://github.com/ArrestX/vhr-advisories/blob/main/poc/VHR-VULN-006/YAKIT-PoC.md"
-    ]
-  },
-  {
     "cve": "CVE-2026-90491",
     "poc": [
       "https://github.com/LeoWSY-hashblue/cve-electron-2/blob/master/nerimity-desktop/cve.md"
@@ -540637,16 +540566,9 @@
     ]
   },
   {
-    "cve": "CVE-2026-90498",
-    "poc": [
-      "https://github.com/ArrestX/vhr-advisories/blob/main/poc/VHR-VULN-006/YAKIT-PoC.md"
-    ]
-  },
-  {
     "cve": "CVE-2026-90499",
     "poc": [
-      "https://vuldb.com/submit/892901",
-      "https://github.com/ArrestX/vhr-advisories/blob/main/poc/VHR-VULN-006/YAKIT-PoC.md"
+      "https://vuldb.com/submit/892901"
     ]
   },
   {
@@ -540656,16 +540578,9 @@
     ]
   },
   {
-    "cve": "CVE-2026-90500",
-    "poc": [
-      "https://github.com/ArrestX/vhr-advisories/blob/main/poc/VHR-VULN-006/YAKIT-PoC.md"
-    ]
-  },
-  {
     "cve": "CVE-2026-90501",
     "poc": [
-      "https://vuldb.com/cve/CVE-2026-90501",
-      "https://github.com/ArrestX/vhr-advisories/blob/main/poc/VHR-VULN-006/YAKIT-PoC.md"
+      "https://vuldb.com/cve/CVE-2026-90501"
     ]
   },
   {
@@ -552389,7 +552304,6 @@
   },
   {
     "cve": "CVE-2026-92701",
-    "desc": "Early Attestation Considered Very Harmful (CVE-2026-100833 of CVSS 9.6, CVE-2026-108265 of CVSS 9.1, CVE-2026-108266 of CVSS 9.1, CVE-2026-108267 of CVSS 9.1, CVE-2026-108268 of CVSS 9.1, CVE-2026-108269 of CVSS 9.1, CVE-2026-100835 of CVSS 9.1, CVE-2026-92701 of CVSS 9.1, CVE-2026-92702 of CVSS 9.1, CVE-2026-33697 of CVSS 7.5, and more to come)",
     "poc": [
       "https://github.com/ultravioletrs/cocos/releases/tag/v0.9.0",
       "https://github.com/muhammad-usama-sardar/intra-handshake-fail",
@@ -552398,7 +552312,6 @@
   },
   {
     "cve": "CVE-2026-92702",
-    "desc": "Early Attestation Considered Very Harmful (CVE-2026-100833 of CVSS 9.6, CVE-2026-108265 of CVSS 9.1, CVE-2026-108266 of CVSS 9.1, CVE-2026-108267 of CVSS 9.1, CVE-2026-108268 of CVSS 9.1, CVE-2026-108269 of CVSS 9.1, CVE-2026-100835 of CVSS 9.1, CVE-2026-92701 of CVSS 9.1, CVE-2026-92702 of CVSS 9.1, CVE-2026-33697 of CVSS 7.5, and more to come)",
     "poc": [
       "https://github.com/ultravioletrs/cocos/commit/80bf813c48300f02259b338b91f844c71be582ea",
       "https://github.com/ultravioletrs/cocos/pull/582",
@@ -570859,7 +570772,7 @@
   },
   {
     "cve": "CVE-2026-98499",
-    "desc": "基于 CVE-2026-99491 / CVE-2026-98499 的 Android 免解锁临时 root 实现：设备端 boot.img 标定引擎、执行后端与 Compose 界面",
+    "desc": "Root en memoria y auto-root para Samsung Galaxy S21 FE 5G (SM-G990U3) con Android 16 / One UI 8 y kernel 5.4: CVE-2026-98499 + CVE-2026-99491 + KDP, Knox 0x0 y bootloader bloqueado. Writeup técnico en español y fuentes sanitizadas.",
     "poc": [
       "https://packetstorm.news/files/id/239190",
       "https://packetstorm.news/files/id/239189",
@@ -571392,7 +571305,7 @@
   },
   {
     "cve": "CVE-2026-99491",
-    "desc": "基于 CVE-2026-99491 / CVE-2026-98499 的 Android 免解锁临时 root 实现：设备端 boot.img 标定引擎、执行后端与 Compose 界面",
+    "desc": "uses cve-2026-99491",
     "poc": [
       "https://github.com/aapplle/uhidroot",
       "https://github.com/aeroheaven/cve-2026-99491-kernel-elevate",

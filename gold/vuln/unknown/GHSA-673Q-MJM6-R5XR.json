@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-673Q-MJM6-R5XR",
-  "content_hash": "72ec3a140886ab6dba76b50c60aebf2042a8625c3f8e0cd99b0b5be9b99825f7",
+  "content_hash": "3de91b302a0ea9261d8f050be5ba229e6b23240219cb53fc960e6eed86699c08",
   "ids": {
     "ghsa": [
       "GHSA-673Q-MJM6-R5XR"
@@ -85,14 +85,11 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
-      "evidence_level": "heuristic",
-      "scope": "vuln-specific",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "label_basis": "显式声明 exploit + 可执行入口 python ",
+      "label_rule": "R-REPO-EXPLOIT",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "unknown_reason": "conflict"
     },
     {
       "aid": "repo:github.com/rudsarkar/ghsa-673q-mjm6-r5xr",
