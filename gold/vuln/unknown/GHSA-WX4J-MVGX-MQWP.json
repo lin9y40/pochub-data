@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-WX4J-MVGX-MQWP",
-  "content_hash": "30511e91a17ce122e5b73c6002bfd39bd5d8387b83de1608f7d1a403c97a019e",
+  "content_hash": "3c6d6ea3cfe9c61836bf1a292adeef64632455bdb921fb958d433c3309245df6",
   "ids": {
     "ghsa": [
       "GHSA-WX4J-MVGX-MQWP"
@@ -85,14 +85,12 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
-      "evidence_level": "heuristic",
-      "scope": "vuln-specific",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "label_basis": "命中工具词 detection",
+      "label_rule": "R-REPO-TOOL",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "tool_kind": "scanner",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-W8HW-W9FX-J79W",
-  "content_hash": "d4e2a029ce7f9b089757db388d0fdcaa1a0bbfe37844147adedb68e9b7e2a6e5",
+  "content_hash": "8fdab624194ee8cc02c774ebb65e85aeb30a720c7515ed631f118f4d7fcec370",
   "ids": {
     "ghsa": [
       "GHSA-W8HW-W9FX-J79W"
@@ -49,7 +49,7 @@
       "weaponized_ready": false
     },
     "risk": {
-      "destructive": 1,
+      "destructive": 2,
       "safe-to-run": 1,
       "suspicious": 1
     },
@@ -252,6 +252,9 @@
         "relation": [
           "exploits"
         ],
+        "risk": [
+          "destructive"
+        ],
         "repro": {
           "env_available": false,
           "has_docker": false,
@@ -264,17 +267,16 @@
       "relation": "exploits",
       "link_confidence": "unverified",
       "warnings": [
+        "destructive",
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
-      "evidence_level": "heuristic",
-      "scope": "generic",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "label_basis": "命中工具词 fingerprint",
+      "label_rule": "R-REPO-TOOL",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "tool_kind": "scanner",
+      "unknown_reason": "conflict"
     },
     {
       "aid": "repo:github.com/jakeloai/jlf-php2shell",
