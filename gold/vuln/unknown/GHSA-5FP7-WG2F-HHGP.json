@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-5FP7-WG2F-HHGP",
-  "content_hash": "ece4823ee293cea04f8a611acc68292b8b9c2c4c6823c1514a0f18d0a90ee7be",
+  "content_hash": "f0ec6e45d92a74edc64d5a4082fd7b0fd51b0224ffc32633fd914ae2c455c274",
   "ids": {
     "ghsa": [
       "GHSA-5FP7-WG2F-HHGP"
@@ -84,14 +84,14 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
+      "label_basis": "根目录无代码但有子目录，无法判定",
+      "label_rule": "R-REPO-CODE-UNKNOWN",
       "evidence_level": "heuristic",
-      "scope": "generic",
-      "unknown_reason": "pending_code_check",
+      "scope": "multi-vuln",
+      "unknown_reason": "code_unknown",
       "label_hint": "probable-poc",
       "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 proof-of-concept"
+      "label_hint_basis": "命中利用意图词 poc"
     }
   ],
   "repro": {
