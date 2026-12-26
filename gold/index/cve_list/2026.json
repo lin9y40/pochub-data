@@ -288,6 +288,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-0124",
+    "desc": "Pixel 8 Pro (husky) May-2025 anti-rollback (18D1:4F00 / header fail: bl1) software unbrick guide \u0026 safe wrapper scripts (CVE-2026-0124)",
+    "poc": [
+      "https://github.com/z905888415-beep/pixel8pro-arb-unbrick-guide"
+    ]
+  },
+  {
     "cve": "CVE-2026-01443",
     "poc": [
       "https://github.com/gduma-phData/patch-CVE-2026-01443"
@@ -8156,7 +8163,7 @@
   },
   {
     "cve": "CVE-2026-101107",
-    "desc": "Airターミナル6 CVE-2026-101107のPoC＆解析メモ",
+    "desc": "ソフトバンク Airターミナル6(A775)におけるCVE-2026-101107のPoC",
     "poc": [
       "https://github.com/code-raisan/CVE-2026-101107-PoC-SBA6RCE-SAFETY",
       "https://github.com/ogatomo21/CVE-2026-101107"
@@ -47834,6 +47841,7 @@
   },
   {
     "cve": "CVE-2026-10961",
+    "desc": "PHP2Shell (CVE-2026-109618 / CVE-2026-109619) Docker lab and PoC. Use-After-Free in PHP's session.upload_progress.",
     "poc": [
       "https://issues.chromium.org/issues/508281950",
       "https://github.com/0k1dok1/CVE-2026-109618-CHECK",
@@ -48857,7 +48865,7 @@
       "https://github.com/segfo/php2shell-poc",
       "https://github.com/seguridadentrerios/CVE-2026-109618-CVE-2026-109619",
       "https://github.com/semihyesilyurt/CVE-2026-109618-PoC",
-      "https://github.com/Senturkselim/am-i-infected",
+      "https://github.com/Senturkselim/Am-I-Infected",
       "https://github.com/seppegadeyne/php2shell-runcloud-builds",
       "https://github.com/serkanburat/php74-patched-windows",
       "https://github.com/Shadow-Pixxxel/php-advanced-hunting",
@@ -48916,7 +48924,7 @@
       "https://github.com/swap18plus/php2shell_CVE-2026-109618-and-CVE-2026-109619",
       "https://github.com/sweetpotatohack/CVE-2026-109618",
       "https://github.com/swguan325/php80-scl-el7-rebuild",
-      "https://github.com/Swordsec/php2shell-guard",
+      "https://github.com/SwordSec/php2shell-guard",
       "https://github.com/sxyrxyy/php2shell-cve-2026-109618-check",
       "https://github.com/syhunt/php2shell-protection",
       "https://github.com/syrex1013/CVE-2026-109618",
@@ -49729,7 +49737,7 @@
       "https://github.com/sedat0kara/php2shell-defense-toolkit",
       "https://github.com/segfo/php2shell-poc",
       "https://github.com/seguridadentrerios/CVE-2026-109618-CVE-2026-109619",
-      "https://github.com/Senturkselim/am-i-infected",
+      "https://github.com/Senturkselim/Am-I-Infected",
       "https://github.com/serkanburat/php74-patched-windows",
       "https://github.com/Shadow-Pixxxel/php-advanced-hunting",
       "https://github.com/shadowofleaf96/php2shell-php7-mitigation-kit",
@@ -49772,7 +49780,7 @@
       "https://github.com/swap18plus/php2shell_CVE-2026-109618-and-CVE-2026-109619",
       "https://github.com/sweetpotatohack/CVE-2026-109619",
       "https://github.com/swguan325/php80-scl-el7-rebuild",
-      "https://github.com/Swordsec/php2shell-guard",
+      "https://github.com/SwordSec/php2shell-guard",
       "https://github.com/sxyrxyy/php2shell-cve-2026-109618-check",
       "https://github.com/syhunt/php2shell-protection",
       "https://github.com/syrex1013/CVE-2026-109619",
@@ -63528,6 +63536,7 @@
   },
   {
     "cve": "CVE-2026-112325",
+    "desc": "NULL-Pointer Dereference in OpenThread mDNS RecordCache::Matches()",
     "poc": [
       "https://github.com/j0xh-sec/CVE-2026-112325"
     ]
@@ -64095,7 +64104,7 @@
   },
   {
     "cve": "CVE-2026-112477",
-    "desc": "ISRace - CVE-2026-112477 IOSurfaceRootUserClient registry UAF research and diagnostic app for iOS 27.0.1",
+    "desc": "iOS exploit execution log, targeting CVE-2026-112477; tested on iPadOS 27.0.1",
     "poc": [
       "https://packetstorm.news/files/id/237850",
       "https://packetstorm.news/files/id/237851",
@@ -64318,7 +64327,7 @@
   },
   {
     "cve": "CVE-2026-112705",
-    "desc": "0x1Break — iOS 27.0.1 security research (formerly ISRace): IOSurfaceRoot lifecycle race, AppleAVE2 CVE-2026-112705 reproduction, diagnostics and lab tooling",
+    "desc": "Crash-only public-API reproducer for CVE-2026-112705 in AVEVideoEncoder",
     "poc": [
       "https://packetstorm.news/files/id/237850",
       "https://packetstorm.news/files/id/238552",
@@ -73901,7 +73910,7 @@
   },
   {
     "cve": "CVE-2026-114938",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500, CVE-2026-134401, CVE-2026-132825, CVE-2026-114938, CVE-2026-104007",
+    "desc": "Spring Boot starter on Amazon Corretto 21 patched against Java4Shell (CVE-2026-114938)",
     "poc": [
       "https://github.com/Azure/azure-functions-java-worker/issues/909",
       "https://vulncheck.com/xdb/c18cf026c48e",
@@ -75971,7 +75980,7 @@
   },
   {
     "cve": "CVE-2026-115560",
-    "desc": "PHP 5.6.40 RPM packages with security backports addressing 12 CVEs for EL6 (RHEL/CentOS 6) and EL7 (RHEL/CentOS 7), based on Remi Collet's PHP 5.6 security backports and additional security patches.",
+    "desc": "Universal PHP security scanner \u0026 native EOL patches (PHP 5.2–8.1) for CVE-2026-109618, CVE-2026-109619 \u0026 CVE-2026-115560 across FastPanel, cPanel, Plesk, aaPanel, ISPmanager, DirectAdmin \u0026 System PHP.",
     "poc": [
       "https://github.com/aarsaputra/php2shell/commit/9d0adfddf79eba9b2557a82d4d4fa84f1a7f3c34",
       "https://github.com/andycungkrinx91/php-patch-collection/commit/650660913ed433c38f37a03b9558c0f062ab75b5",
@@ -181304,6 +181313,7 @@
       "https://github.com/eduxcode/nemesiis-lab",
       "https://github.com/elmatador27/cve-2026-142748-nemesiis-check",
       "https://github.com/emnsec/emn-iis-threat-scanner",
+      "https://github.com/estebanzarate/CVE-2026-142748-NemesIIS-ASP.NET-Unauthenticated-RCE",
       "https://github.com/ethoic-inc/nemesiis-image-check",
       "https://github.com/EynaExp/CVE-2026-142748-Nuclei-Template",
       "https://github.com/Eyoab79/Exploit-NemesIIS-CVE-2026-142748-Prevented-by-Cortex-XDR",
@@ -181464,6 +181474,7 @@
       "https://github.com/Secragon/iis2bleed-radar",
       "https://github.com/SecuritahGuy/IIS-Sentinel-CVE-2026-142748",
       "https://github.com/secuvera/security-tools",
+      "https://github.com/shakiba-cp/CVE-2026-142748",
       "https://github.com/shipbrew/nemesiis-triage",
       "https://github.com/shivabalaj/CVE-2026-142748",
       "https://github.com/shiyeshu/NemesIIS-CVE-2026-142748-GUI",
@@ -218392,8 +218403,9 @@
   },
   {
     "cve": "CVE-2026-160085",
-    "desc": "Security researcher.",
+    "desc": "pavanchow",
     "poc": [
+      "https://github.com/pavanchow/pavanchow",
       "https://github.com/pavanchow/pavanchow.github.io"
     ],
     "collections": [
@@ -218413,6 +218425,7 @@
     "cve": "CVE-2026-160086",
     "desc": "Detection rules and advisories from Medina Telemetry Systems, with rationale and test evidence",
     "poc": [
+      "https://github.com/ddukbg/devsecops.kr",
       "https://github.com/Medina-Telemetry-Systems/detections-public",
       "https://github.com/superslop/CVE-2026-160086"
     ],
@@ -218714,6 +218727,10 @@
   },
   {
     "cve": "CVE-2026-160203",
+    "desc": "RCE exploit for Project-Zomboid (CVE-2026-160203)",
+    "poc": [
+      "https://github.com/drbloop2000/Project-Zomboid-RCE"
+    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/cc64793e2d07db8de17e5300ca8a5184e54937ae/2026/CVE-2026-160203/poc.py",
       "https://github.com/fankh/vulnerability-poc/blob/cc64793e2d07db8de17e5300ca8a5184e54937ae/2026/CVE-2026-160203/vulnerable-app/README.md",
@@ -299072,6 +299089,7 @@
   },
   {
     "cve": "CVE-2026-33725",
+    "desc": "Exploit for CVE-2026-33725 - Remote Code Execution and Arbitrary File Read via H2 JDBC INIT Injection in EE Serialization Import",
     "poc": [
       "https://github.com/hakaioffsec/CVE-2026-33725",
       "https://github.com/metabase/metabase/security/advisories/GHSA-w73v-6p7p-fpfr"
@@ -335905,6 +335923,7 @@
       "https://github.com/ruik-tech/ghostlock-s25fe",
       "https://github.com/ruik-tech/Root-My-Galaxy",
       "https://github.com/saberafk/CarRoot-IMX8QM",
+      "https://github.com/sallybean/FireKernel",
       "https://github.com/saltlyfish666/magicpad3-root-research",
       "https://github.com/SammyEnigma/CVE-2026-43499-S26",
       "https://github.com/sarabpal-dev/IonStack-S22U",
@@ -375837,7 +375856,7 @@
   },
   {
     "cve": "CVE-2026-52910",
-    "desc": "CVE-2026-52910 - arm64 Linux kernel local privilege escalation",
+    "desc": "CVE-2026-52910 kernel crash PoC. screen goes off.",
     "poc": [
       "https://cert-portal.siemens.com/productcert/html/ssa-019113.html",
       "https://cert-portal.siemens.com/productcert/html/ssa-784472.html",
@@ -376412,6 +376431,7 @@
   },
   {
     "cve": "CVE-2026-53266",
+    "desc": "Emergency Zero-Downtime Linux Kernel Defense \u0026 Attack-Surface Disarmer. Active hotpatching for CVE-2026-143466 (Use-After-Rebirth), CVE-2026-98432 (MPTCP RCE), CVE-2024-1086, CVE-2026-53266 \u0026 Seccomp sandboxing.",
     "poc": [
       "https://github.com/mc493/kshield",
       "https://github.com/mc493/linux-kernel-zero-day-mitigation-zero-downtime-kernel-defense-",
@@ -519020,6 +519040,7 @@
   },
   {
     "cve": "CVE-2026-8501",
+    "desc": "BYOVD research use cases featuring vulnerable driver discovery and reverse engineering methodology.  (CVE-2025-52915,  CVE-2025-1055, CVE-2026-3609, CVE-2026-8501).",
     "poc": [
       "https://github.com/BlackSnufkin/BYOVD"
     ]
@@ -570225,7 +570246,7 @@
   },
   {
     "cve": "CVE-2026-98499",
-    "desc": "Root en memoria y auto-root para Samsung Galaxy S21 FE 5G (SM-G990U3) con Android 16 / One UI 8 y kernel 5.4: CVE-2026-98499 + CVE-2026-99491 + KDP, Knox 0x0 y bootloader bloqueado. Writeup técnico en español y fuentes sanitizadas.",
+    "desc": "基于 CVE-2026-99491 / CVE-2026-98499 的 Android 免解锁临时 root 实现：设备端 boot.img 标定引擎、执行后端与 Compose 界面",
     "poc": [
       "https://packetstorm.news/files/id/239190",
       "https://packetstorm.news/files/id/239189",
@@ -570749,6 +570770,7 @@
       "https://github.com/Aoki-Shinshi/CVE-2026-99490",
       "https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot",
       "https://github.com/AwesomeHyper/CVE-2026-99490",
+      "https://github.com/bili2233-bili/cve-2026-99490-shizuku-root",
       "https://github.com/carry1173567519/honor-ptp-rootone-three-channel",
       "https://github.com/fvhfn-ai/CVE-2026-99490-credload-route",
       "https://github.com/lcx266/xiaojing-root",
@@ -570759,7 +570781,7 @@
   },
   {
     "cve": "CVE-2026-99491",
-    "desc": "uses cve-2026-99491",
+    "desc": "基于 CVE-2026-99491 / CVE-2026-98499 的 Android 免解锁临时 root 实现：设备端 boot.img 标定引擎、执行后端与 Compose 界面",
     "poc": [
       "https://github.com/aapplle/uhidroot",
       "https://github.com/aeroheaven/cve-2026-99491-kernel-elevate",
