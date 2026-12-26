@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "RUSTSEC-2026-0305",
-  "content_hash": "186f3ff0e84cc8da8ef85c368b0898f478ae8d07e7c08899bd151327e8e40357",
+  "content_hash": "da34817724a3c246187d51935638a68b1fd163eb6a63fa904df08c7cabf3b209",
   "ids": {
     "osv": [
       "RUSTSEC-2026-0305"
@@ -85,14 +85,12 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
-      "evidence_level": "heuristic",
-      "scope": "vuln-specific",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "label_basis": "命中工具词 harness",
+      "label_rule": "R-REPO-TOOL",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "tool_kind": "toolkit",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {
