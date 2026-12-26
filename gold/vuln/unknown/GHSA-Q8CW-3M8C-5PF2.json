@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-Q8CW-3M8C-5PF2",
-  "content_hash": "552126733dff46fe77f0216a607a1f5aa28340dfaf96e2273264eb58d17c424b",
+  "content_hash": "b5a17b0937a2dfce596d1c92d5f453ef08ca86b4ce6a8b1b02ced17c6de10f79",
   "ids": {
     "ghsa": [
       "GHSA-Q8CW-3M8C-5PF2"
@@ -84,14 +84,14 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
+      "label_basis": "根目录无代码但有子目录，无法判定",
+      "label_rule": "R-REPO-CODE-UNKNOWN",
       "evidence_level": "heuristic",
-      "scope": "generic",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 poc"
+      "scope": "multi-vuln",
+      "unknown_reason": "code_unknown",
+      "label_hint": "probable-tool",
+      "label_hint_rule": "H-TOOL-WORD",
+      "label_hint_basis": "命中工具词 toolkit（framework）"
     }
   ],
   "repro": {

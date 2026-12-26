@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-6VHF-4WCM-2R83",
-  "content_hash": "5b90e97d6d2ed8c452805dd0800ca473af0497972be0c31103f9b38e3402fd63",
+  "content_hash": "d677beea8db2ff77f5df059f1ea0617e5f78ab8710ee34df7d77eed96c50035d",
   "ids": {
     "ghsa": [
       "GHSA-6VHF-4WCM-2R83"
@@ -11,15 +11,15 @@
   "poc_observed": "2026-12-24",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "unknown",
-    "maturity_level": -1,
+    "max_maturity": "writeup",
+    "maturity_level": 1,
     "max_label": "",
     "label_counts": {
       "unknown": 1
     },
     "max_label_actionable": "",
     "counts": {
-      "unknown": 1
+      "writeup": 1
     },
     "buckets": {
       "poc": 1
@@ -57,7 +57,7 @@
       "aid": "repo:github.com/squeeze440/gortex-poc",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "writeup",
       "form": "repo",
       "native_url": "https://github.com/squeeze440/gortex-PoC",
       "title": "gortex-PoC",
@@ -65,7 +65,7 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "writeup",
         "form": "repo",
         "relation": [
           "exploits"
@@ -84,14 +84,12 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
-      "evidence_level": "heuristic",
-      "scope": "generic",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 poc"
+      "label_basis": "命中工具词 indexer",
+      "label_rule": "R-REPO-TOOL",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "tool_kind": "aggregator",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {

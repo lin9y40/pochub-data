@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-5293-FCM6-FH8V",
-  "content_hash": "c1efc20f5fc9be9f0d91d5211a260972f707e2974725d2301ea063d207c96855",
+  "content_hash": "00ff14ea22228284eb17d888dc02c95eb2c8f389fea8799567928472c703a449",
   "ids": {
     "ghsa": [
       "GHSA-5293-FCM6-FH8V"
@@ -84,11 +84,11 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
+      "label_basis": "根目录无代码但有子目录，无法判定",
+      "label_rule": "R-REPO-CODE-UNKNOWN",
       "evidence_level": "heuristic",
-      "scope": "generic",
-      "unknown_reason": "pending_code_check",
+      "scope": "multi-vuln",
+      "unknown_reason": "code_unknown",
       "label_hint": "probable-poc",
       "label_hint_rule": "H-POC-WORD",
       "label_hint_basis": "命中利用意图词 poc"

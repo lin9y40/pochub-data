@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-5J8X-Q7Q6-58J5",
-  "content_hash": "74ae11357ef248c0ed0d23f25232f4a70642c6ad51bec21a0f13426648406150",
+  "content_hash": "b909409e813ac892e6d635b6e25c11b2686ca6eb6ca0f0a64c60fdd4769fb158",
   "ids": {
     "ghsa": [
       "GHSA-5J8X-Q7Q6-58J5"
@@ -84,14 +84,14 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
+      "label_basis": "根目录无代码但有子目录，无法判定",
+      "label_rule": "R-REPO-CODE-UNKNOWN",
       "evidence_level": "heuristic",
-      "scope": "generic",
-      "unknown_reason": "pending_code_check",
+      "scope": "multi-vuln",
+      "unknown_reason": "code_unknown",
       "label_hint": "probable-poc",
       "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 poc"
+      "label_hint_basis": "命中利用意图词 exploit"
     }
   ],
   "repro": {

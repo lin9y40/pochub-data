@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-XQC2-XF4C-X3H3",
-  "content_hash": "e39c599c5cff41ec5286b850d2ec74f1b5921ff6ab2f133764f7c6e63c0485e3",
+  "content_hash": "290a57463bf395f872ef80a45c5bc35e4ce060fdd9fbc22efa52d73ba54a14c0",
   "ids": {
     "ghsa": [
       "GHSA-XQC2-XF4C-X3H3"
@@ -19,8 +19,7 @@
     },
     "max_label_actionable": "",
     "counts": {
-      "poc": 1,
-      "unknown": 1
+      "poc": 2
     },
     "buckets": {
       "poc": 2
@@ -96,7 +95,7 @@
       "aid": "repo:github.com/tahucryptsi/poc-cve-2026-126187-rsc-usecache-rce",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "unknown",
+      "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/TahuCryptsi/poc-cve-2026-126187-rsc-usecache-rce",
       "title": "poc-cve-2026-126187-rsc-usecache-rce",
@@ -104,7 +103,7 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "unknown",
+        "maturity": "poc",
         "form": "repo",
         "relation": [
           "exploits"
@@ -123,14 +122,11 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
-      "evidence_level": "heuristic",
-      "scope": "generic",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 poc"
+      "label_basis": "显式声明 exploit + 可执行入口 python ",
+      "label_rule": "R-REPO-EXPLOIT",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {
