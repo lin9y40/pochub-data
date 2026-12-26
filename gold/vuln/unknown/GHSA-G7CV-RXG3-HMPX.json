@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-G7CV-RXG3-HMPX",
-  "content_hash": "c49fdf238ee1387438441abd2cc81ac75dac8e44ca6943d294823d4cfc95e6a0",
+  "content_hash": "91f03199bd44d25a40bc24a2197b17e05ee2533acc17f8434947d0c084d05e29",
   "ids": {
     "ghsa": [
       "GHSA-G7CV-RXG3-HMPX"
@@ -42,7 +42,7 @@
       "weaponized_ready": false
     },
     "risk": {
-      "destructive": 1
+      "destructive": 2
     },
     "sources": [
       "poc-in-github"
@@ -72,6 +72,9 @@
         "relation": [
           "exploits"
         ],
+        "risk": [
+          "destructive"
+        ],
         "repro": {
           "env_available": false,
           "has_docker": false,
@@ -84,17 +87,16 @@
       "relation": "exploits",
       "link_confidence": "unverified",
       "warnings": [
+        "destructive",
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
-      "evidence_level": "heuristic",
-      "scope": "generic",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "label_basis": "命中工具词 monitor",
+      "label_rule": "R-REPO-TOOL",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "tool_kind": "dashboard",
+      "unknown_reason": "conflict"
     },
     {
       "aid": "repo:github.com/yomisana/are-you-get-tanstack-attack",

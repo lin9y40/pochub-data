@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-G3GW-Q23R-PGQM",
-  "content_hash": "f29eb5a85dac80acbe99e865c659d2ee25afc699565e88f7d73852a52194236b",
+  "content_hash": "e6519203a0b14e0ad54d1aed0a0d4ac833c0239705fc27e6133c294d1e979808",
   "ids": {
     "ghsa": [
       "GHSA-G3GW-Q23R-PGQM"
@@ -85,14 +85,11 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
+      "label_basis": "无代码 + 有利用意图词 exploit",
+      "label_rule": "R-REPO-WRITEUP",
       "evidence_level": "heuristic",
-      "scope": "vuln-specific",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "scope": "multi-vuln",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {
