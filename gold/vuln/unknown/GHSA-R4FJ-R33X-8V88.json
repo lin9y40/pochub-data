@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-R4FJ-R33X-8V88",
-  "content_hash": "e1d8c9a7b99a7d599f4d69d240df9a75b2bc2bec9a76562c259cfbc7a9af1328",
+  "content_hash": "6ae044793c8beb3472ed3d8b1a99a9ba7b577b6331c797348cad494bcbe75614",
   "ids": {
     "ghsa": [
       "GHSA-R4FJ-R33X-8V88"
@@ -85,14 +85,12 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
-      "evidence_level": "heuristic",
-      "scope": "generic",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "label_basis": "命中工具词 harness",
+      "label_rule": "R-REPO-TOOL",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "tool_kind": "toolkit",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {
