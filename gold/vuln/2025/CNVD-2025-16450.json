@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2025-16450",
-  "content_hash": "5d612b9db981e929131fff0dad05b13a7d2cab1ac2d37d100629e9a9956833b6",
+  "content_hash": "7a0f5ecf6a8223d197ce4929a3ff2b3c9d3eb7f312193b804fdfd229bd074091",
   "ids": {
     "cnvd": [
       "CNVD-2025-16450"
@@ -85,14 +85,11 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
+      "label_basis": "无代码 + 有利用意图词 exploit",
+      "label_rule": "R-REPO-WRITEUP",
       "evidence_level": "heuristic",
-      "scope": "vuln-specific",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "scope": "multi-vuln",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {
