@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-H87R-5W74-QFM4",
-  "content_hash": "435cea3473c42b223260acdf2f09acc34b5559be6ca2c98bb5481cf23abb454d",
+  "content_hash": "dae80882c34efd92a63cd2d072dbd13f8d3abbb2967f6c1b7f0b865c546968cb",
   "ids": {
     "ghsa": [
       "GHSA-H87R-5W74-QFM4"
@@ -38,10 +38,12 @@
       "fix_available": false,
       "repro_ready": false,
       "scanner_rule": false,
-      "suspicious": false,
+      "suspicious": true,
       "weaponized_ready": false
     },
-    "risk": {},
+    "risk": {
+      "external-download": 1
+    },
     "sources": [
       "poc-in-github"
     ],
@@ -70,6 +72,9 @@
         "relation": [
           "exploits"
         ],
+        "risk": [
+          "external-download"
+        ],
         "repro": {
           "env_available": false,
           "has_docker": false,
@@ -82,17 +87,16 @@
       "relation": "exploits",
       "link_confidence": "unverified",
       "warnings": [
+        "external-download",
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
-      "evidence_level": "heuristic",
-      "scope": "generic",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "label_basis": "命中工具词 harness",
+      "label_rule": "R-REPO-TOOL",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "tool_kind": "toolkit",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {
