@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-4CX5-89VM-833X",
-  "content_hash": "02b3ea85678080ef5417bd08fb35129be686c0457d2bd00296b67de7233f91b3",
+  "content_hash": "8ef8474fc090cb8fda752071819886698f1989ca70a42b91fbd61e86b872de62",
   "ids": {
     "ghsa": [
       "GHSA-4CX5-89VM-833X"
@@ -85,14 +85,11 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
+      "label_basis": "无代码 + 有利用意图词 exploit",
+      "label_rule": "R-REPO-WRITEUP",
       "evidence_level": "heuristic",
-      "scope": "generic",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "scope": "multi-vuln",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {
