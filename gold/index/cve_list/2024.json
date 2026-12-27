@@ -11814,7 +11814,6 @@
   },
   {
     "cve": "CVE-2024-1086",
-    "desc": "HTB OneTwoSeven full walkthrough: deterministic creds, chroot symlink escape, rewrite-rule bypass RCE, CVE-2024-1086 to root",
     "poc": [
       "https://vulncheck.com/xdb/0a100c0c61b0",
       "https://vulncheck.com/xdb/478090f824f3",
@@ -39668,7 +39667,6 @@
   },
   {
     "cve": "CVE-2024-2024",
-    "desc": "CLI Tool to Check SSH Servers for Vulnerability to CVE-2024-6387",
     "poc": [
       "https://github.com/0nin0hanz0/CVE-2024-24919-PoC",
       "https://github.com/ambionics/cnext-exploits",
@@ -171254,7 +171252,6 @@
     "poc": [
       "https://blog.chebuya.com/posts/unauthenticated-remote-command-execution-on-byob/",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/39785.txt",
-      "https://github.com/chebuya/exploits/tree/main/BYOB-RCE",
       "https://github.com/malwaredllc/byob",
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
@@ -229056,7 +229053,7 @@
   },
   {
     "cve": "CVE-2024-6387",
-    "desc": "HASSH fingerprints for identifying OpenSSH servers potentially vulnerable to CVE-2024-6387 (regreSSHion).",
+    "desc": "SSH RCE PoC CVE-2024-6387",
     "poc": [
       "https://github.com/openela-main/openssh/commit/e1f438970e5a337a17070a637c1b9e19697cad09",
       "https://github.com/AlmaLinux/updates/issues/629",
