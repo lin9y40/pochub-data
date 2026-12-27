@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-2M67-WJPJ-XHG9",
-  "content_hash": "6959d6b85e85cebf87dfedc40ce9e71a14e0d1c82b0abb0924d492d8d2361e76",
+  "content_hash": "4f5298ac5e40f0f2d93c4fee08abcabf8b5f701e7b100b646b0eb8bef21f3d1e",
   "ids": {
     "ghsa": [
       "GHSA-2M67-WJPJ-XHG9"
@@ -85,14 +85,11 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
-      "evidence_level": "heuristic",
-      "scope": "generic",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "label_basis": "命中合集/教程词 guide",
+      "label_rule": "R-REPO-LIST",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {
