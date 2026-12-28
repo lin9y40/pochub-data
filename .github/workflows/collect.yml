@@ -53,7 +53,7 @@ jobs:
           done
           cp .runtime/pochub-linux-amd64 ./pochub
           chmod +x ./pochub
-          (cd .runtime && grep 'pochub-linux-amd64$' SHA256SUMS | sha256sum -c -)
+          (cd .runtime && tr -d '\r' < SHA256SUMS | grep 'pochub-linux-amd64$' | sha256sum -c -)
           ./pochub version
 
       - name: Checkout legacy Poc-Monitor data
