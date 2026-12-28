@@ -11,6 +11,10 @@ on:
         description: '只采集指定源（留空 = 全部已启用源）'
         required: false
         type: string
+  # workflow 自身变更时立即验证；数据文件提交不匹配 paths，不会形成循环。
+  push:
+    branches: [main]
+    paths: ['.github/workflows/collect.yml']
 
 permissions:
   contents: write
