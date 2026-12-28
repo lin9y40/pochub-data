@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-4HQ2-RPGC-R8R7",
-  "content_hash": "400cd5917139646aa416b8ad691346f0dbe49ef22743ef16e296f8baf870a267",
+  "content_hash": "be6e6b078af8fd0de986a9bd564b81b69c5a846e438af8595b3ce17e9f507260",
   "ids": {
     "ghsa": [
       "GHSA-4HQ2-RPGC-R8R7"
@@ -85,14 +85,12 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "legacy.refsource=github-poc（需 code check 终判）",
-      "label_rule": "R-LEG-04",
-      "evidence_level": "heuristic",
-      "scope": "generic",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 exploit"
+      "label_basis": "命中工具词 harness",
+      "label_rule": "R-REPO-TOOL",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "tool_kind": "toolkit",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {
