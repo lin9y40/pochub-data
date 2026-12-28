@@ -33,7 +33,7 @@ jobs:
       POCHUB_CODE_CHECK_BUDGET: '50'
     steps:
       - name: Checkout data
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           path: data
           fetch-depth: 1
@@ -69,7 +69,7 @@ jobs:
           fi
 
       - name: Restore source cache
-        uses: actions/cache@v4
+        uses: actions/cache@v5
         with:
           path: .cache
           key: pochub-cache-${{ runner.os }}-${{ hashFiles('data/state/**/*.json') }}
@@ -91,7 +91,7 @@ jobs:
       - name: Recheck pending code checks
         id: recheck
         continue-on-error: true
-        run: ./pochub recheck --data-dir data --budget 100
+        run: ./pochub recheck --data-dir data --budget 500
 
       - name: Discover PoCs for CVEs without one
         id: discover
