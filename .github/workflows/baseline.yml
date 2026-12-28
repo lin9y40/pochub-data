@@ -1,0 +1,115 @@
+name: baseline
+
+on:
+  workflow_dispatch:
+    inputs:
+      confirm:
+        description: '输入 baseline 以确认执行全量枚举（会重写整个数据仓）'
+        required: true
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  baseline:
+    if: ${{ !github.event.repository.private && inputs.confirm == 'baseline' }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 360
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      POCHUB_CODE_CHECK_BUDGET: '0'
+      POCHUB_BASELINE: '1'
+      POCHUB_OSV_BUDGET: '0'
+    steps:
+      - name: Checkout data
+        uses: actions/checkout@v4
+        with:
+          path: data
+          fetch-depth: 1
+
+      - name: Download tested runtime and config
+        run: |
+          set -euo pipefail
+          mkdir -p .runtime config
+          base="https://github.com/${{ github.repository }}/releases/latest/download"
+          for f in pochub-linux-amd64 SHA256SUMS; do
+            curl -fL --retry 3 --retry-delay 5 "$base/$f" -o ".runtime/$f"
+          done
+          for f in sources.yaml labels.yaml taxonomy.yaml; do
+            curl -fL --retry 3 --retry-delay 5 "$base/$f" -o "config/$f"
+          done
+          cp .runtime/pochub-linux-amd64 ./pochub
+          chmod +x ./pochub
+          (cd .runtime && grep 'pochub-linux-amd64$' SHA256SUMS | sha256sum -c -)
+          ./pochub version
+
+      - name: Checkout legacy Poc-Monitor data
+        run: git clone --depth 1 https://github.com/PocMonitorBot/Poc-Monitor-Data.git ../Poc-Monitor-Data
+
+      - name: Checkout legacy SploitScan data
+        run: git clone --depth 1 https://github.com/PocMonitorBot/SploitScanData.git ../SploitScanData
+
+      - name: Restore source cache
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: pochub-cache-${{ runner.os }}-${{ hashFiles('data/state/**/*.json') }}
+          restore-keys: |
+            pochub-cache-${{ runner.os }}-
+
+      - name: Collect into fresh directory
+        run: |
+          rm -rf data-new
+          mkdir -p data-new
+          ./pochub collect --all --keep-going \
+            --data-dir data-new --cache-dir .cache --config config/sources.yaml
+
+      - name: Complete OSV coverage after all link sources
+        run: |
+          ./pochub collect --source osv --keep-going \
+            --data-dir data-new --cache-dir .cache --config config/sources.yaml
+
+      - name: Build gold
+        run: ./pochub build --data-dir data-new
+
+      - name: Verify contracts and source coverage
+        run: ./pochub verify --data-dir data-new --require-all-sources --config config/sources.yaml
+
+      - name: Guard against empty baseline
+        run: |
+          n=$(find data-new/gold/vuln -name '*.json' 2>/dev/null | wc -l)
+          echo "基线 gold/vuln 文件数 = $n"
+          if [ "$n" -lt 1000 ]; then
+            echo "::error::基线仅产出 $n 个漏洞文件，拒绝替换现有数据仓"
+            exit 1
+          fi
+
+      - name: Replace data repo content
+        run: |
+          rsync -a --delete \
+            --exclude '.git' \
+            --exclude '.github/' \
+            --exclude 'docs/metrics/' \
+            data-new/ data/
+          rm -rf data-new
+
+      - name: Update metrics charts
+        run: ./pochub metrics --data-dir data --days 30
+
+      - name: Commit & push data
+        working-directory: data
+        run: |
+          git config user.name "pochub-bot"
+          git config user.email "pochub-bot@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "基线与现有数据一致，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore: pochub baseline $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push

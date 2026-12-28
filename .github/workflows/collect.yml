@@ -1,0 +1,137 @@
+name: collect
+
+# 在公共数据仓运行：私有源码只通过数据仓 Release 提供经过测试的二进制和配置。
+# 本文件不引用任何 PAT；GITHUB_TOKEN 是 GitHub 每个 job 自动签发的短期凭据。
+on:
+  schedule:
+    - cron: '7,27,47 * * * *'
+  workflow_dispatch:
+    inputs:
+      source:
+        description: '只采集指定源（留空 = 全部已启用源）'
+        required: false
+        type: string
+
+permissions:
+  contents: write
+
+concurrency:
+  group: collect
+  cancel-in-progress: false
+
+jobs:
+  collect:
+    # 仓库仍为私有时跳过，避免迁移期间与旧私有源码 workflow 双写。
+    if: ${{ !github.event.repository.private }}
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    env:
+      GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+      # 公共 workflow 使用短期 GITHUB_TOKEN，预算保守以避免耗尽其 API 配额。
+      POCHUB_CODE_CHECK_BUDGET: '50'
+    steps:
+      - name: Checkout data
+        uses: actions/checkout@v4
+        with:
+          path: data
+          fetch-depth: 1
+
+      - name: Download tested runtime and config
+        run: |
+          set -euo pipefail
+          mkdir -p .runtime config
+          base="https://github.com/${{ github.repository }}/releases/latest/download"
+          for f in pochub-linux-amd64 SHA256SUMS; do
+            curl -fL --retry 3 --retry-delay 5 "$base/$f" -o ".runtime/$f"
+          done
+          for f in sources.yaml labels.yaml taxonomy.yaml; do
+            curl -fL --retry 3 --retry-delay 5 "$base/$f" -o "config/$f"
+          done
+          cp .runtime/pochub-linux-amd64 ./pochub
+          chmod +x ./pochub
+          (cd .runtime && grep 'pochub-linux-amd64$' SHA256SUMS | sha256sum -c -)
+          ./pochub version
+
+      - name: Checkout legacy Poc-Monitor data
+        run: |
+          if [ ! -d ../Poc-Monitor-Data/.git ]; then
+            git clone --depth 1 https://github.com/PocMonitorBot/Poc-Monitor-Data.git \
+              ../Poc-Monitor-Data
+          fi
+
+      - name: Checkout legacy SploitScan data
+        run: |
+          if [ ! -d ../SploitScanData/cves ]; then
+            git clone --depth 1 https://github.com/PocMonitorBot/SploitScanData.git \
+              ../SploitScanData
+          fi
+
+      - name: Restore source cache
+        uses: actions/cache@v4
+        with:
+          path: .cache
+          key: pochub-cache-${{ runner.os }}-${{ hashFiles('data/state/**/*.json') }}
+          restore-keys: |
+            pochub-cache-${{ runner.os }}-
+
+      - name: Collect
+        id: collect
+        continue-on-error: true
+        run: |
+          if [ -n "${{ inputs.source }}" ]; then
+            ./pochub collect --source "${{ inputs.source }}" --keep-going \
+              --data-dir data --cache-dir .cache --config config/sources.yaml
+          else
+            ./pochub collect --all --keep-going \
+              --data-dir data --cache-dir .cache --config config/sources.yaml
+          fi
+
+      - name: Recheck pending code checks
+        id: recheck
+        continue-on-error: true
+        run: ./pochub recheck --data-dir data --budget 100
+
+      - name: Discover PoCs for CVEs without one
+        id: discover
+        continue-on-error: true
+        run: ./pochub discover --data-dir data --budget 50
+
+      - name: Build gold
+        run: ./pochub build --data-dir data
+
+      - name: Verify contracts
+        run: ./pochub verify --data-dir data
+
+      - name: Audit link integrity
+        run: ./pochub audit --data-dir data
+
+      - name: Update metrics charts
+        run: ./pochub metrics --data-dir data --days 30
+
+      - name: Guard against gold regression
+        run: |
+          n=$(find data/gold/vuln -name '*.json' 2>/dev/null | wc -l)
+          echo "gold/vuln 文件数 = $n"
+          if [ "$n" -lt 1000 ]; then
+            echo "::error::gold/vuln 仅 $n 个文件，拒绝提交以防数据回退"
+            exit 1
+          fi
+
+      - name: Commit & push data
+        working-directory: data
+        run: |
+          git config user.name "pochub-bot"
+          git config user.email "pochub-bot@users.noreply.github.com"
+          git add -A
+          if git diff --staged --quiet; then
+            echo "无变更，跳过提交"
+            exit 0
+          fi
+          git commit -m "chore: pochub collect $(date -u +%Y-%m-%dT%H:%M:%SZ)"
+          git push
+
+      - name: Fail job if any stage failed
+        if: steps.collect.outcome == 'failure' || steps.recheck.outcome == 'failure' || steps.discover.outcome == 'failure'
+        run: |
+          echo "::error::采集、复查或发现存在失败（已生成的数据已提交，请检查日志）"
+          exit 1
