@@ -1,0 +1,112 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-CJVR-JXP5-4P9X",
+  "content_hash": "4014a6155d50244e43c698335cc646fbfac5cbe492db1fabfecf1dad32e25bc8",
+  "ids": {
+    "ghsa": [
+      "GHSA-CJVR-JXP5-4P9X"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-28",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "writeup",
+    "maturity_level": 1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "writeup": 1
+    },
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {
+      "suspicious": 1
+    },
+    "sources": [
+      "poc-in-github"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-28"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "repo:github.com/saikiranjourney/saikiranjourney",
+      "kind": "repo",
+      "artifact_level": "repository",
+      "maturity": "writeup",
+      "form": "repo",
+      "native_url": "https://github.com/SaikiranJourney/SaikiranJourney",
+      "title": "SaikiranJourney",
+      "source": "poc-in-github",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "repo",
+        "relation": [
+          "exploits"
+        ],
+        "risk": [
+          "suspicious"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "unverified",
+      "released": "2026-12-28T17:33:14Z",
+      "pushed": "2026-12-28T17:39:35Z",
+      "evidence": "PoC-in-GitHub: name / description 正则命中",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "suspicious",
+        "code_audited=false"
+      ],
+      "label": "unknown",
+      "label_basis": "无代码且无利用意图词",
+      "label_rule": "R-REPO-REF",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "conflict"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 1
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

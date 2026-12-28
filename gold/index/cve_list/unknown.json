@@ -7,6 +7,7 @@
   },
   {
     "cve": "GHSA-2274-3HGR-WXV6",
+    "desc": "Kubernetes DaemonSet to detect and remediate CVE-2026-31431 (GHSA-2274-3hgr-wxv6) — algif_aead LPE via modprobe blacklist",
     "poc": [
       "https://github.com/boliu83/cve-2026-31431-algif-aead-remediator"
     ]
@@ -3207,6 +3208,13 @@
     "desc": "Keycloak contains an open redirect caused by improper validation of redirect URIs with wildcards, letting attackers controlling another path on the same server steal access tokens, exploit requires attacker control of another path.",
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-3872.yaml"
+    ]
+  },
+  {
+    "cve": "GHSA-CJVR-JXP5-4P9X",
+    "desc": "# Saikiran Chittiri Penetration Tester | Web, API \u0026 Mobile SecurityCPENT v2 · CEH Practical  ## Security Research- **CVE-2026-56286** (High, CVSS 4.0: 7.0): Account deletion without re-authentication in Capgo. Fixed in 12.128.2.  [Advisory](https://github.com/Cap-go/capgo.app/security/advisories/GHSA-cjvr-jxp5-4p9x)",
+    "poc": [
+      "https://github.com/SaikiranJourney/SaikiranJourney"
     ]
   },
   {
