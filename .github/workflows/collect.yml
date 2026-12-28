@@ -4,18 +4,14 @@ name: collect
 # 本文件不引用任何 PAT；GITHUB_TOKEN 是 GitHub 每个 job 自动签发的短期凭据。
 on:
   schedule:
-    # 公共化后原 7/27/47 多个槽位未注册；改为 11/31/51 强制重新登记并继续错峰。
-    - cron: '11,31,51 * * * *'
+    # 05:56 UTC 调度自验；验证后恢复常规错峰时刻。
+    - cron: '56 * * * *'
   workflow_dispatch:
     inputs:
       source:
         description: '只采集指定源（留空 = 全部已启用源）'
         required: false
         type: string
-  # workflow 自身变更时立即验证；数据文件提交不匹配 paths，不会形成循环。
-  push:
-    branches: [main]
-    paths: ['.github/workflows/collect.yml']
 
 permissions:
   contents: write
@@ -26,8 +22,6 @@ concurrency:
 
 jobs:
   collect:
-    # 仓库仍为私有时跳过，避免迁移期间与旧私有源码 workflow 双写。
-    if: ${{ !github.event.repository.private }}
     runs-on: ubuntu-latest
     timeout-minutes: 45
     env:
