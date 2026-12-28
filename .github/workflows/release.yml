@@ -36,7 +36,7 @@ jobs:
           fi
 
       - name: Checkout private source with read-only secret
-        uses: actions/checkout@v4
+        uses: actions/checkout@v6
         with:
           repository: lin9y40/pochub
           ref: ${{ inputs.source_ref }}
