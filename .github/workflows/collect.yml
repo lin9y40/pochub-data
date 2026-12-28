@@ -4,14 +4,17 @@ name: collect
 # 本文件不引用任何 PAT；GITHUB_TOKEN 是 GitHub 每个 job 自动签发的短期凭据。
 on:
   schedule:
-    # 06:02 UTC 调度自验；验证后恢复常规错峰时刻。
-    - cron: '2 * * * *'
+    - cron: '11,31,51 * * * *'
   workflow_dispatch:
     inputs:
       source:
         description: '只采集指定源（留空 = 全部已启用源）'
         required: false
         type: string
+  # workflow 自身变更时立即验证；数据文件提交不匹配 paths，不会形成循环。
+  push:
+    branches: [main]
+    paths: ['.github/workflows/collect.yml']
 
 permissions:
   contents: write
