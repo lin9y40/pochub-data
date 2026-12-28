@@ -4,8 +4,8 @@ name: collect
 # 本文件不引用任何 PAT；GITHUB_TOKEN 是 GitHub 每个 job 自动签发的短期凭据。
 on:
   schedule:
-    # 05:56 UTC 调度自验；验证后恢复常规错峰时刻。
-    - cron: '56 * * * *'
+    # 05:58 UTC 调度自验；验证后恢复常规错峰时刻。
+    - cron: '58 * * * *'
   workflow_dispatch:
     inputs:
       source:
