@@ -130,7 +130,25 @@ jobs:
             exit 0
           fi
           git commit -m "chore: pochub collect $(date -u +%Y-%m-%dT%H:%M:%SZ)"
-          git push
+          # 多触发源共享同一数据仓，checkout 后可能有另一轮已推送。
+          # 只允许有限 rebase 重试；冲突时停止，让下一轮基于最新 HEAD 重建，禁止强推。
+          pushed=false
+          for attempt in 1 2; do
+            if git push; then
+              pushed=true
+              break
+            fi
+            echo "::warning::push 被拒，尝试 rebase origin/main（第 $attempt 次）"
+            if ! git pull --rebase origin main; then
+              git rebase --abort || true
+              echo "::error::rebase 冲突，保留远端与本地证据，等待下一轮重建"
+              exit 1
+            fi
+          done
+          if [ "$pushed" != true ]; then
+            echo "::error::两次 push/rebase 后仍无法推送"
+            exit 1
+          fi
 
       - name: Fail job if any stage failed
         if: steps.collect.outcome == 'failure' || steps.recheck.outcome == 'failure' || steps.discover.outcome == 'failure'
