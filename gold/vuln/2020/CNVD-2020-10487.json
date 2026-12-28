@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2020-10487",
-  "content_hash": "b439e08a6f08089b3885b78f956a6e694b6ee7a734736ba8cb6efc110c9d6e48",
+  "content_hash": "861748d1a9eec4dd2649581fa82e9c5dd2a9d0fff6a2a93c4eccb0e5653eda87",
   "ids": {
     "cnvd": [
       "CNVD-2020-10487"
@@ -272,7 +272,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/lizhianyuguangming/TomcatScanPro",
-      "title": "TomcatScanPro",
+      "title": "lizhianyuguangming/TomcatScanPro exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -285,12 +285,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2024-08-29T06:38:16Z",
-      "pushed": "2026-06-16T13:16:53Z",
+      "released": "2024-08-29T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -347,7 +346,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 2
+    "artifacts_with_usage_doc": 1
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
