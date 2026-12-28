@@ -113199,7 +113199,8 @@
   {
     "cve": "CVE-2026-124499",
     "poc": [
-      "https://gist.github.com/Marsh232/6dd58742d417911fed6dd2c94c85378a"
+      "https://gist.github.com/Marsh232/6dd58742d417911fed6dd2c94c85378a",
+      "https://github.com/Marsh232/CVE-2026-124499"
     ]
   },
   {
@@ -113207,6 +113208,12 @@
     "poc": [
       "https://github.com/keichi/binary-parser/pull/283",
       "https://github.com/keichi/binary-parser"
+    ]
+  },
+  {
+    "cve": "CVE-2026-124500",
+    "poc": [
+      "https://github.com/Marsh232/CVE-2026-124500"
     ]
   },
   {
@@ -191745,6 +191752,7 @@
       "https://github.com/gracecondition/CVE-2026-145930-POC",
       "https://github.com/guanting112/ubuntu-dirty-wrap-fix",
       "https://github.com/HoneyWhiteCloud/DirtyWrap-Android",
+      "https://github.com/imzlh/CVE-2026-145930-PLQ110",
       "https://github.com/Koshmare-Blossom/DirtyWrap-go",
       "https://github.com/leon1006965/PuraRoot",
       "https://github.com/liamg/traitor",
@@ -220106,6 +220114,10 @@
   },
   {
     "cve": "CVE-2026-160414",
+    "desc": "CVE-2026-160414: OpenSign contact default password account takeover checker and confirmed PoC",
+    "poc": [
+      "https://github.com/Christbowel/CVE-2026-160414-POC"
+    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/aa2c85211604e0e41a6a8f5dfb37abd83f54bc84/2026/CVE-2026-160414/vulnerable-app/README.md",
       "https://github.com/fankh/vulnerability-poc/blob/aa2c85211604e0e41a6a8f5dfb37abd83f54bc84/2026/CVE-2026-160414/patched-app/requirements.txt",
@@ -220512,9 +220524,13 @@
   },
   {
     "cve": "CVE-2026-160591",
-    "desc": "CVE-2026-160591 (CVSS 8.5, CWE-78) — Vim is an open source, command line text editor.",
+    "desc": "CVE-2026-160591: Vim modeline key-code injection RCE — PoC and report",
     "poc": [
-      "https://github.com/superslop/CVE-2026-160591"
+      "https://github.com/evenomn/CVE-2026-160591",
+      "https://github.com/Nullbyte0x/CVE-2026-160591-WSL-PoC",
+      "https://github.com/rockmelodies/vim-modeline-rce-poc",
+      "https://github.com/superslop/CVE-2026-160591",
+      "https://github.com/YuzuSa1t/CVE-2026-160591-vim"
     ]
   },
   {
@@ -337608,6 +337624,7 @@
       "https://github.com/imeiplus/ghostlock-pfem10",
       "https://github.com/inforcqb-self/CVE-2026-43499-pja110",
       "https://github.com/Jamlee/oppo_r17pro_su",
+      "https://github.com/janewas/vivo-z3i-ghostlock-temproot",
       "https://github.com/jason5545/ghostlock-myron-tw",
       "https://github.com/jejhssy/redmi-k60-510-root",
       "https://github.com/JingMatrix/pixel-ksu-root",
@@ -337720,6 +337737,7 @@
       "https://github.com/SlightNeko/ghostlock-rothko",
       "https://github.com/snothin/ghostlock-s26",
       "https://github.com/SnowbakaQWQ/ghostlock-ares",
+      "https://github.com/sofa7320/CVE-2026-43499-for-nova6",
       "https://github.com/soralis0912/CVE-2026-43499-aristotle",
       "https://github.com/soralis0912/CVE-2026-43499-aristotle-apk",
       "https://github.com/soralis0912/CVE-2026-43499-pmg110-root",
@@ -351168,6 +351186,13 @@
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/52572"
+    ]
+  },
+  {
+    "cve": "CVE-2026-46315",
+    "desc": "CVE-2026-46315 io_uring WAITID stale cmd area info leak: POLL_ADD-\u003eWAITID leaks io_poll_wake (KASLR slide) + io_kiocb heap pointer, SPLICE fixed-\u003eWAITID leaks io_rsrc_node, docs and evidence (Android arm64).",
+    "poc": [
+      "https://github.com/AwesomeHyper/CVE-2026-46315"
     ]
   },
   {
@@ -369316,10 +369341,12 @@
   },
   {
     "cve": "CVE-2026-50023",
+    "desc": "Filename sanitizer allowlist bypass via m3u8 subtitle track injection in yt-dlp",
     "poc": [
       "https://github.com/yt-dlp/yt-dlp/commit/e578e265f7c6ca94a74b30e0d8d6196a4d19fb6a",
       "https://github.com/yt-dlp/yt-dlp-nightly-builds/releases/tag/2026.06.09.230517",
       "https://github.com/yt-dlp/yt-dlp/releases/tag/2026.06.09",
+      "https://github.com/pavanchow/CVE-2026-50023",
       "https://github.com/yt-dlp/yt-dlp/security/advisories/GHSA-v8mc-9377-rwjj"
     ]
   },
@@ -467776,6 +467803,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-72402",
+    "desc": "CVE-2026-72402 BPF verifier log pointer leak (BPF_PSEUDO_MAP_IDX / MAP_IDX_VALUE): map and map-value kernel address disclosure, docs and evidence (Android arm64).",
+    "poc": [
+      "https://github.com/AwesomeHyper/CVE-2026-72402"
+    ]
+  },
+  {
     "cve": "CVE-2026-7241",
     "poc": [
       "https://github.com/Litengzheng/vuldb_new2/blob/main/A8000RU/vul_305/README.md"
@@ -541551,6 +541585,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-89746",
+    "desc": "CVE-2026-89746 tracefs same-name named trigger hist_vars UAF: on-device verification (arbitrary 8-byte read + 1-byte zero write)",
+    "poc": [
+      "https://github.com/AwesomeHyper/CVE-2026-89746"
+    ]
+  },
+  {
     "cve": "CVE-2026-89754",
     "poc": [
       "https://github.com/ylh440104/InfinityCore-Android-CVE-2026-89754"
@@ -572380,8 +572421,10 @@
   },
   {
     "cve": "CVE-2026-99223",
+    "desc": "CVE-2026-99223 keyring index hash KASLR slide oracle: 19 user keys uniquely recover the arm64 2 MiB slide; assoc_array simulator, probe, docs and evidence (Android arm64).",
     "poc": [
-      "https://github.com/0xdeadcat/CVE-2026-99223"
+      "https://github.com/0xdeadcat/CVE-2026-99223",
+      "https://github.com/AwesomeHyper/CVE-2026-99223"
     ]
   },
   {
