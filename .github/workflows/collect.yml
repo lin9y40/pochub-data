@@ -4,7 +4,8 @@ name: collect
 # 本文件不引用任何 PAT；GITHUB_TOKEN 是 GitHub 每个 job 自动签发的短期凭据。
 on:
   schedule:
-    - cron: '7,27,47 * * * *'
+    # 公共化后原 7/27/47 多个槽位未注册；改为 11/31/51 强制重新登记并继续错峰。
+    - cron: '11,31,51 * * * *'
   workflow_dispatch:
     inputs:
       source:
