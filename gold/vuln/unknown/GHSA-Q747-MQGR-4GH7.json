@@ -1,0 +1,115 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "GHSA-Q747-MQGR-4GH7",
+  "content_hash": "b2e199950609a056b347be6a3a899a34e6f6708afbe37cc3851a10bae4d8ce36",
+  "ids": {
+    "ghsa": [
+      "GHSA-Q747-MQGR-4GH7"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-28",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "",
+    "label_counts": {
+      "unknown": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "unknown": 1
+    },
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {
+      "suspicious": 1
+    },
+    "sources": [
+      "poc-in-github"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-28"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "repo:github.com/sirbu-boeti-eduard/better-auth-cve-2026-141323-poc",
+      "kind": "repo",
+      "artifact_level": "repository",
+      "maturity": "unknown",
+      "form": "repo",
+      "native_url": "https://github.com/Sirbu-Boeti-Eduard/better-auth-cve-2026-141323-poc",
+      "title": "better-auth-cve-2026-141323-poc",
+      "source": "poc-in-github",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "unknown",
+        "form": "repo",
+        "relation": [
+          "exploits"
+        ],
+        "risk": [
+          "suspicious"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "unverified",
+      "released": "2026-12-28T21:17:39Z",
+      "pushed": "2026-12-28T22:46:56Z",
+      "evidence": "PoC-in-GitHub: name / description 正则命中",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "suspicious",
+        "code_audited=false"
+      ],
+      "label": "unknown",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "multi-vuln",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 poc"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 1
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

@@ -318,10 +318,10 @@
   },
   {
     "cve": "CVE-2024-0044",
-    "desc": "Why OPPO, Realme and OnePlus phones say that \"pc\" installed the apps you put on them over USB, and a script to check yours",
+    "desc": "CVE-2024-0044: uma vulnerabilidade de alta gravidade do tipo \"executar como qualquer aplicativo\" que afeta as versões 12 e 13 do Android",
     "poc": [
       "https://rtx.meta.security/exploitation/2024/03/04/Android-run-as-forgery.html",
-      "https://github.com/007CRIPTOGRAFIA/C-CVE-2024-0044",
+      "https://github.com/007CRIPTOGRAFIA/c-CVE-2024-0044",
       "https://github.com/0xbinder/CVE-2024-0044",
       "https://github.com/0xMarcio/pocindex",
       "https://github.com/a-roshbaik/cve_2024_0044",
@@ -45295,6 +45295,7 @@
   },
   {
     "cve": "CVE-2024-21413",
+    "desc": "Bu betik, Microsoft Outlook'ta keşfedilen ve CVSS değeri 9.8 olan önemli bir güvenlik açığı olan CVE-2024-21413 için bir kavram kanıtı (PoC) sunmaktadır. MonikerLink hatası olarak adlandırılan bu güvenlik açığı, yerel NTLM bilgilerinin potansiyel sızıntısı ve uzaktan kod çalıştırma olasılığı dahil olmak üzere geniş kapsamlı etkilere sahiptir.",
     "poc": [
       "https://vulncheck.com/xdb/353be747e705",
       "https://vulncheck.com/xdb/b6b3113ab043",
@@ -45411,6 +45412,7 @@
       "https://github.com/NarunaOdinsdottir/NarunaOdinsdottir",
       "https://github.com/nnay13/SploitScan",
       "https://github.com/nomi-sec/PoC-in-GitHub",
+      "https://github.com/NuhHozar/Moniker-Link-CVE-2024-21413-TryHackMe-Walkthrough",
       "https://github.com/NuhHozar/Moniker-Link-CVE-2024-21413-TRYHACKME-WALKTROUGH-",
       "https://github.com/ochysbliss/My-Tryhackme-",
       "https://github.com/olebris/CVE-2024-21413",
@@ -92039,7 +92041,7 @@
   },
   {
     "cve": "CVE-2024-31317",
-    "desc": "小度青禾学习手机 V20（Android 12 / 展锐 UMS9230）非官方系统应用安全审计：组件暴露清单、19 个有效漏洞、PoC 与 CVE-2024-31317 评估。仅用于授权安全研究。",
+    "desc": "RunAsAnyone: PoC and writeup for bypassing the initial patch of CVE-2024-0044, Android run-as any app vulnerability allowing privilege escalation from adb to installed app",
     "poc": [
       "https://github.com/agg23/android_31317_exploit_rs",
       "https://github.com/agg23/cve-2024-31317",
@@ -124751,6 +124753,7 @@
   },
   {
     "cve": "CVE-2024-38476",
+    "desc": "Apache HTTP Server Vulnerability Testing Tool | PoC for CVE-2024-38472 , CVE-2024-39573 , CVE-2024-38477 , CVE-2024-38476 , CVE-2024-38475 , CVE-2024-38474 ,  CVE-2024-38473 , CVE-2023-38709",
     "poc": [
       "https://github.com/abanop22333/Apache-Authentication-Flaw-Research-CVE-2024-38476-",
       "https://github.com/dusbot/cpe2cve",
@@ -124771,6 +124774,7 @@
   },
   {
     "cve": "CVE-2024-38477",
+    "desc": "Apache HTTP Server Vulnerability Testing Tool | PoC for CVE-2024-38472 , CVE-2024-39573 , CVE-2024-38477 , CVE-2024-38476 , CVE-2024-38475 , CVE-2024-38474 ,  CVE-2024-38473 , CVE-2023-38709",
     "poc": [
       "https://github.com/dusbot/cpe2cve",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
@@ -129482,6 +129486,7 @@
   },
   {
     "cve": "CVE-2024-39573",
+    "desc": "Apache HTTP Server Vulnerability Testing Tool | PoC for CVE-2024-38472 , CVE-2024-39573 , CVE-2024-38477 , CVE-2024-38476 , CVE-2024-38475 , CVE-2024-38474 ,  CVE-2024-38473 , CVE-2023-38709",
     "poc": [
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/GhostTroops/TOP",
@@ -246009,6 +246014,7 @@
   },
   {
     "cve": "CVE-2024-8926",
+    "desc": "一個測試CVE-2024-4577和CVE-2024-8926的安全滲透工具",
     "poc": [
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/Night-have-dreams/php-cgi-Injector",

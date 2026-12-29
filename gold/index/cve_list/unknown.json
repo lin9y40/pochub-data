@@ -3823,6 +3823,7 @@
   },
   {
     "cve": "GHSA-G7CV-RXG3-HMPX",
+    "desc": "Shell script to detect TanStack npm supply chain attack indicators (CVE-2026-45321 / GHSA-g7cv-rxg3-hmpx)",
     "poc": [
       "https://github.com/fabriziosalmi/tanstack-compromise-checker",
       "https://github.com/Yomisana/are-you-get-tanstack-attack"
@@ -5577,6 +5578,13 @@
     "desc": "MediaWiki EasyTimeline (Timeline) extension versions before 1.46.0, 1.45.4, 1.44.6, and 1.43.9 contain a code injection vulnerability caused by insufficient neutralization of newlines in TextData text attributes in EasyTimeline.pl / Timeline.php. A crafted \u003ctimeline\u003e block can inject ploticus '#proc getdata' and 'command:' directives, which execute via /bin/sh because EasyTimeline invokes ploticus without the -noshell flag. Exploitation requires the ability to submit timeline markup for rendering — low-privileged edit access, or anonymous access on wikis that allow anonymous editing and API use. This template's parse-based check needs API read access; optional username/password inputs can be supplied for private wikis that deny anonymous read.",
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-8857.yaml"
+    ]
+  },
+  {
+    "cve": "GHSA-Q747-MQGR-4GH7",
+    "desc": "PoC + Docker lab for CVE-2026-141323 — better-auth phone-number plugin verification-table isolation flaw (GHSA-q747-mqgr-4gh7)",
+    "poc": [
+      "https://github.com/Sirbu-Boeti-Eduard/better-auth-cve-2026-141323-poc"
     ]
   },
   {
@@ -7392,6 +7400,7 @@
   },
   {
     "cve": "RUSTSEC-2026-0305",
+    "desc": "Lab PoC for CVE-2026-96889: Next.js Image Optimization SVG typed as AVIF reaches librsvg UAF (RUSTSEC-2026-0305). Unauthenticated RCE on glibc Linux.",
     "poc": [
       "https://github.com/lion9453/CVE-2026-96889-nextjs-rce"
     ]
