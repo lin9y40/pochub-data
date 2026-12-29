@@ -2702,6 +2702,7 @@
   },
   {
     "cve": "CVE-2026-0828",
+    "desc": "The PoC for CVE-2025-70795 / CVE-2026-0828 and updated driver",
     "poc": [
       "https://github.com/ANYLNK/STProcessMonitorBYOVD",
       "https://github.com/DeathShotXD/0xKern3lCrush",
@@ -47910,6 +47911,7 @@
   },
   {
     "cve": "CVE-2026-10961",
+    "desc": "PHP2Shell (CVE-2026-109618 / CVE-2026-109619) Docker lab and PoC. Use-After-Free in PHP's session.upload_progress.",
     "poc": [
       "https://issues.chromium.org/issues/508281950",
       "https://github.com/0k1dok1/CVE-2026-109618-CHECK",
@@ -48934,7 +48936,7 @@
       "https://github.com/segfo/php2shell-poc",
       "https://github.com/seguridadentrerios/CVE-2026-109618-CVE-2026-109619",
       "https://github.com/semihyesilyurt/CVE-2026-109618-PoC",
-      "https://github.com/Senturkselim/am-i-infected",
+      "https://github.com/Senturkselim/Am-I-Infected",
       "https://github.com/seppegadeyne/php2shell-runcloud-builds",
       "https://github.com/serkanburat/php74-patched-windows",
       "https://github.com/Shadow-Pixxxel/php-advanced-hunting",
@@ -48993,7 +48995,7 @@
       "https://github.com/swap18plus/php2shell_CVE-2026-109618-and-CVE-2026-109619",
       "https://github.com/sweetpotatohack/CVE-2026-109618",
       "https://github.com/swguan325/php80-scl-el7-rebuild",
-      "https://github.com/Swordsec/php2shell-guard",
+      "https://github.com/SwordSec/php2shell-guard",
       "https://github.com/sxyrxyy/php2shell-cve-2026-109618-check",
       "https://github.com/syhunt/php2shell-protection",
       "https://github.com/syrex1013/CVE-2026-109618",
@@ -49808,7 +49810,7 @@
       "https://github.com/sedat0kara/php2shell-defense-toolkit",
       "https://github.com/segfo/php2shell-poc",
       "https://github.com/seguridadentrerios/CVE-2026-109618-CVE-2026-109619",
-      "https://github.com/Senturkselim/am-i-infected",
+      "https://github.com/Senturkselim/Am-I-Infected",
       "https://github.com/serkanburat/php74-patched-windows",
       "https://github.com/Shadow-Pixxxel/php-advanced-hunting",
       "https://github.com/shadowofleaf96/php2shell-php7-mitigation-kit",
@@ -49851,7 +49853,7 @@
       "https://github.com/swap18plus/php2shell_CVE-2026-109618-and-CVE-2026-109619",
       "https://github.com/sweetpotatohack/CVE-2026-109619",
       "https://github.com/swguan325/php80-scl-el7-rebuild",
-      "https://github.com/Swordsec/php2shell-guard",
+      "https://github.com/SwordSec/php2shell-guard",
       "https://github.com/sxyrxyy/php2shell-cve-2026-109618-check",
       "https://github.com/syhunt/php2shell-protection",
       "https://github.com/syrex1013/CVE-2026-109619",
@@ -64326,7 +64328,7 @@
   },
   {
     "cve": "CVE-2026-112615",
-    "desc": "iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape)",
+    "desc": "iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape) + CVE-2026-132470 (decmpfs KASLR leak)",
     "poc": [
       "https://github.com/3j27/sl0pra1n"
     ]
@@ -70149,7 +70151,7 @@
   },
   {
     "cve": "CVE-2026-113897",
-    "desc": "iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape)",
+    "desc": "iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape) + CVE-2026-132470 (decmpfs KASLR leak)",
     "poc": [
       "https://github.com/3j27/sl0pra1n"
     ]
@@ -74040,7 +74042,7 @@
   },
   {
     "cve": "CVE-2026-114938",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500, CVE-2026-134401, CVE-2026-132825, CVE-2026-114938, CVE-2026-104007",
+    "desc": "Spring Boot starter on Amazon Corretto 21 patched against Java4Shell (CVE-2026-114938)",
     "poc": [
       "https://github.com/Azure/azure-functions-java-worker/issues/909",
       "https://vulncheck.com/xdb/c18cf026c48e",
@@ -76125,7 +76127,7 @@
   },
   {
     "cve": "CVE-2026-115560",
-    "desc": "PHP 5.6.40 RPM packages with security backports addressing 12 CVEs for EL6 (RHEL/CentOS 6) and EL7 (RHEL/CentOS 7), based on Remi Collet's PHP 5.6 security backports and additional security patches.",
+    "desc": "Universal PHP security scanner \u0026 native EOL patches (PHP 5.2–8.1) for CVE-2026-109618, CVE-2026-109619 \u0026 CVE-2026-115560 across FastPanel, cPanel, Plesk, aaPanel, ISPmanager, DirectAdmin \u0026 System PHP.",
     "poc": [
       "https://github.com/aarsaputra/php2shell/commit/9d0adfddf79eba9b2557a82d4d4fa84f1a7f3c34",
       "https://github.com/andycungkrinx91/php-patch-collection/commit/650660913ed433c38f37a03b9558c0f062ab75b5",
@@ -143508,7 +143510,7 @@
   },
   {
     "cve": "CVE-2026-132470",
-    "desc": "iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape)",
+    "desc": "iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape) + CVE-2026-132470 (decmpfs KASLR leak)",
     "poc": [
       "https://github.com/3j27/sl0pra1n",
       "https://github.com/ecc521/CVE-2026-132470"
@@ -181896,6 +181898,7 @@
       "https://github.com/grisutheguru/nemesiis-iocs",
       "https://github.com/GssSimonLee/2026-12-10-cve-2026-142748",
       "https://github.com/Guzzy711/CVE-2026-142748",
+      "https://github.com/HackingLZ/nemesiis-poc",
       "https://github.com/HackSpeak/CVE-2026-142748",
       "https://github.com/Hann1bl3L3ct3r/NemesIIS",
       "https://github.com/Hari-prasaanth/iis-sentinel",
@@ -182477,6 +182480,7 @@
       "https://github.com/misavv/BingsuQuest3sRoot",
       "https://github.com/Mrqjj/uar-CVE-2026-143204",
       "https://github.com/muling0721/CVE-2026-143204-kernel4.19",
+      "https://github.com/Patrick-9936/uar419",
       "https://github.com/privatebyte-com/linux-dec2026-audit",
       "https://github.com/Type010/CVE-2026-143204-vivo",
       "https://github.com/u3211426934-ui/iqoo16-cve-2026-143204",
@@ -222440,6 +222444,10 @@
   },
   {
     "cve": "CVE-2026-161175",
+    "desc": "CVE-2026-161175 (CVSS 8.8, CWE-943) — python-arango-async: AQL injection via unsanitized filter field names in find, update_match, replace_match and delete_match",
+    "poc": [
+      "https://github.com/superslop/CVE-2026-161175"
+    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/a8c2079240ccae3801e523d5ad8a8192db41451f/2026/CVE-2026-161175/vulnerable-app/app.py",
       "https://github.com/fankh/vulnerability-poc/blob/a8c2079240ccae3801e523d5ad8a8192db41451f/2026/CVE-2026-161175/patched-app/app.py",
@@ -281484,6 +281492,7 @@
   },
   {
     "cve": "CVE-2026-28992",
+    "desc": "UAF and AOP coprocessor panic in IOHIDEventServiceFastPathUserClient. No entitlements, reachable from app sandbox.",
     "poc": [
       "https://github.com/0xjohnnydev/CVE-2026-28992-IOHIDFamily-FastPathUserClient-Race-Conditions",
       "https://github.com/clogan9019-dotcom/IOHIDFamily-PoC-Research"
@@ -339694,6 +339703,7 @@
       "https://github.com/SetsuNeko/GhostLock_MT6983V_5.10",
       "https://github.com/sgswzglwlx/vivo-root-build",
       "https://github.com/shangu2003/SamsungRootKit",
+      "https://github.com/sheanly/zte-z2359-root-",
       "https://github.com/shubhampathak65/CVE-2026-43499",
       "https://github.com/SinoKiwi/HW-ELS-AN00-KSU",
       "https://github.com/slapah/ghostlock-h8q",
@@ -349086,7 +349096,7 @@
   },
   {
     "cve": "CVE-2026-45321",
-    "desc": "CVE-2026-45321 reproduction workspace (attacker-side)",
+    "desc": "🛡️ One-command scanner for CVE-2026-45321 — TanStack npm supply-chain attack",
     "poc": [
       "https://github.com/TanStack/router/issues/7383",
       "https://github.com/7starL/CVE-2026-45321-Tanstack",
@@ -511233,6 +511243,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-82505",
+    "desc": "Security research: Incorrect Authorization in MediaCMS Bulk Media Action Endpoint",
+    "poc": [
+      "https://github.com/zombieli21/CVE-2026-82505-MediaCMS"
+    ]
+  },
+  {
     "cve": "CVE-2026-82509",
     "poc": [
       "https://github.com/vlang/v/commit/40774847a949722f5d090706c050b806ceeacfd1",
@@ -540525,6 +540542,7 @@
   },
   {
     "cve": "CVE-2026-88778",
+    "desc": "a practical NetScaler CTX697096 security-assessment workflow covering exposure validation, upgrade readiness and compromise-indicator hunting for CVE-2026-88771 through CVE-2026-88778.",
     "poc": [
       "https://github.com/bkchaudhari/NetScaler-CTX697096-Assessment-Script",
       "https://github.com/CompleTetech-Security/netscaler-cve-2026-88778-check",
@@ -540533,6 +540551,7 @@
   },
   {
     "cve": "CVE-2026-88779",
+    "desc": "NetScaler CTX697096 Threat Hunt Helper (IoC scanner) - CVE-2026-88771, CVE-2026-88772, CVE-2026-88779",
     "poc": [
       "https://github.com/orjanj/netscaler_threat_hunt_helper"
     ],
@@ -574308,7 +574327,7 @@
   },
   {
     "cve": "CVE-2026-98499",
-    "desc": "CVE-2026-98499 Wacom ToolSerial OOB read extensions: slide, heap base, 64-bit reads, ~12 KiB window (Android arm64).",
+    "desc": "基于 CVE-2026-99491 / CVE-2026-98499 的 Android 免解锁临时 root 实现：设备端 boot.img 标定引擎、执行后端与 Compose 界面",
     "poc": [
       "https://packetstorm.news/files/id/239190",
       "https://packetstorm.news/files/id/239189",
@@ -574850,7 +574869,7 @@
   },
   {
     "cve": "CVE-2026-99491",
-    "desc": "uses cve-2026-99491",
+    "desc": "基于 CVE-2026-99491 / CVE-2026-98499 的 Android 免解锁临时 root 实现：设备端 boot.img 标定引擎、执行后端与 Compose 界面",
     "poc": [
       "https://github.com/aapplle/uhidroot",
       "https://github.com/aeroheaven/cve-2026-99491-kernel-elevate",
