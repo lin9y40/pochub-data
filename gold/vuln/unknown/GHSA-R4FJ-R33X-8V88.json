@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-R4FJ-R33X-8V88",
-  "content_hash": "bc749628731dc846718c2abb3dd447f3b06f497c6d1754e9f02164598aa77474",
+  "content_hash": "6ae044793c8beb3472ed3d8b1a99a9ba7b577b6331c797348cad494bcbe75614",
   "ids": {
     "ghsa": [
       "GHSA-R4FJ-R33X-8V88"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/pvharmo2/gha-lab-85f022290a",
-      "title": "gha-lab-85f022290a",
+      "title": "pvharmo2/gha-lab-85f022290a exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,12 +73,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-09-05T00:47:08Z",
-      "pushed": "2026-09-05T00:48:15Z",
+      "released": "2026-09-05T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -97,7 +96,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

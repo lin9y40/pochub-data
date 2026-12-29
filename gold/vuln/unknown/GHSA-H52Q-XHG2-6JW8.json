@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-H52Q-XHG2-6JW8",
-  "content_hash": "c494d639ff3a5cb948bb882d28644d761d3f3a727952e4cb1bc82bf42564827a",
+  "content_hash": "56a4bcf00380bbd37208b345f7879235083c9dfc3745c764f361e423802efc29",
   "ids": {
     "ghsa": [
       "GHSA-H52Q-XHG2-6JW8"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/pvharmo2/gha-lab-6ab39df295",
-      "title": "gha-lab-6ab39df295",
+      "title": "pvharmo2/gha-lab-6ab39df295 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,12 +73,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-09-02T08:14:32Z",
-      "pushed": "2026-09-02T08:35:23Z",
+      "released": "2026-09-02T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -86,17 +85,18 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
-      "evidence_level": "heuristic",
-      "scope": "generic",
-      "unknown_reason": "pending_code_check"
+      "label_basis": "命中工具词 harness",
+      "label_rule": "R-REPO-TOOL",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "tool_kind": "toolkit",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-M6JG-WR9M-CG2F",
-  "content_hash": "f04c7b4bd05784ef2128c0412ffd64bf137ad9e4e832185d458df5f406bd78ef",
+  "content_hash": "9f8df20ef21b4a84c4d626c3e2902d9ecd2bec01c338dcd6ae3e740b10f71af2",
   "ids": {
     "ghsa": [
       "GHSA-M6JG-WR9M-CG2F"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/0x5t4l1n/CVE-2026-55062",
-      "title": "CVE-2026-55062",
+      "title": "0x5t4l1n/CVE-2026-55062 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,12 +73,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-11-22T14:35:51Z",
-      "pushed": "2026-12-18T20:54:08Z",
+      "released": "2026-11-22T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -99,7 +98,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

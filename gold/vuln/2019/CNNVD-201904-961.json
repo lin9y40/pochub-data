@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNNVD-201904-961",
-  "content_hash": "9645a443c2b08fc43cc1d06b4e7bd45afb30a3dc3d7bf6300c20a4239c9f0b10",
+  "content_hash": "2ea144243905252202513735d9a0f18c626104d2157a18ce93c5fa1c581d0021",
   "ids": {
     "cnnvd": [
       "CNNVD-201904-961"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/SkyBlueEternal/CNVD-C-2019-48814-CNNVD-201904-961",
-      "title": "CNVD-C-2019-48814-CNNVD-201904-961",
+      "title": "SkyBlueEternal/CNVD-C-2019-48814-CNNVD-201904-961 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,12 +73,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2019-04-25T03:07:53Z",
-      "pushed": "2019-04-29T02:06:00Z",
+      "released": "2019-04-25T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -96,7 +95,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

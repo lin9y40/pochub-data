@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-X692-Q9X7-8C3F",
-  "content_hash": "a2f92dae5bea5a883c41f9a691db7d14cb0480d00cd6e4e9d589d8081f7a816d",
+  "content_hash": "c2b594aa39edf2beaa438ce72e37f89b8aba1f9cfaccde570c516682cf5a8c40",
   "ids": {
     "ghsa": [
       "GHSA-X692-Q9X7-8C3F"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/Boreas37/CVE-2026-17544-PoC",
-      "title": "CVE-2026-17544-PoC",
+      "title": "Boreas37/CVE-2026-17544-PoC exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,12 +73,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-08-12T17:17:50Z",
-      "pushed": "2026-08-12T17:17:54Z",
+      "released": "2026-08-12T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -96,7 +95,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

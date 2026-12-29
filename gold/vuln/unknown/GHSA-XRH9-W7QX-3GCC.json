@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-XRH9-W7QX-3GCC",
-  "content_hash": "d73cc385d45608cf68ee4cb8a4d122664e29fa14f1c0cfb312a4259784c2573b",
+  "content_hash": "4d5f69193f6d7a30de311f48943d580f2c6ed5f48218e07e3d8fcda6b60afab9",
   "ids": {
     "ghsa": [
       "GHSA-XRH9-W7QX-3GCC"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/dxlerYT/CVE-2026-25731",
-      "title": "CVE-2026-25731",
+      "title": "dxlerYT/CVE-2026-25731 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,12 +73,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-02-06T11:14:08Z",
-      "pushed": "2026-02-07T21:36:58Z",
+      "released": "2026-02-06T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -96,7 +95,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

@@ -1,7 +1,6 @@
 [
   {
     "cve": "CVE-2003-0001",
-    "desc": "exploits and proof-of-concept vulnerability demonstration files from the team at Hacker House",
     "poc": [
       "https://www.exploit-db.com/exploits/26076",
       "http://www.oracle.com/technetwork/topics/security/cpujan2015-1972971.html",
@@ -30,7 +29,6 @@
   },
   {
     "cve": "CVE-2003-0003",
-    "desc": "Imoro Umar Farouq's report on Internal Network Penetration Testing",
     "poc": [
       "https://www.exploit-db.com/exploits/22194",
       "https://www.exploit-db.com/exploits/5",
@@ -88,7 +86,7 @@
     "cve": "CVE-2003-0027",
     "desc": "This module targets a directory traversal vulnerability in the\n        kcms_server component from the Kodak Color Management System. By\n        utilizing the ToolTalk Database Server\\'s TT_ISBUILD procedure, an\n        attacker can bypass existing directory traversal validation and\n        read arbitrary files.\n\n        Vulnerable systems include Solaris 2.5 - 9 SPARC and x86. Both\n        kcms_server and rpc.ttdbserverd must be running on the target\n        host.",
     "poc": [
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/sunrpc/solaris_kcms_readfile.rb"
@@ -140,7 +138,7 @@
     "desc": "The QuickTime Streaming Server contains a CGI script that is vulnerable\n          to metacharacter injection, allow arbitrary commands to be executed as root.",
     "poc": [
       "https://www.exploit-db.com/exploits/16891",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/qtss_parse_xml_exec.rb"
@@ -242,7 +240,6 @@
   },
   {
     "cve": "CVE-2003-0096",
-    "desc": "Maps CVEs to Deep Security IPS rules",
     "poc": [
       "https://github.com/trend-anz/Deep-Security-CVE-to-IPS-Mapper"
     ]
@@ -274,7 +271,6 @@
   },
   {
     "cve": "CVE-2003-0102",
-    "desc": "Rss每日更新推送到邮箱",
     "poc": [
       "https://www.exploit-db.com/exploits/22325",
       "http://www.redhat.com/support/errata/RHSA-2003-086.html",
@@ -334,7 +330,7 @@
       "https://www.exploit-db.com/exploits/1",
       "https://www.exploit-db.com/exploits/16470",
       "https://github.com/Farrhouq/Inpt-report",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/iis/ms03_007_ntdll_webdav.rb"
@@ -432,7 +428,6 @@
   },
   {
     "cve": "CVE-2003-0127",
-    "desc": "Secured root-level access by identifying and exploiting misconfigurations and outdated software. Buffer overflow vulnerability in an outdated version of mod_ssl (CVE-2002-0082). Privilege escalation was subsequently achieved by exploiting a race condition in the Linux kernel's \"ptrace\" utility (CVE-2003-0127),",
     "poc": [
       "https://www.exploit-db.com/exploits/22363",
       "https://www.exploit-db.com/exploits/12",
@@ -526,7 +521,6 @@
   },
   {
     "cve": "CVE-2003-0132",
-    "desc": "Tools to dump CVE/CPE data from NVD to database, and run API server on top of that",
     "poc": [
       "https://www.exploit-db.com/exploits/11",
       "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
@@ -622,7 +616,6 @@
   },
   {
     "cve": "CVE-2003-0161",
-    "desc": "CUMES - C Unrestricted Mail Exchange Server (under construction)",
     "poc": [
       "https://www.exploit-db.com/exploits/22442",
       "https://www.exploit-db.com/exploits/24",
@@ -709,7 +702,7 @@
       "https://github.com/Live-Hack-CVE/CVE-2003-0190",
       "https://github.com/Live-Hack-CVE/CVE-2003-1562",
       "https://github.com/octane23/CASE-STUDY-1",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/ryanalieh/openSSH-scanner"
     ],
     "msf": [
@@ -785,7 +778,7 @@
       "https://github.com/Ninja-Tw1sT/EQGRP",
       "https://github.com/R3K1NG/ShadowBrokersFiles",
       "https://github.com/r3p3r/x0rz-EQGRP",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/readloud/EQGRP",
       "https://github.com/rebekattan/Reporte-de-Resultados",
       "https://github.com/roshan11420/Ethical-hacking-project",
@@ -872,7 +865,7 @@
       "https://www.exploit-db.com/exploits/19",
       "https://www.exploit-db.com/exploits/9952",
       "https://www.exploit-db.com/exploits/22479",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/pptp/poptop_negative_read.rb"
@@ -922,7 +915,7 @@
       "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
       "https://www.exploit-db.com/exploits/16465",
       "https://www.exploit-db.com/exploits/22418",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/stevek2k/exploits"
     ],
     "msf": [
@@ -938,7 +931,6 @@
   },
   {
     "cve": "CVE-2003-0222",
-    "desc": "CVE-2003-0222",
     "poc": [
       "https://github.com/CVEDB/awesome-cve-repo",
       "https://github.com/CVEDB/PoC-List",
@@ -1057,7 +1049,6 @@
   },
   {
     "cve": "CVE-2003-0249",
-    "desc": "Community reconstruction of the legacy JSON NVD Data Feeds. This project uses and redistributes data from the NVD API but is neither endorsed nor certified by the NVD.",
     "poc": [
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -1132,7 +1123,7 @@
       "https://github.com/mednic/slmail-exploit",
       "https://github.com/nobodyatall648/CVE-2003-0264",
       "https://github.com/pwncone/CVE-2003-0264-SLmail-5.5",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rosonsec/Exploits",
       "https://github.com/SxNade/CVE-2003-0264_EXPLOIT",
       "https://github.com/TheMalwareGuardian/CVE-2003-0264",
@@ -1171,7 +1162,7 @@
     "cve": "CVE-2003-0270",
     "desc": "This module attempts to authenticate to an Apple Airport using its\n        proprietary and largely undocumented protocol known only as ACPP.",
     "poc": [
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/acpp/login.rb"
@@ -1245,7 +1236,6 @@
   },
   {
     "cve": "CVE-2003-0282",
-    "desc": "Robust ZIP decoder with defenses against dangerous compression ratios, spec deviations, malicious archive signatures, mismatching local and central directory headers, ambiguous UTF-8 filenames, directory and symlink traversals, invalid MS-DOS dates, overlapping headers, overflow, underflow, sparseness, accidental buffer bleeds etc.",
     "poc": [
       "https://www.exploit-db.com/exploits/22584",
       "https://github.com/angus-cx/cve-2003-0282",
@@ -1275,7 +1265,6 @@
   },
   {
     "cve": "CVE-2003-0284",
-    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "https://github.com/0xCyberY/CVE-T4PDF"
     ]
@@ -1289,7 +1278,6 @@
   },
   {
     "cve": "CVE-2003-0289",
-    "desc": "notes of scripts",
     "poc": [
       "https://www.exploit-db.com/exploits/31",
       "https://www.exploit-db.com/exploits/22594",
@@ -1331,7 +1319,6 @@
   },
   {
     "cve": "CVE-2003-0301",
-    "desc": "SploitScan is a sophisticated cybersecurity utility designed to provide detailed information on vulnerabilities and associated exploits.",
     "poc": [
       "https://github.com/GuiMatosInfra/explorer2sectool",
       "https://github.com/xaitax/SploitScan"
@@ -1521,7 +1508,7 @@
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A922",
       "https://www.exploit-db.com/exploits/22726",
       "https://www.exploit-db.com/exploits/37",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ms03_020_ie_objecttype.rb"
@@ -1550,7 +1537,7 @@
       "https://www.exploit-db.com/exploits/22837",
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A938",
       "https://www.exploit-db.com/exploits/48",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/isapi/ms03_022_nsiislog_post.rb"
@@ -1576,7 +1563,7 @@
       "https://github.com/makoto56/penetration-suite-toolkit",
       "https://github.com/Naniprabhas07/nmap",
       "https://github.com/nitishbadole/oscp-note-2",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rmsbpro/rmsbpro",
       "https://github.com/siri7997/task1",
       "https://github.com/willamygarcia/Vuln_Windows_7_11",
@@ -1601,7 +1588,6 @@
   },
   {
     "cve": "CVE-2003-0358",
-    "desc": "By passing an overly large string when invoking nethack, it is possible to corrupt memory. jnethack and falconseye are also prone to this vulnerability.",
     "poc": [
       "https://www.exploit-db.com/exploits/22233",
       "https://www.exploit-db.com/exploits/22234",
@@ -1997,7 +1983,7 @@
       "https://www.exploit-db.com/exploits/16776",
       "https://www.exploit-db.com/exploits/1210",
       "https://www.exploit-db.com/exploits/22833",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/altn_webadmin.rb"
@@ -2268,7 +2254,7 @@
       "https://github.com/FontouraAbreu/traffic-analysis",
       "https://github.com/nitishbadole/oscp-note-2",
       "https://github.com/Paulo299/readme",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rmsbpro/rmsbpro",
       "https://github.com/tim-barc/ctf_writeups"
     ],
@@ -2334,7 +2320,6 @@
   },
   {
     "cve": "CVE-2003-0545",
-    "desc": "$2 hardware SSH keys storage ",
     "poc": [
       "https://github.com/chnzzh/OpenSSL-CVE-lib",
       "https://github.com/nuclearcat/cedarkey"
@@ -2400,7 +2385,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/54",
       "https://www.exploit-db.com/exploits/16708",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/leapftp_pasv_reply.rb"
@@ -2474,7 +2459,6 @@
   },
   {
     "cve": "CVE-2003-0577",
-    "desc": "The vm images in this repo are lost, we recommend our new project: https://github.com/hust-open-atom-club/S2VulnHub",
     "poc": [
       "https://github.com/mudongliang/LinuxFlaw",
       "https://github.com/oneoy/cve-"
@@ -2596,7 +2580,6 @@
   },
   {
     "cve": "CVE-2003-0609",
-    "desc": "A handy collection of my public exploits, all in one place.",
     "poc": [
       "https://www.exploit-db.com/exploits/114",
       "https://www.exploit-db.com/exploits/1182",
@@ -2772,7 +2755,6 @@
   },
   {
     "cve": "CVE-2003-0658",
-    "desc": "This repository contains a collection of data files on known Common Vulnerabilities and Exposures (CVEs). Each file is in JSON format and contains detailed information about the vulnerability, such as its reference number, description, impact, and resolution. CVE: CVE-2003-0658 Made by Sn0wAlice. ❤️",
     "poc": [
       "https://github.com/Live-Hack-CVE/CVE-2003-0658"
     ]
@@ -2790,7 +2772,6 @@
   },
   {
     "cve": "CVE-2003-0661",
-    "desc": "Aimed at identifying network devices, uncovering open ports, and checking for vulnerabilities.",
     "poc": [
       "https://github.com/beniah2/Nmap-scanning-project"
     ]
@@ -2817,7 +2798,6 @@
   },
   {
     "cve": "CVE-2003-0681",
-    "desc": "Stuff",
     "poc": [
       "https://www.exploit-db.com/exploits/23154",
       "https://github.com/antiscammerarmy/ShadowBrokersFiles",
@@ -2856,7 +2836,6 @@
   },
   {
     "cve": "CVE-2003-0682",
-    "desc": "Easily scan for CVEs using nmap.",
     "poc": [
       "https://github.com/phx/cvescan"
     ]
@@ -2909,7 +2888,7 @@
       "https://github.com/Ninja-Tw1sT/EQGRP",
       "https://github.com/R3K1NG/ShadowBrokersFiles",
       "https://github.com/r3p3r/x0rz-EQGRP",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/shakenetwork/shadowbrokerstuff",
       "https://github.com/sinloss/EQGRP",
       "https://github.com/Soldie/EQGRP-nasa",
@@ -2970,7 +2949,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/113",
       "https://www.exploit-db.com/exploits/16820",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/smtp/ms03_046_exchange2000_xexch50.rb"
@@ -3015,7 +2994,7 @@
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A903",
       "https://www.exploit-db.com/exploits/275",
       "https://github.com/nitishbadole/oscp-note-2",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rmsbpro/rmsbpro"
     ],
     "msf": [
@@ -3049,7 +3028,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16324",
       "https://www.exploit-db.com/exploits/101",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/solaris/sunrpc/sadmind_exec.rb"
@@ -3096,13 +3075,13 @@
       "https://www.exploit-db.com/exploits/1365",
       "https://www.exploit-db.com/exploits/80",
       "https://www.exploit-db.com/exploits/16731",
-      "https://www.exploit-db.com/exploits/42780/",
+      "https://www.exploit-db.com/exploits/42780",
       "https://www.exploit-db.com/exploits/16809",
       "https://www.exploit-db.com/exploits/16714",
       "https://www.exploit-db.com/exploits/42780/",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/28634.txt",
       "https://github.com/ankh2054/python-exploits",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/oracle9i_xdb_ftp_pass.rb",
@@ -3195,14 +3174,12 @@
   },
   {
     "cve": "CVE-2003-0742",
-    "desc": "This repository contains a collection of data files on known Common Vulnerabilities and Exposures (CVEs). Each file is in JSON format and contains detailed information about the vulnerability, such as its reference number, description, impact, and resolution. CVE: CVE-2003-0742 Made by Sn0wAlice. ❤️",
     "poc": [
       "https://github.com/Live-Hack-CVE/CVE-2003-0742"
     ]
   },
   {
     "cve": "CVE-2003-0743",
-    "desc": "Imoro Umar Farouq's report on Internal Network Penetration Testing",
     "poc": [
       "https://github.com/Farrhouq/Inpt-report"
     ]
@@ -3352,7 +3329,6 @@
   },
   {
     "cve": "CVE-2003-0769",
-    "desc": "This repository contains a collection of data files on known Common Vulnerabilities and Exposures (CVEs). Each file is in JSON format and contains detailed information about the vulnerability, such as its reference number, description, impact, and resolution. CVE: CVE-2003-0769 Made by Sn0wAlice. ❤️",
     "poc": [
       "https://www.exploit-db.com/exploits/23120",
       "https://github.com/Live-Hack-CVE/CVE-2003-0769"
@@ -3466,7 +3442,6 @@
   },
   {
     "cve": "CVE-2003-0807",
-    "desc": "Imoro Umar Farouq's report on Internal Network Penetration Testing",
     "poc": [
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A969",
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A995",
@@ -3495,7 +3470,7 @@
       "https://www.exploit-db.com/exploits/130",
       "https://github.com/kmukoo101/CVEye",
       "https://github.com/nitishbadole/oscp-note-2",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rmsbpro/rmsbpro"
     ],
     "msf": [
@@ -3535,7 +3510,7 @@
       "https://www.exploit-db.com/exploits/3022",
       "https://www.exploit-db.com/exploits/153",
       "https://github.com/nitishbadole/oscp-note-2",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rmsbpro/rmsbpro"
     ],
     "msf": [
@@ -3554,7 +3529,7 @@
       "https://www.exploit-db.com/exploits/16356",
       "https://www.exploit-db.com/exploits/121",
       "https://github.com/nitishbadole/oscp-note-2",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
       "https://github.com/rmsbpro/rmsbpro"
     ],
     "msf": [
@@ -3597,7 +3572,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/110",
       "https://www.exploit-db.com/exploits/107/",
-      "https://www.exploit-db.com/exploits/107/",
+      "https://www.exploit-db.com/exploits/107",
       "https://www.exploit-db.com/exploits/23170"
     ],
     "edb": [
@@ -3617,7 +3592,6 @@
   },
   {
     "cve": "CVE-2003-0834",
-    "desc": "A handy collection of my public exploits, all in one place.",
     "poc": [
       "https://www.exploit-db.com/exploits/714",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/26269.txt",
@@ -3923,7 +3897,6 @@
   },
   {
     "cve": "CVE-2003-0961",
-    "desc": "Stuff",
     "poc": [
       "https://www.exploit-db.com/exploits/131",
       "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
@@ -3969,7 +3942,6 @@
   },
   {
     "cve": "CVE-2003-0962",
-    "desc": "(Inverse Path | F-Secure) Hardware Security Team - Security Advisories",
     "poc": [
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9415",
       "https://github.com/f-secure-foundry/advisories"
@@ -4002,11 +3974,10 @@
   },
   {
     "cve": "CVE-2003-0971",
-    "desc": "Project Wycheproof tests crypto libraries against known attacks.",
     "poc": [
       "https://github.com/ADVAN-ELAA-8QM-PRC1/platform-external-wycheproof",
       "https://github.com/aosp-caf-upstream/platform_external_wycheproof",
-      "https://github.com/C2SP/wycheproof",
+      "https://github.com/C2SP/wycheproof/blob/master/testvectors_v1/mldsa_44_verify_test.json",
       "https://github.com/DennissimOS/platform_external_wycheproof",
       "https://github.com/ep-infosec/50_google_wycheproof",
       "https://github.com/hannob/pgpbugs",
@@ -4090,7 +4061,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16888",
       "http://marc.info/?l=bugtraq\u0026m=88536273725787\u0026w=2",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/squirrelmail_pgp_plugin.rb"
@@ -4453,7 +4424,6 @@
   },
   {
     "cve": "CVE-2003-1105",
-    "desc": "SploitScan is a sophisticated cybersecurity utility designed to provide detailed information on vulnerabilities and associated exploits.",
     "poc": [
       "https://github.com/GuiMatosInfra/explorer2sectool",
       "https://github.com/xaitax/SploitScan"
@@ -4581,7 +4551,7 @@
     "desc": "This module exploits a stack buffer overflow in the\n          Network Instrument NIPrint LPD service. Inspired by\n          Immunity's VisualSploit :-)",
     "poc": [
       "https://www.exploit-db.com/exploits/16336",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/lpd/niprint.rb"
@@ -4611,7 +4581,6 @@
   },
   {
     "cve": "CVE-2003-1145",
-    "desc": "Shemhamphorash_HackMyVM_Medium",
     "poc": [
       "https://www.exploit-db.com/exploits/23336",
       "https://github.com/AlienTec1908/Shemhamphorash_HackMyVM_Medium"
@@ -4863,7 +4832,7 @@
       "https://www.exploit-db.com/exploits/23334",
       "https://www.exploit-db.com/exploits/16767",
       "https://www.exploit-db.com/exploits/124",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/ia_webmail.rb"
@@ -4908,7 +4877,7 @@
       "https://www.exploit-db.com/exploits/23501",
       "https://www.exploit-db.com/exploits/16812",
       "https://www.exploit-db.com/exploits/23502",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/mdaemon_worldclient_form2raw.rb"
@@ -5024,7 +4993,6 @@
   },
   {
     "cve": "CVE-2003-1229",
-    "desc": "This repository contains a collection of data files on known Common Vulnerabilities and Exposures (CVEs). Each file is in JSON format and contains detailed information about the vulnerability, such as its reference number, description, impact, and resolution. CVE: CVE-2003-1229 Made by Sn0wAlice. ❤️",
     "poc": [
       "https://github.com/Live-Hack-CVE/CVE-2003-1229"
     ]
@@ -5264,7 +5232,6 @@
   },
   {
     "cve": "CVE-2003-1307",
-    "desc": "A GitHub action to help you scan your docker image for vulnerabilities",
     "poc": [
       "https://www.exploit-db.com/exploits/23482",
       "https://www.exploit-db.com/exploits/23481",
@@ -5374,7 +5341,7 @@
       "https://www.exploit-db.com/exploits/16530",
       "http://www.securiteam.com/windowsntfocus/6M00B0U8KE.html",
       "https://www.exploit-db.com/exploits/112",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/mirc_irc_url.rb"
@@ -5593,7 +5560,6 @@
   },
   {
     "cve": "CVE-2003-1378",
-    "desc": "SploitScan is a sophisticated cybersecurity utility designed to provide detailed information on vulnerabilities and associated exploits.",
     "poc": [
       "https://www.exploit-db.com/exploits/22280",
       "https://github.com/GuiMatosInfra/explorer2sectool",
@@ -5778,7 +5744,6 @@
   },
   {
     "cve": "CVE-2003-1425",
-    "desc": "cPanel Vulnerabilities list",
     "poc": [
       "https://www.exploit-db.com/exploits/22262",
       "https://www.exploit-db.com/exploits/22263",
@@ -5822,7 +5787,6 @@
   },
   {
     "cve": "CVE-2003-1432",
-    "desc": "Deduplicate NVD CVE Descriptions",
     "poc": [
       "https://github.com/CyberSecAI/cve_dedup"
     ]
@@ -6002,7 +5966,6 @@
   },
   {
     "cve": "CVE-2003-1483",
-    "desc": "Deduplicate NVD CVE Descriptions",
     "poc": [
       "https://github.com/CyberSecAI/cve_dedup"
     ]
@@ -6321,7 +6284,6 @@
   },
   {
     "cve": "CVE-2003-1564",
-    "desc": "Automatic monitor github cve using Github Actions ",
     "poc": [
       "http://www.reddit.com/r/programming/comments/65843/time_to_upgrade_libxml2",
       "https://github.com/akaganeite/CVE4PP",
@@ -6340,7 +6302,6 @@
   },
   {
     "cve": "CVE-2003-1567",
-    "desc": "This project provides a Flask-based API to create and run scans using the Greenbone Vulnerability Management (GVM) framework.",
     "poc": [
       "https://github.com/CamillaMagistrello/gmpScan",
       "https://github.com/elzerjp/nuclei-CiscoRV320Dump-CVE-2019-1653",
@@ -6391,7 +6352,6 @@
   },
   {
     "cve": "CVE-2003-1604",
-    "desc": "The nf_nat_redirect_ipv4 function in net/netfilter/nf_nat_redirect.c in the Linux kernel before 4.4 allows remote attackers to cause a denial of service (NULL pointer dereference and system crash) or possibly have unspecified other impact by sending certain IPv4 packets to an incompletely configured interface, a relate CVE project by @Sn0wAlice",
     "poc": [
       "https://github.com/Live-Hack-CVE/CVE-2015-8787",
       "https://github.com/sriramkandukuri/cve-fix-reporter"
@@ -6416,24 +6376,21 @@
   },
   {
     "cve": "CVE-2003-5001",
-    "desc": "Community reconstruction of the legacy JSON NVD Data Feeds. This project uses and redistributes data from the NVD API but is neither endorsed nor certified by the NVD.",
     "poc": [
-      "https://vuldb.com/?id.104",
+      "https://vuldb.com/?id.219935",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
   {
     "cve": "CVE-2003-5002",
-    "desc": "Community reconstruction of the legacy JSON NVD Data Feeds. This project uses and redistributes data from the NVD API but is neither endorsed nor certified by the NVD.",
     "poc": [
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
   {
     "cve": "CVE-2003-5003",
-    "desc": "Community reconstruction of the legacy JSON NVD Data Feeds. This project uses and redistributes data from the NVD API but is neither endorsed nor certified by the NVD.",
     "poc": [
-      "https://vuldb.com/?id.104",
+      "https://vuldb.com/?id.219935",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   }

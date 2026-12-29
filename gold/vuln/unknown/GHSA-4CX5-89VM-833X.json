@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-4CX5-89VM-833X",
-  "content_hash": "b3de679c163a853f43811dc621ceec812f986d7776be5d9300c358145cae97ad",
+  "content_hash": "8ef8474fc090cb8fda752071819886698f1989ca70a42b91fbd61e86b872de62",
   "ids": {
     "ghsa": [
       "GHSA-4CX5-89VM-833X"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/JAckLosingHeart/GHSA-4cx5-89vm-833x-POC",
-      "title": "GHSA-4cx5-89vm-833x-POC",
+      "title": "JAckLosingHeart/GHSA-4cx5-89vm-833x-POC exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,12 +73,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2024-11-30T06:55:07Z",
-      "pushed": "2024-11-30T06:56:05Z",
+      "released": "2024-11-30T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -96,7 +95,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-XFMP-2HF9-GFJP",
-  "content_hash": "dae92ce50d9d79d8e588ac9420dcad447e4d5ebbd3cae08a685ee02f86c2f5f7",
+  "content_hash": "d59cbcd50650c823605c730e6e57a5657000adf6d8b2505fd075f2fc1f8bc34d",
   "ids": {
     "ghsa": [
       "GHSA-XFMP-2HF9-GFJP"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/Ch35h1r3c47/CVE-2026-23723-POC",
-      "title": "CVE-2026-23723-POC",
+      "title": "Ch35h1r3c47/CVE-2026-23723-POC exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,12 +73,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-02-09T01:43:55Z",
-      "pushed": "2026-02-09T02:13:29Z",
+      "released": "2026-02-09T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -97,7 +96,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

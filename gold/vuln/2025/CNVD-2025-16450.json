@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2025-16450",
-  "content_hash": "75e65ab371d06b55c3d570b3cb0a411d9dac85c5ff83a6d294ecda82fdd70645",
+  "content_hash": "7a0f5ecf6a8223d197ce4929a3ff2b3c9d3eb7f312193b804fdfd229bd074091",
   "ids": {
     "cnvd": [
       "CNVD-2025-16450"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/IHK-ONE/CVE-2025-2502",
-      "title": "CVE-2025-2502",
+      "title": "IHK-ONE/CVE-2025-2502 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,12 +73,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2025-09-05T09:16:14Z",
-      "pushed": "2025-09-05T09:20:55Z",
+      "released": "2025-09-05T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -96,7 +95,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

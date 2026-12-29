@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2024-30128",
-  "content_hash": "504b05b235849997b83ca78bb7671317ffc5f48e46c50a2043e80ddce2bb4a7f",
+  "content_hash": "cbe2f2196f7dbabbd479fb5cd7d97e3f93759632432bf3fc7d63a3801720c1ef",
   "ids": {
     "cnvd": [
       "CNVD-2024-30128"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/phtcloud-dev/CVE-2024-36837",
-      "title": "CVE-2024-36837",
+      "title": "phtcloud-dev/CVE-2024-36837 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -74,12 +74,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2024-06-15T16:44:51Z",
-      "pushed": "2025-02-09T19:14:02Z",
+      "released": "2024-06-15T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -87,20 +86,17 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
-      "evidence_level": "heuristic",
-      "scope": "generic",
-      "unknown_reason": "pending_code_check",
-      "label_hint": "probable-poc",
-      "label_hint_rule": "H-POC-WORD",
-      "label_hint_basis": "命中利用意图词 poc"
+      "label_basis": "显式声明 exploit + 可执行入口 python ",
+      "label_rule": "R-REPO-EXPLOIT",
+      "evidence_level": "rule",
+      "scope": "multi-vuln",
+      "unknown_reason": "conflict"
     }
   ],
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

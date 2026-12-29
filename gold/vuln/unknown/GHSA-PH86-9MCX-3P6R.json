@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-PH86-9MCX-3P6R",
-  "content_hash": "0de90b3421d5d7c0369ca0b292ba3fd6c944f7e86f2451b8a562ed2c7e6433b6",
+  "content_hash": "230d80628e859362eb5cbeb6fdd2e6d2aeb2ace74dd2da5c049fed261be322f3",
   "ids": {
     "ghsa": [
       "GHSA-PH86-9MCX-3P6R"
@@ -62,7 +62,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/Aayushbankar/cve-2026-28576",
-      "title": "cve-2026-28576",
+      "title": "Aayushbankar/cve-2026-28576 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -78,12 +78,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-09-22T04:23:04Z",
-      "pushed": "2026-09-22T04:23:17Z",
+      "released": "2026-09-22T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -105,7 +104,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-7MJ5-HJJJ-8RGW",
-  "content_hash": "14b74b21500af2e9c0e036c0a4ef7fb050c57f453a7a183a7d32c183e87d4191",
+  "content_hash": "73faad36d732e42b2d7428c871f2245afd30d87e1f2c34020a1161eecf5d2a92",
   "ids": {
     "ghsa": [
       "GHSA-7MJ5-HJJJ-8RGW"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/JAckLosingHeart/CVE-2024-55875",
-      "title": "CVE-2024-55875",
+      "title": "JAckLosingHeart/CVE-2024-55875 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,12 +73,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2024-12-13T06:21:36Z",
-      "pushed": "2024-12-13T07:28:34Z",
+      "released": "2024-12-13T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -96,7 +95,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

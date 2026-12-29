@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-9C4J-CJW3-R3XX",
-  "content_hash": "4d9552f9a5de7a4451834548610a3dea838363f6654888bfa52e08a0cc58d4db",
+  "content_hash": "42d6614a1bdcb7471c10e6882b42beb43e16dbba326610067db08a357f53299d",
   "ids": {
     "ghsa": [
       "GHSA-9C4J-CJW3-R3XX"
@@ -63,7 +63,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/y3g1/CraftCMS-CVE-2026-79987",
-      "title": "CraftCMS-CVE-2026-79987",
+      "title": "y3g1/CraftCMS-CVE-2026-79987 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -80,12 +80,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-10-12T11:23:39Z",
-      "pushed": "2026-10-14T10:04:44Z",
+      "released": "2026-10-12T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -106,7 +105,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

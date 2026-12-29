@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-R4RV-85JG-W4MF",
-  "content_hash": "b8f20780402ac17459410c3a23006ce4bddc3ba9d7f3cf80132dcc74fdf67fa0",
+  "content_hash": "d87e5be69174618e845b9c41c22cfccef19226b9bd337a1b37059768c4bbf8f2",
   "ids": {
     "ghsa": [
       "GHSA-R4RV-85JG-W4MF"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/0x5t4l1n/CVE-2026-59924",
-      "title": "CVE-2026-59924",
+      "title": "0x5t4l1n/CVE-2026-59924 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,12 +73,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-11-22T14:30:48Z",
-      "pushed": "2026-12-18T20:54:18Z",
+      "released": "2026-11-22T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -99,7 +98,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-9FPX-FR6J-2VH6",
-  "content_hash": "642745483e4e8419c976a782a7889dc5e146052ffea25049ffd805dd0af04cd9",
+  "content_hash": "ebd174861952e98b3cb2c0739d3cb151b2df93a2e71b9048d7423f0346597795",
   "ids": {
     "ghsa": [
       "GHSA-9FPX-FR6J-2VH6"
@@ -62,7 +62,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/comradezephyr/CVE-2026-33050",
-      "title": "CVE-2026-33050",
+      "title": "comradezephyr/CVE-2026-33050 exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -78,12 +78,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-11-11T20:12:01Z",
-      "pushed": "2026-11-11T20:12:10Z",
+      "released": "2026-11-11T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -102,7 +101,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-VCVR-R3JV-PC5J",
-  "content_hash": "595f9a65743fec6d1891de6d003dd694df00ed3aa46870d08ec864343ede79ee",
+  "content_hash": "ed181659b30b3cb30a361422526c16b5216e97b275eba626d272f41a0dadb6d5",
   "ids": {
     "ghsa": [
       "GHSA-VCVR-R3JV-PC5J"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/Hassham1/CVE-2026-94545-nextjs-og-poc",
-      "title": "CVE-2026-94545-nextjs-og-poc",
+      "title": "Hassham1/CVE-2026-94545-nextjs-og-poc exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,12 +73,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-09-23T14:51:59Z",
-      "pushed": "2026-09-23T16:49:47Z",
+      "released": "2026-09-23T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -97,7 +96,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
