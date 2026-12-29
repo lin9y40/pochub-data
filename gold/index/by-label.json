@@ -2,16 +2,16 @@
   "label": {
     "detection": 66285,
     "exploit": 30242,
-    "poc": 90731,
+    "poc": 90734,
     "reference": 140103,
-    "repro": 75491,
+    "repro": 75518,
     "tool": 1869,
     "unknown": 170905,
     "weaponized": 1734,
     "writeup": 16622
   },
   "label_hint": {
-    "probable-poc": 112121,
+    "probable-poc": 111621,
     "probable-poc-named": 2116,
     "probable-tool": 5969,
     "probable-writeup": 1411
@@ -20,14 +20,15 @@
     "H-LIST-WORD": 1411,
     "H-POC-LEGACY": 32045,
     "H-POC-NAME": 2116,
-    "H-POC-WORD": 80076,
+    "H-POC-WORD": 79576,
     "H-TOOL-WORD": 5969
   },
   "label_rule": {
+    "R-CHECK-QUARANTINE": 2,
     "R-COLL-01": 928,
     "R-COLL-02": 47530,
-    "R-COLL-03": 75491,
-    "R-COLL-04": 40976,
+    "R-COLL-03": 75518,
+    "R-COLL-04": 40979,
     "R-DENY-01": 771,
     "R-EDB-01": 28299,
     "R-EDB-02": 11565,
@@ -36,7 +37,7 @@
     "R-LEG-01": 4849,
     "R-LEG-02": 13742,
     "R-LEG-03": 61009,
-    "R-LEG-04": 108178,
+    "R-LEG-04": 107678,
     "R-MSF-01": 1734,
     "R-MSF-02": 1007,
     "R-MSF-03": 194,
@@ -56,7 +57,7 @@
     "R-REPO-PENDING": 4209,
     "R-REPO-POC": 4830,
     "R-REPO-REF": 612,
-    "R-REPO-TOOL": 8350,
+    "R-REPO-TOOL": 8848,
     "R-REPO-TOOL-NOINTENT": 1307,
     "R-REPO-WEAPON": 84,
     "R-REPO-WRITEUP": 4787,
@@ -67,10 +68,10 @@
     "R-TRK-REPO": 2
   },
   "scope": {
-    "generic": 213348,
+    "generic": 213846,
     "mention-only": 5009,
     "multi-vuln": 5726,
-    "vuln-specific": 369899
+    "vuln-specific": 369431
   },
   "tool_kind": {
     "aggregator": 858,
@@ -79,12 +80,13 @@
     "evasion": 13,
     "framework": 2661,
     "post-exploitation": 437,
-    "scanner": 5592,
-    "toolkit": 1008
+    "scanner": 6091,
+    "toolkit": 1007
   },
   "unknown_reason": {
+    "code_check_error": 2,
     "code_unknown": 11875,
-    "conflict": 46641,
-    "pending_code_check": 112389
+    "conflict": 47139,
+    "pending_code_check": 111889
   }
 }
