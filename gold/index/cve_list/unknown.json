@@ -230,6 +230,7 @@
   },
   {
     "cve": "GHSA-2M67-WJPJ-XHG9",
+    "desc": "This repository provides a comprehensive security remediation of denial-of-service and allocation of resources without limits or throttling security vulnerabilities reported in CVE-2025-52999, GHSA-2m67-wjpj-xhg9 and sonatype-2022-6438 while maintaining full compatibility with jackson‑core 2.13.5.",
     "poc": [
       "https://github.com/sassoftware/jackson"
     ]
@@ -523,6 +524,7 @@
   },
   {
     "cve": "GHSA-3796-3F93-CFVX",
+    "desc": "Security-research lab reproducing CVE-2021-4281 (GHSA-3796-3f93-cfvx): shell command injection via PR head-branch name in .github/workflows/combine-prs.yml (snapshot of BraveUX/for-the-badge @ 409c1fda). Do not use; authorized reproduction only.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-232af4821f"
     ]
@@ -597,6 +599,7 @@
   },
   {
     "cve": "GHSA-3G6G-GQ4R-XJM9",
+    "desc": "Security-research lab: controlled reproduction of GHSA-3g6g-gq4r-xjm9 / CVE-2026-35580 (GitHub Actions workflow_dispatch input shell injection) against a pinned snapshot of NationalSecurityAgency/emissary",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-ed7a1740c4"
     ]
@@ -637,6 +640,7 @@
   },
   {
     "cve": "GHSA-3J55-5Q6X-2H48",
+    "desc": "Security-research lab: reproduction of CVE-2026-29075 (GHSA-3j55-5q6x-2h48) in mesa/mesa benchmarks.yml pull_request_target workflow — single-commit snapshot for authorized vulnerability reproduction.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-ca4fa82ac5"
     ]
@@ -775,6 +779,7 @@
   },
   {
     "cve": "GHSA-432R-9455-7F9X",
+    "desc": "Security-research lab reproducing CVE-2025-53104 (GHSA-432r-9455-7f9x): command injection in discussion-to-slack.yml of gluestack/gluestack-ui",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-3b0a828a69"
     ]
@@ -822,6 +827,7 @@
   },
   {
     "cve": "GHSA-45GQ-V5WM-82WG",
+    "desc": "Authorized security-research lab reproducing CVE-2024-39700 / GHSA-45gq-v5wm-82wg (JupyterLab extension-template update-integration-tests pwn request)",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-0ba60e6456"
     ]
@@ -934,6 +940,7 @@
   },
   {
     "cve": "GHSA-4CX5-89VM-833X",
+    "desc": "GHSA-4cx5-89vm-833x/CVE-2024-52800",
     "poc": [
       "https://github.com/JAckLosingHeart/GHSA-4cx5-89vm-833x-POC"
     ]
@@ -974,6 +981,7 @@
   },
   {
     "cve": "GHSA-4HQ2-RPGC-R8R7",
+    "desc": "Authorized security-research lab: reproduction of CVE-2024-42370 / GHSA-4hq2-rpgc-r8r7 (env injection in docs-preview.yml) — snapshot of litestar-org/litestar@18d84d84",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-ba8e0c4217"
     ]
@@ -1008,6 +1016,7 @@
   },
   {
     "cve": "GHSA-4Q9F-MJXF-RX7X",
+    "desc": "Security-research reproduction of CVE-2026-27938 / GHSA-4q9f-mjxf-rx7x (GitHub Actions expression injection in release workflows) — snapshot of wp-graphql/wp-graphql at b216fe22f3a119f256511ec7353f536fee6886ac",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-a7f6217d26"
     ]
@@ -1252,6 +1261,7 @@
   },
   {
     "cve": "GHSA-588G-38P4-GR6X",
+    "desc": "Authorized security-research reproduction of CVE-2025-54594 (GHSA-588g-38p4-gr6x): privileged issue_comment-triggered canary release workflow checking out untrusted fork code and running its npm scripts with GITHUB_TOKEN/NPM_TOKEN in env. Snapshot of callstackincubator/react-native-bottom-tabs @ d765b1f695762490327dcb8f6a2f17542cf0abdb.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-aa1cbc9bcf"
     ]
@@ -1441,6 +1451,7 @@
   },
   {
     "cve": "GHSA-5JXF-VMQR-5G82",
+    "desc": "Security-research lab reproducing CVE-2026-39382 (GHSA-5jxf-vmqr-5g82): command injection in dbt-labs reusable workflow open-issue-in-repo.yml, driven by a dbt-core-style docs-issue.yml caller",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-4a8fad8536"
     ]
@@ -1576,6 +1587,7 @@
   },
   {
     "cve": "GHSA-63MX-J37W-GH59",
+    "desc": "Authorized security-research lab reproducing CVE-2026-44246 (GHSA-63mx-j37w-gh59): prompt injection via verbatim issue title/body inlining into the claude-code-action triage agent in nnU-Net's issue-triage workflow. Snapshot of MIC-DKFZ/nnUNet @ 9a1db0dd1c74894fa17e79014be4097f546a51be.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-733c168b88"
     ]
@@ -1647,6 +1659,7 @@
   },
   {
     "cve": "GHSA-673Q-MJM6-R5XR",
+    "desc": "CVE-2026-126187 Unauthenticated RCE in React Server Components - PoC and Docker lab for GHSA-xqc2-xf4c-x3h3 / GHSA-673q-mjm6-r5xr",
     "poc": [
       "https://github.com/briskets/CVE-2026-126187-poc",
       "https://github.com/rudSarkar/GHSA-673q-mjm6-r5xr"
@@ -2004,6 +2017,7 @@
   },
   {
     "cve": "GHSA-6XQR-4Q5G-XC7X",
+    "desc": "Authorized security-research reproduction of CVE-2025-15617 (GHSA-6xqr-4q5g-xc7x): artipacked GITHUB_TOKEN leak in wazuh FIM Windows integration workflow artifacts",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-becf103a54"
     ]
@@ -2286,6 +2300,7 @@
   },
   {
     "cve": "GHSA-7MJ5-HJJJ-8RGW",
+    "desc": "CVE-2024-55875 | GHSA-7mj5-hjjj-8rgw | http4k first CVE",
     "poc": [
       "https://github.com/JAckLosingHeart/CVE-2024-55875"
     ]
@@ -2534,6 +2549,7 @@
   },
   {
     "cve": "GHSA-88GF-V88M-P95V",
+    "desc": "CVE-2026-117425 — Windows path traversal in the MkDocs serve live-reload server (GHSA-88gf-v88m-p95v, CWE-22, arbitrary file read)",
     "poc": [
       "https://github.com/0x5t4l1n/CVE-2026-117425"
     ]
@@ -2578,6 +2594,7 @@
   },
   {
     "cve": "GHSA-8C7V-VCCV-CX4Q",
+    "desc": "Authorized security-research lab: reproduction of CVE-2025-32958 (GHSA-8c7v-vccv-cx4q) — GITHUB_TOKEN leaked into workflow artifacts by Adept's remoteBuild.yml (snapshot of AdeptLanguage/Adept @ 6a64554)",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-b1fe4918c0"
     ]
@@ -2851,6 +2868,7 @@
   },
   {
     "cve": "GHSA-9C4J-CJW3-R3XX",
+    "desc": "Independent public PoC for CVE-2026-79987 — Craft CMS 5.9.0–5.10.12 authenticated RCE. Patch-analysis n-day implementation, verified on vanilla lab. Advisory: GHSA-9c4j-cjw3-r3xx",
     "poc": [
       "https://github.com/y3g1/CraftCMS-CVE-2026-79987"
     ]
@@ -2897,12 +2915,14 @@
   },
   {
     "cve": "GHSA-9FPX-FR6J-2VH6",
+    "desc": "PoC for CVE-2026-33050 / GHSA-9fpx-fr6j-2vh6 - GeoNode OS command injection via uploaded vector layer name",
     "poc": [
       "https://github.com/comradezephyr/CVE-2026-33050"
     ]
   },
   {
     "cve": "GHSA-9G7X-737F-5XPC",
+    "desc": "Security-research lab: reproduction of CVE-2025-61584 (GHSA-9g7x-737f-5xpc) — command injection via github.head_ref in pull_request_target workflow (.github/workflows/pr.yml)",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-6904b2ccbe"
     ]
@@ -2961,6 +2981,7 @@
   },
   {
     "cve": "GHSA-9PRC-PP2C-3427",
+    "desc": "Authorized security-research lab: reproduction of CVE-2026-39866 (GHSA-9prc-pp2c-3427) — workflow_dispatch input template injection in .github/workflows/release_update.yml of LawnchairLauncher/lawnchair @ b089bae8c007f36a8ce0346725182a107d97cd05. Snapshot pinned to the vulnerable commit; owner-gated sign-info step retargeted for the lab.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-360f77d0d4"
     ]
@@ -3370,6 +3391,7 @@
   },
   {
     "cve": "GHSA-CW7V-45WM-MCF2",
+    "desc": "CVE-2026-29905 — Kirby CMS persistent DoS via malformed image upload (GHSA-cw7v-45wm-mcf2, CWE-20).",
     "poc": [
       "https://github.com/0x5t4l1n/CVE-2026-29905"
     ]
@@ -3383,12 +3405,14 @@
   },
   {
     "cve": "GHSA-CWH8-W64C-4J5H",
+    "desc": "CVE-2026-64824 — Home Assistant backup-restore symlink path traversal → root RCE. First working PoC, verified on real HA 2026.5.4 (sitecustomize.py overwrite). GHSA-cwh8-w64c-4j5h",
     "poc": [
       "https://github.com/Boreas37/CVE-2026-64824-PoC"
     ]
   },
   {
     "cve": "GHSA-CWJ7-6V67-2CM4",
+    "desc": "Authorized security-research lab reproducing CVE-2025-46820 (GHSA-cwj7-6v67-2cm4): GITHUB_TOKEN persisted into publicly downloadable CI artifacts in phpgt/Dom. Snapshot of phpgt/Dom @ b73d7e8.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-fb6df3d456"
     ]
@@ -3504,6 +3528,7 @@
   },
   {
     "cve": "GHSA-F84P-CVGM-XGJJ",
+    "desc": "CVE-2026-42290 — protobuf.js pbts command injection via unsanitized file paths (GHSA-f84p-cvgm-xgjj, CWE-78). Verified PoC.",
     "poc": [
       "https://github.com/0x5t4l1n/CVE-2026-42290"
     ]
@@ -3570,6 +3595,7 @@
   },
   {
     "cve": "GHSA-FG23-3346-88F5",
+    "desc": "CVE-2026-50181 / GHSA-fg23-3346-88f5: Langroid path traversal advisory landing page",
     "poc": [
       "https://github.com/chaitanyagarware/CVE-2026-50181"
     ]
@@ -3763,6 +3789,7 @@
   },
   {
     "cve": "GHSA-G3GW-Q23R-PGQM",
+    "desc": "Proof of Concept for an arbitrary command injection vulnerability in yt-dlp’s --netrc-cmd option (GHSA-g3gw-q23r-pgqm / CVE-2026-26331). Demonstrates shell command execution via maliciously crafted URLs in affected versions (≥ 2023.06.21, \u003c 2026.02.21).",
     "poc": [
       "https://github.com/dxlerYT/CVE-2026-26331"
     ]
@@ -3797,6 +3824,7 @@
   },
   {
     "cve": "GHSA-G5HX-XV45-9WHG",
+    "desc": "Authorized security-research reproduction lab for CVE-2025-54415 (GHSA-g5hx-xv45-9whg): astronomer/dag-factory snapshot at 464c75a — pull_request_target head-SHA checkout executes attacker-controlled hatch scripts in base-repo context",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-f894926966"
     ]
@@ -3892,6 +3920,7 @@
   },
   {
     "cve": "GHSA-GG2G-M5WC-VCCQ",
+    "desc": "Authorized security-research lab reproducing CVE-2021-21423 (GHSA-gg2g-m5wc-vccq): projen rebuild-bot pwn request via issue_comment",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-b9842b12c0"
     ]
@@ -3981,6 +4010,7 @@
   },
   {
     "cve": "GHSA-GQVF-3HGP-5HXV",
+    "desc": "Security-research lab reproducing CVE-2023-6572 (GHSA-gqvf-3hgp-5hxv): command injection in gradio-app/gradio's workflow_run handling of generate-changeset.yml",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-6255f5fc33"
     ]
@@ -4106,6 +4136,7 @@
   },
   {
     "cve": "GHSA-H52Q-XHG2-6JW8",
+    "desc": "Controlled security-research lab reproducing CVE-2024-45798 (GHSA-h52q-xhg2-6jw8) in espressif/arduino-esp32 — poisoned-artifact pwn request via tests_results.yml workflow_run",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-6ab39df295"
     ]
@@ -4169,6 +4200,7 @@
   },
   {
     "cve": "GHSA-H87R-5W74-QFM4",
+    "desc": "Security research lab reproducing CVE-2025-53546 (GHSA-h87r-5w74-qfm4): pull_request_target arbitrary code execution in RSSNext/Folo's auto-fix lint workflow — authorized, isolated reproduction",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-6926364d94"
     ]
@@ -4182,6 +4214,7 @@
   },
   {
     "cve": "GHSA-H9GR-83JQ-F3XC",
+    "desc": "Security-research lab reproducing CVE-2020-36762 (GHSA-h9gr-83jq-f3xc): bash command injection via github.event.comment.body in the comment workflow of ONSdigital/ras-collection-instrument",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-e4a85583c3"
     ]
@@ -4838,6 +4871,7 @@
   },
   {
     "cve": "GHSA-M6JG-WR9M-CG2F",
+    "desc": "CVE-2026-55062 — uniget CLI path traversal via hook filename (GHSA-m6jg-wr9m-cg2f, CWE-22).",
     "poc": [
       "https://github.com/0x5t4l1n/CVE-2026-55062"
     ]
@@ -5235,6 +5269,7 @@
   },
   {
     "cve": "GHSA-P8WG-VRV2-V86F",
+    "desc": "CVE-2026-106445 — Handlebars 4.0.0–4.7.9 RCE via Function.prototype.constructor bypass (GHSA-p8wg-vrv2-v86f). PoCbit PoC + Docker lab (4.7.9), check/exploit HTTP client, GHSA template chain. Fixed 4.7.10. https://pocbit.org/pocs/cve-2026-106445",
     "poc": [
       "https://github.com/murrez/CVE-2026-106445"
     ]
@@ -5327,6 +5362,7 @@
   },
   {
     "cve": "GHSA-PH86-9MCX-3P6R",
+    "desc": "CVE-2026-28576 (GHSA-ph86-9mcx-3p6r) — Android Contacts Provider SQL Injection via targetSdk-gated ENFORCE_STRICT_SQL_CHECKS. Zero-permission boolean-oracle PoC + Red Team app with consent-gated dashboard exfiltration.",
     "poc": [
       "https://github.com/Aayushbankar/cve-2026-28576"
     ]
@@ -5544,6 +5580,7 @@
   },
   {
     "cve": "GHSA-Q58J-G3F4-H26H",
+    "desc": "Security-research lab: reproduction of CVE-2026-41249 (GHSA-q58j-g3f4-h26h) — pull_request_target pwn request in .github/workflows/static.yml, snapshot of coreshop/CoreShop@cc1e3f54",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-5bce203f66"
     ]
@@ -5735,6 +5772,7 @@
   },
   {
     "cve": "GHSA-QMCQ-XW74-W667",
+    "desc": "CVE-2026-55061 — uniget CLI argument injection via EDITOR/UNIGET_EDITOR (GHSA-qmcq-xw74-w667, CWE-88).",
     "poc": [
       "https://github.com/0x5t4l1n/CVE-2026-55061"
     ]
@@ -5796,6 +5834,7 @@
   },
   {
     "cve": "GHSA-QQQ4-5773-PMW5",
+    "desc": "CVE-2026-45152 — uniget command injection via unsafe check execution (GHSA-qqq4-5773-pmw5, CWE-78).",
     "poc": [
       "https://github.com/0x5t4l1n/CVE-2026-45152"
     ]
@@ -5809,6 +5848,7 @@
   },
   {
     "cve": "GHSA-QRGM-P9W5-RRFW",
+    "desc": "This is a PoC of the CVE-2026-44011 found by precicom-vincent-tl. For more details check: https://github.com/advisories/GHSA-qrgm-p9w5-rrfw",
     "poc": [
       "https://github.com/0xyngtg/CraftCMS-CVE-2026-44011-PoC-RCE"
     ]
@@ -5897,6 +5937,7 @@
   },
   {
     "cve": "GHSA-R4FJ-R33X-8V88",
+    "desc": "Research lab reproduction of CVE-2026-34243 (GHSA-r4fj-r33x-8v88): command injection via issue_comment.body in .github/workflows/comment.yaml — snapshot of njzjz/wenxian@ca4e04de86aa970c0e3cb1c7f2bd103d339fbe51",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-85f022290a"
     ]
@@ -5917,6 +5958,7 @@
   },
   {
     "cve": "GHSA-R4RV-85JG-W4MF",
+    "desc": "CVE-2026-59924 — Mistune include-directive path traversal / arbitrary file read (GHSA-r4rv-85jg-w4mf, CWE-22). Verified PoC.",
     "poc": [
       "https://github.com/0x5t4l1n/CVE-2026-59924"
     ]
@@ -5974,6 +6016,7 @@
   },
   {
     "cve": "GHSA-R897-WRPM-H4VW",
+    "desc": "Authorized security-research lab reproducing CVE-2024-4253 (GHSA-r897-wrpm-h4vw): workflow_run command injection in gradio-app/gradio's test-functional.yml",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-ee08e207a8"
     ]
@@ -6060,6 +6103,7 @@
   },
   {
     "cve": "GHSA-RJ9J-8772-4H6C",
+    "desc": "PoC for CVE-2026-68582 / GHSA-rj9j-8772-4h6c — Vikunja link-share BOLA",
     "poc": [
       "https://github.com/comradezephyr/CVE-2026-68582-PoC"
     ]
@@ -6113,6 +6157,7 @@
   },
   {
     "cve": "GHSA-RQFM-PW34-R7J6",
+    "desc": "Notepad++ CVE-2026-52886 — session.xml backupFilePath starts_with() path traversal (GHSA-rqfm-pw34-r7j6)",
     "poc": [
       "https://github.com/v3s9er/CVE-2026-52886"
     ]
@@ -6161,6 +6206,7 @@
   },
   {
     "cve": "GHSA-RRMM-9V76-H3P4",
+    "desc": "PoC for CVE-2026-44848: Portainer missing authorization on Docker plugin endpoints -\u003e host RCE (GHSA-rrmm-9v76-h3p4). Stdlib-only Python.",
     "poc": [
       "https://github.com/Boreas37/CVE-2026-44848-PoC"
     ]
@@ -6337,12 +6383,14 @@
   },
   {
     "cve": "GHSA-VCVR-R3JV-PC5J",
+    "desc": "CVE-2026-94545 / GHSA-vcvr-r3jv-pc5j — Next.js next/og ImageResponse SVG injection (Satori, GHSA-wx4j-mvgx-mqwp): isolated Docker validation lab with vulnerable (16.3.5) vs patched (16.3.6) controls, non-destructive Python scanner with pixel-level PNG evidence, and root-cause analysis of the upstream Satori fix. Authorized security research only.",
     "poc": [
       "https://github.com/Hassham1/CVE-2026-94545-nextjs-og-poc"
     ]
   },
   {
     "cve": "GHSA-VFFH-X6R8-XX99",
+    "desc": "A minimal, dependency-light proof of concept for CVE-2026-40179 (GHSA-vffh-x6r8-xx99): stored cross-site scripting in the Prometheus web UI, delivered through an unauthenticated remote_write endpoint.",
     "poc": [
       "https://github.com/bsdrip/CVE-2026-40179-PoC"
     ]
@@ -6736,6 +6784,7 @@
   },
   {
     "cve": "GHSA-WCJF-5464-4WQ9",
+    "desc": "Authorized security-research lab reproducing CVE-2024-41127 (GHSA-wcjf-5464-4wq9): poisoned pipeline execution via artifact-controlled code injection in ci-failure-comment.yml. Snapshot of monkeytypegame/monkeytype @ deeea0f.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-83342297e0"
     ]
@@ -6926,6 +6975,7 @@
   },
   {
     "cve": "GHSA-WRG3-XQW8-M85P",
+    "desc": "Security-research lab reproducing CVE-2025-54430 (GHSA-wrg3-xqw8-m85p): secrets exfiltration via issue_comment-triggered Benchmark Bot in dedupeio/dedupe. Snapshot of dedupeio/dedupe@54ecfe77d41390da66899596834a2bde3712c966.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-ba981941f0"
     ]
@@ -6986,6 +7036,7 @@
   },
   {
     "cve": "GHSA-WX4J-MVGX-MQWP",
+    "desc": "CVE-2026-94545 / GHSA-vcvr-r3jv-pc5j — Next.js next/og ImageResponse SVG injection (Satori, GHSA-wx4j-mvgx-mqwp): isolated Docker validation lab with vulnerable (16.3.5) vs patched (16.3.6) controls, non-destructive Python scanner with pixel-level PNG evidence, and root-cause analysis of the upstream Satori fix. Authorized security research only.",
     "poc": [
       "https://github.com/Hassham1/CVE-2026-94545-nextjs-og-poc"
     ]
@@ -7058,6 +7109,7 @@
   },
   {
     "cve": "GHSA-X692-Q9X7-8C3F",
+    "desc": "CVE-2026-17544 — PHP bcmath bccomp() OOB write (stack smashing). Verified: crash on 8.4.23/8.5.8, fixed in 8.4.24. GHSA-x692-q9x7-8c3f",
     "poc": [
       "https://github.com/Boreas37/CVE-2026-17544-PoC"
     ]
@@ -7092,6 +7144,7 @@
   },
   {
     "cve": "GHSA-X9P2-77V6-6VHF",
+    "desc": "GHSA-x9p2-77v6-6vhf PoC: a FrankenPHP image baked on a stale base snapshot ships libcrypto3 3.3.5, exposed to CVE-2025-15467 (pre-auth stack overflow in CMS parsing); the refreshed base ships 3.3.6 and rejects the same crafted CMS blob. ASan differential lab with registry-staleness evidence.",
     "poc": [
       "https://github.com/googlesky/CVE-2026-128027"
     ]
@@ -7133,6 +7186,7 @@
   },
   {
     "cve": "GHSA-XFMP-2HF9-GFJP",
+    "desc": "This is a lightweight Python helper script designed to automate the generation of sqlmap-compatible PoC files for the authenticated error-based SQL injection vulnerability in WeGIA (≤ 3.6.1), identified as GHSA-xfmp-2hf9-gfjp.",
     "poc": [
       "https://github.com/Ch35h1r3c47/CVE-2026-23723-POC"
     ]
@@ -7145,6 +7199,7 @@
   },
   {
     "cve": "GHSA-XH9W-5859-X97J",
+    "desc": "Authorized security-research reproduction of CVE-2026-27701 / GHSA-xh9w-5859-x97j (live-codes/livecodes @ 8017e01): untrusted PR title interpolated into i18n-update-pull github-script block.",
     "poc": [
       "https://github.com/pvharmo2/gha-lab-25b7988758"
     ]
@@ -7257,7 +7312,7 @@
   },
   {
     "cve": "GHSA-XQC2-XF4C-X3H3",
-    "desc": "PoC: unauth RCE via Next.js use-cache typed-array framing desync (CVE-2026-126187 / GHSA-xqc2-xf4c-x3h3) | docker compose lab",
+    "desc": "CVE-2026-126187 Unauthenticated RCE in React Server Components - PoC and Docker lab for GHSA-xqc2-xf4c-x3h3 / GHSA-673q-mjm6-r5xr",
     "poc": [
       "https://github.com/briskets/CVE-2026-126187-poc",
       "https://github.com/TahuCryptsi/poc-cve-2026-126187-rsc-usecache-rce"
@@ -7306,6 +7361,7 @@
   },
   {
     "cve": "GHSA-XRH9-W7QX-3GCC",
+    "desc": "Proof of Concept for a Server-Side Template Injection (SSTI) vulnerability in Calibre’s Templite engine (GHSA-xrh9-w7qx-3gcc). Demonstrates arbitrary Python code execution via user-supplied HTML export templates in affected versions (≤ 9.1.0).",
     "poc": [
       "https://github.com/dxlerYT/CVE-2026-25731"
     ]
@@ -7347,6 +7403,7 @@
   },
   {
     "cve": "GHSA-XW9Q-2MV6-9FR8",
+    "desc": "CVE-2026-50131 / GHSA-xw9q-2mv6-9fr8: Fedify incomplete SSRF mitigation advisory landing page",
     "poc": [
       "https://github.com/chaitanyagarware/CVE-2026-50131"
     ]

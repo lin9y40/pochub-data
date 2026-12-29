@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-P8WG-VRV2-V86F",
-  "content_hash": "d07aef272cb24777451272ac53c23a0e67c22bce6c90889c8711d3e5df744745",
+  "content_hash": "72f824d8cd5233821c48a12de8effada4acfe559f39430fc10c17b6ea67f53fe",
   "ids": {
     "ghsa": [
       "GHSA-P8WG-VRV2-V86F"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/murrez/CVE-2026-106445",
-      "title": "murrez/CVE-2026-106445 exploit repository",
+      "title": "CVE-2026-106445",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,11 +73,12 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2026-10-10T00:00:00Z",
+      "released": "2026-10-10T08:24:22Z",
+      "pushed": "2026-10-10T08:25:37Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -95,7 +96,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 0
+    "artifacts_with_usage_doc": 1
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

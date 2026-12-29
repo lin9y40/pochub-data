@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-F9X3-7VQ9-CPH6",
-  "content_hash": "6d65cfc99eda69b4b3e5f95bb31a477d9922c5b62fc57a10ec4b1b8113737d64",
+  "content_hash": "9a01113b21d15e7d3031da7321025ea9c408ed60fbfcbe1704fa9d411152c37d",
   "ids": {
     "ghsa": [
       "GHSA-F9X3-7VQ9-CPH6"
@@ -156,7 +156,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/hakaioffsec/CVE-2026-114509-PoC",
-      "title": "hakaioffsec/CVE-2026-114509-PoC exploit repository",
+      "title": "CVE-2026-114509-PoC",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -169,11 +169,12 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2026-10-20T00:00:00Z",
+      "released": "2026-10-20T01:52:25Z",
+      "pushed": "2026-10-23T19:12:32Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -192,7 +193,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 2
+    "artifacts_with_usage_doc": 3
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

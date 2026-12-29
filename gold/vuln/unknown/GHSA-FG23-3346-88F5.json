@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-FG23-3346-88F5",
-  "content_hash": "4f47059ef8bd570f968e2e2b279078a57800fe0dfd9ed9ffbc221c470ff1b167",
+  "content_hash": "5f78bbf84cc3b4a0f01022289400560ad0c1baab2f09c49a143862862b8892bd",
   "ids": {
     "ghsa": [
       "GHSA-FG23-3346-88F5"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/chaitanyagarware/CVE-2026-50181",
-      "title": "chaitanyagarware/CVE-2026-50181 exploit repository",
+      "title": "CVE-2026-50181",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,11 +73,12 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2026-07-09T00:00:00Z",
+      "released": "2026-07-09T00:30:51Z",
+      "pushed": "2026-07-09T00:31:59Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -95,7 +96,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 0
+    "artifacts_with_usage_doc": 1
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

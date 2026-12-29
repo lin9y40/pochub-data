@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-CJVR-JXP5-4P9X",
-  "content_hash": "4014a6155d50244e43c698335cc646fbfac5cbe492db1fabfecf1dad32e25bc8",
+  "content_hash": "791b0cf04171d76415f7768c92c2372765e4c60c24d451ef01d84b1a6a3df211",
   "ids": {
     "ghsa": [
       "GHSA-CJVR-JXP5-4P9X"
@@ -11,15 +11,15 @@
   "poc_observed": "2026-12-28",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "writeup",
-    "maturity_level": 1,
+    "max_maturity": "unknown",
+    "maturity_level": -1,
     "max_label": "",
     "label_counts": {
       "unknown": 1
     },
     "max_label_actionable": "",
     "counts": {
-      "writeup": 1
+      "unknown": 1
     },
     "buckets": {
       "poc": 1
@@ -59,7 +59,7 @@
       "aid": "repo:github.com/saikiranjourney/saikiranjourney",
       "kind": "repo",
       "artifact_level": "repository",
-      "maturity": "writeup",
+      "maturity": "unknown",
       "form": "repo",
       "native_url": "https://github.com/SaikiranJourney/SaikiranJourney",
       "title": "SaikiranJourney",
@@ -67,7 +67,7 @@
       "source_domain": "github.com",
       "source_credibility": "community",
       "tags": {
-        "maturity": "writeup",
+        "maturity": "unknown",
         "form": "repo",
         "relation": [
           "exploits"
@@ -92,11 +92,14 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "无代码且无利用意图词",
-      "label_rule": "R-REPO-REF",
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
       "evidence_level": "heuristic",
       "scope": "multi-vuln",
-      "unknown_reason": "conflict"
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc-named",
+      "label_hint_rule": "H-POC-NAME",
+      "label_hint_basis": "路径/名称/URL 字面含 CVE-2026-56286（无利用意图词）"
     }
   ],
   "repro": {

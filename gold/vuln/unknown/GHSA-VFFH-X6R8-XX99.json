@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-VFFH-X6R8-XX99",
-  "content_hash": "b1bd2374c924cffb93fd880d8ad91e486b0d255afe7420923e773afbd69c7f86",
+  "content_hash": "2bbfa09274e587c00fd3530d0fe1ce0fdc72cd83f824ca1e7c9ea7bf8ece1896",
   "ids": {
     "ghsa": [
       "GHSA-VFFH-X6R8-XX99"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/bsdrip/CVE-2026-40179-PoC",
-      "title": "bsdrip/CVE-2026-40179-PoC exploit repository",
+      "title": "CVE-2026-40179-PoC",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,11 +73,12 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2026-08-19T00:00:00Z",
+      "released": "2026-08-19T08:43:08Z",
+      "pushed": "2026-08-31T08:22:55Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -95,7 +96,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 0
+    "artifacts_with_usage_doc": 1
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

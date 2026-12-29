@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-F84P-CVGM-XGJJ",
-  "content_hash": "1d55d4d72e030e49e9ef82a1417742614b3eb1e6f2c673d29a264e473206fbb8",
+  "content_hash": "cdf52796f8e7f8fca97332538faab483b4103604d15646b4f288f291ed86d993",
   "ids": {
     "ghsa": [
       "GHSA-F84P-CVGM-XGJJ"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/0x5t4l1n/CVE-2026-42290",
-      "title": "0x5t4l1n/CVE-2026-42290 exploit repository",
+      "title": "CVE-2026-42290",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,11 +73,12 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2026-11-22T00:00:00Z",
+      "released": "2026-11-22T14:30:59Z",
+      "pushed": "2026-12-18T20:53:38Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -95,7 +96,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 0
+    "artifacts_with_usage_doc": 1
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

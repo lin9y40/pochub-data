@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-4Q9F-MJXF-RX7X",
-  "content_hash": "dcccaf7c62faeea7688c1f48dc5d071d96952f7f7d1c28e6a9eefec07559c271",
+  "content_hash": "26740c8b259e797cdbb2c1daa7d3263d464e9d7cb4c38b1933e1da7208683c1b",
   "ids": {
     "ghsa": [
       "GHSA-4Q9F-MJXF-RX7X"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/pvharmo2/gha-lab-a7f6217d26",
-      "title": "pvharmo2/gha-lab-a7f6217d26 exploit repository",
+      "title": "gha-lab-a7f6217d26",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,11 +73,12 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2026-09-04T00:00:00Z",
+      "released": "2026-09-04T19:08:34Z",
+      "pushed": "2026-09-04T19:21:19Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -96,7 +97,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 0
+    "artifacts_with_usage_doc": 1
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

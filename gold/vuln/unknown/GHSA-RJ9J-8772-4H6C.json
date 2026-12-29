@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-RJ9J-8772-4H6C",
-  "content_hash": "966c12c59040bff0c19aa41ed200ca6a616d96dfc559cb8b4a9bbb3be9eec51f",
+  "content_hash": "af376f35ba4e17d524ac626858bbb416b4f214f835be4a3eafe9ce0754a8071c",
   "ids": {
     "ghsa": [
       "GHSA-RJ9J-8772-4H6C"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/comradezephyr/CVE-2026-68582-PoC",
-      "title": "comradezephyr/CVE-2026-68582-PoC exploit repository",
+      "title": "CVE-2026-68582-PoC",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,11 +73,12 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2026-10-13T00:00:00Z",
+      "released": "2026-10-13T11:10:37Z",
+      "pushed": "2026-10-13T11:22:31Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -95,7 +96,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 0
+    "artifacts_with_usage_doc": 1
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-H9GR-83JQ-F3XC",
-  "content_hash": "6ae3341e2f0b086c5844013310a02b98ad7785bca2e6a07447cf7e529b9ac82a",
+  "content_hash": "a29b1fc0b0ae09f9f804b147fd3dbe188ab2a24c2cd92ce5a075ed4fbaf1bd47",
   "ids": {
     "ghsa": [
       "GHSA-H9GR-83JQ-F3XC"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/pvharmo2/gha-lab-e4a85583c3",
-      "title": "pvharmo2/gha-lab-e4a85583c3 exploit repository",
+      "title": "gha-lab-e4a85583c3",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,11 +73,12 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2026-08-31T00:00:00Z",
+      "released": "2026-08-31T00:34:14Z",
+      "pushed": "2026-08-31T00:35:18Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -85,18 +86,20 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "命中工具词 harness",
-      "label_rule": "R-REPO-TOOL",
-      "evidence_level": "rule",
-      "scope": "multi-vuln",
-      "tool_kind": "toolkit",
-      "unknown_reason": "conflict"
+      "label_basis": "尚未 code check",
+      "label_rule": "R-REPO-PENDING",
+      "evidence_level": "heuristic",
+      "scope": "generic",
+      "unknown_reason": "pending_code_check",
+      "label_hint": "probable-poc",
+      "label_hint_rule": "H-POC-WORD",
+      "label_hint_basis": "命中利用意图词 command injection"
     }
   ],
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 0
+    "artifacts_with_usage_doc": 1
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

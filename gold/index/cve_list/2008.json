@@ -13,6 +13,7 @@
   },
   {
     "cve": "CVE-2008-0005",
+    "desc": "find vulnerabilities in webserver ",
     "poc": [
       "https://github.com/DButter/whitehat_public",
       "https://github.com/Dokukin1/Metasploitable",
@@ -36,6 +37,7 @@
   },
   {
     "cve": "CVE-2008-0009",
+    "desc": "Great article related to Linux kernel fuzzing and exploitation",
     "poc": [
       "https://www.exploit-db.com/exploits/5093",
       "https://www.exploit-db.com/exploits/5092",
@@ -63,6 +65,7 @@
   },
   {
     "cve": "CVE-2008-0010",
+    "desc": "Great article related to Linux kernel fuzzing and exploitation",
     "poc": [
       "https://www.exploit-db.com/exploits/5093",
       "https://www.exploit-db.com/exploits/5093",
@@ -104,7 +107,7 @@
       "https://www.exploit-db.com/exploits/9108",
       "https://www.exploit-db.com/exploits/16615",
       "https://github.com/ahmedobied/python-exploits",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/msvidctl_mpeg2.rb"
@@ -195,7 +198,7 @@
     "desc": "This module exploits a stack buffer overflow in Winamp 5.24. By\n          sending an overly long artist tag, a remote attacker may\n          be able to execute arbitrary code. This vulnerability can be\n          exploited from the browser or the Winamp client itself.",
     "poc": [
       "https://www.exploit-db.com/exploits/16611",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/winamp_ultravox.rb"
@@ -211,7 +214,7 @@
       "http://securityreason.com/securityalert/4885",
       "https://www.exploit-db.com/exploits/16795",
       "http://securityreason.com/securityalert/8307",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/hp_nnm_toolbar_01.rb"
@@ -641,6 +644,7 @@
   },
   {
     "cve": "CVE-2008-0122",
+    "desc": "This repo walks through metasploitable1 machine and try to get root access by various methods through various vulnerable services  ",
     "poc": [
       "https://bugzilla.redhat.com/show_bug.cgi?id=494826",
       "https://github.com/Heshamshaban001/Kioptix-level-1-walk-through",
@@ -681,6 +685,7 @@
   },
   {
     "cve": "CVE-2008-0128",
+    "desc": "This is the 1st case study for Web Application Security",
     "poc": [
       "http://community.ca.com/blogs/casecurityresponseblog/archive/2009/01/23.aspx",
       "https://github.com/aemon1407/KWSPZapTest",
@@ -703,6 +708,7 @@
   },
   {
     "cve": "CVE-2008-0132",
+    "desc": "Pragma FortressSSH 5.0 Build 4 Revision 293 and earlier handles long input to sshd.exe by creating an error-message window and waiting for the administrator to click in this window before terminating the sshd.exe process, which allows remote attackers to cause a denial of service (connection slot exhaustion) via a floo CVE project by @Sn0wAlice",
     "poc": [
       "http://aluigi.altervista.org/adv/pragmassh-adv.txt",
       "http://www.securityfocus.com/bid/27141",
@@ -949,7 +955,7 @@
   },
   {
     "cve": "CVE-2008-0166",
-    "desc": "A professional Python tool designed for educational penetration testing, demonstrating SSH vulnerabilities (CVE-2008-0166 / CVE-2008-1657) with interactive shell access, command logging, and automated PDF/DOCX reporting.",
+    "desc": "Example script demonstrating a weak PRNG, CVE-2008-0166",
     "poc": [
       "https://www.exploit-db.com/exploits/5632",
       "https://www.exploit-db.com/exploits/5720",
@@ -1308,7 +1314,7 @@
       "https://github.com/mrt2h/DZ",
       "https://github.com/namaste42/Cyber-Security",
       "https://github.com/NikulinMS/13-01-hw",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
       "https://github.com/scmanjarrez/CVEScannerV2",
       "https://github.com/smabramov/Vulnerabilities-and-attacks-on-information-systems",
       "https://github.com/Zhivarev/13-01-hw",
@@ -1332,6 +1338,7 @@
   },
   {
     "cve": "CVE-2008-0228",
+    "desc": "Workaround for the vulnerability identified by TWSL2011-007 or CVE-2008-0228 - iOS x509 Certificate Chain Validation Vulnerability",
     "poc": [
       "http://securityreason.com/securityalert/3534",
       "https://github.com/CVEDB/awesome-cve-repo",
@@ -1466,7 +1473,7 @@
       "http://aluigi.altervista.org/adv/sapone-adv.txt",
       "https://www.exploit-db.com/exploits/4877",
       "http://securityreason.com/securityalert/3536",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/maxdb/maxdb_cons_exec.rb"
@@ -1892,7 +1899,7 @@
     "desc": "This module exploits a stack buffer overflow in Borland CaliberRM 2006. By sending\n          a specially crafted GET request to the STMulticastService, an attacker may be\n          able to execute arbitrary code.",
     "poc": [
       "https://www.exploit-db.com/exploits/16434",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/misc/borland_starteam.rb"
@@ -1906,7 +1913,7 @@
     "desc": "This module exploits a vulnerability in OpenOffice 2.3.1 and 2.3.0 on\n          Microsoft Windows XP SP3.\n\n          By supplying a OLE file with a malformed DocumentSummaryInformation stream, an\n          attacker can gain control of the execution flow, which results arbitrary code\n          execution under the context of the user.",
     "poc": [
       "https://www.exploit-db.com/exploits/18923",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/openoffice_ole.rb"
@@ -2797,6 +2804,7 @@
   },
   {
     "cve": "CVE-2008-0455",
+    "desc": "Prácticas Seguridad en Entornos Industriales",
     "poc": [
       "http://securityreason.com/securityalert/3575",
       "http://www.mindedsecurity.com/MSA01150108.html",
@@ -2821,6 +2829,7 @@
   },
   {
     "cve": "CVE-2008-0456",
+    "desc": "Apache Web Server Vulnerabilities list",
     "poc": [
       "http://securityreason.com/securityalert/3575",
       "http://www.mindedsecurity.com/MSA01150108.html",
@@ -2841,6 +2850,7 @@
   },
   {
     "cve": "CVE-2008-0457",
+    "desc": "uCVE is a tool written in GO that allows to extract CVE's related to a specific software and version, obtaining a report in HTML format with the result and/or exporting it to the pentesting report.",
     "poc": [
       "https://www.exploit-db.com/exploits/31072",
       "https://www.exploit-db.com/exploits/5078",
@@ -3101,7 +3111,7 @@
       "https://www.exploit-db.com/exploits/4987",
       "https://www.exploit-db.com/exploits/4987",
       "https://www.exploit-db.com/exploits/16576",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/hp_loadrunner_addfile.rb"
@@ -3203,7 +3213,7 @@
       "https://www.exploit-db.com/exploits/5019",
       "http://www.waraxe.us/advisory-65.html",
       "https://www.exploit-db.com/exploits/16909",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/coppermine_piceditor.rb"
@@ -3484,7 +3494,7 @@
       "http://aluigi.org/poc/steamcazz.zip",
       "http://aluigi.altervista.org/adv/steamcazz-adv.txt",
       "https://www.exploit-db.com/exploits/16800",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/steamcast_useragent.rb"
@@ -3708,6 +3718,7 @@
   },
   {
     "cve": "CVE-2008-0600",
+    "desc": "Linux Kernel Exploits -\u003e CVE-2008-0600 + CVE-2008-0900 + CVE-2008-4210 ",
     "poc": [
       "https://www.exploit-db.com/exploits/5093",
       "https://www.exploit-db.com/exploits/5092",
@@ -3852,8 +3863,8 @@
     "poc": [
       "http://ultravnc.svn.sourceforge.net/viewvc/ultravnc/UltraVNC%20Project%20Root/UltraVNC/vncviewer/ClientConnection.cpp?sortby=date\u0026r1=169\u0026r2=168\u0026pathrev=169",
       "http://www.exploit-db.com/exploits/18666",
-      "https://www.exploit-db.com/exploits/18666",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "http://www.exploit-db.com/exploits/18666",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/vnc/ultravnc_viewer_bof.rb"
@@ -3971,7 +3982,7 @@
       "https://www.exploit-db.com/exploits/5079",
       "http://securityreason.com/securityalert/3619",
       "https://www.exploit-db.com/exploits/16338",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/lpd/saplpd.rb"
@@ -4186,6 +4197,7 @@
   },
   {
     "cve": "CVE-2008-0655",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "https://github.com/arcamone1/ntf-rules/commit/1f4144d3b88fef7ed0a45bb46008f2719e44503a",
       "https://github.com/arcamone1/ntf-rules/commit/7ddf4ee4bc89726d2f95e467ec00604c04990aa0",
@@ -4264,16 +4276,16 @@
     ],
     "collections": [
       "https://github.com/Byungju/cve-research-lab/blob/cbfa882cc030efc6374d68cd8b1202e7a2a3587b/tool/CVE-2008-0655/exploit.py",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-0655/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-0655/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-0655/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-0655/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-0655/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-0655/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-0655/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-0655/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-0655/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-0655/docker-compose.yml"
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-0655/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-0655/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-0655/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-0655/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-0655/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-0655/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-0655/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-0655/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-0655/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-0655/docker-compose.yml"
     ]
   },
   {
@@ -4499,7 +4511,7 @@
     "cve": "CVE-2008-0685",
     "poc": [
       "https://www.exploit-db.com/exploits/31093",
-      "https://www.exploit-db.com/exploits/31140"
+      "http://www.exploit-db.com/exploits/31140"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/31093",
@@ -5457,7 +5469,7 @@
     "cve": "CVE-2008-0843",
     "poc": [
       "http://www.exploit-db.com/exploits/11434",
-      "https://www.exploit-db.com/exploits/11434",
+      "http://www.exploit-db.com/exploits/11434",
       "http://packetstormsecurity.org/1002-exploits/statcountex-disclose.txt",
       "http://packetstormsecurity.org/1002-exploits/statcountex-disclose.txt"
     ],
@@ -5631,7 +5643,7 @@
       "http://aluigi.altervista.org/adv/nowsmsz-adv.txt",
       "https://www.exploit-db.com/exploits/16779",
       "https://www.exploit-db.com/exploits/5695",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/nowsms.rb"
@@ -5739,6 +5751,7 @@
   },
   {
     "cve": "CVE-2008-0888",
+    "desc": "Minimal Image for LanguageTool with fasttext support and automatic ngrams download.",
     "poc": [
       "http://www.ipcop.org/index.php?name=News\u0026file=article\u0026sid=40",
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9733",
@@ -5769,6 +5782,7 @@
   },
   {
     "cve": "CVE-2008-0900",
+    "desc": "Linux Kernel Exploits -\u003e CVE-2008-0600 + CVE-2008-0900 + CVE-2008-4210 ",
     "poc": [
       "https://github.com/0b0111100/2008",
       "https://github.com/a-roshbaik/Linux-Privilege-Escalation-Exploits",
@@ -5919,7 +5933,7 @@
     "desc": "This module will access Novell eDirectory's eMBox service and can run the\n          following actions via the SOAP interface: GET_DN, READ_LOGS, LIST_SERVICES,\n          STOP_SERVICE, START_SERVICE, SET_LOGFILE.",
     "poc": [
       "https://www.exploit-db.com/exploits/31533",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/edirectory/edirectory_edirutil.rb"
@@ -5959,7 +5973,7 @@
     "desc": "This module exploits a stack buffer overflow in Novell iPrint Client 4.26. When\n          sending an overly long string to the ExecuteRequest() property of ienipp.ocx\n          an attacker may be able to execute arbitrary code.",
     "poc": [
       "https://www.exploit-db.com/exploits/16514",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/novelliprint_executerequest.rb"
@@ -6100,7 +6114,7 @@
       "https://www.exploit-db.com/exploits/5681",
       "https://www.exploit-db.com/exploits/16539",
       "https://www.exploit-db.com/exploits/5681",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/creative_software_cachefolder.rb"
@@ -6286,6 +6300,7 @@
   },
   {
     "cve": "CVE-2008-0994",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "https://github.com/0xCyberY/CVE-T4PDF"
     ]
@@ -6328,6 +6343,7 @@
   },
   {
     "cve": "CVE-2008-1013",
+    "desc": "Compiled dataset of Java deserialization CVEs",
     "poc": [
       "https://github.com/PalindromeLabs/Java-Deserialization-CVEs"
     ]
@@ -6352,6 +6368,7 @@
   },
   {
     "cve": "CVE-2008-1031",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "http://www.vupen.com/english/advisories/2008/1697",
       "https://github.com/0xCyberY/CVE-T4PDF"
@@ -6681,6 +6698,7 @@
   },
   {
     "cve": "CVE-2008-1084",
+    "desc": "Windows Elevation(持续更新)",
     "poc": [
       "https://www.exploit-db.com/exploits/5518",
       "https://www.exploit-db.com/exploits/5518",
@@ -6768,12 +6786,14 @@
   },
   {
     "cve": "CVE-2008-1104",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "https://github.com/0xCyberY/CVE-T4PDF"
     ]
   },
   {
     "cve": "CVE-2008-1105",
+    "desc": "This repository contains a collection of data files on known Common Vulnerabilities and Exposures (CVEs). Each file is in JSON format and contains detailed information about the vulnerability, such as its reference number, description, impact, and resolution. CVE: CVE-2008-1105 Made by Sn0wAlice. ❤️",
     "poc": [
       "https://www.exploit-db.com/exploits/5712",
       "https://www.exploit-db.com/exploits/5712",
@@ -6824,7 +6844,7 @@
       "http://aluigi.altervista.org/adv/timbuto-adv.txt",
       "https://www.exploit-db.com/exploits/5238",
       "https://www.exploit-db.com/exploits/16339",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/motorola/timbuktu_fileupload.rb"
@@ -7022,6 +7042,7 @@
   },
   {
     "cve": "CVE-2008-1144",
+    "desc": " a 802.11 wireless fuzzer",
     "poc": [
       "http://securityreason.com/securityalert/4227",
       "https://github.com/0xd012/wifuzzit",
@@ -7261,6 +7282,7 @@
   },
   {
     "cve": "CVE-2008-1197",
+    "desc": " a 802.11 wireless fuzzer",
     "poc": [
       "http://securityreason.com/securityalert/4215",
       "https://github.com/0xd012/wifuzzit",
@@ -7491,6 +7513,7 @@
   },
   {
     "cve": "CVE-2008-1254",
+    "desc": "cve-search - a tool to perform local searches for known vulnerabilities",
     "poc": [
       "https://github.com/CERT-hr/modified_cve-search",
       "https://github.com/cve-search/cve-search",
@@ -7505,6 +7528,7 @@
   },
   {
     "cve": "CVE-2008-1255",
+    "desc": "cve-search - a tool to perform local searches for known vulnerabilities",
     "poc": [
       "https://github.com/CERT-hr/modified_cve-search",
       "https://github.com/cve-search/cve-search",
@@ -7519,6 +7543,7 @@
   },
   {
     "cve": "CVE-2008-1256",
+    "desc": "cve-search - a tool to perform local searches for known vulnerabilities",
     "poc": [
       "https://github.com/CERT-hr/modified_cve-search",
       "https://github.com/cve-search/cve-search",
@@ -7533,6 +7558,7 @@
   },
   {
     "cve": "CVE-2008-1257",
+    "desc": "cve-search - a tool to perform local searches for known vulnerabilities",
     "poc": [
       "https://github.com/CERT-hr/modified_cve-search",
       "https://github.com/cve-search/cve-search",
@@ -7824,7 +7850,7 @@
       "https://www.exploit-db.com/exploits/5332",
       "https://www.exploit-db.com/exploits/5332",
       "https://www.exploit-db.com/exploits/16584",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/realplayer_console.rb"
@@ -7845,7 +7871,7 @@
     "desc": "The PacketTrap TFTP server version 2.2.5459.0 can be\n          brought down by sending a special write request.",
     "poc": [
       "https://www.exploit-db.com/exploits/6863",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/windows/tftp/pt360_write.rb"
@@ -8195,7 +8221,7 @@
       "https://www.exploit-db.com/exploits/16482",
       "https://www.exploit-db.com/exploits/5248",
       "https://www.exploit-db.com/exploits/5248",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/imap/mdaemon_fetch.rb"
@@ -8253,7 +8279,7 @@
       "https://www.exploit-db.com/exploits/31310",
       "http://aluigi.altervista.org/adv/officescaz-adv.txt",
       "https://www.exploit-db.com/exploits/16768",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/trendmicro_officescan.rb"
@@ -8289,6 +8315,7 @@
   },
   {
     "cve": "CVE-2008-1372",
+    "desc": "a general-purpose fuzzer",
     "poc": [
       "http://www.ipcop.org/index.php?name=News\u0026file=article\u0026sid=40",
       "https://github.com/Hwangtaewon/radamsa",
@@ -8303,6 +8330,7 @@
   },
   {
     "cve": "CVE-2008-1374",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9636",
       "https://github.com/0xCyberY/CVE-T4PDF"
@@ -8319,6 +8347,7 @@
   },
   {
     "cve": "CVE-2008-1387",
+    "desc": "a general-purpose fuzzer",
     "poc": [
       "https://github.com/Hwangtaewon/radamsa",
       "https://github.com/JulianDavis/radamsa",
@@ -8486,6 +8515,7 @@
   },
   {
     "cve": "CVE-2008-1412",
+    "desc": "a general-purpose fuzzer",
     "poc": [
       "https://github.com/Hwangtaewon/radamsa",
       "https://github.com/JulianDavis/radamsa",
@@ -8687,7 +8717,7 @@
       "https://github.com/hamlasiraj/metasploit-bailiwicked_domain-fix",
       "https://github.com/Jaenact/DnsHash",
       "https://github.com/Liger0898/DNS-BailiWicked-Host-Attack",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
       "https://github.com/Saikumar1513/realworld-offensive-web-exploits"
     ],
     "msf": [
@@ -8702,6 +8732,7 @@
   },
   {
     "cve": "CVE-2008-1448",
+    "desc": "SploitScan is a sophisticated cybersecurity utility designed to provide detailed information on vulnerabilities and associated exploits.",
     "poc": [
       "http://www.coresecurity.com/content/internet-explorer-zone-elevation",
       "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2008/ms08-048",
@@ -8877,7 +8908,7 @@
       "http://community.ca.com/blogs/casecurityresponseblog/archive/2008/3/28.aspx",
       "https://www.exploit-db.com/exploits/16577",
       "https://www.exploit-db.com/exploits/5264",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ca_brightstor_addcolumn.rb"
@@ -8946,6 +8977,7 @@
   },
   {
     "cve": "CVE-2008-1483",
+    "desc": "A simple way to use ssh-audit, ssh-keyscan and nmap custom scan with Python",
     "poc": [
       "https://github.com/kaio6fellipe/ssh-enum"
     ]
@@ -8985,7 +9017,7 @@
       "https://www.exploit-db.com/exploits/5694",
       "http://securityreason.com/securityalert/3771",
       "https://www.exploit-db.com/exploits/16425",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/misc/asus_dpcproxy_overflow.rb"
@@ -9054,6 +9086,7 @@
   },
   {
     "cve": "CVE-2008-1499",
+    "desc": "cPanel Vulnerabilities list",
     "poc": [
       "https://www.exploit-db.com/exploits/31472",
       "https://github.com/krlabs/cpanel-vulnerabilities"
@@ -9193,6 +9226,7 @@
   },
   {
     "cve": "CVE-2008-1530",
+    "desc": "(Inverse Path | F-Secure) Hardware Security Team - Security Advisories",
     "poc": [
       "https://github.com/f-secure-foundry/advisories"
     ]
@@ -9416,7 +9450,7 @@
       "https://www.exploit-db.com/exploits/31553",
       "http://www.redhat.com/support/errata/RHSA-2008-0890.html",
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9318",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/wireshark/ldap.rb"
@@ -9553,7 +9587,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/18515",
       "http://securityreason.com/securityalert/3798",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/orbit_download_failed_bof.rb"
@@ -9604,7 +9638,7 @@
   {
     "cve": "CVE-2008-1609",
     "poc": [
-      "https://www.exploit-db.com/exploits/2474",
+      "https://www.exploit-db.com/exploits/2474/",
       "https://www.exploit-db.com/exploits/2474/",
       "https://www.exploit-db.com/exploits/5317",
       "https://www.exploit-db.com/exploits/2469",
@@ -9626,7 +9660,7 @@
       "https://www.exploit-db.com/exploits/26010",
       "https://www.exploit-db.com/exploits/5315",
       "https://www.exploit-db.com/exploits/16348",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/tftp/quick_tftp_pro_mode.rb"
@@ -9648,7 +9682,7 @@
       "https://github.com/Axua/CVE-2008-1611",
       "https://github.com/CVEDB/awesome-cve-repo",
       "https://github.com/CVEDB/PoC-List",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/tftp/tftpserver_wrq_bof.rb"
@@ -9661,6 +9695,7 @@
   },
   {
     "cve": "CVE-2008-1613",
+    "desc": "RedDot CMS versions 7.5 Build 7.5.0.48 and below full database enumeration exploit that takes advantage of a remote SQL injection vulnerability in ioRD.asp.",
     "poc": [
       "https://www.exploit-db.com/exploits/5482",
       "https://www.exploit-db.com/exploits/5482",
@@ -9735,6 +9770,7 @@
   },
   {
     "cve": "CVE-2008-1625",
+    "desc": "A bunch of resources to prepare for the OSEE certification, Offensive Security's hardest course.",
     "poc": [
       "https://www.exploit-db.com/exploits/12406",
       "https://github.com/PwnAwan/EXP-401-OSEE"
@@ -9872,7 +9908,7 @@
   },
   {
     "cve": "CVE-2008-1657",
-    "desc": "A professional Python tool designed for educational penetration testing, demonstrating SSH vulnerabilities (CVE-2008-0166 / CVE-2008-1657) with interactive shell access, command logging, and automated PDF/DOCX reporting.",
+    "desc": "This is a guide to the use of nmap tools",
     "poc": [
       "http://www.ubuntu.com/usn/usn-649-1",
       "https://github.com/482949203/Nmap-manual",
@@ -9906,7 +9942,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16450",
       "https://www.exploit-db.com/exploits/5738",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/misc/doubletake.rb"
@@ -9982,6 +10018,7 @@
   },
   {
     "cve": "CVE-2008-1687",
+    "desc": "CloudGuard SHIFTLEFT integration with CICD pipeline on AWS",
     "poc": [
       "https://github.com/dcambronero/CloudGuard-ShiftLeft-CICD-AWS",
       "https://github.com/jaydenaung/CloudGuard-ShiftLeft-CICD-AWS",
@@ -9990,6 +10027,7 @@
   },
   {
     "cve": "CVE-2008-1688",
+    "desc": "CloudGuard SHIFTLEFT integration with CICD pipeline on AWS",
     "poc": [
       "https://github.com/dcambronero/CloudGuard-ShiftLeft-CICD-AWS",
       "https://github.com/jaydenaung/CloudGuard-ShiftLeft-CICD-AWS",
@@ -10024,6 +10062,7 @@
   },
   {
     "cve": "CVE-2008-1693",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "https://github.com/0xCyberY/CVE-T4PDF"
     ]
@@ -10045,7 +10084,7 @@
       "https://www.exploit-db.com/exploits/5342",
       "https://www.exploit-db.com/exploits/5342",
       "https://www.exploit-db.com/exploits/16774",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/hp_nnm_ovas.rb"
@@ -10167,6 +10206,7 @@
   },
   {
     "cve": "CVE-2008-1721",
+    "desc": "The vm images in this repo are lost, we recommend our new project: https://github.com/hust-open-atom-club/S2VulnHub",
     "poc": [
       "https://www.exploit-db.com/exploits/31634",
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9407",
@@ -10186,7 +10226,7 @@
       "https://www.exploit-db.com/exploits/5398",
       "https://www.exploit-db.com/exploits/16563",
       "https://www.exploit-db.com/exploits/5398",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/tumbleweed_filetransfer.rb"
@@ -10390,6 +10430,7 @@
   },
   {
     "cve": "CVE-2008-1767",
+    "desc": "The vm images in this repo are lost, we recommend our new project: https://github.com/hust-open-atom-club/S2VulnHub",
     "poc": [
       "https://www.exploit-db.com/exploits/31815",
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9785",
@@ -10604,6 +10645,7 @@
   },
   {
     "cve": "CVE-2008-1801",
+    "desc": "The vm images in this repo are lost, we recommend our new project: https://github.com/hust-open-atom-club/S2VulnHub",
     "poc": [
       "https://www.exploit-db.com/exploits/5561",
       "https://www.exploit-db.com/exploits/5561",
@@ -10616,6 +10658,7 @@
   },
   {
     "cve": "CVE-2008-1802",
+    "desc": "The vm images in this repo are lost, we recommend our new project: https://github.com/hust-open-atom-club/S2VulnHub",
     "poc": [
       "https://www.exploit-db.com/exploits/5585",
       "https://www.exploit-db.com/exploits/5585",
@@ -10687,6 +10730,7 @@
   },
   {
     "cve": "CVE-2008-1837",
+    "desc": "a general-purpose fuzzer",
     "poc": [
       "https://github.com/Hwangtaewon/radamsa",
       "https://github.com/JulianDavis/radamsa",
@@ -11081,6 +11125,7 @@
   },
   {
     "cve": "CVE-2008-1887",
+    "desc": "The vm images in this repo are lost, we recommend our new project: https://github.com/hust-open-atom-club/S2VulnHub",
     "poc": [
       "http://bugs.python.org/issue2587",
       "http://www.vmware.com/security/advisories/VMSA-2009-0016.html",
@@ -11160,7 +11205,7 @@
       "https://www.exploit-db.com/exploits/16649",
       "https://www.exploit-db.com/exploits/5460",
       "https://www.exploit-db.com/exploits/5530",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/msworks_wkspictureinterface.rb"
@@ -11280,13 +11325,13 @@
     "cve": "CVE-2008-1914",
     "desc": "This module exploits a stack buffer overflow in BigAnt Server 2.2.\n          By sending a specially crafted packet, an attacker may be\n          able to execute arbitrary code.",
     "poc": [
-      "https://www.exploit-db.com/exploits/9673",
+      "http://www.exploit-db.com/exploits/9673",
       "https://www.exploit-db.com/exploits/5451",
       "https://www.exploit-db.com/exploits/16430",
-      "https://www.exploit-db.com/exploits/9690",
+      "http://www.exploit-db.com/exploits/9690",
       "https://www.exploit-db.com/exploits/5451",
       "https://www.exploit-db.com/exploits/16431",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/misc/bigant_server.rb",
@@ -11380,6 +11425,7 @@
   },
   {
     "cve": "CVE-2008-1930",
+    "desc": "CVE-2008-1930 is a critical improper authentication vulnerability affecting the core cookie integrity mechanism in WordPress version 2.5. It allows remote attackers to bypass security controls, forge authentication cookies, and gain unauthorized administrator privileges on an affected website.",
     "poc": [
       "https://github.com/HeisenbergH4X/CVE-2008-1930",
       "https://github.com/nicmmrob/Pentester-Bootcamp",
@@ -11441,6 +11487,7 @@
   },
   {
     "cve": "CVE-2008-1942",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "https://github.com/0xCyberY/CVE-T4PDF"
     ]
@@ -11802,7 +11849,7 @@
       "https://raw.githubusercontent.com/rapid7/metasploit-framework/master/modules/exploits/windows/fileformat/activepdf_webgrabber.rb",
       "https://www.vulncheck.com/advisories",
       "https://www.exploit-db.com/exploits/16635",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/activepdf_webgrabber.rb"
@@ -11966,6 +12013,7 @@
   },
   {
     "cve": "CVE-2008-2025",
+    "desc": "Struts1-Upgrade to current technology",
     "poc": [
       "https://github.com/alonsoaca/struts1",
       "https://github.com/mayankchugh-learning/weblagacy-struts1",
@@ -12018,7 +12066,7 @@
     "desc": "The Victory FTP Server v5.0 can be brought down by sending\n          a very simple LIST command",
     "poc": [
       "https://www.exploit-db.com/exploits/6834",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/windows/ftp/vicftps50_list.rb"
@@ -12085,6 +12133,7 @@
   },
   {
     "cve": "CVE-2008-2042",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "http://securityreason.com/securityalert/3861",
       "https://github.com/0xCyberY/CVE-T4PDF"
@@ -12238,6 +12287,7 @@
   },
   {
     "cve": "CVE-2008-2070",
+    "desc": "cPanel Vulnerabilities list",
     "poc": [
       "https://www.exploit-db.com/exploits/31772",
       "http://securityreason.com/securityalert/3866",
@@ -12306,6 +12356,7 @@
   },
   {
     "cve": "CVE-2008-2079",
+    "desc": "Pentest reports of the metasploit virtual lab for pratices",
     "poc": [
       "http://bugs.mysql.com/bug.php?id=32167",
       "https://github.com/DButter/whitehat_public",
@@ -12324,6 +12375,7 @@
   },
   {
     "cve": "CVE-2008-2080",
+    "desc": "A comprehensive list of aerospace affiliated CVEs 🚀👾⚠️",
     "poc": [
       "http://www.coresecurity.com/?action=item\u0026id=2148",
       "https://github.com/ANG13T/aerospace-cve-list"
@@ -12760,7 +12812,7 @@
     "cve": "CVE-2008-2157",
     "desc": "EMC AlphaStor Device Manager is prone to a remote command-injection vulnerability\n          because the application fails to properly sanitize user-supplied input.",
     "poc": [
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/emc/alphastor_devicemanager_exec.rb",
@@ -12772,7 +12824,7 @@
     "desc": "This module exploits a stack buffer overflow in EMC AlphaStor 3.1.\n          By sending a specially crafted message, an attacker may\n          be able to execute arbitrary code.",
     "poc": [
       "https://www.exploit-db.com/exploits/16391",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/emc/alphastor_agent.rb"
@@ -12787,7 +12839,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/5563",
       "https://www.exploit-db.com/exploits/5563",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/tftp/opentftp_error_code.rb"
@@ -12816,6 +12868,7 @@
   },
   {
     "cve": "CVE-2008-2168",
+    "desc": "find vulnerabilities in webserver ",
     "poc": [
       "https://www.exploit-db.com/exploits/31759",
       "https://github.com/kasem545/vulnsearch",
@@ -13189,7 +13242,7 @@
       "http://www.attrition.org/pipermail/vim/2008-May/001989.html",
       "https://www.exploit-db.com/exploits/16697",
       "http://www.attrition.org/pipermail/vim/2008-May/001988.html",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/lotus/domino_http_accept_language.rb"
@@ -13454,10 +13507,10 @@
     "cve": "CVE-2008-2286",
     "desc": "This module exploits a SQL injection flaw in Symantec Altiris Deployment Solution 6.8\n          to 6.9.164. The vulnerability exists on axengine.exe which fails to adequately sanitize\n          numeric input fields in \"UpdateComputer\" notification Requests. In order to spawn a shell,\n          several SQL injections are required in close succession, first to enable xp_cmdshell, then\n          retrieve the payload via TFTP and finally execute it. The module also has the capability\n          to disable or enable local application authentication. In order to work the target system\n          must have a tftp client available.",
     "poc": [
-      "https://www.exploit-db.com/exploits/29552",
+      "http://www.exploit-db.com/exploits/29552",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/21517.txt",
       "http://www.exploit-db.com/exploits/29552",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/misc/altiris_ds_sqli.rb"
@@ -13468,6 +13521,7 @@
   },
   {
     "cve": "CVE-2008-2292",
+    "desc": "The vm images in this repo are lost, we recommend our new project: https://github.com/hust-open-atom-club/S2VulnHub",
     "poc": [
       "https://www.exploit-db.com/exploits/7100",
       "http://www.ubuntu.com/usn/usn-685-1",
@@ -13570,6 +13624,7 @@
   },
   {
     "cve": "CVE-2008-2315",
+    "desc": "The vm images in this repo are lost, we recommend our new project: https://github.com/hust-open-atom-club/S2VulnHub",
     "poc": [
       "http://www.openwall.com/lists/oss-security/2008/11/05/3",
       "http://www.openwall.com/lists/oss-security/2008/11/05/2",
@@ -13581,6 +13636,7 @@
   },
   {
     "cve": "CVE-2008-2316",
+    "desc": "The vm images in this repo are lost, we recommend our new project: https://github.com/hust-open-atom-club/S2VulnHub",
     "poc": [
       "https://github.com/chnzzh/OpenSSL-CVE-lib",
       "https://github.com/mudongliang/LinuxFlaw",
@@ -13599,12 +13655,14 @@
   },
   {
     "cve": "CVE-2008-2322",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "https://github.com/0xCyberY/CVE-T4PDF"
     ]
   },
   {
     "cve": "CVE-2008-2325",
+    "desc": "Deduplicate NVD CVE Descriptions",
     "poc": [
       "https://github.com/CyberSecAI/cve_dedup"
     ]
@@ -13651,7 +13709,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/6422",
       "http://seclists.org/fulldisclosure/2015/Mar/59",
-      "https://www.exploit-db.com/exploits/27519",
+      "http://www.exploit-db.com/exploits/27519",
       "http://packetstormsecurity.com/files/130755/Vastal-I-tech-phpVID-1.2.3-Cross-Site-Scripting.html",
       "http://packetstormsecurity.com/files/122746/PHP-VID-XSS-SQL-Injection-CRLF-Injection.html",
       "http://seclists.org/fulldisclosure/2015/Mar/59",
@@ -13867,6 +13925,7 @@
   },
   {
     "cve": "CVE-2008-2364",
+    "desc": "Network reconnaissance and vulnerability assessment tools.",
     "poc": [
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9577",
       "http://www.oracle.com/technetwork/topics/security/cpujuly2013-1899826.html",
@@ -13967,6 +14026,7 @@
   },
   {
     "cve": "CVE-2008-2384",
+    "desc": "find vulnerabilities in webserver ",
     "poc": [
       "https://github.com/kasem545/vulnsearch",
       "https://github.com/xxehacker/strike"
@@ -14213,7 +14273,7 @@
     "cve": "CVE-2008-2439",
     "desc": "This module tests for directory traversal vulnerability in the UpdateAgent\n        function in the OfficeScanNT Listener (TmListen.exe) service in Trend Micro\n        OfficeScan. This allows remote attackers to read arbitrary files as SYSTEM\n        via dot dot sequences in an HTTP request.",
     "poc": [
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/officescan/tmlisten_traversal.rb"
@@ -14381,9 +14441,9 @@
     "desc": "This module allows remote attackers to place arbitrary files on a users file system\n          via the Microsoft Office Snapshot Viewer ActiveX Control.",
     "poc": [
       "https://www.exploit-db.com/exploits/16605",
-      "https://www.exploit-db.com/exploits/6124",
       "http://www.exploit-db.com/exploits/6124",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "http://www.exploit-db.com/exploits/6124",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ms08_041_snapshotviewer.rb"
@@ -14435,6 +14495,7 @@
   },
   {
     "cve": "CVE-2008-2478",
+    "desc": "cPanel Vulnerabilities list",
     "poc": [
       "https://www.exploit-db.com/exploits/31807",
       "https://github.com/krlabs/cpanel-vulnerabilities"
@@ -14575,7 +14636,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/31820",
       "https://www.exploit-db.com/exploits/16696",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/lotus/domino_sametime_stmux.rb"
@@ -14801,6 +14862,7 @@
   },
   {
     "cve": "CVE-2008-2542",
+    "desc": "A comprehensive list of aerospace affiliated CVEs 🚀👾⚠️",
     "poc": [
       "https://www.exploit-db.com/exploits/31872",
       "http://securityreason.com/securityalert/3924",
@@ -14812,6 +14874,7 @@
   },
   {
     "cve": "CVE-2008-2549",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "https://www.exploit-db.com/exploits/5687",
       "https://www.exploit-db.com/exploits/5687",
@@ -14829,7 +14892,7 @@
       "http://securityreason.com/securityalert/3926",
       "https://www.exploit-db.com/exploits/5732",
       "https://www.exploit-db.com/exploits/5732",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/c6_messenger_downloaderactivex.rb"
@@ -14919,7 +14982,7 @@
   {
     "cve": "CVE-2008-2565",
     "poc": [
-      "https://www.exploit-db.com/exploits/18578",
+      "http://www.exploit-db.com/exploits/18578",
       "https://www.exploit-db.com/exploits/9023",
       "https://www.exploit-db.com/exploits/5739",
       "https://www.exploit-db.com/exploits/5739",
@@ -14936,7 +14999,7 @@
   {
     "cve": "CVE-2008-2566",
     "poc": [
-      "https://www.exploit-db.com/exploits/18578",
+      "http://www.exploit-db.com/exploits/18578",
       "https://www.exploit-db.com/exploits/5739",
       "https://www.exploit-db.com/exploits/5739",
       "http://packetstormsecurity.com/files/129789/PHP-Address-Book-Cross-Site-Scripting-SQL-Injection.html",
@@ -15171,7 +15234,7 @@
       "http://isc.sans.org/diary.html?storyid=2094",
       "https://www.exploit-db.com/exploits/6387",
       "https://www.exploit-db.com/exploits/16380",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/scada/citect_scada_odbc.rb"
@@ -15466,9 +15529,9 @@
       "http://securityreason.com/securityalert/8276",
       "https://www.exploit-db.com/exploits/17424",
       "http://securityreason.com/securityalert/8277",
-      "https://www.exploit-db.com/exploits/17415",
+      "http://www.exploit-db.com/exploits/17415",
       "https://www.exploit-db.com/exploits/5750",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/blackice_downloadimagefileurl.rb"
@@ -15512,7 +15575,7 @@
   {
     "cve": "CVE-2008-2688",
     "poc": [
-      "https://www.exploit-db.com/exploits/15448",
+      "http://www.exploit-db.com/exploits/15448",
       "https://www.exploit-db.com/exploits/5765",
       "https://www.exploit-db.com/exploits/5765"
     ],
@@ -15657,7 +15720,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/31889",
       "https://www.exploit-db.com/exploits/16814",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/novell/groupwisemessenger_client.rb"
@@ -16093,7 +16156,7 @@
       "http://packetstormsecurity.org/1002-exploits/basiccms-sqlxss.txt",
       "https://www.exploit-db.com/exploits/5836",
       "http://packetstormsecurity.org/1002-exploits/basiccms-sqlxss.txt",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/xradio_xrl_sehbof.rb"
@@ -16393,6 +16456,7 @@
   },
   {
     "cve": "CVE-2008-2830",
+    "desc": "macOS Privilege Escalation ;)",
     "poc": [
       "https://www.exploit-db.com/exploits/31940",
       "http://it.slashdot.org/it/08/06/18/1919224.shtml",
@@ -17070,7 +17134,7 @@
       "https://www.exploit-db.com/exploits/5808",
       "https://www.exploit-db.com/exploits/5808",
       "https://www.exploit-db.com/exploits/9906",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/mambo_cache_lite.rb"
@@ -17106,7 +17170,7 @@
     "desc": "This module exploits a stack buffer overflow in Novell iPrint Client 4.34. When\n          sending an overly long string to the GetDriverSettings() property of ienipp.ocx\n          an attacker may be able to execute arbitrary code.",
     "poc": [
       "https://www.exploit-db.com/exploits/16508",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/novelliprint_getdriversettings.rb"
@@ -17294,6 +17358,7 @@
   },
   {
     "cve": "CVE-2008-2936",
+    "desc": "Bug History",
     "poc": [
       "https://www.exploit-db.com/exploits/6337",
       "https://www.exploit-db.com/exploits/6337",
@@ -17317,7 +17382,7 @@
       "https://github.com/CVEDB/PoC-List",
       "https://github.com/GBMluke/Web",
       "https://github.com/Naramsim/Offensive",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/http/tomcat_utf8_traversal.rb",
@@ -17330,6 +17395,7 @@
   },
   {
     "cve": "CVE-2008-2939",
+    "desc": "Automatically exported from code.google.com/p/vulnerability-check",
     "poc": [
       "https://github.com/adamziaja/vulnerability-check",
       "https://github.com/DButter/whitehat_public",
@@ -17376,6 +17442,7 @@
   },
   {
     "cve": "CVE-2008-2948",
+    "desc": "IVA is a system to scan for known vulnerabilities in software products installed inside an organization. IVA uses CPE identifiers to search for CVEs related to a software product. ",
     "poc": [
       "https://www.exploit-db.com/exploits/31996",
       "http://www.kb.cert.org/vuls/id/516627",
@@ -17399,6 +17466,7 @@
   },
   {
     "cve": "CVE-2008-2950",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "https://www.exploit-db.com/exploits/6032",
       "http://securityreason.com/securityalert/3977",
@@ -17439,6 +17507,7 @@
   },
   {
     "cve": "CVE-2008-2956",
+    "desc": "** DISPUTED ** Memory leak in Pidgin 2.0.0, and possibly other versions, allows remote attackers to cause a denial of service (memory consumption) via malformed XML documents. NOTE: this issue has been disputed by the upstream vendor, who states: \"I was never able to identify a scenario under which a problem occurred a CVE project by @Sn0wAlice",
     "poc": [
       "http://crisp.cs.du.edu/?q=node/36",
       "https://github.com/Live-Hack-CVE/CVE-2008-2956"
@@ -17783,7 +17852,7 @@
       "https://github.com/Jonas-Holmberg/CVE-2008-2992",
       "https://github.com/Ostorlab/KEV",
       "https://github.com/Ostorlab/known_exploited_vulnerbilities_detectors",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/adobe_utilprintf.rb",
@@ -17894,7 +17963,7 @@
       "https://www.exploit-db.com/exploits/6454",
       "https://www.exploit-db.com/exploits/6454",
       "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2008/ms08-053",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ms08_053_mediaencoder.rb"
@@ -18497,6 +18566,7 @@
   },
   {
     "cve": "CVE-2008-3142",
+    "desc": "The vm images in this repo are lost, we recommend our new project: https://github.com/hust-open-atom-club/S2VulnHub",
     "poc": [
       "http://www.vmware.com/security/advisories/VMSA-2009-0016.html",
       "https://github.com/mudongliang/LinuxFlaw",
@@ -18505,6 +18575,7 @@
   },
   {
     "cve": "CVE-2008-3143",
+    "desc": "The vm images in this repo are lost, we recommend our new project: https://github.com/hust-open-atom-club/S2VulnHub",
     "poc": [
       "http://www.vmware.com/security/advisories/VMSA-2009-0016.html",
       "https://github.com/mudongliang/LinuxFlaw",
@@ -18513,6 +18584,7 @@
   },
   {
     "cve": "CVE-2008-3144",
+    "desc": "The vm images in this repo are lost, we recommend our new project: https://github.com/hust-open-atom-club/S2VulnHub",
     "poc": [
       "http://bugs.python.org/issue2588",
       "http://www.vmware.com/security/advisories/VMSA-2009-0016.html",
@@ -18633,7 +18705,7 @@
     "desc": "This module exploits a flaw in the nwfs.sys driver to overwrite data in kernel\n            space. The corruption occurs while handling ioctl requests with code 0x1438BB,\n            where a 0x00000009 dword is written to an arbitrary address. An entry within the\n            HalDispatchTable is overwritten in order to execute arbitrary code when\n            NtQueryIntervalProfile is called. The module has been tested successfully on\n            Windows XP SP3 with Novell Client 4.91 SP4.",
     "poc": [
       "https://www.exploit-db.com/exploits/26418",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/local/novell_client_nwfs.rb"
@@ -19175,6 +19247,7 @@
   },
   {
     "cve": "CVE-2008-3246",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "https://github.com/0xCyberY/CVE-T4PDF"
     ]
@@ -19233,7 +19306,7 @@
       "http://www.attrition.org/pipermail/vim/2008-July/002035.html",
       "https://www.exploit-db.com/exploits/6089",
       "https://www.exploit-db.com/exploits/18897",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
       "https://github.com/SunatP/FortiSIEM-Incapsula-Parser"
     ],
     "msf": [
@@ -19246,6 +19319,7 @@
   },
   {
     "cve": "CVE-2008-3259",
+    "desc": "This is a guide to the use of nmap tools",
     "poc": [
       "https://github.com/482949203/Nmap-manual",
       "https://github.com/ahmrust/Vulnerabilities-and-attacks",
@@ -19392,7 +19466,7 @@
       "https://packetstorm.news/files/id/181156",
       "https://packetstorm.news/files/id/109524",
       "https://packetstorm.news/files/id/181026",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2010/CVE-2010-1429.yaml"
@@ -20395,12 +20469,13 @@
   },
   {
     "cve": "CVE-2008-3408",
+    "desc": "Personal Blog/主记录漏洞挖掘相关研究(文章位于issues)",
     "poc": [
       "https://www.exploit-db.com/exploits/10595",
       "http://securityreason.com/securityalert/4088",
       "https://www.exploit-db.com/exploits/6157",
       "https://www.exploit-db.com/exploits/6157",
-      "https://www.exploit-db.com/exploits/15895",
+      "http://www.exploit-db.com/exploits/15895",
       "http://www.exploit-db.com/exploits/15895",
       "https://github.com/xinali/articles"
     ],
@@ -20548,6 +20623,7 @@
   },
   {
     "cve": "CVE-2008-3431",
+    "desc": "Ostorlab KEV: One-command to detect most remotely known exploitable vulnerabilities. Sourced from CISA KEV, Google's Tsunami, Ostorlab's Asteroid and Bug Bounty programs.",
     "poc": [
       "https://www.exploit-db.com/exploits/6218",
       "https://www.exploit-db.com/exploits/6218",
@@ -20561,16 +20637,16 @@
       "https://www.exploit-db.com/exploits/6218"
     ],
     "collections": [
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-3431/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-3431/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-3431/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-3431/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-3431/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-3431/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-3431/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-3431/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-3431/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/7719a03f2c2db30348270484b7a9978bd8121085/2008/CVE-2008-3431/docker-compose.yml"
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-3431/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-3431/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-3431/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-3431/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-3431/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-3431/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-3431/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-3431/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-3431/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/0175890d01e69882c236a4da70c8e3aeef868f99/2008/CVE-2008-3431/docker-compose.yml"
     ]
   },
   {
@@ -20678,6 +20754,7 @@
   },
   {
     "cve": "CVE-2008-3464",
+    "desc": "Windows Elevation(持续更新)",
     "poc": [
       "https://www.exploit-db.com/exploits/6757",
       "https://www.exploit-db.com/exploits/6757",
@@ -20704,7 +20781,7 @@
     "desc": "This module exploits a command-injection vulnerability in Microsoft Host Integration Server 2006.",
     "poc": [
       "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2008/ms08-059",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/ms/ms08_059_his2006.rb"
@@ -20876,6 +20953,7 @@
   },
   {
     "cve": "CVE-2008-3493",
+    "desc": "This is a repository that contains the project reports and other related information in relation to the Ethical Hacking Training Bootcamp at Virtual Infosec Africa Limited Training Lab at KNUST,Ghana.",
     "poc": [
       "https://www.exploit-db.com/exploits/6181",
       "https://www.exploit-db.com/exploits/6181",
@@ -21092,6 +21170,7 @@
   },
   {
     "cve": "CVE-2008-3531",
+    "desc": "Localroot-ALL-CVE~",
     "poc": [
       "https://www.exploit-db.com/exploits/9082",
       "https://github.com/CVEDB/awesome-cve-repo",
@@ -21209,7 +21288,7 @@
       "https://www.exploit-db.com/exploits/6220",
       "https://www.exploit-db.com/exploits/6220",
       "https://www.exploit-db.com/exploits/16604",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/webex_ucf_newobject.rb"
@@ -21725,7 +21804,7 @@
       "https://www.exploit-db.com/exploits/32222",
       "https://packetstorm.news/files/id/70844",
       "https://packetstorm.news/files/id/180518",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/http/webrick_regex.rb"
@@ -21758,6 +21837,7 @@
   },
   {
     "cve": "CVE-2008-3662",
+    "desc": "This is the 1st case study for Web Application Security",
     "poc": [
       "https://github.com/aemon1407/KWSPZapTest",
       "https://github.com/alyaqasrina/Innovators-Group",
@@ -21766,6 +21846,7 @@
   },
   {
     "cve": "CVE-2008-3663",
+    "desc": "This is the 1st case study for Web Application Security",
     "poc": [
       "http://securityreason.com/securityalert/4304",
       "https://github.com/aemon1407/KWSPZapTest",
@@ -22115,7 +22196,7 @@
       "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2008/ms08-070",
       "https://www.exploit-db.com/exploits/6244",
       "https://www.exploit-db.com/exploits/6317",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ms08_070_visual_studio_msmask.rb"
@@ -22961,6 +23042,7 @@
   },
   {
     "cve": "CVE-2008-3844",
+    "desc": "Nmap script that scans for probable vulnerabilities based on services discovered in open ports. ",
     "poc": [
       "https://github.com/retr0-13/cveScannerV2",
       "https://github.com/scmanjarrez/CVEScannerV2"
@@ -23103,7 +23185,7 @@
       "https://www.exploit-db.com/exploits/6318",
       "https://www.exploit-db.com/exploits/16513",
       "http://securityreason.com/securityalert/4200",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/ultraoffice_httpupload.rb"
@@ -23252,6 +23334,7 @@
   },
   {
     "cve": "CVE-2008-3908",
+    "desc": "(Inverse Path | F-Secure) Hardware Security Team - Security Advisories",
     "poc": [
       "http://securityreason.com/securityalert/4217",
       "https://github.com/f-secure-foundry/advisories"
@@ -23316,9 +23399,9 @@
       "http://securityreason.com/securityalert/4218",
       "https://www.exploit-db.com/exploits/6368",
       "http://www.exploit-db.com/exploits/17324",
-      "https://www.exploit-db.com/exploits/17324",
+      "http://www.exploit-db.com/exploits/17324",
       "https://www.exploit-db.com/exploits/6368",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/awstatstotals_multisort.rb"
@@ -23601,6 +23684,7 @@
   },
   {
     "cve": "CVE-2008-3963",
+    "desc": "Code used to CVE check Alpine based images",
     "poc": [
       "https://www.exploit-db.com/exploits/32348",
       "https://github.com/DButter/whitehat_public",
@@ -23649,7 +23733,7 @@
       "http://www.vupen.com/english/advisories/2009/0115",
       "https://www.exploit-db.com/exploits/8074",
       "https://www.exploit-db.com/exploits/8074",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/sqli/oracle/droptable_trigger.rb"
@@ -23668,7 +23752,7 @@
     "cve": "CVE-2008-3982",
     "desc": "This module exploits an sql injection flaw in the COMPRESSWORKSPACE\n          procedure of the PL/SQL package SYS.LT. Any user with execute\n          privilege on the vulnerable package can exploit this vulnerability.",
     "poc": [
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/sqli/oracle/lt_compressworkspace.rb"
@@ -23679,7 +23763,7 @@
     "desc": "This module exploits a sql injection flaw in the MERGEWORKSPACE\n          procedure of the PL/SQL package SYS.LT. Any user with execute\n          privilege on the vulnerable package can exploit this vulnerability.",
     "poc": [
       "https://www.exploit-db.com/exploits/7676",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/sqli/oracle/lt_mergeworkspace.rb"
@@ -23693,7 +23777,7 @@
     "desc": "This module exploits a sql injection flaw in the REMOVEWORKSPACE\n          procedure of the PL/SQL package SYS.LT. Any user with execute\n          privilege on the vulnerable package can exploit this vulnerability.",
     "poc": [
       "https://www.exploit-db.com/exploits/7675",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/sqli/oracle/lt_removeworkspace.rb"
@@ -23706,7 +23790,7 @@
     "cve": "CVE-2008-3995",
     "desc": "The module exploits an sql injection flaw in the ALTER_AUTOLOG_CHANGE_SOURCE\n          procedure of the PL/SQL package DBMS_CDC_PUBLISH. Any user with execute privilege\n          on the vulnerable package can exploit this vulnerability. By default, users granted\n          EXECUTE_CATALOG_ROLE have the required privilege.\n          Affected versions: Oracle Database Server versions 10gR1, 10gR2 and 11gR1.\n          Fixed with October 2008 CPU.",
     "poc": [
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/sqli/oracle/dbms_cdc_publish.rb"
@@ -23716,7 +23800,7 @@
     "cve": "CVE-2008-3996",
     "desc": "The module exploits an sql injection flaw in the ALTER_HOTLOG_INTERNAL_CSOURCE\n          procedure of the PL/SQL package DBMS_CDC_IPUBLISH. Any user with execute privilege\n          on the vulnerable package can exploit this vulnerability. By default, users granted\n          EXECUTE_CATALOG_ROLE have the required privilege.  Affected versions: Oracle Database\n          Server versions 10gR1, 10gR2 and 11gR1. Fixed with October 2008 CPU.",
     "poc": [
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/sqli/oracle/dbms_cdc_ipublish.rb"
@@ -23751,7 +23835,7 @@
     "desc": "This module exploits a stack based buffer overflow in the BEA\n          Weblogic Apache plugin.  This vulnerability exists in the\n          error reporting for unknown Transfer-Encoding headers.\n          You may have to run this twice due to timing issues with handlers.",
     "poc": [
       "https://www.exploit-db.com/exploits/16796",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/bea_weblogic_transfer_encoding.rb"
@@ -23895,7 +23979,7 @@
       "https://github.com/danyk20/pentest",
       "https://github.com/fei9747/WindowsElevation",
       "https://github.com/lyshark/Windows-exploits",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
       "https://github.com/uroboros-security/SMB-CVE",
       "https://github.com/ycdxsb/WindowsPrivilegeEscalation"
     ],
@@ -23910,6 +23994,7 @@
   },
   {
     "cve": "CVE-2008-4038",
+    "desc": "CVE listings for Windows SMB vulnerabilities",
     "poc": [
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A5787",
       "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2008/ms08-063",
@@ -24259,6 +24344,7 @@
   },
   {
     "cve": "CVE-2008-4077",
+    "desc": "Community reconstruction of the legacy JSON NVD Data Feeds. This project uses and redistributes data from the NVD API but is neither endorsed nor certified by the NVD.",
     "poc": [
       "http://securityreason.com/securityalert/4250",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
@@ -24276,7 +24362,7 @@
       "https://www.exploit-db.com/exploits/6402",
       "http://securityreason.com/securityalert/4252",
       "https://www.exploit-db.com/exploits/6402",
-      "https://www.youtube.com/watch?v=jhFCYpFu9qI"
+      "https://www.youtube.com/watch?v=mm4bfsZdLmA\u0026t=1h53m"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/6402"
@@ -24427,6 +24513,7 @@
   },
   {
     "cve": "CVE-2008-4096",
+    "desc": "poc",
     "poc": [
       "http://fd.the-wildcat.de/pma_e36a091q11.php",
       "https://www.exploit-db.com/exploits/32383",
@@ -24446,6 +24533,7 @@
   },
   {
     "cve": "CVE-2008-4098",
+    "desc": "Code used to CVE check Alpine based images",
     "poc": [
       "http://bugs.mysql.com/bug.php?id=32167",
       "https://github.com/DButter/whitehat_public",
@@ -24537,6 +24625,7 @@
   },
   {
     "cve": "CVE-2008-4109",
+    "desc": "A Bash script to mitigate the CVE-2024-6387 vulnerability in OpenSSH by providing an option to upgrade to a secure version or apply a temporary workaround. This repository helps secure systems against potential remote code execution risks associated with affected OpenSSH versions.",
     "poc": [
       "http://www.ubuntu.com/usn/usn-649-1",
       "https://github.com/almogopp/OpenSSH-CVE-2024-6387-Fix",
@@ -24588,7 +24677,7 @@
       "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-001",
       "https://www.exploit-db.com/exploits/6463",
       "https://www.exploit-db.com/exploits/6463",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
       "https://github.com/RodrigoVarasLopez/Download-Scanners-from-Nessus-8.7-using-the-API"
     ],
     "msf": [
@@ -24881,7 +24970,7 @@
     "cve": "CVE-2008-4157",
     "poc": [
       "https://www.exploit-db.com/exploits/6422",
-      "https://www.exploit-db.com/exploits/27519",
+      "http://www.exploit-db.com/exploits/27519",
       "http://securityreason.com/securityalert/4291",
       "http://packetstormsecurity.com/files/122746/PHP-VID-XSS-SQL-Injection-CRLF-Injection.html",
       "http://seclists.org/fulldisclosure/2015/Mar/58",
@@ -24938,6 +25027,7 @@
   },
   {
     "cve": "CVE-2008-4163",
+    "desc": "Pentest reports of the metasploit virtual lab for pratices",
     "poc": [
       "https://github.com/DButter/whitehat_public",
       "https://github.com/Dokukin1/Metasploitable",
@@ -25218,7 +25308,7 @@
       "https://www.exploit-db.com/exploits/5827",
       "https://www.exploit-db.com/exploits/5718",
       "http://securityreason.com/securityalert/4302",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/altn_securitygateway.rb"
@@ -25316,6 +25406,7 @@
   },
   {
     "cve": "CVE-2008-4210",
+    "desc": "Linux Kernel Exploits -\u003e CVE-2008-0600 + CVE-2008-0900 + CVE-2008-4210 ",
     "poc": [
       "http://www.redhat.com/support/errata/RHSA-2008-0957.html",
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9511",
@@ -25375,6 +25466,7 @@
   },
   {
     "cve": "CVE-2008-4225",
+    "desc": "CZ4062 Assignment",
     "poc": [
       "https://github.com/cacad-ntu/CZ4062-assignment"
     ]
@@ -25429,6 +25521,7 @@
   },
   {
     "cve": "CVE-2008-4236",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "https://github.com/0xCyberY/CVE-T4PDF"
     ]
@@ -25550,7 +25643,7 @@
       "https://github.com/nitishbadole/oscp-note-2",
       "https://github.com/NoTrustedx/Exploit_MS08-067",
       "https://github.com/notsag-dev/htb-legacy",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
       "https://github.com/rayhan0x01/reverse-shell-able-exploit-pocs",
       "https://github.com/rmsbpro/rmsbpro",
       "https://github.com/RodrigoVarasLopez/Download-Scanners-from-Nessus-8.7-using-the-API",
@@ -25776,6 +25869,7 @@
   },
   {
     "cve": "CVE-2008-4318",
+    "desc": "A vulnerability scanner for container images and filesystems",
     "poc": [
       "https://www.exploit-db.com/exploits/6559",
       "https://www.exploit-db.com/exploits/6559",
@@ -25838,7 +25932,7 @@
     "desc": "This module exploits a stack buffer overflow in DATAC Control\n          International RealWin SCADA Server 2.0 (Build 6.0.10.37).\n          By sending a specially crafted FC_INFOTAG/SET_CONTROL packet,\n          an attacker may be able to execute arbitrary code.",
     "poc": [
       "https://www.exploit-db.com/exploits/16385",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/scada/realwin.rb"
@@ -26372,7 +26466,7 @@
     "desc": "This module exploits a stack buffer overflow in LPViewer ActiveX control (LPControll.dll 3.2.0.2). When\n          sending an overly long string to the URL() property an attacker may be able to execute arbitrary code.",
     "poc": [
       "https://www.exploit-db.com/exploits/16571",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/lpviewer_url.rb"
@@ -26386,7 +26480,7 @@
     "desc": "This module allows attackers to execute code via an unsafe method in\n          Husdawg, LLC. System Requirements Lab ActiveX Control (sysreqlab2.dll 2.30.0.0)",
     "poc": [
       "https://www.exploit-db.com/exploits/16552",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/systemrequirementslab_unsafe.rb"
@@ -26400,7 +26494,7 @@
     "desc": "This module exploits a vulnerability in Symantec AppStream Client 5.x. The vulnerability\n          is in the LaunchObj ActiveX control (launcher.dll 5.1.0.82) containing the \"installAppMgr()\"\n          method. The insecure method can be exploited to download and execute arbitrary files in the\n          context of the currently logged-on user.",
     "poc": [
       "https://www.exploit-db.com/exploits/16512",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/symantec_appstream_unsafe.rb"
@@ -26447,7 +26541,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16404",
       "http://securityreason.com/securityalert/4412",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/brightstor/ca_arcserve_342.rb"
@@ -26696,6 +26790,7 @@
   },
   {
     "cve": "CVE-2008-4441",
+    "desc": " a 802.11 wireless fuzzer",
     "poc": [
       "http://securityreason.com/securityalert/4400",
       "https://github.com/0xd012/wifuzzit",
@@ -26740,7 +26835,7 @@
       "http://securityreason.com/securityalert/4352",
       "https://www.exploit-db.com/exploits/6654",
       "https://www.exploit-db.com/exploits/6666",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/misc/mirc_privmsg_server.rb"
@@ -27524,7 +27619,7 @@
       "https://www.exploit-db.com/exploits/6786",
       "http://securityreason.com/securityalert/4408",
       "https://www.exploit-db.com/exploits/16325",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
       "https://github.com/rcvalle/vulnerabilities",
       "https://github.com/risesecurity/vulnerabilities",
       "https://github.com/swarna1010/Vulnerabilities"
@@ -27553,7 +27648,7 @@
     "cve": "CVE-2008-4558",
     "poc": [
       "http://www.coresecurity.com/content/vlc-xspf-memory-corruption",
-      "https://www.exploit-db.com/exploits/6756",
+      "http://www.exploit-db.com/exploits/6756",
       "http://www.exploit-db.com/exploits/6756"
     ],
     "edb": [
@@ -27589,7 +27684,7 @@
       "https://www.exploit-db.com/exploits/6738",
       "https://www.exploit-db.com/exploits/6738",
       "http://securityreason.com/securityalert/4422",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/windows/ftp/guildftp_cwdlist.rb"
@@ -27837,6 +27932,7 @@
   },
   {
     "cve": "CVE-2008-4609",
+    "desc": "An attempt to implement a formal verification tool for network protocols specification (mostly looking for vulnerabilities).",
     "poc": [
       "http://www.mandriva.com/security/advisories?name=MDVSA-2013:150",
       "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-048",
@@ -28190,7 +28286,7 @@
       "https://github.com/CVEDB/PoC-List",
       "https://github.com/Hexastrike/CVE-2008-4654",
       "https://github.com/KernelErr/VLC-CVE-2008-4654-Exploit",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
       "https://github.com/rnnsz/CVE-2008-4654"
     ],
     "msf": [
@@ -28389,12 +28485,12 @@
       "https://www.exploit-db.com/exploits/44611/",
       "https://www.exploit-db.com/exploits/6768",
       "http://securityreason.com/securityalert/4470",
-      "https://www.exploit-db.com/exploits/44611",
+      "https://www.exploit-db.com/exploits/44611/",
       "http://mantisbt.svn.sourceforge.net/viewvc/mantisbt/branches/BRANCH_1_1_0/mantisbt/core/utility_api.php?r1=5679\u0026r2=5678\u0026pathrev=5679",
       "https://github.com/CVEDB/awesome-cve-repo",
       "https://github.com/CVEDB/PoC-List",
       "https://github.com/nmurilo/CVE-2008-4687-exploit",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
       "https://github.com/twisted007/mantis_rce"
     ],
     "msf": [
@@ -28423,7 +28519,7 @@
       "http://securityreason.com/securityalert/4504",
       "https://www.exploit-db.com/exploits/6801",
       "https://www.exploit-db.com/exploits/16304",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/browser/opera_historysearch.rb"
@@ -29115,6 +29211,7 @@
   },
   {
     "cve": "CVE-2008-4770",
+    "desc": "This is a repository that contains the project reports and other related information in relation to the Ethical Hacking Training Bootcamp at Virtual Infosec Africa Limited Training Lab at KNUST,Ghana.",
     "poc": [
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9367",
       "https://github.com/EsselKobby/Virtual_Infosec_Africa_LAB",
@@ -29207,7 +29304,7 @@
       "https://www.exploit-db.com/exploits/6831",
       "https://www.exploit-db.com/exploits/12008",
       "https://www.exploit-db.com/exploits/6831",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/tugzip.rb"
@@ -29343,12 +29440,14 @@
   },
   {
     "cve": "CVE-2008-4812",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "https://github.com/0xCyberY/CVE-T4PDF"
     ]
   },
   {
     "cve": "CVE-2008-4813",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "http://securityreason.com/securityalert/4564",
       "https://github.com/0xCyberY/CVE-T4PDF"
@@ -29356,6 +29455,7 @@
   },
   {
     "cve": "CVE-2008-4817",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "https://github.com/0xCyberY/CVE-T4PDF"
     ]
@@ -29371,7 +29471,7 @@
     "desc": "This module exploits a stack buffer overflow in the IBM Tivoli Storage Manager Express Remote\n          Client Agent service. By sending a \"dicuGetIdentify\" request packet containing a long\n          NodeName parameter, an attacker can execute arbitrary code.\n\n          NOTE: this exploit first connects to the CAD service to start the RCA service and obtain\n          the port number on which it runs. This service does not restart.",
     "poc": [
       "https://www.exploit-db.com/exploits/16428",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/misc/ibm_tsm_rca_dicugetidentify.rb"
@@ -29391,7 +29491,7 @@
     "desc": "This module allows remote attackers to place arbitrary files on a users file system\n          by abusing the \"Comp_Download\" method in the SAP KWEdit ActiveX Control (kwedit.dll 6400.1.1.41).",
     "poc": [
       "https://www.exploit-db.com/exploits/16493",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/enjoysapgui_comp_download.rb"
@@ -29402,6 +29502,7 @@
   },
   {
     "cve": "CVE-2008-4834",
+    "desc": "Download Scanners from Nessus 8.7 using the API",
     "poc": [
       "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-001",
       "https://github.com/RodrigoVarasLopez/Download-Scanners-from-Nessus-8.7-using-the-API",
@@ -29410,6 +29511,7 @@
   },
   {
     "cve": "CVE-2008-4835",
+    "desc": "Download Scanners from Nessus 8.7 using the API",
     "poc": [
       "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2009/ms09-001",
       "https://github.com/RodrigoVarasLopez/Download-Scanners-from-Nessus-8.7-using-the-API",
@@ -29449,7 +29551,7 @@
       "https://docs.microsoft.com/en-us/security-updates/securitybulletins/2008/ms08-078",
       "https://www.exploit-db.com/exploits/16583",
       "https://www.exploit-db.com/exploits/7583",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
       "https://github.com/reversinglabs/reversinglabs-sdk-py3"
     ],
     "msf": [
@@ -29465,6 +29567,7 @@
   },
   {
     "cve": "CVE-2008-4864",
+    "desc": "The vm images in this repo are lost, we recommend our new project: https://github.com/hust-open-atom-club/S2VulnHub",
     "poc": [
       "http://www.openwall.com/lists/oss-security/2008/10/29/3",
       "https://www.exploit-db.com/exploits/10229",
@@ -29895,7 +29998,7 @@
       "https://www.exploit-db.com/exploits/6878",
       "https://www.exploit-db.com/exploits/6878",
       "https://www.exploit-db.com/exploits/16638",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/djvu_imageurl.rb"
@@ -30359,7 +30462,7 @@
       "http://securityreason.com/securityalert/4571",
       "https://www.exploit-db.com/exploits/6963",
       "https://www.exploit-db.com/exploits/6963",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/chilkat_crypt_writefile.rb"
@@ -30526,6 +30629,7 @@
   },
   {
     "cve": "CVE-2008-5031",
+    "desc": "The vm images in this repo are lost, we recommend our new project: https://github.com/hust-open-atom-club/S2VulnHub",
     "poc": [
       "http://www.openwall.com/lists/oss-security/2008/11/05/3",
       "http://www.openwall.com/lists/oss-security/2008/11/05/2",
@@ -30556,7 +30660,7 @@
       "https://www.exploit-db.com/exploits/7051",
       "https://www.exploit-db.com/exploits/18548",
       "https://www.exploit-db.com/exploits/7051",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/vlc_realtext.rb"
@@ -30707,7 +30811,7 @@
     "poc": [
       "http://securityreason.com/securityalert/4584",
       "http://www.exploit-db.com/exploits/7096",
-      "https://www.exploit-db.com/exploits/7096"
+      "http://www.exploit-db.com/exploits/7096"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/7096"
@@ -30790,7 +30894,7 @@
     "cve": "CVE-2008-5063",
     "poc": [
       "http://www.exploit-db.com/exploits/7077",
-      "https://www.exploit-db.com/exploits/7077",
+      "http://www.exploit-db.com/exploits/7077",
       "http://securityreason.com/securityalert/4586",
       "https://github.com/ygorml/ygorml"
     ],
@@ -30955,7 +31059,7 @@
       "https://www.exploit-db.com/exploits/7520",
       "https://www.exploit-db.com/exploits/7520",
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A9987",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/mdns/avahi_portzero.rb"
@@ -31049,7 +31153,7 @@
     "desc": "This module exploits a stack based buffer overflow on Sami FTP Server 2.0.1.\n          The vulnerability exists in the processing of LIST commands. In order to trigger\n          the vulnerability, the \"Log\" tab must be viewed in the Sami FTP Server managing\n          application, in the target machine. On the other hand, the source IP address used\n          to connect with the FTP Server is needed. If the user can't provide it, the module\n          will try to resolve it. This module has been tested successfully on Sami FTP Server\n          2.0.1 over Windows XP SP3.",
     "poc": [
       "http://securityreason.com/securityalert/4603",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/ftp/sami_ftpd_list.rb"
@@ -31203,7 +31307,7 @@
       "https://www.exploit-db.com/exploits/16335",
       "http://www.securityfocus.com/bid/27614",
       "https://www.exploit-db.com/exploits/31106",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/lpd/wincomlpd_admin.rb"
@@ -31254,7 +31358,7 @@
       "https://github.com/MOffSec/OpenSSH_4.7p1-Exploit",
       "https://github.com/mrt2h/DZ",
       "https://github.com/NikulinMS/13-01-hw",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
       "https://github.com/ryanalieh/openSSH-scanner",
       "https://github.com/saib2018/Wordpress_Red_Blue_Teaming",
       "https://github.com/scmanjarrez/CVEScannerV2",
@@ -31420,7 +31524,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/7262",
       "https://www.exploit-db.com/exploits/7262",
-      "https://www.exploit-db.com/exploits/12079",
+      "http://www.exploit-db.com/exploits/12079",
       "http://www.exploit-db.com/exploits/12079"
     ],
     "edb": [
@@ -31488,7 +31592,7 @@
       "https://www.exploit-db.com/exploits/32621",
       "http://securityreason.com/securityalert/4623",
       "https://www.exploit-db.com/exploits/32359",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/seportal_sqli_exec.rb"
@@ -31780,6 +31884,7 @@
   },
   {
     "cve": "CVE-2008-5220",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7165",
       "https://www.exploit-db.com/exploits/7165",
@@ -32408,6 +32513,7 @@
   },
   {
     "cve": "CVE-2008-5314",
+    "desc": "The vm images in this repo are lost, we recommend our new project: https://github.com/hust-open-atom-club/S2VulnHub",
     "poc": [
       "https://www.exploit-db.com/exploits/7330",
       "https://www.exploit-db.com/exploits/7330",
@@ -32504,6 +32610,7 @@
   },
   {
     "cve": "CVE-2008-5333",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "http://securityreason.com/securityalert/4691",
       "https://www.exploit-db.com/exploits/7218",
@@ -32516,6 +32623,7 @@
   },
   {
     "cve": "CVE-2008-5334",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "http://securityreason.com/securityalert/4691",
       "https://www.exploit-db.com/exploits/7218",
@@ -32620,7 +32728,7 @@
       "https://www.exploit-db.com/exploits/16293",
       "https://github.com/LAIR-RCC/InfSecurityRussianNLP",
       "https://github.com/PalindromeLabs/Java-Deserialization-CVEs",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
       "https://github.com/svartkanin/source_code_analyzer"
     ],
     "msf": [
@@ -32653,6 +32761,7 @@
   },
   {
     "cve": "CVE-2008-5361",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "http://securityreason.com/securityalert/4692",
       "https://github.com/0xCyberY/CVE-T4PDF"
@@ -32666,6 +32775,7 @@
   },
   {
     "cve": "CVE-2008-5363",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "http://securityreason.com/securityalert/4692",
       "https://github.com/0xCyberY/CVE-T4PDF"
@@ -32769,7 +32879,7 @@
       "https://www.exploit-db.com/exploits/7309",
       "https://www.exploit-db.com/exploits/16659",
       "https://github.com/newlog/curso_exploiting_en_windows",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/cain_abel_4918_rdp.rb"
@@ -32794,6 +32904,7 @@
   },
   {
     "cve": "CVE-2008-5409",
+    "desc": "CVEs and Techniques used PDF as an attack vector.",
     "poc": [
       "https://www.exploit-db.com/exploits/7178",
       "https://www.exploit-db.com/exploits/7178",
@@ -32830,7 +32941,7 @@
       "http://www.vmware.com/support/vsphere4/doc/vsp_vc41_u1_rel_notes.html",
       "https://github.com/CVEDB/awesome-cve-repo",
       "https://github.com/CVEDB/PoC-List",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb",
       "https://github.com/SECFORCE/CVE-2008-5416"
     ],
     "msf": [
@@ -32868,6 +32979,7 @@
   },
   {
     "cve": "CVE-2008-5424",
+    "desc": "SploitScan is a sophisticated cybersecurity utility designed to provide detailed information on vulnerabilities and associated exploits.",
     "poc": [
       "http://securityreason.com/securityalert/4721",
       "https://github.com/GuiMatosInfra/explorer2sectool",
@@ -32986,7 +33098,7 @@
     "poc": [
       "http://www.vupen.com/english/advisories/2009/0115",
       "https://www.exploit-db.com/exploits/16343",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/oracle/osb_ndmp_auth.rb"
@@ -33018,7 +33130,7 @@
     "desc": "This module exploits a command injection vulnerability in Oracle Secure Backup version 10.1.0.3 to 10.2.0.2.",
     "poc": [
       "http://www.vupen.com/english/advisories/2009/0115",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/admin/oracle/osb_execqr.rb"
@@ -33073,7 +33185,7 @@
       "http://www.vupen.com/english/advisories/2009/0115",
       "https://www.exploit-db.com/exploits/8336",
       "https://www.exploit-db.com/exploits/16762",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/bea_weblogic_jsessionid.rb"
@@ -33192,7 +33304,7 @@
       "https://www.exploit-db.com/exploits/7126",
       "https://www.exploit-db.com/exploits/32587",
       "https://www.exploit-db.com/exploits/16520",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/verypdf_pdfview.rb"
@@ -33263,7 +33375,7 @@
     "desc": "This module exploits a vulnerability in Adobe Flash Player for Linux,\n          version 10.0.12.36 and 9.0.151.0 and prior.\n          An input validation vulnerability allows command execution when the browser\n          loads a SWF file which contains shell metacharacters in the arguments to\n          the ActionScript launch method.\n\n          The victim must have Adobe AIR installed for the exploit to work. This module\n          was tested against version 10.0.12.36 (10r12_36).",
     "poc": [
       "https://www.exploit-db.com/exploits/18761",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/browser/adobe_flashplayer_aslaunch.rb"
@@ -33388,6 +33500,7 @@
   },
   {
     "cve": "CVE-2008-5517",
+    "desc": "Bug History",
     "poc": [
       "https://www.exploit-db.com/exploits/11497",
       "https://github.com/c-skills/CVEs"
@@ -33582,6 +33695,7 @@
   },
   {
     "cve": "CVE-2008-5551",
+    "desc": "IVA is a system to scan for known vulnerabilities in software products installed inside an organization. IVA uses CPE identifiers to search for CVEs related to a software product. ",
     "poc": [
       "http://securityreason.com/securityalert/4724",
       "https://www.exploit-db.com/exploits/32654",
@@ -33593,18 +33707,21 @@
   },
   {
     "cve": "CVE-2008-5552",
+    "desc": "IVA is a system to scan for known vulnerabilities in software products installed inside an organization. IVA uses CPE identifiers to search for CVEs related to a software product. ",
     "poc": [
       "https://github.com/fkie-cad/iva"
     ]
   },
   {
     "cve": "CVE-2008-5553",
+    "desc": "IVA is a system to scan for known vulnerabilities in software products installed inside an organization. IVA uses CPE identifiers to search for CVEs related to a software product. ",
     "poc": [
       "https://github.com/fkie-cad/iva"
     ]
   },
   {
     "cve": "CVE-2008-5554",
+    "desc": "IVA is a system to scan for known vulnerabilities in software products installed inside an organization. IVA uses CPE identifiers to search for CVEs related to a software product. ",
     "poc": [
       "https://github.com/fkie-cad/iva"
     ]
@@ -34234,7 +34351,7 @@
       "http://securityreason.com/securityalert/4766",
       "https://www.exploit-db.com/exploits/6741",
       "https://www.exploit-db.com/exploits/6741",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/windows/ftp/xmeasy560_nlst.rb",
@@ -34271,7 +34388,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/7256",
       "https://www.exploit-db.com/exploits/7256",
-      "https://www.exploit-db.com/exploits/9511"
+      "http://www.exploit-db.com/exploits/9511"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/7256",
@@ -34568,7 +34685,7 @@
       "https://www.exploit-db.com/exploits/7492",
       "https://www.exploit-db.com/exploits/7492",
       "https://www.exploit-db.com/exploits/16456",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/misc/realtek_playlist.rb"
@@ -34597,7 +34714,7 @@
       "https://www.exploit-db.com/exploits/6581",
       "https://www.exploit-db.com/exploits/6717",
       "https://www.exploit-db.com/exploits/6717",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/windows/ftp/winftp230_nlst.rb"
@@ -34696,7 +34813,7 @@
       "https://oval.cisecurity.org/repository/search/definition/oval%3Aorg.mitre.oval%3Adef%3A5949",
       "http://www.exploit-db.com/exploits/15962",
       "http://securityreason.com/securityalert/4801",
-      "https://www.exploit-db.com/exploits/15962"
+      "http://www.exploit-db.com/exploits/15962"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/15962"
@@ -34825,7 +34942,7 @@
       "https://www.exploit-db.com/exploits/16505",
       "https://www.exploit-db.com/exploits/5102",
       "http://securityreason.com/securityalert/4805",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/browser/facebook_extractiptc.rb"
@@ -35007,10 +35124,11 @@
   },
   {
     "cve": "CVE-2008-5736",
+    "desc": "Localroot-ALL-CVE~",
     "poc": [
       "https://www.exploit-db.com/exploits/7581",
       "http://securityreason.com/securityalert/8124",
-      "https://www.exploit-db.com/exploits/16951",
+      "http://www.exploit-db.com/exploits/16951",
       "https://www.exploit-db.com/exploits/7581",
       "http://www.exploit-db.com/exploits/16951",
       "https://github.com/nisadevi11/Localroot-ALL-CVE",
@@ -35034,6 +35152,7 @@
   },
   {
     "cve": "CVE-2008-5738",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7513",
       "http://securityreason.com/securityalert/4816",
@@ -35153,7 +35272,7 @@
       "http://packetstormsecurity.com/files/131965/BulletProof-FTP-Client-2010-Buffer-Overflow.html",
       "https://www.exploit-db.com/exploits/7571",
       "http://www.kb.cert.org/vuls/id/565580",
-      "https://www.exploit-db.com/exploits/37056",
+      "https://www.exploit-db.com/exploits/37056/",
       "http://securityreason.com/securityalert/4835",
       "http://packetstormsecurity.com/files/131965/BulletProof-FTP-Client-2010-Buffer-Overflow.html"
     ],
@@ -35227,6 +35346,7 @@
   },
   {
     "cve": "CVE-2008-5762",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7444",
       "https://www.exploit-db.com/exploits/7444",
@@ -35239,6 +35359,7 @@
   },
   {
     "cve": "CVE-2008-5763",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7444",
       "https://www.exploit-db.com/exploits/7444",
@@ -35250,6 +35371,7 @@
   },
   {
     "cve": "CVE-2008-5764",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7481",
       "https://www.exploit-db.com/exploits/7481",
@@ -35262,6 +35384,7 @@
   },
   {
     "cve": "CVE-2008-5765",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7481",
       "https://www.exploit-db.com/exploits/7481",
@@ -35532,6 +35655,7 @@
   },
   {
     "cve": "CVE-2008-5791",
+    "desc": "PrestaShop security vulnerability checker for known vulnerabilities.",
     "poc": [
       "https://github.com/zapalm/prestashop-security-vulnerability-checker"
     ]
@@ -35831,6 +35955,7 @@
   },
   {
     "cve": "CVE-2008-5854",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7526",
       "http://securityreason.com/securityalert/4873",
@@ -35843,6 +35968,7 @@
   },
   {
     "cve": "CVE-2008-5855",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7526",
       "http://securityreason.com/securityalert/4873",
@@ -35898,6 +36024,7 @@
   },
   {
     "cve": "CVE-2008-5862",
+    "desc": "A PoC exploit for CVE-2008-5862 - Directory traversal vulnerability in webcamXP 5.3.2.375 and 5.3.2.410",
     "poc": [
       "https://www.exploit-db.com/exploits/7521",
       "https://www.exploit-db.com/exploits/7521",
@@ -36202,6 +36329,7 @@
   },
   {
     "cve": "CVE-2008-5894",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7458",
       "https://www.exploit-db.com/exploits/7458",
@@ -36303,6 +36431,7 @@
   },
   {
     "cve": "CVE-2008-5904",
+    "desc": "The vm images in this repo are lost, we recommend our new project: https://github.com/hust-open-atom-club/S2VulnHub",
     "poc": [
       "http://packetstormsecurity.org/0812-advisories/VA_VD_87_08_XRDP.pdf",
       "https://www.exploit-db.com/exploits/8469",
@@ -36448,6 +36577,7 @@
   },
   {
     "cve": "CVE-2008-5927",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7443",
       "http://securityreason.com/securityalert/4927",
@@ -37595,7 +37725,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/6753",
       "https://www.exploit-db.com/exploits/6753",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/windows/ftp/titan626_site.rb"
@@ -37957,10 +38087,10 @@
     "desc": "This module exploits an arbitrary PHP code execution flaw in the phpScheduleIt\n          software. This vulnerability is only exploitable when the magic_quotes_gpc PHP\n          option is 'off'. Authentication is not required to exploit the bug.\n\n          Version 1.2.10 and earlier of phpScheduleIt are affected.",
     "poc": [
       "http://www.exploit-db.com/exploits/18037",
-      "https://www.exploit-db.com/exploits/6646",
       "http://www.exploit-db.com/exploits/6646",
-      "https://www.exploit-db.com/exploits/18037",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "http://www.exploit-db.com/exploits/6646",
+      "http://www.exploit-db.com/exploits/18037",
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/phpscheduleit_start_date.rb"
@@ -38012,6 +38142,7 @@
   },
   {
     "cve": "CVE-2008-6143",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7597",
       "https://www.exploit-db.com/exploits/7597",
@@ -39443,6 +39574,7 @@
   },
   {
     "cve": "CVE-2008-6311",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/5797",
       "https://www.exploit-db.com/exploits/7411",
@@ -39456,6 +39588,7 @@
   },
   {
     "cve": "CVE-2008-6312",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7397",
       "https://www.exploit-db.com/exploits/7397",
@@ -39620,6 +39753,7 @@
   },
   {
     "cve": "CVE-2008-6327",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7397",
       "https://www.exploit-db.com/exploits/7397",
@@ -39631,6 +39765,7 @@
   },
   {
     "cve": "CVE-2008-6328",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/5797",
       "https://www.exploit-db.com/exploits/7411",
@@ -41090,6 +41225,7 @@
   },
   {
     "cve": "CVE-2008-6503",
+    "desc": "PrestaShop security vulnerability checker for known vulnerabilities.",
     "poc": [
       "https://www.exploit-db.com/exploits/32647",
       "https://www.exploit-db.com/exploits/32648",
@@ -41102,6 +41238,7 @@
   },
   {
     "cve": "CVE-2008-6504",
+    "desc": "Detect and automate multiple Struts framework vulnerabilities",
     "poc": [
       "https://www.exploit-db.com/exploits/32564",
       "https://github.com/20142995/pocsuite3",
@@ -41131,7 +41268,7 @@
       "https://www.exploit-db.com/exploits/19432",
       "http://www.igniterealtime.org/issues/browse/JM-1489",
       "https://www.exploit-db.com/exploits/7075",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/openfire_auth_bypass.rb"
@@ -41362,6 +41499,7 @@
   },
   {
     "cve": "CVE-2008-6536",
+    "desc": "a general-purpose fuzzer",
     "poc": [
       "https://github.com/Hwangtaewon/radamsa",
       "https://github.com/JulianDavis/radamsa",
@@ -41732,6 +41870,7 @@
   },
   {
     "cve": "CVE-2008-6604",
+    "desc": "My notes from the TryHackMe Year of the Jellyfish room giveaway. ",
     "poc": [
       "https://www.exploit-db.com/exploits/5690",
       "https://www.exploit-db.com/exploits/5690",
@@ -42488,6 +42627,7 @@
   },
   {
     "cve": "CVE-2008-6714",
+    "desc": " Scrapper for https://nvd.nist.gov/vuln/data-feeds",
     "poc": [
       "https://www.exploit-db.com/exploits/5818",
       "https://www.exploit-db.com/exploits/5818",
@@ -42631,6 +42771,7 @@
   },
   {
     "cve": "CVE-2008-6731",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7600",
       "https://www.exploit-db.com/exploits/7600",
@@ -42712,7 +42853,7 @@
     "cve": "CVE-2008-6740",
     "poc": [
       "https://www.exploit-db.com/exploits/5902/",
-      "https://www.exploit-db.com/exploits/5902"
+      "https://www.exploit-db.com/exploits/5902/"
     ],
     "edb": [
       "https://www.exploit-db.com/exploits/5902"
@@ -42740,6 +42881,7 @@
   },
   {
     "cve": "CVE-2008-6743",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7497",
       "https://www.exploit-db.com/exploits/7497",
@@ -42831,6 +42973,7 @@
   },
   {
     "cve": "CVE-2008-6761",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7622",
       "https://www.exploit-db.com/exploits/7622",
@@ -42848,6 +42991,7 @@
   },
   {
     "cve": "CVE-2008-6763",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7601",
       "https://www.exploit-db.com/exploits/7601",
@@ -42893,6 +43037,7 @@
   },
   {
     "cve": "CVE-2008-6769",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7545",
       "https://www.exploit-db.com/exploits/7545",
@@ -42904,6 +43049,7 @@
   },
   {
     "cve": "CVE-2008-6770",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7545",
       "https://www.exploit-db.com/exploits/7545",
@@ -42915,6 +43061,7 @@
   },
   {
     "cve": "CVE-2008-6771",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7545",
       "https://www.exploit-db.com/exploits/7545",
@@ -42926,6 +43073,7 @@
   },
   {
     "cve": "CVE-2008-6772",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7545",
       "https://www.exploit-db.com/exploits/7545",
@@ -42937,6 +43085,7 @@
   },
   {
     "cve": "CVE-2008-6773",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7545",
       "https://www.exploit-db.com/exploits/7545",
@@ -43366,7 +43515,7 @@
       "https://www.exploit-db.com/exploits/6026",
       "https://www.exploit-db.com/exploits/6026",
       "https://www.exploit-db.com/exploits/16904",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/unix/webapp/trixbox_langchoice.rb"
@@ -43389,6 +43538,7 @@
   },
   {
     "cve": "CVE-2008-6827",
+    "desc": "Symantec Altiris Client Service 6.8.378 - Local Privilege Escalation",
     "poc": [
       "https://github.com/alt3kx/CVE-2008-6827",
       "https://github.com/CVEDB/awesome-cve-repo",
@@ -43401,7 +43551,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/6834",
       "https://www.exploit-db.com/exploits/6834",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/windows/ftp/vicftps50_list.rb"
@@ -43525,6 +43675,7 @@
   },
   {
     "cve": "CVE-2008-6844",
+    "desc": "eZpublish vulnerability scanner",
     "poc": [
       "https://www.exploit-db.com/exploits/7406",
       "https://www.exploit-db.com/exploits/7406",
@@ -43946,10 +44097,10 @@
     "poc": [
       "https://www.exploit-db.com/exploits/16641",
       "http://www.exploit-db.com/exploits/14195",
-      "https://www.exploit-db.com/exploits/14195",
+      "http://www.exploit-db.com/exploits/14195",
       "https://www.exploit-db.com/exploits/7617",
       "https://www.exploit-db.com/exploits/7617",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/sascam_get.rb"
@@ -43981,6 +44132,7 @@
   },
   {
     "cve": "CVE-2008-6901",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7510",
       "https://www.exploit-db.com/exploits/7510",
@@ -43992,6 +44144,7 @@
   },
   {
     "cve": "CVE-2008-6902",
+    "desc": "Archive: exploits/advisories from 2008-2011",
     "poc": [
       "https://www.exploit-db.com/exploits/7510",
       "https://www.exploit-db.com/exploits/7510",
@@ -44003,6 +44156,7 @@
   },
   {
     "cve": "CVE-2008-6903",
+    "desc": "a general-purpose fuzzer",
     "poc": [
       "http://www.vupen.com/english/advisories/2008/3458",
       "https://github.com/Hwangtaewon/radamsa",
@@ -44314,7 +44468,7 @@
     "poc": [
       "https://www.exploit-db.com/exploits/7109",
       "https://www.exploit-db.com/exploits/7109",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/dos/windows/http/pi3web_isapi.rb"
@@ -44583,6 +44737,7 @@
   },
   {
     "cve": "CVE-2008-6970",
+    "desc": "Blind SQL injection brute force.",
     "poc": [
       "https://www.exploit-db.com/exploits/32347",
       "https://github.com/CVEDB/awesome-cve-repo",
@@ -45846,6 +46001,7 @@
   },
   {
     "cve": "CVE-2008-7142",
+    "desc": "cPanel Vulnerabilities list",
     "poc": [
       "https://www.exploit-db.com/exploits/31439",
       "https://github.com/krlabs/cpanel-vulnerabilities"
@@ -46308,7 +46464,7 @@
       "http://aluigi.altervista.org/adv/xtacacsdz-adv.txt",
       "http://aluigi.org/poc/xtacacsdz.zip",
       "https://www.exploit-db.com/exploits/10035",
-      "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb"
+      "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/fileformat/microp_mppl.rb"
     ],
     "msf": [
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/freebsd/tacacs/xtacacsd_report.rb"
@@ -46365,6 +46521,7 @@
   },
   {
     "cve": "CVE-2008-7247",
+    "desc": "Code used to CVE check Alpine based images",
     "poc": [
       "http://www.vupen.com/english/advisories/2010/1107",
       "https://github.com/DButter/whitehat_public",
@@ -46396,6 +46553,7 @@
   },
   {
     "cve": "CVE-2008-7253",
+    "desc": "This project provides a Flask-based API to create and run scans using the Greenbone Vulnerability Management (GVM) framework.",
     "poc": [
       "https://github.com/CamillaMagistrello/gmpScan"
     ]
@@ -46405,7 +46563,7 @@
     "poc": [
       "http://packetstormsecurity.org/0808-exploits/pepsicms-rfi.txt",
       "http://packetstormsecurity.org/0808-exploits/pepsicms-rfi.txt",
-      "https://www.exploit-db.com/exploits/11938",
+      "http://www.exploit-db.com/exploits/11938",
       "http://www.exploit-db.com/exploits/11938"
     ],
     "edb": [
@@ -46454,6 +46612,7 @@
   },
   {
     "cve": "CVE-2008-7265",
+    "desc": "IOT Search Engine Scanner/Crawler/Scraper",
     "poc": [
       "https://github.com/DButter/whitehat_public",
       "https://github.com/Dokukin1/Metasploitable",
