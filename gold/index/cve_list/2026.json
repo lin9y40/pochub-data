@@ -57289,7 +57289,8 @@
       "https://github.com/dexteon/cve-2026-111182-orjson-poc",
       "https://github.com/dexteon/CVE-2026-111182-poc",
       "https://github.com/elmatador27/cve-2026-111182-orjson-check",
-      "https://github.com/hashgraph-online/orjson-unpatched-rce"
+      "https://github.com/hashgraph-online/orjson-unpatched-rce",
+      "https://github.com/Kirill89/orjson-cve-2026-111182-lab"
     ]
   },
   {
@@ -182527,6 +182528,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-143222",
+    "desc": "CVE-2026-143222 AF_UNIX GC overlap UAF read: App-domain KASLR slide and direct-map page leak (Android arm64)",
+    "poc": [
+      "https://github.com/AwesomeHyper/CVE-2026-143222"
+    ]
+  },
+  {
     "cve": "CVE-2026-14323",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/6ff1d92f339e89d8e8d95b54fd5eb033f35c9aac/nuclei-templates/2026/CVE-2026-14323-printcart_integration-6d050a44-41ac-46ac-ba2e-406bfaebec69.yaml"
@@ -222020,6 +222028,10 @@
   },
   {
     "cve": "CVE-2026-160887",
+    "desc": "Pangolin before 1.26.0: cross-resource auth bypass via verifyResourceSession cache keyed only by token (CWE-287); differential lab proves bypass on vulnerable build and block on fixed build.",
+    "poc": [
+      "https://github.com/googlesky/CVE-2026-160887"
+    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2026/CVE-2026-160887/patched-app/README.md",
       "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2026/CVE-2026-160887/patched-app/app.py",
@@ -222940,6 +222952,18 @@
     "cve": "CVE-2026-16158",
     "poc": [
       "https://github.com/fastify/fastify-reply-from/security/advisories/GHSA-qmw8-3v4g-gwj4"
+    ]
+  },
+  {
+    "cve": "CVE-2026-161581",
+    "poc": [
+      "https://github.com/xiaobai718-ab/CVE-2026-161581"
+    ]
+  },
+  {
+    "cve": "CVE-2026-161582",
+    "poc": [
+      "https://github.com/xiaobai718-ab/CVE-2026-161582"
     ]
   },
   {
@@ -275408,7 +275432,8 @@
       "https://github.com/0xStussz-eng/Kerberos-CVE-2026-27912",
       "https://github.com/mihat2/ResetNightmare-impacket",
       "https://github.com/oxstussz-eng/Kerberos-CVE-2026-27912",
-      "https://github.com/Semperis-Community/ResetNightmare"
+      "https://github.com/Semperis-Community/ResetNightmare",
+      "https://github.com/XedSama/ResetNightmare-Python"
     ]
   },
   {
