@@ -1,0 +1,103 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--hikvision--hikvision-流媒体管理服务器-后台任意文件读取漏洞-cnvd-2021-14544-f48647",
+  "content_hash": "6bd42e7b9c7de69a6f52c114cfb412ac1e6da07dbaadad5a1c0c836db1496c33",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--hikvision--hikvision-流媒体管理服务器-后台任意文件读取漏洞-cnvd-2021-14544-f48647"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-29",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "writeup",
+    "label_counts": {
+      "writeup": 1
+    },
+    "max_label_actionable": "writeup",
+    "counts": {},
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "productlib"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-29"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "file:github.com/wukong-bin/PeiQi-WIKI-POC@22bfed8fabc7ca68832c6392ab5fc8632f24a558/PeiQi_Wiki/网络设备漏洞/HIKVISION/HIKVISION 流媒体管理服务器 后台任意文件读取漏洞 CNVD-2021-14544.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "wukong-bin/PeiQi-WIKI-POC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/wukong-bin/PeiQi-WIKI-POC/blob/f533fbeea809915d88a69ad3b1d690462fd8b180/PeiQi_Wiki/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/HIKVISION/HIKVISION%20%E6%B5%81%E5%AA%92%E4%BD%93%E7%AE%A1%E7%90%86%E6%9C%8D%E5%8A%A1%E5%99%A8%20%E5%90%8E%E5%8F%B0%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CNVD-2021-14544.md",
+      "title": "HIKVISION 流媒体管理服务器 后台任意文件读取漏洞 CNVD-2021-14544",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "产品词表命中 misc/hikvision: HIKVISION 流媒体管理服务器 后台任意文件读取漏洞 CNVD-2021-14544",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 misc/hikvision，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

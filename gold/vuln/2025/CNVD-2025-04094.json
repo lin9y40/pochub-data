@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2025-04094",
-  "content_hash": "f10138303e4be50322598327b5412d7538cd073e23e58407358eec0688de6785",
+  "content_hash": "89c7f388b096699f70906f783523bb82edf00d8b691af7aac6efd990c56e7736",
   "ids": {
     "cnvd": [
       "CNVD-2025-04094"
@@ -15,12 +15,12 @@
     "maturity_level": -1,
     "max_label": "writeup",
     "label_counts": {
-      "writeup": 1
+      "writeup": 2
     },
     "max_label_actionable": "writeup",
     "counts": {},
     "buckets": {
-      "poc": 1
+      "poc": 2
     },
     "flags": {
       "has_detection": false,
@@ -61,6 +61,44 @@
       "form": "snippet",
       "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%BC%8F%E6%B4%9E/Ollama%20%E6%9C%AA%E6%8E%88%E6%9D%83%E8%AE%BF%E9%97%AE%E6%BC%8F%E6%B4%9E%20CNVD-2025-04094.md",
       "title": "Ollama 未授权访问漏洞 CNVD-2025-04094",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2025-04094",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Vulnerability-Wiki@4df73e8fe90fe2a896e6ac1302626af5d4aa53e6/docs-base/docs/ai/Ollama-未授权访问漏洞-CNVD-2025-04094.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Vulnerability-Wiki",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/ai/Ollama-%E6%9C%AA%E6%8E%88%E6%9D%83%E8%AE%BF%E9%97%AE%E6%BC%8F%E6%B4%9E-CNVD-2025-04094.md",
+      "title": "Ollama-未授权访问漏洞-CNVD-2025-04094",
       "source": "productlib",
       "source_domain": "github.com",
       "source_credibility": "community",

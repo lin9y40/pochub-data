@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNNVD-201610-923",
-  "content_hash": "8dc7879c9d5fd51ca9a1f5eed5d63c6f989134f458e598f8789de5d1be9fbd66",
+  "content_hash": "97152dff3120024314320a4b2f57d42a05ffbb94bedbbd5cce9f647cdf4c28f2",
   "ids": {
     "cnnvd": [
       "CNNVD-201610-923"
@@ -15,16 +15,16 @@
     "maturity_level": 3,
     "max_label": "poc",
     "label_counts": {
-      "poc": 1,
-      "writeup": 2
+      "poc": 3,
+      "writeup": 5
     },
     "max_label_actionable": "poc",
     "counts": {
-      "poc": 1
+      "poc": 3
     },
     "buckets": {
       "collections": 1,
-      "poc": 2
+      "poc": 7
     },
     "flags": {
       "has_detection": false,
@@ -83,6 +83,82 @@
       },
       "confidence": "unverified",
       "evidence": "collections 路径扫描: 路径含 CNNVD-201610-923",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "poc",
+      "label_basis": "collections.path 含 CVE + 代码扩展名",
+      "label_rule": "R-COLL-04",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/wukong-bin/PeiQi-WIKI-POC@f34548535b3e3b8ba51e67cade8e79902e57fdb3/PeiQi_Wiki/OA产品漏洞/用友OA/POC/用友GRP-U8行政事业财务管理软件 SQL注入 CNNVD-201610-923.py",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "wukong-bin/PeiQi-WIKI-POC",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://github.com/wukong-bin/PeiQi-WIKI-POC/blob/f533fbeea809915d88a69ad3b1d690462fd8b180/PeiQi_Wiki/OA%E4%BA%A7%E5%93%81%E6%BC%8F%E6%B4%9E/%E7%94%A8%E5%8F%8BOA/POC/%7F%E7%94%A8%E5%8F%8BGRP-U8%E8%A1%8C%E6%94%BF%E4%BA%8B%E4%B8%9A%E8%B4%A2%E5%8A%A1%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6%20SQL%E6%B3%A8%E5%85%A5%20CNNVD-201610-923.py",
+      "title": "用友GRP-U8行政事业财务管理软件 SQL注入 CNNVD-201610-923",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNNVD-201610-923",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "poc",
+      "label_basis": "collections.path 含 CVE + 代码扩展名",
+      "label_rule": "R-COLL-04",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/wukong-bin/PeiQi-WIKI-POC@f34548535b3e3b8ba51e67cade8e79902e57fdb3/_book/PeiQi_Wiki/OA产品漏洞/用友OA/POC/用友GRP-U8行政事业财务管理软件 SQL注入 CNNVD-201610-923.py",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "wukong-bin/PeiQi-WIKI-POC",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://github.com/wukong-bin/PeiQi-WIKI-POC/blob/f533fbeea809915d88a69ad3b1d690462fd8b180/_book/PeiQi_Wiki/OA%E4%BA%A7%E5%93%81%E6%BC%8F%E6%B4%9E/%E7%94%A8%E5%8F%8BOA/POC/%7F%E7%94%A8%E5%8F%8BGRP-U8%E8%A1%8C%E6%94%BF%E4%BA%8B%E4%B8%9A%E8%B4%A2%E5%8A%A1%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6%20SQL%E6%B3%A8%E5%85%A5%20CNNVD-201610-923.py",
+      "title": "用友GRP-U8行政事业财务管理软件 SQL注入 CNNVD-201610-923",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNNVD-201610-923",
       "relation": "exploits",
       "link_confidence": "unverified",
       "warnings": [
@@ -168,6 +244,120 @@
       ],
       "label": "writeup",
       "label_basis": "产品词表命中 yonyou/general，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Vulnerability-Wiki@72bd5b51d346570fc66b563064cd3502e8053e9a/docs-base/docs/oa/用友-GRP-U8-Proxy-SQL注入-CNNVD-201610-923.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Vulnerability-Wiki",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/oa/%E7%94%A8%E5%8F%8B-GRP-U8-Proxy-SQL%E6%B3%A8%E5%85%A5-CNNVD-201610-923.md",
+      "title": "用友-GRP-U8-Proxy-SQL注入-CNNVD-201610-923",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNNVD-201610-923",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 yonyou/general，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/wukong-bin/PeiQi-WIKI-POC@7ad78119474877173d3fc5e3cdf4e427c6dd2c2a/PeiQi_Wiki/OA产品漏洞/用友OA/用友GRP-U8行政事业财务管理软件 SQL注入 CNNVD-201610-923.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "wukong-bin/PeiQi-WIKI-POC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/wukong-bin/PeiQi-WIKI-POC/blob/f533fbeea809915d88a69ad3b1d690462fd8b180/PeiQi_Wiki/OA%E4%BA%A7%E5%93%81%E6%BC%8F%E6%B4%9E/%E7%94%A8%E5%8F%8BOA/%E7%94%A8%E5%8F%8BGRP-U8%E8%A1%8C%E6%94%BF%E4%BA%8B%E4%B8%9A%E8%B4%A2%E5%8A%A1%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6%20SQL%E6%B3%A8%E5%85%A5%20CNNVD-201610-923.md",
+      "title": "用友GRP-U8行政事业财务管理软件 SQL注入 CNNVD-201610-923",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNNVD-201610-923",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 yonyou/用友oa，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/wukong-bin/PeiQi-WIKI-POC@7ad78119474877173d3fc5e3cdf4e427c6dd2c2a/_book/PeiQi_Wiki/OA产品漏洞/用友OA/用友GRP-U8行政事业财务管理软件 SQL注入 CNNVD-201610-923.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "wukong-bin/PeiQi-WIKI-POC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/wukong-bin/PeiQi-WIKI-POC/blob/f533fbeea809915d88a69ad3b1d690462fd8b180/_book/PeiQi_Wiki/OA%E4%BA%A7%E5%93%81%E6%BC%8F%E6%B4%9E/%E7%94%A8%E5%8F%8BOA/%E7%94%A8%E5%8F%8BGRP-U8%E8%A1%8C%E6%94%BF%E4%BA%8B%E4%B8%9A%E8%B4%A2%E5%8A%A1%E7%AE%A1%E7%90%86%E8%BD%AF%E4%BB%B6%20SQL%E6%B3%A8%E5%85%A5%20CNNVD-201610-923.md",
+      "title": "用友GRP-U8行政事业财务管理软件 SQL注入 CNNVD-201610-923",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNNVD-201610-923",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
       "label_rule": "R-PROD-DOC",
       "evidence_level": "rule",
       "scope": "vuln-specific"

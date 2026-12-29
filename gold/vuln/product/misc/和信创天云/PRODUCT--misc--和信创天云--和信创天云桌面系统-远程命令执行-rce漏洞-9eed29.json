@@ -1,0 +1,105 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--和信创天云--和信创天云桌面系统-远程命令执行-rce漏洞-9eed29",
+  "content_hash": "adb2b9624e77929fbdaca8ca4d8f15e1d82d8b69d1f0d379f1ddbb15059b5ae0",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--和信创天云--和信创天云桌面系统-远程命令执行-rce漏洞-9eed29"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-29",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
+    "counts": {
+      "poc": 1
+    },
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "productlib"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-29"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "file:github.com/wukong-bin/PeiQi-WIKI-POC@66b3c74dc43f83b21004bc51bc7cdc3419951e40/PeiQi_Wiki/Web应用漏洞/和信创天云/POC/和信创天云桌面系统 远程命令执行 RCE漏洞.py",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "wukong-bin/PeiQi-WIKI-POC",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://github.com/wukong-bin/PeiQi-WIKI-POC/blob/f533fbeea809915d88a69ad3b1d690462fd8b180/PeiQi_Wiki/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/%E5%92%8C%E4%BF%A1%E5%88%9B%E5%A4%A9%E4%BA%91/POC/%E5%92%8C%E4%BF%A1%E5%88%9B%E5%A4%A9%E4%BA%91%E6%A1%8C%E9%9D%A2%E7%B3%BB%E7%BB%9F%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%20RCE%E6%BC%8F%E6%B4%9E.py",
+      "title": "和信创天云桌面系统 远程命令执行 RCE漏洞",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "产品词表命中 misc/和信创天云: 和信创天云桌面系统 远程命令执行 RCE漏洞",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "poc",
+      "label_basis": "产品词表命中 misc/和信创天云，含可执行代码文件",
+      "label_rule": "R-PROD-CODE",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

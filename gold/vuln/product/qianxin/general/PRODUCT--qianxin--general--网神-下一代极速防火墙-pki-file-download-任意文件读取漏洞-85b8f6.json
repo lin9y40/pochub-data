@@ -1,0 +1,103 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--qianxin--general--网神-下一代极速防火墙-pki-file-download-任意文件读取漏洞-85b8f6",
+  "content_hash": "56ffc116db1388bdf607c312882fcb1cbbc184521ecc099f560d3174429c1d67",
+  "ids": {
+    "product": [
+      "PRODUCT--qianxin--general--网神-下一代极速防火墙-pki-file-download-任意文件读取漏洞-85b8f6"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-29",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "writeup",
+    "label_counts": {
+      "writeup": 1
+    },
+    "max_label_actionable": "writeup",
+    "counts": {},
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "productlib"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-29"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "file:github.com/Threekiii/Vulnerability-Wiki@a972e977a944564719b7ce3c7f41f50cea76f5c9/docs-base/docs/iot/网神-下一代极速防火墙-pki_file_download-任意文件读取漏洞.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Vulnerability-Wiki",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/iot/%E7%BD%91%E7%A5%9E-%E4%B8%8B%E4%B8%80%E4%BB%A3%E6%9E%81%E9%80%9F%E9%98%B2%E7%81%AB%E5%A2%99-pki_file_download-%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E.md",
+      "title": "网神-下一代极速防火墙-pki_file_download-任意文件读取漏洞",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "产品词表命中 qianxin/general: 网神-下一代极速防火墙-pki_file_download-任意文件读取漏洞",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 qianxin/general，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

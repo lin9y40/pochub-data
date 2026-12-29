@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2020-26585",
-  "content_hash": "bbf514c0919a3e3f80d723d53fc8656623af1d59470e93f51b7ba33ed645ce3f",
+  "content_hash": "bcb38d8f64d58a18b878b9b59f8d807c4095f4de1715036195c3844db6718d4d",
   "ids": {
     "cnvd": [
       "CNVD-2020-26585"
@@ -16,7 +16,7 @@
     "max_label": "detection",
     "label_counts": {
       "detection": 1,
-      "writeup": 1
+      "writeup": 2
     },
     "max_label_actionable": "detection",
     "counts": {
@@ -24,7 +24,7 @@
     },
     "buckets": {
       "nuclei": 1,
-      "poc": 1
+      "poc": 2
     },
     "flags": {
       "has_detection": true,
@@ -117,6 +117,44 @@
       "form": "snippet",
       "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/ShowDoc%20%E5%89%8D%E5%8F%B0%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%20CNVD-2020-26585.md",
       "title": "ShowDoc 前台任意文件上传 CNVD-2020-26585",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2020-26585",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Vulnerability-Wiki@e03bd5e0bf2c62e6722bab715e33d75f257a2fd8/docs-base/docs/webapp/ShowDoc-前台任意文件上传-CNVD-2020-26585.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Vulnerability-Wiki",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/webapp/ShowDoc-%E5%89%8D%E5%8F%B0%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0-CNVD-2020-26585.md",
+      "title": "ShowDoc-前台任意文件上传-CNVD-2020-26585",
       "source": "productlib",
       "source_domain": "github.com",
       "source_credibility": "community",

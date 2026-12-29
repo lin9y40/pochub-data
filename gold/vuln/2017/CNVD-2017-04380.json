@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2017-04380",
-  "content_hash": "f137922ad49d2e9aab566b91e7e8f9b7e74e646a2e9de8fb032c5fb9e45569e3",
+  "content_hash": "ce9e88ccfa5870451497fbbb21c2c5e52453a45ebd412ddbe24319dc98da5187",
   "ids": {
     "cnvd": [
       "CNVD-2017-04380"
@@ -15,12 +15,12 @@
     "maturity_level": -1,
     "max_label": "writeup",
     "label_counts": {
-      "writeup": 2
+      "writeup": 3
     },
     "max_label_actionable": "writeup",
     "counts": {},
     "buckets": {
-      "poc": 2
+      "poc": 3
     },
     "flags": {
       "has_detection": false,
@@ -99,6 +99,44 @@
       "form": "snippet",
       "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/CMS%E6%BC%8F%E6%B4%9E/Ke361%20TopicController.class.php%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CNVD-2017-04380.md",
       "title": "Ke361 TopicController.class.php SQL注入漏洞 CNVD-2017-04380",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2017-04380",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Vulnerability-Wiki@025a010f485f4e2b43d9732fa651546a72ae3ce9/docs-base/docs/cms/Ke361-TopicController.class.php-SQL注入漏洞-CNVD-2017-04380.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Vulnerability-Wiki",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/cms/Ke361-TopicController.class.php-SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E-CNVD-2017-04380.md",
+      "title": "Ke361-TopicController.class.php-SQL注入漏洞-CNVD-2017-04380",
       "source": "productlib",
       "source_domain": "github.com",
       "source_credibility": "community",

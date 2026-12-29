@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2019-32204",
-  "content_hash": "0149c88049868b2655ee9544e31ea45b49133b7d9cb0b61452e74276757fa045",
+  "content_hash": "4987c0f7f686020021a4c3b7b2171674d89ad3f3fe87a952261b6ea2892ad69e",
   "ids": {
     "cnvd": [
       "CNVD-2019-32204"
@@ -15,16 +15,16 @@
     "maturity_level": 3,
     "max_label": "poc",
     "label_counts": {
-      "poc": 1,
-      "writeup": 2
+      "poc": 3,
+      "writeup": 5
     },
     "max_label_actionable": "poc",
     "counts": {
-      "poc": 1
+      "poc": 3
     },
     "buckets": {
       "collections": 1,
-      "poc": 2
+      "poc": 7
     },
     "flags": {
       "has_detection": false,
@@ -83,6 +83,82 @@
       },
       "confidence": "unverified",
       "evidence": "collections 路径扫描: 路径含 CNVD-2019-32204",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "poc",
+      "label_basis": "collections.path 含 CVE + 代码扩展名",
+      "label_rule": "R-COLL-04",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/wukong-bin/PeiQi-WIKI-POC@c3ad24f24a09959de4d35445d62ca2a09b7c91f3/PeiQi_Wiki/OA产品漏洞/泛微OA/POC/泛微OA Bsh 远程代码执行漏洞 CNVD-2019-32204.py",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "wukong-bin/PeiQi-WIKI-POC",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://github.com/wukong-bin/PeiQi-WIKI-POC/blob/f533fbeea809915d88a69ad3b1d690462fd8b180/PeiQi_Wiki/OA%E4%BA%A7%E5%93%81%E6%BC%8F%E6%B4%9E/%E6%B3%9B%E5%BE%AEOA/POC/%E6%B3%9B%E5%BE%AEOA%20Bsh%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2019-32204.py",
+      "title": "泛微OA Bsh 远程代码执行漏洞 CNVD-2019-32204",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2019-32204",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "poc",
+      "label_basis": "collections.path 含 CVE + 代码扩展名",
+      "label_rule": "R-COLL-04",
+      "evidence_level": "structured",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/wukong-bin/PeiQi-WIKI-POC@c3ad24f24a09959de4d35445d62ca2a09b7c91f3/_book/PeiQi_Wiki/OA产品漏洞/泛微OA/POC/泛微OA Bsh 远程代码执行漏洞 CNVD-2019-32204.py",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "wukong-bin/PeiQi-WIKI-POC",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://github.com/wukong-bin/PeiQi-WIKI-POC/blob/f533fbeea809915d88a69ad3b1d690462fd8b180/_book/PeiQi_Wiki/OA%E4%BA%A7%E5%93%81%E6%BC%8F%E6%B4%9E/%E6%B3%9B%E5%BE%AEOA/POC/%E6%B3%9B%E5%BE%AEOA%20Bsh%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2019-32204.py",
+      "title": "泛微OA Bsh 远程代码执行漏洞 CNVD-2019-32204",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2019-32204",
       "relation": "exploits",
       "link_confidence": "unverified",
       "warnings": [
@@ -168,6 +244,120 @@
       ],
       "label": "writeup",
       "label_basis": "产品词表命中 weaver/e-cology，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Vulnerability-Wiki@f373f4ae77776f68baebad5b95cf91affd6d3eec/docs-base/docs/oa/泛微OA-E-Cology-BshServlet-远程代码执行漏洞-CNVD-2019-32204.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Vulnerability-Wiki",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/oa/%E6%B3%9B%E5%BE%AEOA-E-Cology-BshServlet-%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E-CNVD-2019-32204.md",
+      "title": "泛微OA-E-Cology-BshServlet-远程代码执行漏洞-CNVD-2019-32204",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2019-32204",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 weaver/e-cology，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/wukong-bin/PeiQi-WIKI-POC@37846ebcc715f69e464c2d1f0b9c8027a5df7074/PeiQi_Wiki/OA产品漏洞/泛微OA/泛微OA Bsh 远程代码执行漏洞 CNVD-2019-32204.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "wukong-bin/PeiQi-WIKI-POC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/wukong-bin/PeiQi-WIKI-POC/blob/f533fbeea809915d88a69ad3b1d690462fd8b180/PeiQi_Wiki/OA%E4%BA%A7%E5%93%81%E6%BC%8F%E6%B4%9E/%E6%B3%9B%E5%BE%AEOA/%E6%B3%9B%E5%BE%AEOA%20Bsh%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2019-32204.md",
+      "title": "泛微OA Bsh 远程代码执行漏洞 CNVD-2019-32204",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2019-32204",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 weaver/oa，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/wukong-bin/PeiQi-WIKI-POC@37846ebcc715f69e464c2d1f0b9c8027a5df7074/_book/PeiQi_Wiki/OA产品漏洞/泛微OA/泛微OA Bsh 远程代码执行漏洞 CNVD-2019-32204.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "wukong-bin/PeiQi-WIKI-POC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/wukong-bin/PeiQi-WIKI-POC/blob/f533fbeea809915d88a69ad3b1d690462fd8b180/_book/PeiQi_Wiki/OA%E4%BA%A7%E5%93%81%E6%BC%8F%E6%B4%9E/%E6%B3%9B%E5%BE%AEOA/%E6%B3%9B%E5%BE%AEOA%20Bsh%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2019-32204.md",
+      "title": "泛微OA Bsh 远程代码执行漏洞 CNVD-2019-32204",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2019-32204",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
       "label_rule": "R-PROD-DOC",
       "evidence_level": "rule",
       "scope": "vuln-specific"

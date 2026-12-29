@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2021-12793",
-  "content_hash": "9d754a6cac9efac8cee9cb66502413e0d0601a1612e761f9cbf2f3e9035b76d0",
+  "content_hash": "423917ff69903782e80ad09962dfb36efe775d2c2d25522a475de5f1e2a53872",
   "ids": {
     "cnvd": [
       "CNVD-2021-12793"
@@ -15,12 +15,12 @@
     "maturity_level": -1,
     "max_label": "writeup",
     "label_counts": {
-      "writeup": 1
+      "writeup": 2
     },
     "max_label_actionable": "writeup",
     "counts": {},
     "buckets": {
-      "poc": 1
+      "poc": 2
     },
     "flags": {
       "has_detection": false,
@@ -61,6 +61,44 @@
       "form": "snippet",
       "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/%E5%90%AF%E6%98%8E%E6%98%9F%E8%BE%B0%20%E5%A4%A9%E6%B8%85%E6%B1%89%E9%A9%ACUSG%E9%98%B2%E7%81%AB%E5%A2%99%20%E9%80%BB%E8%BE%91%E7%BC%BA%E9%99%B7%E6%BC%8F%E6%B4%9E%20CNVD-2021-12793.md",
       "title": "启明星辰 天清汉马USG防火墙 逻辑缺陷漏洞 CNVD-2021-12793",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2021-12793",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Vulnerability-Wiki@1de998cbce85cf10aa82ddf04edf0d9a01eb6556/docs-base/docs/iot/启明星辰-天清汉马USG防火墙-逻辑缺陷漏洞-CNVD-2021-12793.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Vulnerability-Wiki",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/iot/%E5%90%AF%E6%98%8E%E6%98%9F%E8%BE%B0-%E5%A4%A9%E6%B8%85%E6%B1%89%E9%A9%ACUSG%E9%98%B2%E7%81%AB%E5%A2%99-%E9%80%BB%E8%BE%91%E7%BC%BA%E9%99%B7%E6%BC%8F%E6%B4%9E-CNVD-2021-12793.md",
+      "title": "启明星辰-天清汉马USG防火墙-逻辑缺陷漏洞-CNVD-2021-12793",
       "source": "productlib",
       "source_domain": "github.com",
       "source_credibility": "community",

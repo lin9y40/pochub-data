@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2022-42853",
-  "content_hash": "0115b1996a382f6426a9fe9d7e5e3dd3038f0d069e42ce664469d040860a5078",
+  "content_hash": "93969514b3ef2fc62400ae6157e0c363748f1a05bc0a7bc1170b37ca794604bf",
   "ids": {
     "cnvd": [
       "CNVD-2022-42853"
@@ -17,7 +17,7 @@
     "label_counts": {
       "detection": 2,
       "poc": 1,
-      "writeup": 1
+      "writeup": 2
     },
     "max_label_actionable": "poc",
     "counts": {
@@ -27,7 +27,7 @@
     "buckets": {
       "collections": 2,
       "nuclei": 1,
-      "poc": 1
+      "poc": 2
     },
     "flags": {
       "has_detection": true,
@@ -227,6 +227,44 @@
       ],
       "label": "writeup",
       "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Vulnerability-Wiki@8f654762be624e5d3b8becfeab043b2f32745fc8/docs-base/docs/webapp/禅道-v16.5-前台-SQL-注入-CNVD-2022-42853.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Vulnerability-Wiki",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/webapp/%E7%A6%85%E9%81%93-v16.5-%E5%89%8D%E5%8F%B0-SQL-%E6%B3%A8%E5%85%A5-CNVD-2022-42853.md",
+      "title": "禅道-v16.5-前台-SQL-注入-CNVD-2022-42853",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2022-42853",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 zentao/general，markdown 利用文档（非可执行 PoC）",
       "label_rule": "R-PROD-DOC",
       "evidence_level": "rule",
       "scope": "vuln-specific"

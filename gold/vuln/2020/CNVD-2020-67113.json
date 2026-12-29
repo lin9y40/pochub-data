@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2020-67113",
-  "content_hash": "68ec049fb280100f1e6a70d0aaa361fbec6de22f46b2015a417318e13d1d6842",
+  "content_hash": "80efe9f347a3e4dc513266fc206fd137476c61a1502535d6c17de3b5f2ace462",
   "ids": {
     "cnvd": [
       "CNVD-2020-67113"
@@ -17,7 +17,7 @@
     "label_counts": {
       "detection": 3,
       "poc": 1,
-      "writeup": 2
+      "writeup": 3
     },
     "max_label_actionable": "poc",
     "counts": {
@@ -27,7 +27,7 @@
     "buckets": {
       "collections": 3,
       "nuclei": 1,
-      "poc": 2
+      "poc": 3
     },
     "flags": {
       "has_detection": true,
@@ -283,6 +283,44 @@
       "form": "snippet",
       "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/%E9%9B%B6%E8%A7%86%E7%A7%91%E6%8A%80%20H5S%E8%A7%86%E9%A2%91%E5%B9%B3%E5%8F%B0%20GetUserInfo%20%E4%BF%A1%E6%81%AF%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E%20CNVD-2020-67113.md",
       "title": "零视科技 H5S视频平台 GetUserInfo 信息泄漏漏洞 CNVD-2020-67113",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2020-67113",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Vulnerability-Wiki@ef4715c37eb8b4683c06ce25aab18ec937303892/docs-base/docs/webapp/零视科技-H5S视频平台-GetUserInfo-信息泄漏漏洞-CNVD-2020-67113.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Vulnerability-Wiki",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/webapp/%E9%9B%B6%E8%A7%86%E7%A7%91%E6%8A%80-H5S%E8%A7%86%E9%A2%91%E5%B9%B3%E5%8F%B0-GetUserInfo-%E4%BF%A1%E6%81%AF%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E-CNVD-2020-67113.md",
+      "title": "零视科技-H5S视频平台-GetUserInfo-信息泄漏漏洞-CNVD-2020-67113",
       "source": "productlib",
       "source_domain": "github.com",
       "source_credibility": "community",

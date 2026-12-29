@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2020-67110",
-  "content_hash": "5f7575231e469e8ae12fbe991bacf478393e4a260cc169eb51fb05bc8b0eb3d8",
+  "content_hash": "9f1766d6dc98a6e15a8c4d920e59c4dabc81896ea44f1354fe1a0403aa0ddd44",
   "ids": {
     "cnvd": [
       "CNVD-2020-67110"
@@ -15,12 +15,12 @@
     "maturity_level": -1,
     "max_label": "writeup",
     "label_counts": {
-      "writeup": 1
+      "writeup": 2
     },
     "max_label_actionable": "writeup",
     "counts": {},
     "buckets": {
-      "poc": 1
+      "poc": 2
     },
     "flags": {
       "has_detection": false,
@@ -61,6 +61,44 @@
       "form": "snippet",
       "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8%20%E7%A6%B9%E8%B7%AF%E7%94%B1%20ExportSettings.sh%20%E6%95%8F%E6%84%9F%E4%BF%A1%E6%81%AF%E6%B3%84%E9%9C%B2%E6%BC%8F%E6%B4%9E%20CNVD-2020-67110.md",
       "title": "中国移动 禹路由 ExportSettings.sh 敏感信息泄露漏洞 CNVD-2020-67110",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2020-67110",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Vulnerability-Wiki@16e643dc7d1d373e8abf4c057762d70ad344034a/docs-base/docs/iot/中国移动-禹路由-ExportSettings.sh-敏感信息泄露漏洞-CNVD-2020-67110.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Vulnerability-Wiki",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/iot/%E4%B8%AD%E5%9B%BD%E7%A7%BB%E5%8A%A8-%E7%A6%B9%E8%B7%AF%E7%94%B1-ExportSettings.sh-%E6%95%8F%E6%84%9F%E4%BF%A1%E6%81%AF%E6%B3%84%E9%9C%B2%E6%BC%8F%E6%B4%9E-CNVD-2020-67110.md",
+      "title": "中国移动-禹路由-ExportSettings.sh-敏感信息泄露漏洞-CNVD-2020-67110",
       "source": "productlib",
       "source_domain": "github.com",
       "source_credibility": "community",

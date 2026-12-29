@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2022-44615",
-  "content_hash": "6f300e6c68b5a929915fd868c88aab2a9270ff97af14eb69c4bae06dc102556d",
+  "content_hash": "c97c26e4d7c4aa0c6a6b77dcb1a034248f542320693235d1851905ae2ac5b9b5",
   "ids": {
     "cnvd": [
       "CNVD-2022-44615"
@@ -15,12 +15,12 @@
     "maturity_level": -1,
     "max_label": "writeup",
     "label_counts": {
-      "writeup": 1
+      "writeup": 2
     },
     "max_label_actionable": "writeup",
     "counts": {},
     "buckets": {
-      "poc": 1
+      "poc": 2
     },
     "flags": {
       "has_detection": false,
@@ -61,6 +61,44 @@
       "form": "snippet",
       "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Vite%20%E5%BC%80%E5%8F%91%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CNVD-2022-44615.md",
       "title": "Vite 开发服务器任意文件读取漏洞 CNVD-2022-44615",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2022-44615",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Vulnerability-Wiki@ee7d420a0235def70a8972aba4ede0e679bee7f6/docs-base/docs/framework/Vite-开发服务器任意文件读取漏洞-CNVD-2022-44615.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Vulnerability-Wiki",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/framework/Vite-%E5%BC%80%E5%8F%91%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E-CNVD-2022-44615.md",
+      "title": "Vite-开发服务器任意文件读取漏洞-CNVD-2022-44615",
       "source": "productlib",
       "source_domain": "github.com",
       "source_credibility": "community",

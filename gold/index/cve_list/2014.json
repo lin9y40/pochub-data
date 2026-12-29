@@ -128,9 +128,12 @@
   },
   {
     "cve": "CVE-2014-0038",
-    "desc": "This module attempts to exploit CVE-2014-0038, by sending a recvmmsg\n          system call with a crafted timeout pointer parameter to gain root.\n\n          This exploit has offsets for 3 Ubuntu 13 kernels:\n          3.8.0-19-generic (13.04 default);\n          3.11.0-12-generic (13.10 default);\n          3.11.0-15-generic (13.10).\n\n          This exploit may take up to 13 minutes to run due to a decrementing\n          (1/sec) pointer which starts at 0xff*3 (765 seconds)",
+    "desc": "README",
     "poc": [
       "https://github.com/torvalds/linux/commit/2def2ef2ae5f3990aabdbe8a755911902707d268",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/98-Linux%E6%8F%90%E6%9D%83/2014/CVE-2014-0038/README.md",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/98-Linux%E6%8F%90%E6%9D%83/2014/CVE-2014-0038/CVE-2014-0038.c",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/98-Linux%E6%8F%90%E6%9D%83/2014/CVE-2014-0038/31346.c",
       "https://www.exploit-db.com/exploits/40503",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/25496.txt",
       "https://www.exploit-db.com/exploits/31305",
@@ -956,6 +959,13 @@
       "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/serverapp/Openssl/OpenSSL%20%E5%BF%83%E8%84%8F%E6%BB%B4%E8%A1%80%E6%BC%8F%E6%B4%9E%20CVE-2014-0160.md",
       "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/OpenSSL%20%E5%BF%83%E8%84%8F%E6%BB%B4%E8%A1%80%E6%BC%8F%E6%B4%9E%20CVE-2014-0160.md",
       "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/OpenSSL%20%E5%BF%83%E8%84%8F%E5%87%BA%E8%A1%80%E6%BC%8F%E6%B4%9E%20CVE-2014-0160.md",
+      "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/middleware/OpenSSL-%E5%BF%83%E8%84%8F%E6%BB%B4%E8%A1%80%E6%BC%8F%E6%B4%9E-CVE-2014-0160.md",
+      "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/middleware/OpenSSL-%E5%BF%83%E8%84%8F%E5%87%BA%E8%A1%80%E6%BC%8F%E6%B4%9E-CVE-2014-0160.md",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/00-CVE_EXP/CVE-2014-0160--OpenSSL%E5%BF%83%E8%84%8F%E6%BB%B4%E8%A1%80%E6%BC%8F%E6%B4%9E/Auto.py",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/00-CVE_EXP/CVE-2014-0160--OpenSSL%E5%BF%83%E8%84%8F%E6%BB%B4%E8%A1%80%E6%BC%8F%E6%B4%9E/openssl.py",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/00-CVE_EXP/CVE-2014-0160--OpenSSL%E5%BF%83%E8%84%8F%E6%BB%B4%E8%A1%80%E6%BC%8F%E6%B4%9E/README.md",
+      "https://github.com/wukong-bin/PeiQi-WIKI-POC/blob/f533fbeea809915d88a69ad3b1d690462fd8b180/PeiQi_Wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/OpenSSL/OpenSSL%20%E5%BF%83%E8%84%8F%E6%BB%B4%E8%A1%80%E6%BC%8F%E6%B4%9E%20CVE-2014-0160.md",
+      "https://github.com/wukong-bin/PeiQi-WIKI-POC/blob/f533fbeea809915d88a69ad3b1d690462fd8b180/_book/PeiQi_Wiki/%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/OpenSSL/OpenSSL%20%E5%BF%83%E8%84%8F%E6%BB%B4%E8%A1%80%E6%BC%8F%E6%B4%9E%20CVE-2014-0160.md",
       "https://gist.github.com/chapmajs/10473815",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/22114.txt",
       "http://www.vmware.com/security/advisories/VMSA-2014-0012.html",
@@ -1773,8 +1783,11 @@
   },
   {
     "cve": "CVE-2014-0196",
+    "desc": "README",
     "poc": [
       "https://github.com/torvalds/linux/commit/4291086b1f081b869c6d79e5b7441633dc3ace00",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/98-Linux%E6%8F%90%E6%9D%83/2014/CVE-2014-0196/README.md",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/98-Linux%E6%8F%90%E6%9D%83/2014/CVE-2014-0196/cve-2014-0196.c",
       "http://www.exploit-db.com/exploits/33516",
       "https://www.exploit-db.com/exploits/33516",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/22247.txt",
@@ -2419,16 +2432,16 @@
       "https://www.exploit-db.com/exploits/32904"
     ],
     "collections": [
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0322/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0322/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0322/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0322/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0322/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0322/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0322/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0322/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0322/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0322/vulnerable-app/app.py"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0322/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0322/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0322/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0322/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0322/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0322/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0322/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0322/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0322/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0322/vulnerable-app/app.py"
     ]
   },
   {
@@ -3437,16 +3450,16 @@
     ],
     "collections": [
       "https://github.com/Byungju/cve-research-lab/blob/cbfa882cc030efc6374d68cd8b1202e7a2a3587b/tool/CVE-2014-0496/exploit.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0496/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0496/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0496/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0496/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0496/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0496/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0496/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0496/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0496/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0496/poc.py"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0496/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0496/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0496/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0496/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0496/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0496/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0496/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0496/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0496/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0496/poc.py"
     ]
   },
   {
@@ -3465,16 +3478,16 @@
       "https://www.exploit-db.com/exploits/33212"
     ],
     "collections": [
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0497/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0497/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0497/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0497/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0497/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0497/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0497/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0497/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0497/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0497/poc.py"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0497/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0497/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0497/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0497/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0497/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0497/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0497/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0497/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0497/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0497/poc.py"
     ]
   },
   {
@@ -3484,16 +3497,16 @@
     ],
     "collections": [
       "https://github.com/Byungju/cve-research-lab/blob/cbfa882cc030efc6374d68cd8b1202e7a2a3587b/tool/CVE-2014-0502/exploit.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0502/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0502/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0502/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0502/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0502/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0502/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0502/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0502/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0502/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0502/patched-app/app.py"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0502/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0502/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0502/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0502/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0502/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0502/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0502/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0502/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0502/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0502/patched-app/app.py"
     ]
   },
   {
@@ -3693,16 +3706,16 @@
       "https://github.com/Ostorlab/known_exploited_vulnerbilities_detectors"
     ],
     "collections": [
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0546/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0546/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0546/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0546/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0546/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0546/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0546/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0546/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0546/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0546/vulnerable-app/Dockerfile"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0546/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0546/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0546/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0546/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0546/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0546/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0546/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0546/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0546/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0546/vulnerable-app/Dockerfile"
     ]
   },
   {
@@ -4005,16 +4018,16 @@
       "https://www.exploit-db.com/exploits/42699"
     ],
     "collections": [
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0780/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0780/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0780/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0780/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0780/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0780/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0780/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0780/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0780/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-0780/patched-app/README.md"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0780/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0780/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0780/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0780/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0780/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0780/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0780/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0780/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0780/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-0780/patched-app/README.md"
     ]
   },
   {
@@ -4579,16 +4592,16 @@
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/linux/http/dlink_diagnostic_exec_noauth.rb"
     ],
     "collections": [
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-100005/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-100005/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-100005/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-100005/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-100005/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-100005/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-100005/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-100005/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-100005/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-100005/patched-app/README.md"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-100005/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-100005/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-100005/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-100005/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-100005/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-100005/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-100005/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-100005/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-100005/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-100005/patched-app/README.md"
     ]
   },
   {
@@ -6922,16 +6935,16 @@
       "https://www.exploit-db.com/exploits/32511"
     ],
     "collections": [
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-125138/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-125138/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-125138/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-125138/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-125138/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-125138/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-125138/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-125138/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-125138/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-125138/patched-app/app.py"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-125138/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-125138/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-125138/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-125138/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-125138/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-125138/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-125138/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-125138/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-125138/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-125138/patched-app/app.py"
     ]
   },
   {
@@ -8651,7 +8664,12 @@
   },
   {
     "cve": "CVE-2014-1767",
+    "desc": "MS14-040",
     "poc": [
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/97-Windows%E6%8F%90%E6%9D%83/MS14-040/CVE-2014-1767/MS14-040.cpp",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/97-Windows%E6%8F%90%E6%9D%83/MS14-040/CVE-2014-1767/39446.py",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/97-Windows%E6%8F%90%E6%9D%83/MS14-040/CVE-2014-1767/39525.py",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/97-Windows%E6%8F%90%E6%9D%83/MS14-040/CVE-2014-1767/MS14-40-x32.py",
       "https://www.exploit-db.com/exploits/39446",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/25527.txt",
       "https://www.exploit-db.com/exploits/39525",
@@ -8826,16 +8844,16 @@
       "https://github.com/zha0/Maltego"
     ],
     "collections": [
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1776/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1776/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1776/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1776/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1776/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1776/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1776/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1776/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1776/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1776/vulnerable-app/README.md"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1776/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1776/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1776/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1776/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1776/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1776/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1776/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1776/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1776/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1776/vulnerable-app/README.md"
     ]
   },
   {
@@ -9124,16 +9142,16 @@
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/smb/smb_enum_gpp.rb"
     ],
     "collections": [
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1812/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1812/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1812/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1812/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1812/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1812/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1812/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1812/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1812/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-1812/patched-app/README.md"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1812/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1812/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1812/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1812/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1812/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1812/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1812/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1812/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1812/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-1812/patched-app/README.md"
     ]
   },
   {
@@ -12920,16 +12938,16 @@
     ],
     "collections": [
       "https://github.com/Byungju/cve-research-lab/blob/cbfa882cc030efc6374d68cd8b1202e7a2a3587b/tool/CVE-2014-2817/exploit.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-2817/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-2817/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-2817/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-2817/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-2817/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-2817/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-2817/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-2817/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-2817/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-2817/docker-compose.yml"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-2817/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-2817/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-2817/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-2817/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-2817/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-2817/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-2817/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-2817/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-2817/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-2817/docker-compose.yml"
     ]
   },
   {
@@ -13912,16 +13930,16 @@
     "collections": [
       "https://github.com/XiaomingX/data-cve-poc/blob/c62c25f0cb33a77767316a959df20a05cad620fe/frog-poc/CVE/2014/CVE-2014-3120.yaml",
       "https://github.com/chaitin/xray/blob/aee9f9cecc3d49a1842a33c38b96af35a7d90168/pocs/elasticsearch-cve-2014-3120.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3120/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3120/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3120/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3120/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3120/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3120/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3120/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3120/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3120/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3120/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3120/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3120/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3120/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3120/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3120/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3120/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3120/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3120/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3120/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3120/vulnerable-app/app.py",
       "https://github.com/zan8in/afrog/blob/89edd28f3b84d60e0efe6e82ae905f934b96130c/pocs/afrog-pocs/CVE/2014/CVE-2014-3120.yaml"
     ]
   },
@@ -14049,9 +14067,11 @@
   },
   {
     "cve": "CVE-2014-3153",
-    "desc": "This module exploits a bug in futex_requeue in the Linux kernel, using\n            similar techniques employed by the towelroot exploit. Any Android device\n            with a kernel built before June 2014 is likely to be vulnerable.",
+    "desc": "35370",
     "poc": [
       "https://github.com/torvalds/linux/commit/e9c243a5a6de0be8e584c604d353412584b592f8",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/98-Linux%E6%8F%90%E6%9D%83/2014/CVE-2014-3153/35370.c",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/98-Linux%E6%8F%90%E6%9D%83/2014/CVE-2014-3153/README.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/23280.txt",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/22925.txt",
       "http://www.exploit-db.com/exploits/35370",
@@ -16119,6 +16139,7 @@
     "desc": "Drupal  7.32 “Drupalgeddon” SQL注入漏洞 CVE-2014-3704",
     "poc": [
       "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/CMS%E6%BC%8F%E6%B4%9E/Drupal%20%207.32%20%E2%80%9CDrupalgeddon%E2%80%9D%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2014-3704.md",
+      "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/cms/Drupal--7.32-%E2%80%9CDrupalgeddon%E2%80%9D-SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E-CVE-2014-3704.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/22771.txt",
       "https://www.exploit-db.com/exploits/34993",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/30061.txt",
@@ -17230,16 +17251,16 @@
     ],
     "collections": [
       "https://github.com/Byungju/cve-research-lab/blob/cbfa882cc030efc6374d68cd8b1202e7a2a3587b/tool/CVE-2014-3931/exploit.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3931/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3931/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3931/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3931/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3931/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3931/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3931/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3931/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3931/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-3931/patched-app/README.md"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3931/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3931/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3931/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3931/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3931/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3931/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3931/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3931/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3931/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-3931/patched-app/README.md"
     ]
   },
   {
@@ -17532,8 +17553,11 @@
   },
   {
     "cve": "CVE-2014-4014",
+    "desc": "33824",
     "poc": [
       "https://github.com/torvalds/linux/commit/23adbe12ef7d3d4195e80800ab36b37bee28cd03",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/98-Linux%E6%8F%90%E6%9D%83/2014/CVE-2014-4014/33824.c",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/98-Linux%E6%8F%90%E6%9D%83/2014/CVE-2014-4014/README.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/22363.txt",
       "http://www.exploit-db.com/exploits/33824",
       "https://www.exploit-db.com/exploits/33824",
@@ -17798,8 +17822,9 @@
   },
   {
     "cve": "CVE-2014-4076",
-    "desc": "A vulnerability within the Microsoft TCP/IP protocol driver tcpip.sys\n            can allow a local attacker to trigger a NULL pointer dereference by using a\n            specially crafted IOCTL. This flaw can be abused to elevate privileges to\n            SYSTEM.",
+    "desc": "CVE-2014-4076",
     "poc": [
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/97-Windows%E6%8F%90%E6%9D%83/MS14-070/CVE-2014-4076.c",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/23209.txt",
       "https://www.exploit-db.com/exploits/35936",
       "https://www.exploit-db.com/exploits/37755",
@@ -18211,16 +18236,16 @@
     ],
     "collections": [
       "https://github.com/Byungju/cve-research-lab/blob/cbfa882cc030efc6374d68cd8b1202e7a2a3587b/tool/CVE-2014-4123/exploit.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4123/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4123/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4123/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4123/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4123/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4123/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4123/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4123/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4123/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4123/docker-compose.yml"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4123/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4123/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4123/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4123/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4123/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4123/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4123/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4123/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4123/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4123/docker-compose.yml"
     ]
   },
   {
@@ -18353,16 +18378,16 @@
     ],
     "collections": [
       "https://github.com/Byungju/cve-research-lab/blob/cbfa882cc030efc6374d68cd8b1202e7a2a3587b/tool/CVE-2014-4148/exploit.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4148/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4148/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4148/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4148/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4148/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4148/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4148/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4148/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4148/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-4148/vulnerable-app/README.md"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4148/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4148/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4148/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4148/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4148/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4148/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4148/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4148/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4148/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-4148/vulnerable-app/README.md"
     ]
   },
   {
@@ -18693,6 +18718,9 @@
     "poc": [
       "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Weblogic/Weblogic%20SSRF%E6%BC%8F%E6%B4%9E%20CVE-2014-4210.md",
       "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Weblogic%20uddiexplorer%20SSRF%E6%BC%8F%E6%B4%9E%20CVE-2014-4210.md",
+      "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/middleware/Weblogic-uddiexplorer-SSRF%E6%BC%8F%E6%B4%9E-CVE-2014-4210.md",
+      "https://github.com/wukong-bin/PeiQi-WIKI-POC/blob/f533fbeea809915d88a69ad3b1d690462fd8b180/PeiQi_Wiki/Web%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%BC%8F%E6%B4%9E/Weblogic/Weblogic%20SSRF%E6%BC%8F%E6%B4%9E%20CVE-2014-4210.md",
+      "https://github.com/wukong-bin/PeiQi-WIKI-POC/blob/f533fbeea809915d88a69ad3b1d690462fd8b180/_book/PeiQi_Wiki/Web%E6%9C%8D%E5%8A%A1%E5%99%A8%E6%BC%8F%E6%B4%9E/Weblogic/Weblogic%20SSRF%E6%BC%8F%E6%B4%9E%20CVE-2014-4210.md",
       "http://www.vmware.com/security/advisories/VMSA-2014-0012.html",
       "http://www.oracle.com/technetwork/topics/security/cpujul2014-1972956.html",
       "http://seclists.org/fulldisclosure/2014/Dec/23",
@@ -21311,8 +21339,11 @@
   },
   {
     "cve": "CVE-2014-4699",
+    "desc": "34134",
     "poc": [
       "https://github.com/torvalds/linux/commit/b9cd18de4db3c9ffa7e17b0dc0ca99ed5aa4d43a",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/98-Linux%E6%8F%90%E6%9D%83/2014/CVE-2014-4699/34134.c",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/98-Linux%E6%8F%90%E6%9D%83/2014/CVE-2014-4699/README.md",
       "http://www.openwall.com/lists/oss-security/2014/07/04/4",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/22458.txt",
       "http://www.exploit-db.com/exploits/34134",
@@ -23899,7 +23930,10 @@
   },
   {
     "cve": "CVE-2014-5284",
+    "desc": "CVE-2014-5284",
     "poc": [
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/98-Linux%E6%8F%90%E6%9D%83/2014/CVE-2014-5284/CVE-2014-5284.py",
+      "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/98-Linux%E6%8F%90%E6%9D%83/2014/CVE-2014-5284/README.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/22873.txt",
       "https://www.exploit-db.com/exploits/35234",
       "http://packetstormsecurity.com/files/129111/OSSEC-2.8-Privilege-Escalation.html",
@@ -29060,6 +29094,7 @@
     "desc": "Shellshock 破壳漏洞 CVE-2014-6271",
     "poc": [
       "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E6%BC%8F%E6%B4%9E/Shellshock%20%E7%A0%B4%E5%A3%B3%E6%BC%8F%E6%B4%9E%20CVE-2014-6271.md",
+      "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/os/Shellshock-%E7%A0%B4%E5%A3%B3%E6%BC%8F%E6%B4%9E-CVE-2014-6271.md",
       "https://www.exploit-db.com/exploits/37816",
       "https://vulncheck.com/xdb/6af12f28ca11",
       "https://vulncheck.com/xdb/38bec3f859fb",
@@ -29975,16 +30010,16 @@
     "collections": [
       "https://github.com/XiaomingX/data-cve-poc/blob/c62c25f0cb33a77767316a959df20a05cad620fe/frog-poc/CVE/2014/CVE-2014-6271.yaml",
       "https://github.com/chaitin/xray/blob/aee9f9cecc3d49a1842a33c38b96af35a7d90168/pocs/bash-cve-2014-6271.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6271/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6271/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6271/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6271/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6271/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6271/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6271/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6271/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6271/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6271/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6271/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6271/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6271/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6271/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6271/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6271/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6271/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6271/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6271/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6271/vulnerable-app/app.py",
       "https://github.com/zan8in/afrog/blob/89edd28f3b84d60e0efe6e82ae905f934b96130c/pocs/afrog-pocs/CVE/2014/CVE-2014-6271.yaml"
     ]
   },
@@ -30130,16 +30165,16 @@
       "https://www.exploit-db.com/exploits/39887"
     ],
     "collections": [
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6278/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6278/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6278/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6278/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6278/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6278/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6278/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6278/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6278/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6278/docker-compose.yml"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6278/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6278/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6278/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6278/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6278/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6278/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6278/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6278/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6278/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6278/docker-compose.yml"
     ]
   },
   {
@@ -30244,16 +30279,16 @@
       "https://www.exploit-db.com/exploits/49584"
     ],
     "collections": [
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6287/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6287/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6287/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6287/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6287/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6287/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6287/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6287/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6287/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6287/docker-compose.yml"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6287/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6287/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6287/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6287/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6287/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6287/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6287/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6287/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6287/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6287/docker-compose.yml"
     ]
   },
   {
@@ -30413,16 +30448,16 @@
       "https://www.exploit-db.com/exploits/35474"
     ],
     "collections": [
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6324/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6324/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6324/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6324/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6324/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6324/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6324/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6324/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6324/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6324/vulnerable-app/README.md"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6324/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6324/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6324/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6324/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6324/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6324/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6324/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6324/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6324/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6324/vulnerable-app/README.md"
     ]
   },
   {
@@ -30506,16 +30541,16 @@
       "https://www.exploit-db.com/exploits/38512"
     ],
     "collections": [
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6332/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6332/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6332/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6332/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6332/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6332/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6332/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6332/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6332/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-6332/docker-compose.yml"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6332/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6332/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6332/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6332/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6332/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6332/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6332/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6332/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6332/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-6332/docker-compose.yml"
     ]
   },
   {
@@ -35564,16 +35599,16 @@
       "https://www.exploit-db.com/exploits/34879"
     ],
     "collections": [
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-7169/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-7169/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-7169/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-7169/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-7169/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-7169/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-7169/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-7169/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-7169/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-7169/vulnerable-app/README.md"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-7169/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-7169/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-7169/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-7169/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-7169/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-7169/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-7169/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-7169/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-7169/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-7169/vulnerable-app/README.md"
     ]
   },
   {
@@ -40976,16 +41011,16 @@
       "https://www.exploit-db.com/exploits/37169"
     ],
     "collections": [
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8361/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8361/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8361/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8361/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8361/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8361/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8361/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8361/vulnerable-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8361/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8361/patched-app/app.py"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8361/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8361/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8361/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8361/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8361/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8361/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8361/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8361/vulnerable-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8361/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8361/patched-app/app.py"
     ]
   },
   {
@@ -41434,16 +41469,16 @@
       "https://github.com/Ostorlab/known_exploited_vulnerbilities_detectors"
     ],
     "collections": [
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8439/poc.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8439/vulnerable-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8439/vulnerable-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8439/patched-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8439/vulnerable-app/requirements.txt",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8439/docker-compose.yml",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8439/patched-app/Dockerfile",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8439/patched-app/README.md",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8439/patched-app/app.py",
-      "https://github.com/fankh/vulnerability-poc/blob/bbd9aa36ad488b39d4f764f5f7071c7ad69733a4/2014/CVE-2014-8439/vulnerable-app/Dockerfile"
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8439/poc.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8439/vulnerable-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8439/vulnerable-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8439/patched-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8439/vulnerable-app/requirements.txt",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8439/docker-compose.yml",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8439/patched-app/Dockerfile",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8439/patched-app/README.md",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8439/patched-app/app.py",
+      "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2014/CVE-2014-8439/vulnerable-app/Dockerfile"
     ]
   },
   {

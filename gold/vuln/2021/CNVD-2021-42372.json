@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2021-42372",
-  "content_hash": "49d11a9d49665edc03ef46f48f442446808b1ef465c1303e582065f22bb69e50",
+  "content_hash": "764dd327e2f77efc325a96fde014b1f03fd506e17e13933986963ea08092359e",
   "ids": {
     "cnvd": [
       "CNVD-2021-42372"
@@ -17,7 +17,7 @@
     "label_counts": {
       "detection": 1,
       "poc": 1,
-      "writeup": 2
+      "writeup": 3
     },
     "max_label_actionable": "poc",
     "counts": {
@@ -26,7 +26,7 @@
     },
     "buckets": {
       "collections": 2,
-      "poc": 2
+      "poc": 3
     },
     "flags": {
       "has_detection": true,
@@ -192,6 +192,44 @@
       "form": "snippet",
       "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/Finetree%205MP%20%E6%91%84%E5%83%8F%E6%9C%BA%20user_pop.php%20%E4%BB%BB%E6%84%8F%E7%94%A8%E6%88%B7%E6%B7%BB%E5%8A%A0%E6%BC%8F%E6%B4%9E%20CNVD-2021-42372.md",
       "title": "Finetree 5MP 摄像机 user_pop.php 任意用户添加漏洞 CNVD-2021-42372",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2021-42372",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Vulnerability-Wiki@f3593e586d1169d5e312abbb8f1114c11f1e0103/docs-base/docs/iot/Finetree-5MP-摄像机-user_pop.php-任意用户添加漏洞-CNVD-2021-42372.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Vulnerability-Wiki",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/iot/Finetree-5MP-%E6%91%84%E5%83%8F%E6%9C%BA-user_pop.php-%E4%BB%BB%E6%84%8F%E7%94%A8%E6%88%B7%E6%B7%BB%E5%8A%A0%E6%BC%8F%E6%B4%9E-CNVD-2021-42372.md",
+      "title": "Finetree-5MP-摄像机-user_pop.php-任意用户添加漏洞-CNVD-2021-42372",
       "source": "productlib",
       "source_domain": "github.com",
       "source_credibility": "community",
