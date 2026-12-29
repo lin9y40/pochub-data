@@ -2,32 +2,33 @@
   "label": {
     "detection": 66285,
     "exploit": 30241,
-    "poc": 90724,
+    "poc": 90726,
     "reference": 140103,
-    "repro": 75428,
+    "repro": 75446,
     "tool": 1869,
     "unknown": 170980,
     "weaponized": 1734,
     "writeup": 16622
   },
   "label_hint": {
-    "probable-poc": 113523,
+    "probable-poc": 113029,
     "probable-poc-named": 2116,
-    "probable-tool": 5904,
+    "probable-tool": 5910,
     "probable-writeup": 1403
   },
   "label_hint_rule": {
     "H-LIST-WORD": 1403,
     "H-POC-LEGACY": 32045,
     "H-POC-NAME": 2116,
-    "H-POC-WORD": 81478,
-    "H-TOOL-WORD": 5904
+    "H-POC-WORD": 80984,
+    "H-TOOL-WORD": 5910
   },
   "label_rule": {
     "R-COLL-01": 927,
     "R-COLL-02": 47530,
-    "R-COLL-03": 75428,
-    "R-COLL-04": 40969,
+    "R-COLL-03": 75446,
+    "R-COLL-04": 40971,
+    "R-DENY-01": 393,
     "R-EDB-01": 28299,
     "R-EDB-02": 11565,
     "R-EDB-03": 6846,
@@ -35,7 +36,7 @@
     "R-LEG-01": 4849,
     "R-LEG-02": 13742,
     "R-LEG-03": 61009,
-    "R-LEG-04": 109674,
+    "R-LEG-04": 109174,
     "R-MSF-01": 1734,
     "R-MSF-02": 1007,
     "R-MSF-03": 194,
@@ -49,16 +50,16 @@
     "R-PROD-CODE": 46,
     "R-PROD-DOC": 2882,
     "R-REF-01": 94528,
-    "R-REPO-CODE-UNKNOWN": 11708,
-    "R-REPO-EXPLOIT": 8988,
+    "R-REPO-CODE-UNKNOWN": 11720,
+    "R-REPO-EXPLOIT": 8989,
     "R-REPO-LIST": 1473,
     "R-REPO-PENDING": 4209,
     "R-REPO-POC": 4816,
     "R-REPO-REF": 612,
-    "R-REPO-TOOL": 7924,
+    "R-REPO-TOOL": 8012,
     "R-REPO-TOOL-NOINTENT": 1307,
     "R-REPO-WEAPON": 80,
-    "R-REPO-WRITEUP": 4777,
+    "R-REPO-WRITEUP": 4783,
     "R-TRK-COMMIT": 1,
     "R-TRK-EXP-DOMAIN": 29201,
     "R-TRK-FILE": 2,
@@ -66,24 +67,24 @@
     "R-TRK-REPO": 2
   },
   "scope": {
-    "generic": 212873,
+    "generic": 212882,
     "mention-only": 5009,
     "multi-vuln": 5726,
-    "vuln-specific": 370378
+    "vuln-specific": 370389
   },
   "tool_kind": {
-    "aggregator": 67,
+    "aggregator": 460,
     "collector": 79,
     "dashboard": 1367,
     "evasion": 13,
     "framework": 2660,
     "post-exploitation": 437,
-    "scanner": 5462,
-    "toolkit": 1001
+    "scanner": 5549,
+    "toolkit": 1002
   },
   "unknown_reason": {
-    "code_unknown": 11708,
-    "conflict": 45387,
-    "pending_code_check": 113885
+    "code_unknown": 11720,
+    "conflict": 45875,
+    "pending_code_check": 113385
   }
 }
