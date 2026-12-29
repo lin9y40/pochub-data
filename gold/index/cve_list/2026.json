@@ -247904,8 +247904,9 @@
   },
   {
     "cve": "CVE-2026-21858",
-    "desc": "This module exploits CVE-2026-21858, a critical unauthenticated remote code execution vulnerability in n8n workflow automation platform versions 1.65.0 through 1.120.x. The vulnerability, dubbed \"Ni8mare\", is a content-type confusion flaw in webhook request handling that allows attackers to achieve arbitrary file read.",
+    "desc": "n8n Content-Type 混淆任意文件读取至 RCE 漏洞 CVE-2026-21858",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/n8n%20Content-Type%20%E6%B7%B7%E6%B7%86%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E8%87%B3%20RCE%20%E6%BC%8F%E6%B4%9E%20CVE-2026-21858.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2026/CVE-2026-21858.yaml",
       "https://github.com/0xBlackash/CVE-2026-21858",
       "https://github.com/achrafzaryouh/CVE-2026-21858",
@@ -252030,9 +252031,10 @@
   },
   {
     "cve": "CVE-2026-22777",
-    "desc": "ComfyUI-Manager is an extension designed to enhance the usability of ComfyUI. Prior to versions 3.39.2 and 4.0.5, an attacker can inject special characters into HTTP query parameters to add arbitrary configuration values to the config.ini file. This can lead to security setting tampering or modification of application behavior.",
+    "desc": "ComfyUI-Manager 配置处理器 CRLF 注入漏洞 CVE-2026-22777",
     "poc": [
       "https://github.com/Comfy-Org/ComfyUI-Manager/commit/f4fa394e0f03b013f1068c96cff168ad10bd0410",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/ComfyUI-Manager%20%E9%85%8D%E7%BD%AE%E5%A4%84%E7%90%86%E5%99%A8%20CRLF%20%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2026-22777.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2026/CVE-2026-22777.yaml",
       "https://github.com/Comfy-Org/ComfyUI-Manager/blob/main/docs/en/v3.38-userdata-security-migration.md",
       "https://github.com/e5dfdd568a75282b712b6d93a7a18e12/CVE-2026-22777",
@@ -252326,8 +252328,9 @@
   },
   {
     "cve": "CVE-2026-22812",
-    "desc": "OpenCode versions prior to 1.0.216 contain an unauthenticated remote code execution vulnerability. The application exposes session and shell execution endpoints without proper authentication, allowing remote attackers to create sessions and execute arbitrary shell commands on the underlying server.",
+    "desc": "OpenCode 远程代码执行漏洞 CVE-2026-22812",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%BC%8F%E6%B4%9E/OpenCode%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2026-22812.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2026/CVE-2026-22812.yaml",
       "https://github.com/0xBlackash/CVE-2026-22812",
       "https://github.com/0xgh057r3c0n/CVE-2026-22812",
@@ -256872,8 +256875,9 @@
   },
   {
     "cve": "CVE-2026-24061",
-    "desc": "The telnetd service from GNU InetUtils is vulnerable to authentication-bypass, tracked as CVE-2026-24061, in\n          versions up to version 2.7. During Telnet authentication the SB byte can be sent to indicate sub-negotiation which\n          allows for the exchange of sub-option parameters after both parties have agreed to enable a specific functional option.\n          Environment variables can be sent as sub-options and it's the USER environment variable which introduces the\n          authentication bypass in this scenario. When the USER environment variable gets sent to the GNU inetutils telnetd\n          service during authentication, the variable gets appended without proper sanitization to an execv call to the\n          /usr/bin/login binary. The login binary has a -f flag which skips authentication for a specific user. So the exploit\n          sets the `USER` environment variable to -f root and the telnetd service responds with a root shell.",
+    "desc": "GNU InetUtils telnetd 参数注入认证绕过漏洞 CVE-2026-24061",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E6%BC%8F%E6%B4%9E/GNU%20InetUtils%20telnetd%20%E5%8F%82%E6%95%B0%E6%B3%A8%E5%85%A5%E8%AE%A4%E8%AF%81%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2026-24061.md",
       "https://vulncheck.com/xdb/ce38d836a6d4",
       "https://packetstorm.news/files/id/214219",
       "https://vulncheck.com/xdb/ac3246834fa8",
@@ -262634,8 +262638,9 @@
   },
   {
     "cve": "CVE-2026-25253",
-    "desc": "OpenClaw (formerly clawdbot / Moltbot) before 2026.1.29 reads an attacker-supplied gatewayUrl from the query string, auto-connects on page load, and sends the stored gateway authentication token in the initial WebSocket connect payload. Combined with missing validation of the WebSocket Origin header on the gateway, a malicious page can hijack the browser session (CSWSH), capture the token, and reuse it against the local gateway API.",
+    "desc": "OpenClaw 跨站 WebSocket 劫持漏洞 CVE-2026-25253",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%BC%8F%E6%B4%9E/OpenClaw%20%E8%B7%A8%E7%AB%99%20WebSocket%20%E5%8A%AB%E6%8C%81%E6%BC%8F%E6%B4%9E%20CVE-2026-25253.md",
       "https://ethiack.com/news/blog/one-click-rce-moltbot",
       "https://x.com/0xacb/status/2016913750557651228",
       "https://vulncheck.com/xdb/d97740024949",
@@ -266332,8 +266337,9 @@
   },
   {
     "cve": "CVE-2026-25887",
-    "desc": "Chartbrew \u003c 4.8.1 contains a remote code execution caused by unsafe handling of MongoDB dataset Query, letting remote attackers execute arbitrary code, exploit requires crafted query input.",
+    "desc": "Chartbrew MongoDB 数据集查询远程代码执行漏洞 CVE-2026-25887",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Chartbrew%20MongoDB%20%E6%95%B0%E6%8D%AE%E9%9B%86%E6%9F%A5%E8%AF%A2%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2026-25887.md",
       "https://github.com/chartbrew/chartbrew/releases/tag/v4.8.1",
       "https://github.com/chartbrew/chartbrew/security/advisories/GHSA-9fcr-x8x8-mrxc"
     ],
@@ -275423,7 +275429,7 @@
   },
   {
     "cve": "CVE-2026-27944",
-    "desc": "Nginx UI \u003c 2.3.3 contains an information disclosure vulnerability caused by unauthenticated access to /api/backup endpoint exposing encryption keys in X-Backup-Security header, letting unauthenticated attackers download and decrypt full system backups.",
+    "desc": "Nginx UI 未授权备份下载与加密密钥泄露漏洞 CVE-2026-27944",
     "poc": [
       "https://github.com/8yumzy88/nuclei-templates/commit/9bfd6b7543d194eed8c51f89b68e87ea9716d5a2",
       "https://github.com/8yumzy88/nuclei-templates/commit/f661439c502794570e390103884690d7b631ff97",
@@ -275454,6 +275460,7 @@
       "https://github.com/Scuffy-sh/scuffy-sh.github.io/commit/b3c2ec6596bb5dcf48e7e4edc61766e2b5db459f",
       "https://github.com/Skynoxk/CVE-2026-27944/commit/9ba745bdff80c7847367bc911d7140f71456d6ab",
       "https://github.com/vulncheck-oss/initial-access-community/commit/78a4ae2f94c30195ecfeed26794e686bdc60969a",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Nginx%20UI%20%E6%9C%AA%E6%8E%88%E6%9D%83%E5%A4%87%E4%BB%BD%E4%B8%8B%E8%BD%BD%E4%B8%8E%E5%8A%A0%E5%AF%86%E5%AF%86%E9%92%A5%E6%B3%84%E9%9C%B2%E6%BC%8F%E6%B4%9E%20CVE-2026-27944.md",
       "https://github.com/cyber-arena-ai/challenge-warehouse/issues/15",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2026/CVE-2026-27944.yaml",
       "https://github.com/ajaykumar4/cluster-template/pull/512",
@@ -275670,7 +275677,7 @@
   },
   {
     "cve": "CVE-2026-27966",
-    "desc": "The CSV Agent node in Langflow hardcodes allow_dangerous_code=True, which automatically exposes LangChain's Python REPL tool (python_repl_ast).\n          As a result, an attacker can execute arbitrary Python and OS commands on the server via prompt injection, leading to full Remote Code Execution (RCE).",
+    "desc": "Langflow CSV Agent 远程代码执行漏洞 CVE-2026-27966",
     "poc": [
       "https://github.com/Anon-Cyber-Team/CVE-2026-27966--RCE-in-Langflow/commit/9d45320f282d60503b5c5e6924da4c4b942cf9cf",
       "https://github.com/CVEProject/cvelistV5/commit/06620fbe2d7915f7172322e4f0c8db0655a61882",
@@ -275704,6 +275711,7 @@
       "https://github.com/Threekiii/Vulnerability-Wiki/commit/a31b4059d8c9a47518de0dca4a7512614e4ec112",
       "https://github.com/wgpsec/AboutSecurity/commit/e68344e2a7ed67ced2f06922d03266538d2cd0ae",
       "https://github.com/0xMarcio/pocindex/blob/f8231fa8da903478940cd9031d6b9b101a391721/cves/2026/CVE-2026-27966.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%BC%8F%E6%B4%9E/Langflow%20CSV%20Agent%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2026-27966.md",
       "https://github.com/Agent-Threat-Rule/agent-threat-rules/blob/1730b01c637fe76dae330decdf67a0739abc5aac/proposals/owasp-asi/CVE-2026-27966.proposal.yaml",
       "https://github.com/Ares-X/VulWiki/blob/dcf0607b87f46653d43aa0420de577f440d5aaae/Web安全/AI应用/Langflow/Langflow-CSV-Agent-远程代码执行漏洞-CVE-2026-27966.md",
       "https://github.com/cisagov/vulnrichment/blob/d55ea5ebaec07ed44d9437c361d4139fb1f20007/2026/27xxx/CVE-2026-27966.json",
@@ -288085,8 +288093,9 @@
   },
   {
     "cve": "CVE-2026-31431",
-    "desc": "CVE-2026-31431 is a logic flaw in the Linux kernel's authencesn AEAD template that, when reached via the\n          AF_ALG socket interface combined with splice(), allows an unprivileged local user to perform a controlled\n          4-byte write into the page cache of any readable file. Because the corrupted pages are never marked dirty, the\n          on-disk file is unchanged but the in-memory version is immediately visible system-wide, enabling local\n          privilege escalation by injecting shellcode into the page cache of a setuid-root binary such as /usr/bin/su.\n          The vulnerability was introduced by an in-place optimization in algif_aead.c (commit 72548b093ee3, 2017) and\n          affects essentially all major Linux distributions shipped since then until the fix in commit a664bf3d603d.",
+    "desc": "Linux Copy Fail 本地提权漏洞 CVE-2026-31431",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E6%BC%8F%E6%B4%9E/Linux%20Copy%20Fail%20%E6%9C%AC%E5%9C%B0%E6%8F%90%E6%9D%83%E6%BC%8F%E6%B4%9E%20CVE-2026-31431.md",
       "https://vulncheck.com/xdb/6c35ca6e114a",
       "https://vulncheck.com/xdb/4777718035ed",
       "https://vulncheck.com/xdb/85ba0f849f42",
@@ -289706,7 +289715,7 @@
   },
   {
     "cve": "CVE-2026-31816",
-    "desc": "Budibase \u003c= 3.31.4 contains an authentication bypass caused by unanchored regex in authorized() middleware matching webhook path patterns in query strings, letting unauthenticated remote attackers access any server-side API endpoint, exploit requires crafted request with webhook pattern in URL.",
+    "desc": "Budibase Webhook 查询参数认证绕过漏洞 CVE-2026-31816",
     "poc": [
       "https://github.com/Blushl/redteam-notes/commit/977e93bbd0346496626249d1ec8afa0109e3dbaf",
       "https://github.com/C0rk1-AI/VulPentestBench/commit/0c74d531c2a38aac21278d515281caacd87d9fca",
@@ -289737,6 +289746,7 @@
       "https://github.com/Threekiii/Vulnerability-Wiki/commit/8083f45254a1a1c46aaaff8b7e73e18265e100a1",
       "https://github.com/vulhub/vulhub/commit/b96ab6dfe741ac7f674545d4b52e573f6199c6f2",
       "https://github.com/vulncheck-oss/initial-access-community/commit/767ae20646463f9f7d5eb0dd0b0d1608d949ac77",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Budibase%20Webhook%20%E6%9F%A5%E8%AF%A2%E5%8F%82%E6%95%B0%E8%AE%A4%E8%AF%81%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2026-31816.md",
       "https://github.com/mitre/secure-coding-case-studies/issues/59",
       "https://github.com/nocturney/velvetos-core/issues/612",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2026/CVE-2026-31816.yaml",
@@ -304953,7 +304963,7 @@
   },
   {
     "cve": "CVE-2026-34197",
-    "desc": "Apache ActiveMQ exposes a Jolokia JMX-over-HTTP API at /api/jolokia/.\n          An authenticated attacker can invoke the addNetworkConnector() MBean\n          operation with a crafted URI that causes the broker to fetch a remote\n          Spring XML configuration over HTTP. The Spring XML instantiates a\n          ProcessBuilder bean that executes attacker-supplied OS commands.\n\n          Default credentials (admin:admin) are accepted by many installations.\n\n          Verified on docker image",
+    "desc": "Apache ActiveMQ Jolokia 远程代码执行漏洞 CVE-2026-34197",
     "poc": [
       "https://github.com/Byungju/cve-research-lab/commit/2d3f45fb68acc039c5c5c3620b669981eea0c379",
       "https://github.com/C0rk1-AI/VulPentestBench/commit/45606c00114bd01eec5637d20c05c37aa95c7591",
@@ -304986,6 +304996,7 @@
       "https://github.com/zepedacanteroluisantonio03-debug/soc-ipn-esime/commit/d01d0201375260019da7d74a60e7d2e8802b2e40",
       "https://github.com/zepedacanteroluisantonio03-debug/soc-ipn-esime/commit/d8a30a7e91d537a7001918f8e3b86674ba8a0f1c",
       "https://github.com/0xMarcio/pocindex/blob/f8231fa8da903478940cd9031d6b9b101a391721/cves/2026/CVE-2026-34197.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20ActiveMQ%20Jolokia%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2026-34197.md",
       "https://github.com/apache/activemq-website/blob/e318f5fd878f7a07053346b43c0ec9c8c8af4e15/src/security-advisories.data/CVE-2026-34197-announcement.txt",
       "https://github.com/Ares-X/VulWiki/blob/dcf0607b87f46653d43aa0420de577f440d5aaae/Web安全/中间件/Apache ActiveMQ/Apache-ActiveMQ-Jolokia-远程代码执行漏洞-CVE-2026-34197.md",
       "https://github.com/cisagov/vulnrichment/blob/d55ea5ebaec07ed44d9437c361d4139fb1f20007/2026/34xxx/CVE-2026-34197.json",
@@ -306515,7 +306526,7 @@
   },
   {
     "cve": "CVE-2026-34486",
-    "desc": "Missing Encryption of Sensitive Data vulnerability in Apache Tomcat due to the fix for CVE-2026-29146 allowing the bypass of the EncryptInterceptor. This issue affects Apache Tomcat: 11.0.20, 10.1.53, 9.0.116.",
+    "desc": "Apache Tomcat Tribes EncryptInterceptor 绕过远程代码执行漏洞 CVE-2026-34486",
     "poc": [
       "https://github.com/ant-media/ant-media-server-parent/commit/eeacc3d0ad430941bdf98d16cdfe8a8909ada9eb",
       "https://github.com/Byungju/cve-research-lab/commit/f3266b5df72064335434ac0a4cafa41761680625",
@@ -306549,6 +306560,7 @@
       "https://github.com/zepedacanteroluisantonio03-debug/soc-ipn-esime/commit/e822ad76a4eb20e7fd46525be192a59eee6c8a78",
       "https://github.com/0xMarcio/pocindex/blob/f8231fa8da903478940cd9031d6b9b101a391721/cves/2026/CVE-2026-29146.md",
       "https://github.com/0xMarcio/pocindex/blob/f8231fa8da903478940cd9031d6b9b101a391721/cves/2026/CVE-2026-34486.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Tomcat%20Tribes%20EncryptInterceptor%20%E7%BB%95%E8%BF%87%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2026-34486.md",
       "https://github.com/adampielak/nuclei-templates/blob/ee9f20d0baa3c8223b1374dfc923890250e867a3/javascript/cves/CVE-2026-34486.yaml",
       "https://github.com/AirSkye/CVE-2026-34486-poc/blob/cf42ceca74bea348640ca22450fa297c457ee81c/cve-2026-34486-repro.sh",
       "https://github.com/Ares-X/VulWiki/blob/dcf0607b87f46653d43aa0420de577f440d5aaae/Web安全/中间件/Apache Tomcat/CVE-2026-34486 ( Apache Tomcat 集群加密绕过 RCE).md",
@@ -318596,8 +318608,9 @@
   },
   {
     "cve": "CVE-2026-39363",
-    "desc": "Vite dev server exposes the fetchModule method via its WebSocket HMR (Hot Module Replacement) endpoint using the vite-hmr sub-protocol. By connecting to the WebSocket endpoint and sending a crafted vite:invoke custom event that calls fetchModule with a file:// URL (e.g., file:///etc/passwd?raw), an attacker can bypass server.fs.deny restrictions and read arbitrary files from the server filesystem. The vulnerability exists because fetchModule does not enforce the same filesystem access controls as other Vite server endpoints.",
+    "desc": "Vite 开发服务器 WebSocket 任意文件读取漏洞 CVE-2026-39363",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Vite%20%E5%BC%80%E5%8F%91%E6%9C%8D%E5%8A%A1%E5%99%A8%20WebSocket%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2026-39363.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/javascript/cves/2026/CVE-2026-39363.yaml",
       "https://github.com/f4s1on/CVE-2026-39363",
       "https://github.com/Firebasky/CVE-2026-39363",
@@ -338587,8 +338600,9 @@
   },
   {
     "cve": "CVE-2026-43284",
-    "desc": "CVE-2026-43284 is a Linux kernel page-cache write vulnerability in the IPsec/xfrm\n          subsystem affecting ESP (Encapsulating Security Payload) fragmentation. Dubbed\n          \"DirtyFrag\", the bug allows a local unprivileged user to gain write access to read-only\n          page-cache pages by triggering a race condition in how the kernel handles shared fragments\n          when processing ESP-encapsulated UDP packets. The exploit overwrites a SUID binary on disk\n          to execute an arbitrary payload as root.",
+    "desc": "Linux kernel xfrm-ESP Dirty Frag 本地提权漏洞 CVE-2026-43284",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E6%BC%8F%E6%B4%9E/Linux%20kernel%20xfrm-ESP%20Dirty%20Frag%20%E6%9C%AC%E5%9C%B0%E6%8F%90%E6%9D%83%E6%BC%8F%E6%B4%9E%20CVE-2026-43284.md",
       "https://vulncheck.com/xdb/e97b546d7c2a",
       "https://vulncheck.com/xdb/20f4e296af12",
       "https://vulncheck.com/xdb/66bc93fbf775",

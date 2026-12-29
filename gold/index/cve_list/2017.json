@@ -7,6 +7,14 @@
     ]
   },
   {
+    "cve": "CNVD-2017-04380",
+    "desc": "Ke361 TopicController.class.php SQL注入漏洞 CNVD-2017-04380",
+    "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/cms/Ke361/Ke361%20TopicController.class.php%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CNVD-2017-04380.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/CMS%E6%BC%8F%E6%B4%9E/Ke361%20TopicController.class.php%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CNVD-2017-04380.md"
+    ]
+  },
+  {
     "cve": "CNVD-2017-06001",
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cnvd/2017/CNVD-2017-06001.yaml"
@@ -6157,8 +6165,10 @@
   },
   {
     "cve": "CVE-2017-1000353",
-    "desc": "An unauthenticated Java object deserialization vulnerability exists\n          in the CLI component for Jenkins versions `v2.56` and below.\n\n          The `readFrom` method within the `Command` class in the Jenkins\n          CLI remoting component deserializes objects received from clients without\n          first checking / sanitizing the data. Because of this, a malicious serialized\n          object contained within a serialized `SignedObject` can be sent to the Jenkins\n          endpoint to achieve code execution on the target.",
+    "desc": "Jenkins CI 远程代码执行漏洞 CVE-2017-1000353",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Jenkins/Jenkins%20CI%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-1000353.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Jenkins-CI%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-1000353.md",
       "https://www.exploit-db.com/exploits/41965",
       "https://www.exploit-db.com/exploits/41965/",
       "https://www.oracle.com/security-alerts/cpuapr2022.html",
@@ -9296,8 +9306,11 @@
   },
   {
     "cve": "CVE-2017-10271",
-    "desc": "The Oracle WebLogic WLS WSAT Component is vulnerable to a XML Deserialization\n          remote code execution vulnerability. Supported versions that are affected are\n          10.3.6.0.0, 12.1.3.0.0, 12.2.1.1.0 and 12.2.1.2.0. Discovered by Alexey Tyurin\n          of ERPScan and Federico Dotta of Media Service. Please note that SRVHOST, SRVPORT,\n          HTTP_DELAY, URIPATH and related HTTP Server variables are only used when executing a check\n          and will not be used when executing the exploit itself.",
+    "desc": "Weblogic XMLDecoder 远程代码执行漏洞 CVE-2017-10271",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Weblogic/Weblogic%20XMLDecoder%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-10271.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Weblogic%20%2010.3.6%20wls-wsat%20XMLDecoder%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E%20CVE-2017-10271.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Weblogic%20XMLDecoder%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-10271.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/29668.txt",
       "http://www.oracle.com/technetwork/security-advisory/cpuoct2017-3236626.html",
       "https://www.exploit-db.com/exploits/43458",
@@ -13732,8 +13745,9 @@
   },
   {
     "cve": "CVE-2017-11610",
-    "desc": "This module exploits a vulnerability in the Supervisor process control software, where an authenticated client\n          can send a malicious XML-RPC request to supervisord that will run arbitrary shell commands on the server.\n          The commands will be run as the same user as supervisord. Depending on how supervisord has been configured, this\n          may be root. This vulnerability can only be exploited by an authenticated client, or if supervisord has been\n          configured to run an HTTP server without authentication. This vulnerability affects versions 3.0a1 to 3.3.2.",
+    "desc": "Supervisord 远程命令执行漏洞 CVE-2017-11610",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Supervisord%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-11610.md",
       "https://github.com/Supervisor/supervisor/issues/964",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/28624.txt",
       "https://www.exploit-db.com/exploits/42779/",
@@ -15974,8 +15988,9 @@
   },
   {
     "cve": "CVE-2017-12149",
-    "desc": "This module scans a JBoss instance for a few vulnerabilities.",
+    "desc": "JBoss 5.x 6.x 反序列化漏洞 CVE-2017-12149",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/JBoss%205.x%206.x%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E%20CVE-2017-12149.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/29066.txt",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2017/CVE-2017-12149.yaml",
       "https://github.com/0day666/Vulnerability-verification",
@@ -17390,8 +17405,10 @@
   },
   {
     "cve": "CVE-2017-12615",
-    "desc": "Apache Tomcat 7.0.0 to 7.0.79 running on Windows with HTTP PUT enabled (the readonly initialisation parameter of the Default servlet set to false) allows a JSP file to be uploaded with a specially crafted request, such as an NTFS alternate data stream suffix (/file.jsp::$DATA). Windows strips the suffix when the file is written, so the uploaded file can then be requested as a JSP and any code it contains is executed by the server. The trailing-slash variant (/file.jsp/), which affects all platforms up to 7.0.81, is tracked separately as CVE-2017-12617.",
+    "desc": "Apache Tomcat 远程代码执行漏洞 CVE-2017-12615",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Apache/Apache%20Tomcat%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-12615.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Tomcat%20PUT%20%E6%96%B9%E6%B3%95%E4%BB%BB%E6%84%8F%E5%86%99%E6%96%87%E4%BB%B6%E6%BC%8F%E6%B4%9E%20CVE-2017-12615.md",
       "https://packetstorm.news/files/id/144793",
       "https://packetstorm.news/files/id/144502",
       "https://packetstorm.news/files/id/146682",
@@ -17590,8 +17607,9 @@
   },
   {
     "cve": "CVE-2017-12617",
-    "desc": "This module uses a PUT request bypass to upload a jsp shell to a vulnerable Apache Tomcat configuration.",
+    "desc": "Apache Tomcat RCE via JSP Upload Bypass CVE-2017-12617",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Tomcat%20RCE%20via%20JSP%20Upload%20Bypass%20CVE-2017-12617.md",
       "https://www.exploit-db.com/exploits/42966/",
       "http://www.oracle.com/technetwork/security-advisory/cpujan2018-3236628.html",
       "https://www.oracle.com/technetwork/security-advisory/cpuapr2019-5072813.html",
@@ -17804,8 +17822,13 @@
   },
   {
     "cve": "CVE-2017-12629",
-    "desc": "Apache Solr with Apache Lucene before 7.1 is susceptible to remote code execution by exploiting XXE in conjunction with use of a Config API add-listener command to reach the RunExecutableListener class. Elasticsearch, although it uses Lucene, is NOT vulnerable to this. Note that the XML external entity expansion vulnerability occurs in the XML Query Parser which is available, by default, for any query request with parameters deftype=xmlparser and can be exploited to upload malicious data to the /upload request handler or as Blind XXE using ftp wrapper in order to read arbitrary local files from the Solr server. Note also that the second vulnerability relates to remote code execution using the RunExecutableListener available on all affected versions of Solr.",
+    "desc": "Apache Solr RCE 远程命令执行漏洞 CVE-2017-12629",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Apache/Apache%20Solr%20RCE%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-12629.md",
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Apache/Apache%20Solr%20XXE%20%E6%BC%8F%E6%B4%9E%20CVE-2017-12629.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Solr%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-12629.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Solr%20RCE%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-12629.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Solr%20XML%20%E5%AE%9E%E4%BD%93%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2017-12629.md",
       "https://www.exploit-db.com/exploits/43009/",
       "https://www.exploit-db.com/exploits/43009",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2017/CVE-2017-12629.yaml",
@@ -17895,8 +17918,9 @@
   },
   {
     "cve": "CVE-2017-12635",
-    "desc": "This module enumerates databases on CouchDB using the REST API\n          (without authentication by default).",
+    "desc": "Apache CouchDB 垂直权限绕过漏洞 CVE-2017-12635",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%BC%8F%E6%B4%9E/Apache%20CouchDB%20%E5%9E%82%E7%9B%B4%E6%9D%83%E9%99%90%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2017-12635.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/29083.txt",
       "https://www.exploit-db.com/exploits/45019/",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/30226.txt",
@@ -17971,8 +17995,9 @@
   },
   {
     "cve": "CVE-2017-12636",
-    "desc": "CouchDB administrative users can configure the database server via HTTP(S).\n          Some of the configuration options include paths for operating system-level binaries that are subsequently launched by CouchDB.\n          This allows an admin user in Apache CouchDB before 1.7.0 and 2.x before 2.1.1 to execute arbitrary shell commands as the CouchDB user,\n          including downloading and executing scripts from the public internet.",
+    "desc": "Apache CouchDB 任意命令执行漏洞 CVE-2017-12636",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%BC%8F%E6%B4%9E/Apache%20CouchDB%20%E4%BB%BB%E6%84%8F%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-12636.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/29083.txt",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2017/CVE-2017-12636.yaml",
       "https://www.exploit-db.com/exploits/45019/",
@@ -18578,8 +18603,9 @@
   },
   {
     "cve": "CVE-2017-12794",
-    "desc": "Django 1.10.x before 1.10.8 and 1.11.x before 1.11.5 has HTML autoescaping disabled in a portion of the template for the technical 500 debug page. We detected that right circumstances (DEBUG=True) are present to allow a cross-site scripting attack.",
+    "desc": "Django debug page XSS漏洞 CVE-2017-12794",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Django%20debug%20page%20XSS%E6%BC%8F%E6%B4%9E%20CVE-2017-12794.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2017/CVE-2017-12794.yaml",
       "https://github.com/ARPSyndicate/kenzer-templates",
       "https://github.com/bakery312/Vulhub-Reproduce",
@@ -25112,8 +25138,9 @@
   },
   {
     "cve": "CVE-2017-14849",
-    "desc": "Node.js before 8.6.0 allows remote attackers to access unintended files because a change to \"..\" handling is incompatible with the pathname validation used by unspecified community modules.",
+    "desc": "Node.js 目录穿越漏洞 CVE-2017-14849",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Node.js%20%E7%9B%AE%E5%BD%95%E7%A9%BF%E8%B6%8A%E6%BC%8F%E6%B4%9E%20CVE-2017-14849.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2017/CVE-2017-14849.yaml",
       "https://github.com/anthager/TDA602-DIT101-NodeExploit",
       "https://github.com/ARPSyndicate/kenzer-templates",
@@ -28173,7 +28200,9 @@
   },
   {
     "cve": "CVE-2017-15709",
+    "desc": "Apache ActiveMQ 信息泄漏漏洞 CVE-2017-15709",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20ActiveMQ%20%E4%BF%A1%E6%81%AF%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E%20CVE-2017-15709.md",
       "https://github.com/0day404/vulnerability-poc",
       "https://github.com/d4n-sec/d4n-sec.github.io",
       "https://github.com/hktalent/bug-bounty",
@@ -28229,8 +28258,10 @@
   },
   {
     "cve": "CVE-2017-15715",
-    "desc": "Apache httpd 2.4.0 to 2.4.29 is susceptible to arbitrary file upload vulnerabilities via the expression specified in \u003cFilesMatch\u003e, which could match '$' to a newline character in a malicious filename rather than matching only the end of the filename. This could be exploited in environments where uploads of some files are externally blocked, but only by matching the trailing portion of the filename.",
+    "desc": "Apache HTTPd 换行解析漏洞 CVE-2017-15715",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Apache/Apache%20HTTPd%20%E6%8D%A2%E8%A1%8C%E8%A7%A3%E6%9E%90%E6%BC%8F%E6%B4%9E%20CVE-2017-15715.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20HTTPd%20%E6%8D%A2%E8%A1%8C%E8%A7%A3%E6%9E%90%E6%BC%8F%E6%B4%9E%20CVE-2017-15715.md",
       "https://security.elarlang.eu/cve-2017-15715-apache-http-server-filesmatch-bypass-with-a-trailing-newline-at-the-end-of-the-file-name.html",
       "https://support.hpe.com/hpsc/doc/public/display?docId=emr_na-c02522633\u0026docLocale=en_US",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2017/CVE-2017-15715.yaml",
@@ -29699,7 +29730,9 @@
   },
   {
     "cve": "CVE-2017-16082",
+    "desc": "node-postgres 代码执行漏洞 CVE-2017-16082",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/node-postgres%20%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-16082.md",
       "https://github.com/bakery312/Vulhub-Reproduce",
       "https://github.com/nulldreams/CVE-2017-16082",
       "https://github.com/ossf-cve-benchmark/CVE-2017-16082",
@@ -33129,8 +33162,10 @@
   },
   {
     "cve": "CVE-2017-16894",
-    "desc": "This module exploits a vulnerability in the PHP Laravel Framework for versions 5.5.40, 5.6.x \u003c= 5.6.29.\n          Remote Command Execution is possible via a correctly formatted HTTP X-XSRF-TOKEN header, due to\n          an insecure unserialize call of the decrypt method in Illuminate/Encryption/Encrypter.php.\n          Authentication is not required, however exploitation requires knowledge of the Laravel APP_KEY.\n          Similar vulnerabilities appear to exist within Laravel cookie tokens based on the code fix.\n          In some cases the APP_KEY is leaked which allows for discovery and exploitation.",
+    "desc": "Laravel env 配置文件泄露 CVE-2017-16894",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/frame/Laravel/Laravel%20env%20%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E6%B3%84%E9%9C%B2%20CVE-2017-16894.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Laravel%20.env%20%E9%85%8D%E7%BD%AE%E6%96%87%E4%BB%B6%E6%B3%84%E9%9C%B2%20CVE-2017-16894.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2017/CVE-2017-16894.yaml",
       "https://www.exploit-db.com/exploits/47129",
       "http://packetstormsecurity.com/files/153641/PHP-Laravel-Framework-Token-Unserialize-Remote-Command-Execution.html",
@@ -34499,7 +34534,9 @@
   },
   {
     "cve": "CVE-2017-17405",
+    "desc": "Ruby NetFTP 模块命令注入漏洞 CVE-2017-17405",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Ruby%20NetFTP%20%E6%A8%A1%E5%9D%97%E5%91%BD%E4%BB%A4%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2017-17405.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/29286.txt",
       "https://www.exploit-db.com/exploits/43381",
       "https://www.exploit-db.com/exploits/43381/",
@@ -34847,7 +34884,9 @@
   },
   {
     "cve": "CVE-2017-17485",
+    "desc": "Jackson-databind 反序列化漏洞 CVE-2017-7525+CVE-2017-17485",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Jackson-databind%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E%20CVE-2017-7525+CVE-2017-17485.md",
       "https://github.com/FasterXML/jackson-databind/issues/1855",
       "https://www.oracle.com/security-alerts/cpuoct2020.html",
       "https://github.com/Al1ex/CVE-2017-17485",
@@ -35112,9 +35151,11 @@
   },
   {
     "cve": "CVE-2017-17562",
-    "desc": "This module triggers an arbitrary shared library load vulnerability\n          in GoAhead web server versions between 2.5 and that have the CGI module\n          enabled.",
+    "desc": "Goahead LD_PRELOAD 远程命令执行漏洞 CVE-2017-17562",
     "poc": [
       "https://github.com/embedthis/goahead/commit/6f786c123196eb622625a920d54048629a7caa74",
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Goahead/Goahead%20LD_PRELOAD%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-17562.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/GoAhead%20Server%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-17562.md",
       "https://github.com/embedthis/goahead/issues/249",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/29632.txt",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2017/CVE-2017-17562.yaml",
@@ -46700,7 +46741,9 @@
   },
   {
     "cve": "CVE-2017-2824",
+    "desc": "Zabbix Server trapper命令注入漏洞 CVE-2017-2824",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Zabbix%20Server%20trapper%E5%91%BD%E4%BB%A4%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2017-2824.md",
       "https://talosintelligence.com/vulnerability_reports/TALOS-2017-0325",
       "https://github.com/bakery312/Vulhub-Reproduce",
       "https://github.com/fengjixuchui/RedTeamer",
@@ -47511,7 +47554,9 @@
   },
   {
     "cve": "CVE-2017-3066",
+    "desc": "Adobe ColdFusion 反序列化漏洞 CVE-2017-3066",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Adobe%20ColdFusion%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E%20CVE-2017-3066.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/29736.txt",
       "https://www.exploit-db.com/exploits/43993/",
       "https://www.exploit-db.com/exploits/43993",
@@ -52011,7 +52056,9 @@
   },
   {
     "cve": "CVE-2017-4971",
+    "desc": "Spring WebFlow 远程代码执行漏洞 CVE-2017-4971",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Spring%20WebFlow%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-4971.md",
       "https://github.com/0day666/Vulnerability-verification",
       "https://github.com/20142995/pocsuite",
       "https://github.com/2021-CONFDATA/2021-CONF-DATA",
@@ -55021,8 +55068,10 @@
   },
   {
     "cve": "CVE-2017-5638",
-    "desc": "This module exploits a remote code execution vulnerability in Apache Struts\n          version 2.3.5 - 2.3.31, and 2.5 - 2.5.10. Remote Code Execution can be performed\n          via http Content-Type header.\n\n          Native payloads will be converted to executables and dropped in the\n          server's temp dir. If this fails, try a cmd/* payload, which won't\n          have to write to the disk.",
+    "desc": "Apache Struts2 S2-046 远程代码执行漏洞 CVE-2017-5638",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Struts2%20S2-046%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-5638.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Struts2%20S2-045%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-5638.md",
       "https://github.com/rapid7/metasploit-framework/issues/8064",
       "https://exploit-db.com/exploits/41570",
       "http://www.oracle.com/technetwork/security-advisory/cpujul2017-3236622.html",
@@ -55473,8 +55522,9 @@
   },
   {
     "cve": "CVE-2017-5645",
-    "desc": "In Apache Log4j 2.x before 2.8.2, when using the TCP socket server or UDP socket server to receive serialized log events from another application, a specially crafted binary payload can be sent that, when deserialized, can execute arbitrary code.",
+    "desc": "Apache Log4j Server 反序列化命令执行漏洞 CVE-2017-5645",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Log4j%20Server%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-5645.md",
       "https://www.oracle.com/security-alerts/cpuoct2021.html",
       "https://www.oracle.com/security-alerts/cpujan2021.html",
       "http://www.oracle.com/technetwork/security-advisory/cpujan2018-3236628.html",
@@ -61317,7 +61367,9 @@
   },
   {
     "cve": "CVE-2017-6920",
+    "desc": "Drupal Core 8 PECL YAML 反序列化任意代码执行漏洞 CVE-2017-6920",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/CMS%E6%BC%8F%E6%B4%9E/Drupal%20Core%208%20PECL%20YAML%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E4%BB%BB%E6%84%8F%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-6920.md",
       "https://www.drupal.org/forum/newsletters/security-advisories-for-drupal-core/2017-06-21/drupal-core-multiple",
       "https://github.com/Awrrays/FrameVul",
       "https://github.com/bakery312/Vulhub-Reproduce",
@@ -63928,8 +63980,9 @@
   },
   {
     "cve": "CVE-2017-7494",
-    "desc": "This module triggers an arbitrary shared library load vulnerability\n          in Samba versions 3.5.0 to 4.4.14, 4.5.10, and 4.6.4. This module\n          requires valid credentials, a writeable folder in an accessible share,\n          and knowledge of the server-side path of the writeable folder. In\n          some cases, anonymous access combined with common filesystem locations\n          can be used to automatically exploit this vulnerability.",
+    "desc": "Samba 远程命令执行漏洞 CVE-2017-7494",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%85%B6%E4%BB%96%E6%BC%8F%E6%B4%9E/Samba%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-7494.md",
       "https://www.exploit-db.com/exploits/42084",
       "https://packetstorm.news/files/id/142690",
       "https://packetstorm.news/files/id/142657",
@@ -64325,8 +64378,10 @@
   },
   {
     "cve": "CVE-2017-7504",
-    "desc": "The JMS over HTTP Invocation Layer in JBossMQ, as implemented in HTTPServerILServlet.java in JBoss Application Server (AS) 4.x and earlier, does not properly restrict the classes that can be deserialized from the raw POST body. This allows remote attackers to execute arbitrary code or cause a denial of service (application crash or other impacts) via crafted serialized objects, due to insecure Java object deserialization.",
+    "desc": "JBoss 4.x JBossMQ JMS 反序列化漏洞 CVE-2017-7504",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/JBoss/JBoss%204.x%20JBossMQ%20JMS%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E%20CVE-2017-7504.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/JBoss%204.x%20JBossMQ%20JMS%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E%20CVE-2017-7504.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/29065.txt",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2017/CVE-2017-7504.yaml",
       "https://github.com/0day404/vulnerability-poc",
@@ -64448,7 +64503,9 @@
   },
   {
     "cve": "CVE-2017-7525",
+    "desc": "Jackson-databind 反序列化漏洞 CVE-2017-7525+CVE-2017-17485",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Jackson-databind%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E%20CVE-2017-7525+CVE-2017-17485.md",
       "https://github.com/FasterXML/jackson-databind/issues/1599",
       "https://github.com/FasterXML/jackson-databind/issues/1723",
       "https://www.oracle.com/technetwork/security-advisory/cpujan2019-5072801.html",
@@ -64540,8 +64597,10 @@
   },
   {
     "cve": "CVE-2017-7529",
-    "desc": "Nginx from 0.5.6 through 1.13.2 contains an integer overflow in the range filter module. When Nginx serves a cached response as a reverse-proxy HTTP cache, a request with a crafted Range header built from two negative offsets reads data from before the start of the cached body, leaking the on-disk cache file header and the cached upstream HTTP response headers (including the cache KEY and upstream status line). The server answers 206 with a multipart/byteranges body whose Content-Range has a negative start, which a patched server never produces.",
+    "desc": "Nginx越界读取缓存漏洞 CVE-2017-7529",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Nginx/Nginx%E8%B6%8A%E7%95%8C%E8%AF%BB%E5%8F%96%E7%BC%93%E5%AD%98%E6%BC%8F%E6%B4%9E%20CVE-2017-7529.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Nginx%E8%B6%8A%E7%95%8C%E8%AF%BB%E5%8F%96%E7%BC%93%E5%AD%98%E6%BC%8F%E6%B4%9E%20CVE-2017-7529.md",
       "http://seclists.org/fulldisclosure/2021/Sep/36",
       "http://seclists.org/fulldisclosure/2021/Sep/36",
       "https://github.com/0day404/vulnerability-poc",
@@ -66888,8 +66947,9 @@
   },
   {
     "cve": "CVE-2017-8046",
-    "desc": "Spring Data REST \u003c 2.6.9 and 3.0.1, Spring Boot \u003c 1.5.9 and 2.0 M6 contain a remote code execution caused by processing malicious PATCH requests with crafted JSON data, letting attackers execute arbitrary Java code, exploit requires sending malicious PATCH requests.",
+    "desc": "Spring Data Rest 远程命令执行漏洞 CVE-2017-8046",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Spring%20Data%20Rest%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-8046.md",
       "https://www.exploit-db.com/exploits/44289/",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/29996.txt",
       "https://www.exploit-db.com/exploits/44289",
@@ -67441,8 +67501,10 @@
   },
   {
     "cve": "CVE-2017-8229",
-    "desc": "Amcrest IPM-721S V2.420.AC00.16.R.20160909 devices allow an unauthenticated attacker to download the administrative credentials.",
+    "desc": "Amcrest IP Camera Web Sha1Account1 账号密码泄漏漏洞 CVE-2017-8229",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/iot/Amcrest/Amcrest%20IP%20Camera%20Web%20Sha1Account1%20%E8%B4%A6%E5%8F%B7%E5%AF%86%E7%A0%81%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E%20CVE-2017-8229.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/Amcrest%20IP%20Camera%20Web%20Sha1Account1%20%E8%B4%A6%E5%8F%B7%E5%AF%86%E7%A0%81%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E%20CVE-2017-8229.md",
       "http://packetstormsecurity.com/files/153224/Amcrest-IPM-721S-Credential-Disclosure-Privilege-Escalation.html",
       "https://seclists.org/bugtraq/2019/Jun/8",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2017/CVE-2017-8229.yaml",
@@ -67658,8 +67720,9 @@
   },
   {
     "cve": "CVE-2017-8291",
-    "desc": "This module exploits a type confusion vulnerability in Ghostscript that can\n          be exploited to obtain arbitrary command execution. This vulnerability affects\n          Ghostscript versions 9.21 and earlier and can be exploited through libraries\n          such as ImageMagick and Pillow.",
+    "desc": "Python PIL 远程命令执行漏洞 CVE-2017-8291",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E8%AF%AD%E8%A8%80%E6%BC%8F%E6%B4%9E/Python%20PIL%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-8291.md",
       "https://www.exploit-db.com/exploits/41955/",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/27704.txt",
       "https://www.exploit-db.com/exploits/41955",
@@ -68189,7 +68252,9 @@
   },
   {
     "cve": "CVE-2017-8386",
+    "desc": "GIT-SHELL 沙盒绕过 CVE-2017-8386",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%85%B6%E4%BB%96%E6%BC%8F%E6%B4%9E/GIT-SHELL%20%E6%B2%99%E7%9B%92%E7%BB%95%E8%BF%87%20CVE-2017-8386.md",
       "https://github.com/bakery312/Vulhub-Reproduce",
       "https://github.com/cecileDo/secuTP-gitVulnerability",
       "https://github.com/cyberharsh/Gitcve-2017-8386",
@@ -71165,8 +71230,9 @@
   },
   {
     "cve": "CVE-2017-8917",
-    "desc": "This module exploits a SQL injection vulnerability in the com_fields\n          component, which was introduced to the core of Joomla in version 3.7.0.",
+    "desc": "Joomla 3.7.0 SQL注入漏洞 CVE-2017-8917)",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/CMS%E6%BC%8F%E6%B4%9E/Joomla%203.7.0%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2017-8917%29.md",
       "https://www.exploit-db.com/exploits/42033/",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/30060.txt",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2017/CVE-2017-8917.yaml",
@@ -75620,8 +75686,9 @@
   },
   {
     "cve": "CVE-2017-9805",
-    "desc": "Apache Struts versions 2.1.2 - 2.3.33 and Struts 2.5 - Struts 2.5.12,\n          using the REST plugin, are vulnerable to a Java deserialization attack\n          in the XStream library.",
+    "desc": "Apache Struts2 S2-052 远程代码执行漏洞 CVE-2017-9805",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Struts2%20S2-052%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-9805.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2017/CVE-2017-9805.yaml",
       "https://www.exploit-db.com/exploits/42627",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/28445.txt",
@@ -76043,9 +76110,11 @@
   },
   {
     "cve": "CVE-2017-9841",
-    "desc": "PHPUnit before 4.8.28 and 5.x before 5.6.3 allows remote attackers to execute arbitrary PHP code via HTTP POST data beginning with a \"\u003c?php \" substring via Util/PHP/eval-stdin.php , as demonstrated by an attack on a site with an exposed /vendor folder, i.e., external access to the /vendor/phpunit/phpunit/src/Util/PHP/eval-stdin.php URI.",
+    "desc": "PHPUnit eval-stdin.php 远程命令执行漏洞 CVE-2017-9841",
     "poc": [
       "https://github.com/sebastianbergmann/phpunit/commit/284a69fb88a2d0845d23f42974a583d8f59bf5a5",
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/frame/PHPUnit/PHPUnit%20eval-stdin.php%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-9841.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/PHPUnit%20eval-stdin.php%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2017-9841.md",
       "https://www.oracle.com/security-alerts/cpuoct2021.html",
       "http://web.archive.org/web/20170701212357/http://phpunit.vulnbusters.com/",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2017/CVE-2017-9841.yaml",
@@ -76588,9 +76657,11 @@
   },
   {
     "cve": "CVE-2017-9993",
+    "desc": "FFmpeg AVI 任意文件读取漏洞 CVE-2017-9993",
     "poc": [
       "https://github.com/FFmpeg/FFmpeg/commit/189ff4219644532bdfa7bab28dfedaee4d6d4021",
       "https://github.com/FFmpeg/FFmpeg/commit/a5d849b149ca67ced2d271dc84db0bc95a548abb",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/FFmpeg%20AVI%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2017-9993.md",
       "https://github.com/0xTo/Web-Security-Learning",
       "https://github.com/301415926/Web-Security-Leanrning",
       "https://github.com/asw3asw/Web-Security-Learning",

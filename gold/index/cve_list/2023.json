@@ -6,6 +6,13 @@
     ]
   },
   {
+    "cve": "CNVD-2023-02709",
+    "desc": "禅道 misc-captcha-user.html 权限绕过\u0026命令执行漏洞 CNVD-2023-02709",
+    "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/%E7%A6%85%E9%81%93%20misc-captcha-user.html%20%E6%9D%83%E9%99%90%E7%BB%95%E8%BF%87\u0026%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2023-02709.md"
+    ]
+  },
+  {
     "cve": "CNVD-2023-03903",
     "desc": "The edusoho education and training system \u003cv22.4.7 has unauthorized file reading vulnerability. Through this vulnerability, an attacker can read the contents of the config/parameters.yml file and obtain sensitive information such as the secret value saved in the file and database account password. After the secret value is obtained, an attacker can implement RCE with symfony _fragment routing.",
     "nuclei": [
@@ -14,7 +21,18 @@
     ]
   },
   {
+    "cve": "CNVD-2023-0874",
+    "desc": "宏景 HCM codesettree SQL注入漏洞 CNVD-2023-0874",
+    "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/%E5%AE%8F%E6%99%AF%20HCM%20codesettree%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CNVD-2023-0874.md"
+    ]
+  },
+  {
     "cve": "CNVD-2023-08743",
+    "desc": "宏景 HCM codesettree SQL注入漏洞 CNVD-2023-08743",
+    "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/%E5%AE%8F%E6%99%AF/%E5%AE%8F%E6%99%AF%20HCM%20codesettree%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CNVD-2023-08743.md"
+    ],
     "collections": [
       "https://github.com/XiaomingX/data-cve-poc/blob/c62c25f0cb33a77767316a959df20a05cad620fe/frog-poc/CNVD/2023/CNVD-2023-08743.yaml",
       "https://github.com/zan8in/afrog/blob/89edd28f3b84d60e0efe6e82ae905f934b96130c/pocs/afrog-pocs/CNVD/2023/CNVD-2023-08743.yaml"
@@ -25,6 +43,20 @@
     "collections": [
       "https://github.com/XiaomingX/data-cve-poc/blob/c62c25f0cb33a77767316a959df20a05cad620fe/frog-poc/CNVD/2023/CNVD-2023-12632.yaml",
       "https://github.com/zan8in/afrog/blob/89edd28f3b84d60e0efe6e82ae905f934b96130c/pocs/afrog-pocs/CNVD/2023/CNVD-2023-12632.yaml"
+    ]
+  },
+  {
+    "cve": "CNVD-2023-27598",
+    "desc": "Apache Solr 代码执行漏洞 CNVD-2023-27598",
+    "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Solr%20%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2023-27598.md"
+    ]
+  },
+  {
+    "cve": "CNVD-2023-45001",
+    "desc": "Nacos 集群 Raft 反序列化漏洞 CNVD-2023-45001",
+    "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%BA%91%E5%AE%89%E5%85%A8%E6%BC%8F%E6%B4%9E/Nacos%20%E9%9B%86%E7%BE%A4%20Raft%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E%20CNVD-2023-45001.md"
     ]
   },
   {
@@ -8212,8 +8244,10 @@
   },
   {
     "cve": "CVE-2023-1177",
-    "desc": "Mlflow before 2.2.1 is susceptible to local file inclusion due to path traversal \\..\\filename in GitHub repository mlflow/mlflow. An attacker can potentially obtain sensitive information, modify data, and/or execute unauthorized administrative operations in the context of the affected site.",
+    "desc": "MLflow get-artifact 任意文件读取漏洞 CVE-2023-1177",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/MLflow/MLflow%20get-artifact%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2023-1177.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/MLflow%20get-artifact%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2023-1177.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-1177.yaml",
       "https://huntr.dev/bounties/1fe8f21a-c438-4cba-9add-e8a5dab94e28",
       "https://github.com/mlflow/mlflow/pull/7891/commits/7162a50c654792c21f3e4a160eb1a0e6a34f6e6e",
@@ -10038,8 +10072,10 @@
   },
   {
     "cve": "CVE-2023-1454",
-    "desc": "A vulnerability classified as critical has been found in jeecg-boot 3.5.0. This affects an unknown part of the file jmreport/qurestSql. The manipulation of the argument apiSelectId leads to sql injection. It is possible to initiate the attack remotely.",
+    "desc": "JeecgBoot 企业级低代码平台 qurestSql SQL注入漏洞 CVE-2023-1454",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/JeecgBoot/JeecgBoot%20%E4%BC%81%E4%B8%9A%E7%BA%A7%E4%BD%8E%E4%BB%A3%E7%A0%81%E5%B9%B3%E5%8F%B0%20qurestSql%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2023-1454.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/JeecgBoot%20%E4%BC%81%E4%B8%9A%E7%BA%A7%E4%BD%8E%E4%BB%A3%E7%A0%81%E5%B9%B3%E5%8F%B0%20qurestSql%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2023-1454.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-1454.yaml",
       "https://github.com/0day404/vulnerability-poc",
       "https://github.com/3yujw7njai/CVE-2023-1454-EXP",
@@ -11849,7 +11885,10 @@
   },
   {
     "cve": "CVE-2023-1800",
+    "desc": "Go-fastdfs upload 任意文件上传漏洞 CVE-2023-1800",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/Go-fastdfs/Go-fastdfs%20upload%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E6%BC%8F%E6%B4%9E%20CVE-2023-1800.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Go-fastdfs%20upload%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E6%BC%8F%E6%B4%9E%20CVE-2023-1800.md",
       "https://github.com/0day404/vulnerability-poc",
       "https://github.com/d4n-sec/d4n-sec.github.io",
       "https://github.com/intercladire/Awesome-POC",
@@ -14937,7 +14976,9 @@
   },
   {
     "cve": "CVE-2023-20860",
+    "desc": "Spring Framework 安全绕过漏洞 CVE-2023-20860",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Spring%20Framework%20%E5%AE%89%E5%85%A8%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2023-20860.md",
       "https://github.com/Agilevatester/SpringSecurity",
       "https://github.com/Agilevatester/SpringSecurityV1",
       "https://github.com/ax1sX/SpringSecurity",
@@ -17820,7 +17861,9 @@
   },
   {
     "cve": "CVE-2023-21716",
+    "desc": "Microsoft Word 远程代码执行漏洞 CVE-2023-21716",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%85%B6%E4%BB%96%E6%BC%8F%E6%B4%9E/Microsoft%20Word%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-21716.md",
       "https://github.com/0day404/vulnerability-poc",
       "https://github.com/0xsyr0/OSCP",
       "https://github.com/3yujw7njai/CVE-2023-21716-POC",
@@ -18901,8 +18944,9 @@
   },
   {
     "cve": "CVE-2023-21839",
-    "desc": "Oracle Weblogic 12.2.1.3.0, 12.2.1.4.0 and 14.1.1.0.0 prior to the Jan 2023 security update are vulnerable to an unauthenticated\n          remote code execution vulnerability due to a post deserialization vulnerability. This occurs when an attacker serializes\n          a \"ForeignOpaqueReference\" class object, deserializes it on the target, and then post deserialization, calls the\n          object's \"getReferent()\" method, which will make use of the \"ForeignOpaqueReference\" class's \"remoteJNDIName\" variable,\n          which is under the attackers control, to do a remote loading of the JNDI address specified by \"remoteJNDIName\" via\n          the \"lookup()\" function.\n\n          This can in turn lead to a deserialization vulnerability whereby an attacker supplies the address of a HTTP server hosting\n          a malicious Java class file, which will then be loaded into the Oracle Weblogic process's memory and an attempt to\n          create a new instance of the attacker's class will be made. Attackers can utilize this to execute arbitrary Java\n          code during the instantiation of the object, thereby getting remote code execution as the \"oracle\" user.\n\n          This module exploits this vulnerability to trigger the JNDI connection to a LDAP server we control. The LDAP server will\n          then respond with a remote reference response that points to a HTTP server that we control, where the malicious Java\n          class file will be hosted. Oracle Weblogic will then make a HTTP request to retrieve the malicious Java class file,\n          at which point our HTTP server will serve up the malicious class file and Oracle Weblogic will instantiate\n          an instance of that class, granting us RCE as the \"oracle\" user.\n\n          This vulnerability was exploited in the wild as noted by KEV on May 1st 2023: https://www.fortiguard.com/outbreak-alert/oracle-weblogic-server-vulnerability",
+    "desc": "Weblogic 未授权远程代码执行漏洞 CVE-2023-21839",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Weblogic%20%E6%9C%AA%E6%8E%88%E6%9D%83%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-21839.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/38783.txt",
       "https://www.oracle.com/security-alerts/cpujan2023.html",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/javascript/cves/2023/CVE-2023-21839.yaml",
@@ -21575,9 +21619,11 @@
   },
   {
     "cve": "CVE-2023-22463",
-    "desc": "KubePi is a k8s panel. The jwt authentication function of KubePi through version 1.6.2 uses hard-coded Jwtsigkeys, resulting in the same Jwtsigkeys for all online projects. This means that an attacker can forge any jwt token to take over the administrator account of any online project. Furthermore, they may use the administrator to take over the k8s cluster of the target enterprise. `session.go`, the use of hard-coded JwtSigKey, allows an attacker to use this value to forge jwt tokens arbitrarily. The JwtSigKey is confidential and should not be hard-coded in the code.",
+    "desc": "KubePi JwtSigKey 登陆绕过漏洞 CVE-2023-22463",
     "poc": [
       "https://github.com/KubeOperator/KubePi/commit/3be58b8df5bc05d2343c30371dd5fcf6a9fbbf8b",
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/KubePi/KubePi%20JwtSigKey%20%E7%99%BB%E9%99%86%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2023-22463.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/KubePi%20JwtSigKey%20%E7%99%BB%E9%99%86%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2023-22463.md",
       "https://github.com/KubeOperator/KubePi/blob/da784f5532ea2495b92708cacb32703bff3a45a3/internal/api/v1/session/session.go#L35",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-22463.yaml",
       "https://github.com/KubeOperator/KubePi/releases/tag/v1.6.3",
@@ -21717,9 +21763,11 @@
   },
   {
     "cve": "CVE-2023-22478",
-    "desc": "KubePi is a modern Kubernetes panel. The API interfaces with unauthorized entities and may leak sensitive information. This issue has been patched in version 1.6.4. There are currently no known workarounds.",
+    "desc": "KubePi LoginLogsSearch 未授权访问漏洞 CVE-2023-22478",
     "poc": [
       "https://github.com/KubeOperator/KubePi/commit/0c6774bf5d9003ae4d60257a3f207c131ff4a6d6",
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/KubePi/KubePi%20LoginLogsSearch%20%E6%9C%AA%E6%8E%88%E6%9D%83%E8%AE%BF%E9%97%AE%E6%BC%8F%E6%B4%9E%20CVE-2023-22478.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/KubePi%20LoginLogsSearch%20%E6%9C%AA%E6%8E%88%E6%9D%83%E8%AE%BF%E9%97%AE%E6%BC%8F%E6%B4%9E%20CVE-2023-22478.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-22478.yaml",
       "https://github.com/KubeOperator/KubePi/releases/tag/v1.6.4",
       "https://github.com/0day404/vulnerability-poc",
@@ -21753,9 +21801,11 @@
   },
   {
     "cve": "CVE-2023-22480",
-    "desc": "KubeOperator is an open source Kubernetes distribution focused on helping enterprises plan, deploy and operate production-level K8s clusters. In KubeOperator versions 3.16.3 and below, API interfaces with unauthorized entities and can leak sensitive information. This vulnerability could be used to take over the cluster under certain conditions. This issue has been patched in version 3.16.4.",
+    "desc": "KubeOperator kubeconfig 未授权访问漏洞 CVE-2023-22480",
     "poc": [
       "https://github.com/KubeOperator/KubeOperator/commit/7ef42bf1c16900d13e6376f8be5ecdbfdfb44aaf",
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/KubeOperator/KubeOperator%20kubeconfig%20%E6%9C%AA%E6%8E%88%E6%9D%83%E8%AE%BF%E9%97%AE%E6%BC%8F%E6%B4%9E%20CVE-2023-22480.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/KubeOperator%20kubeconfig%20%E6%9C%AA%E6%8E%88%E6%9D%83%E8%AE%BF%E9%97%AE%E6%BC%8F%E6%B4%9E%20CVE-2023-22480.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-22480.yaml",
       "https://github.com/KubeOperator/KubeOperator/releases/tag/v3.16.4",
       "https://github.com/d4n-sec/d4n-sec.github.io",
@@ -21989,8 +22039,10 @@
   },
   {
     "cve": "CVE-2023-22515",
-    "desc": "This module exploits a broken access control vulnerability in Atlassian Confluence servers leading to an authentication bypass.\n          A specially crafted request can be create new admin account without authentication on the target Atlassian server.",
+    "desc": "Atlassian Confluence server-info.action 登陆绕过漏洞 CVE-2023-22515",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/AtlassianConfluence/Atlassian%20Confluence%20server-info.action%20%E7%99%BB%E9%99%86%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2023-22515.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Atlassian%20Confluence%20server-info.action%20%E5%B1%9E%E6%80%A7%E8%A6%86%E7%9B%96%E5%AF%BC%E8%87%B4%E6%9D%83%E9%99%90%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2023-22515.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/39121.txt",
       "http://packetstormsecurity.com/files/175225/Atlassian-Confluence-Unauthenticated-Remote-Code-Execution.html",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-22515.yaml",
@@ -22250,8 +22302,9 @@
   },
   {
     "cve": "CVE-2023-22527",
-    "desc": "This module exploits an SSTI injection in Atlassian Confluence servers. A specially crafted HTTP request uses\n          the injection to evaluate an OGNL expression resulting in OS command execution.\n          Versions 8.5.0 through 8.5.3 and 8.0 to 8.4 are known to be vulnerable.",
+    "desc": "Atlassian Confluence OGNL表达式注入命令执行漏洞 CVE-2023-22527",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Atlassian%20Confluence%20OGNL%E8%A1%A8%E8%BE%BE%E5%BC%8F%E6%B3%A8%E5%85%A5%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-22527.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-22527.yaml",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/39469.txt",
       "https://www.vicarius.io/vsociety/posts/pwning-confluence-via-ognl-injection-for-fun-and-learning-cve-2023-22527",
@@ -23507,7 +23560,7 @@
   },
   {
     "cve": "CVE-2023-22809",
-    "desc": "This exploit takes advantage of a vulnerability in sudoedit, part of the sudo package.\n          The sudoedit (aka sudo -e) feature mishandles extra arguments passed in the user-provided\n          environment variables (SUDO_EDITOR, VISUAL, and EDITOR), allowing a local attacker to\n          append arbitrary entries to the list of files to process. This can lead to privilege escalation.\n          by appending extra entries on /etc/sudoers allowing for execution of an arbitrary payload with root\n          privileges.\n\n          Affected versions are 1.8.0 through 1.9.12.p1. However THIS module only works against Ubuntu\n          22.04 and 22.10.\n\n          This module was tested against sudo 1.9.9-1ubuntu2 on Ubuntu 22.04, and\n          1.9.11p3-1ubuntu1 on Ubuntu 22.10.",
+    "desc": "Linux sudo 权限提升漏洞 CVE-2023-22809",
     "poc": [
       "https://github.com/cliffe/BreakEscape/commit/32d66ac071508df59f5497ebb91d754c6b2e7377",
       "https://github.com/cliffe/SecGen/commit/805c39be9532e4dbe97ed771afd94e70ef3d15b9",
@@ -23539,6 +23592,7 @@
       "https://github.com/w1j0y/penetration-testing-handbook/commit/72d6dee02137304b9840e7a14ba695c776681a89",
       "https://github.com/xalynn/sysrift/commit/e2aeac80ab89654663859b96e16ff81fc7ed5650",
       "https://github.com/xalynn/sysrift/commit/ec77862f6c39c2ef35af1198216d7cb5e25bc128",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E6%BC%8F%E6%B4%9E/Linux%20sudo%20%E6%9D%83%E9%99%90%E6%8F%90%E5%8D%87%E6%BC%8F%E6%B4%9E%20CVE-2023-22809.md",
       "https://github.com/Ares-X/VulWiki/blob/cad67c2dfd4e2fa5740e45b7ec9620847f48f4f8/系统安全/Linux/Linux-sudo-权限提升漏洞-CVE-2023-22809.md",
       "https://github.com/arschlochnop/VulnWatchdog/blob/ca6ac29a8242d85d3a65c0eb5411b5feeae9f8e8/data/2023/CVE-2023-22809-AiK1d_CVE-2023-22809-sudo-POC.md",
       "https://github.com/arschlochnop/VulnWatchdog/blob/ca6ac29a8242d85d3a65c0eb5411b5feeae9f8e8/data/2023/CVE-2023-22809-AntiVlad_CVE-2023-22809.md",
@@ -25484,8 +25538,9 @@
   },
   {
     "cve": "CVE-2023-23397",
-    "desc": "Outlook reminder with a UNC path leaks NetNTLM hash to an attacker SMB server. Fixed in March 2023 update. Differential: connection made on vuln, refused on fixed",
+    "desc": "Microsoft Outlook 权限提升漏洞 CVE-2023-23397",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%85%B6%E4%BB%96%E6%BC%8F%E6%B4%9E/Microsoft%20Outlook%20%E6%9D%83%E9%99%90%E6%8F%90%E5%8D%87%E6%BC%8F%E6%B4%9E%20CVE-2023-23397.md",
       "https://github.com/0xkrnn/TryHackMe-Rooms",
       "https://github.com/0xMarcio/pocindex",
       "https://github.com/0xsyr0/OSCP",
@@ -27501,8 +27556,10 @@
   },
   {
     "cve": "CVE-2023-23752",
-    "desc": "Joomla versions between 4.0.0 and 4.2.7, inclusive, contain an improper API access vulnerability.\n          This vulnerability allows unauthenticated users access to webservice endpoints which contain\n          sensitive information. Specifically for this module we exploit the users and config/application\n          endpoints.\n\n          This module was tested against Joomla 4.2.7 running on Docker.",
+    "desc": "Joomla application 未授权访问漏洞 CVE-2023-23752",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/Joomla/Joomla%20application%20%E6%9C%AA%E6%8E%88%E6%9D%83%E8%AE%BF%E9%97%AE%E6%BC%8F%E6%B4%9E%20CVE-2023-23752.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/CMS%E6%BC%8F%E6%B4%9E/Joomla%20application%20%E6%9D%83%E9%99%90%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2023-23752.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/38557.txt",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/39621.txt",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/38338.txt",
@@ -34254,9 +34311,10 @@
   },
   {
     "cve": "CVE-2023-25157",
-    "desc": "GeoServer is an open source software server written in Java that allows users to share and edit geospatial data. GeoServer includes support for the OGC Filter expression language and the OGC Common Query Language (CQL) as part of the Web Feature Service (WFS) and Web Map Service (WMS) protocols. CQL is also supported through the Web Coverage Service (WCS) protocol for ImageMosaic coverages. Users are advised to upgrade to either version 2.21.4, or version 2.22.2 to resolve this issue. Users unable to upgrade should disable the PostGIS Datastore *encode functions* setting to mitigate ``strEndsWith``, ``strStartsWith`` and ``PropertyIsLike `` misuse and enable the PostGIS DataStore *preparedStatements* setting to mitigate the ``FeatureId`` misuse.",
+    "desc": "GeoServer OGC Filter SQL注入漏洞 CVE-2023-25157",
     "poc": [
       "https://github.com/geoserver/geoserver/commit/145a8af798590288d270b240235e89c8f0b62e1d",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/GeoServer%20OGC%20Filter%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2023-25157.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-25157.yaml",
       "https://github.com/0x2458bughunt/CVE-2023-25157",
       "https://github.com/0x783kb/Threat-Analysis-Handbook",
@@ -34538,8 +34596,9 @@
   },
   {
     "cve": "CVE-2023-25194",
-    "desc": "This module is designed to exploit the JNDI injection vulnerability\n        in Druid. The vulnerability specifically affects the indexer/v1/sampler\n        interface of Druid, enabling an attacker to execute arbitrary commands\n        on the targeted server.\n\n        The vulnerability is found in Apache Kafka clients versions ranging from\n        2.3.0 to 3.3.2. If an attacker can manipulate the sasl.jaas.config\n        property of any of the connector's Kafka clients to com.sun.security.auth.module.JndiLoginModule,\n        it allows the server to establish a connection with the attacker's LDAP server\n        and deserialize the LDAP response. This provides the attacker with the capability\n        to execute java deserialization gadget chains on the Kafka connect server,\n        potentially leading to unrestricted deserialization of untrusted data or even\n        remote code execution (RCE) if there are relevant gadgets in the classpath.\n\n        To facilitate the exploitation process, this module will initiate an LDAP server\n        that the target server needs to connect to in order to carry out the attack.",
+    "desc": "Apache Kafka Clients LDAP注入漏洞 CVE-2023-25194",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Kafka%20Clients%20LDAP%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2023-25194.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/38825.txt",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-25194.yaml",
       "http://packetstormsecurity.com/files/173151/Apache-Druid-JNDI-Injection-Remote-Code-Execution.html",
@@ -35904,8 +35963,10 @@
   },
   {
     "cve": "CVE-2023-25573",
-    "desc": "Metersphere is an open source continuous testing platform. In affected versions an improper access control vulnerability exists in `/api/jmeter/download/files`, which allows any user to download any file without authentication. This issue may expose all files available to the running process. This issue has been addressed in version 1.20.20 lts and 2.7.1",
+    "desc": "Metersphere file 任意文件读取漏洞 CVE-2023-25573",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/MeterSphere/Metersphere%20file%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2023-25573.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Metersphere%20file%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2023-25573.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-25573.yaml",
       "https://github.com/0day404/vulnerability-poc",
       "https://github.com/codeb0ss/CVE-2023-25573-PoC",
@@ -37263,8 +37324,9 @@
   },
   {
     "cve": "CVE-2023-25826",
-    "desc": "This module exploits an unauthenticated command injection\n          vulnerability in the key parameter in OpenTSDB through\n          2.4.1 (CVE-2023-36812/CVE-2023-25826) in order to achieve\n          unauthenticated remote code execution as the root user.\n\n          The module first attempts to obtain the OpenTSDB version via\n          the api. If the version is 2.4.1 or lower, the module\n          performs additional checks to obtain the configured metrics\n          and aggregators. It then randomly selects one metric and one\n          aggregator and uses those to instruct the target server to\n          plot a graph. As part of this request, the key parameter is\n          set to the payload, which will then be executed by the target\n          if the latter is vulnerable.\n\n          This module has been successfully tested against OpenTSDB\n          version 2.4.1.",
+    "desc": "OpenTSDB 命令注入漏洞 CVE-2023-25826",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%BC%8F%E6%B4%9E/OpenTSDB%20%E5%91%BD%E4%BB%A4%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2023-25826.md",
       "http://packetstormsecurity.com/files/174570/OpenTSDB-2.4.1-Unauthenticated-Command-Injection.html",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/39055.txt",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-25826.yaml",
@@ -39705,8 +39767,9 @@
   },
   {
     "cve": "CVE-2023-26360",
-    "desc": "This module exploits a remote unauthenticated deserialization of untrusted data vulnerability in Adobe\n          ColdFusion 2021 Update 5 and earlier as well as ColdFusion 2018 Update 15 and earlier, in order to read\n          an arbitrary file from the server.\n\n          To run this module you must provide a valid ColdFusion Component (CFC) endpoint via the CFC_ENDPOINT option,\n          and a valid remote method name from that endpoint via the CFC_METHOD option. By default an endpoint in the\n          ColdFusion Administrator (CFIDE) is provided. If the CFIDE is not accessible you will need to choose a\n          different CFC endpoint, method and parameters.",
+    "desc": "Adobe ColdFusion 本地文件包含漏洞 CVE-2023-26360",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Adobe%20ColdFusion%20%E6%9C%AC%E5%9C%B0%E6%96%87%E4%BB%B6%E5%8C%85%E5%90%AB%E6%BC%8F%E6%B4%9E%20CVE-2023-26360.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-26360.yaml",
       "http://packetstormsecurity.com/files/172079/Adobe-ColdFusion-Unauthenticated-Remote-Code-Execution.html",
       "https://vulncheck.com/xdb/a45eb29996a4",
@@ -43704,7 +43767,9 @@
   },
   {
     "cve": "CVE-2023-27363",
+    "desc": "Foxit PDF Reader 及 Editor 任意代码执行漏洞 CVE-2023-27363",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%85%B6%E4%BB%96%E6%BC%8F%E6%B4%9E/Foxit%20PDF%20Reader%20%E5%8F%8A%20Editor%20%E4%BB%BB%E6%84%8F%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-27363.md",
       "https://www.foxit.com/support/security-bulletins.html",
       "https://github.com/CN016/-Foxit-PDF-CVE-2023-27363-",
       "https://github.com/d4n-sec/d4n-sec.github.io",
@@ -44654,8 +44719,10 @@
   },
   {
     "cve": "CVE-2023-27524",
-    "desc": "Apache Superset versions \u003c= 2.0.0 utilize Flask with a known default secret key which is used to sign HTTP cookies.\n          These cookies can therefore be forged. If a user is able to login to the site, they can decode the cookie, set their user_id to that\n          of an administrator, and re-sign the cookie. This valid cookie can then be used to login as the targeted user and retrieve database\n          credentials saved in Apache Superset.",
+    "desc": "Apache Superset SECRET_KEY 未授权访问漏洞 CVE-2023-27524",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Apache/Apache%20Superset%20SECRET_KEY%20%E6%9C%AA%E6%8E%88%E6%9D%83%E8%AE%BF%E9%97%AE%E6%BC%8F%E6%B4%9E%20CVE-2023-27524.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Apache%20Superset%20%E7%A1%AC%E7%BC%96%E7%A0%81%20JWT%20%E5%AF%86%E9%92%A5%E5%AF%BC%E8%87%B4%E8%AE%A4%E8%AF%81%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2023-27524.md",
       "http://packetstormsecurity.com/files/172522/Apache-Superset-2.0.0-Authentication-Bypass.html",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/39114.txt",
       "https://packetstormsecurity.com/files/175094/Apache-Superset-2.0.0-Remote-Code-Execution.html",
@@ -48602,8 +48669,10 @@
   },
   {
     "cve": "CVE-2023-28432",
-    "desc": "MinIO is a Multi-Cloud Object Storage framework. In a cluster deployment starting with\n          RELEASE.2019-12-17T23-16-33Z and prior to RELEASE.2023-03-20T20-16-18Z, MinIO returns\n          all environment variables, including `MINIO_SECRET_KEY` and `MINIO_ROOT_PASSWORD`,\n          resulting in information disclosure.\n\n          Verified against MinIO 2023-02-27T18:10:45Z",
+    "desc": "MinIO verify 敏感信息泄漏漏洞 CVE-2023-28432",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/serverapp/MinIO/MinIO%20verify%20%E6%95%8F%E6%84%9F%E4%BF%A1%E6%81%AF%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E%20CVE-2023-28432.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/MinIO%20%E9%9B%86%E7%BE%A4%E6%A8%A1%E5%BC%8F%E4%BF%A1%E6%81%AF%E6%B3%84%E9%9C%B2%E6%BC%8F%E6%B4%9E%20CVE-2023-28432.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-28432.yaml",
       "https://www.greynoise.io/blog/openai-minio-and-why-you-should-always-use-docker-cli-scan-to-keep-your-supply-chain-clean",
       "https://github.com/minio/minio/releases/tag/RELEASE.2023-03-20T20-16-18Z",
@@ -52724,7 +52793,9 @@
   },
   {
     "cve": "CVE-2023-2928",
+    "desc": "DedeCMS 5.7 file_manage_control.php 文件包含 RCE CVE-2023-2928",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/CMS%E6%BC%8F%E6%B4%9E/DedeCMS%205.7%20file_manage_control.php%20%E6%96%87%E4%BB%B6%E5%8C%85%E5%90%AB%20RCE%20CVE-2023-2928.md",
       "https://vuldb.com/?id.219935",
       "https://github.com/CN016/DedeCMS-getshell-CVE-2023-2928-",
       "https://github.com/J1ezds/Vulnerability-Wiki-page",
@@ -52765,8 +52836,9 @@
   },
   {
     "cve": "CVE-2023-29300",
-    "desc": "Adobe ColdFusion versions 2018u16 (and earlier), 2021u6 (and earlier) and 2023.0.0.330468 (and earlier) are affected by a Deserialization of Untrusted Data vulnerability that could result in Arbitrary code execution. Exploitation of this issue does not require user interaction.",
+    "desc": "Adobe ColdFusion XML 反序列化命令执行漏洞 CVE-2023-29300",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Adobe%20ColdFusion%20XML%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-29300.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-29300.yaml",
       "https://github.com/DarkFunct/CVE_Exploits",
       "https://github.com/DawnT0wn/Learning-History",
@@ -55227,8 +55299,10 @@
   },
   {
     "cve": "CVE-2023-29923",
-    "desc": "PowerJob V4.3.1 is vulnerable to Incorrect Access Control via the create user/save interface.",
+    "desc": "PowerJob list 信息泄漏漏洞 CVE-2023-29923",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/PowerJob/PowerJob%20list%20%E4%BF%A1%E6%81%AF%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E%20CVE-2023-29923.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/PowerJob%20list%20%E4%BF%A1%E6%81%AF%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E%20CVE-2023-29923.md",
       "https://github.com/PowerJob/PowerJob/issues/587",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-29923.yaml",
       "https://github.com/0day404/vulnerability-poc",
@@ -65254,8 +65328,9 @@
   },
   {
     "cve": "CVE-2023-32315",
-    "desc": "Openfire is an XMPP server licensed under the Open Source Apache License.\n          Openfire's administrative console, a web-based application, was found to be vulnerable to a path traversal attack\n          via the setup environment. This permitted an unauthenticated user to use the unauthenticated Openfire Setup Environment\n          in an already configured Openfire environment to access restricted pages in the Openfire Admin Console reserved for\n          administrative users.\n          This module will use the vulnerability to create a new admin user that will be used to upload a Openfire management plugin\n          weaponised with java native payload that triggers an RCE.\n          This vulnerability affects all versions of Openfire that have been released since April 2015, starting with version 3.10.0.\n          The problem has been patched in Openfire release 4.7.5 and 4.6.8, and further improvements will be included in the\n          first version on the 4.8 branch, which is version 4.8.0.",
+    "desc": "Openfire管理后台认证绕过漏洞 CVE-2023-32315",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Openfire%E7%AE%A1%E7%90%86%E5%90%8E%E5%8F%B0%E8%AE%A4%E8%AF%81%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2023-32315.md",
       "https://vulncheck.com/xdb/ff8717c9e924",
       "https://vulncheck.com/xdb/b5629fbcb899",
       "https://vulncheck.com/xdb/8bc67e139e7f",
@@ -68794,8 +68869,9 @@
   },
   {
     "cve": "CVE-2023-33246",
-    "desc": "RocketMQ versions 5.1.0 and below are vulnerable to Arbitrary Code Injection. Broker component of RocketMQ is\n          leaked on the extranet and lack permission verification. An attacker can exploit this vulnerability by using\n          the update configuration function to execute commands as the system users that RocketMQ is running as.\n          Additionally, an attacker can achieve the same effect by forging the RocketMQ protocol content.",
+    "desc": "Apache RocketMQ Broker 远程命令执行漏洞 CVE-2023-33246",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20RocketMQ%20Broker%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-33246.md",
       "https://www.vicarius.io/vsociety/posts/rocketmq-rce-cve-2023-33246-33247",
       "http://packetstormsecurity.com/files/173339/Apache-RocketMQ-5.1.0-Arbitrary-Code-Injection.html",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/network/cves/2023/CVE-2023-33246.yaml",
@@ -73327,9 +73403,10 @@
   },
   {
     "cve": "CVE-2023-34105",
-    "desc": "SRS's v5.0.137~v5.0.156, v6.0.18~v6.0.47 api-server server is vulnerable to a drive-by command injection.",
+    "desc": "SRS api-server 服务器命令执行漏洞 CVE-2023-34105",
     "poc": [
       "https://github.com/ossrs/srs/commit/1d878c2daaf913ad01c6d0bc2f247116c8050338",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/SRS%20api-server%20%E6%9C%8D%E5%8A%A1%E5%99%A8%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-34105.md",
       "https://github.com/ossrs/srs/blob/1d11d02e4b82fc3f37e4b048cff483b1581482c1/trunk/research/api-server/server.go#L761",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-34105.yaml",
       "https://github.com/cyb3r-w0lf/nuclei-template-collection",
@@ -76091,12 +76168,6 @@
     ]
   },
   {
-    "cve": "CVE-2023-34849",
-    "poc": [
-      "https://github.com/cczzmm/IOT-POC/tree/main/Ikuai"
-    ]
-  },
-  {
     "cve": "CVE-2023-3485",
     "poc": [
       "https://github.com/temporalio/temporal/releases/tag/v1.20.0"
@@ -76736,8 +76807,9 @@
   },
   {
     "cve": "CVE-2023-35042",
-    "desc": "Programs run on GeoServer before 1.2.2 which use jt-jiffle and allow Jiffle script to be provided via network request are susceptible to remote code execution. The Jiffle script is compiled into Java code via Janino, and executed. In particular, this affects downstream GeoServer 1.1.22.",
+    "desc": "GeoServer JAI-EXT 导致远程代码注入漏洞 CVE-2022-24816 CVE-2023-35042",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/GeoServer%20JAI-EXT%20%E5%AF%BC%E8%87%B4%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2022-24816%20CVE-2023-35042.md",
       "https://github.com/g1san/Agents-for-Vulnerable-Dockers-and-related-Benchmarks",
       "https://github.com/J1ezds/Vulnerability-Wiki-page",
       "https://github.com/Threekiii/Awesome-POC"
@@ -78832,8 +78904,10 @@
   },
   {
     "cve": "CVE-2023-35885",
-    "desc": "CloudPanel 2 before 2.3.1 has insecure file-manager cookie authentication.",
+    "desc": "cloudpanel makefile 任意文件上传漏洞 CVE-2023-35885",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/cloudpanel/cloudpanel%20makefile%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E6%BC%8F%E6%B4%9E%20CVE-2023-35885.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/CloudPanel%20makefile%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E6%BC%8F%E6%B4%9E%20CVE-2023-35885.md",
       "https://www.cloudpanel.io/docs/v2/changelog/",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-35885.yaml",
       "https://www.datack.my/fallingskies-cloudpanel-0-day/",
@@ -85391,8 +85465,9 @@
   },
   {
     "cve": "CVE-2023-37582",
-    "desc": "The RocketMQ NameServer component still has a remote command execution vulnerability as the CVE-2023-33246 issue was not completely fixed in version 5.1.1. When NameServer address are leaked on the extranet and lack permission verification, an attacker can exploit this vulnerability by using the update configuration function on the NameServer component to execute commands as the system users that RocketMQ is running as. It is recommended for users to upgrade their NameServer version to 5.1.2 or above for RocketMQ 5.x or 4.9.7 or above for RocketMQ 4.x to prevent these attacks.",
+    "desc": "Apache RocketMQ NameServer 任意文件写入漏洞 CVE-2023-37582",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20RocketMQ%20NameServer%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E5%86%99%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2023-37582.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/network/cves/2023/CVE-2023-37582.yaml",
       "https://github.com/d4n-sec/d4n-sec.github.io",
       "https://github.com/DawnT0wn/Learning-History",
@@ -86949,8 +87024,9 @@
   },
   {
     "cve": "CVE-2023-37941",
-    "desc": "Apache Superset versions \u003c= 2.0.0 utilize Flask with a known default secret key which is used to sign HTTP cookies.\n          These cookies can therefore be forged. If a user is able to login to the site, they can decode the cookie, set their user_id to that\n          of an administrator, and re-sign the cookie. This valid cookie can then be used to login as the targeted user. From there the\n          Superset database is mounted, and credentials are pulled. A dashboard is then created. Lastly a pickled python payload can be\n          set for that dashboard within Superset's database which will trigger the RCE.\n\n          An attempt to clean up ALL of the dashboard key values and reset them to their previous values happens during the cleanup phase.",
+    "desc": "Apache Superset Python Pickle 反序列化导致远程代码执行 CVE-2023-37941",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Apache%20Superset%20Python%20Pickle%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E5%AF%BC%E8%87%B4%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%20CVE-2023-37941.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/39114.txt",
       "http://packetstormsecurity.com/files/175094/Apache-Superset-2.0.0-Remote-Code-Execution.html",
       "https://packetstormsecurity.com/files/175094/Apache-Superset-2.0.0-Remote-Code-Execution.html",
@@ -89977,7 +90053,9 @@
   },
   {
     "cve": "CVE-2023-38633",
+    "desc": "librsvg XInclude 文件包含漏洞 CVE-2023-38633",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%85%B6%E4%BB%96%E6%BC%8F%E6%B4%9E/librsvg%20XInclude%20%E6%96%87%E4%BB%B6%E5%8C%85%E5%90%AB%E6%BC%8F%E6%B4%9E%20CVE-2023-38633.md",
       "https://www.canva.dev/blog/engineering/when-url-parsers-disagree-cve-2023-38633/",
       "http://seclists.org/fulldisclosure/2023/Jul/43",
       "http://seclists.org/fulldisclosure/2023/Jul/43",
@@ -89991,8 +90069,10 @@
   },
   {
     "cve": "CVE-2023-38646",
-    "desc": "Metabase versions before 0.46.6.1 contain a flaw where the secret setup-token\n          is accessible even after the setup process has been completed. With this token\n          a user is able to submit the setup functionality to create a new database.\n          When creating a new database, an H2 database string is created with a TRIGGER\n          that allows for code execution. We use a sample database for our connection\n          string to prevent corrupting real databases.\n\n          Successfully tested against Metabase 0.46.6, 0.44.4, 0.42.1.",
+    "desc": "Metabase validate 远程命令执行漏洞 CVE-2023-38646",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/Metabase/Metabase%20validate%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-38646.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Metabase%20%E6%9C%AA%E6%8E%88%E6%9D%83%20JDBC%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-38646.md",
       "https://github.com/metabase/metabase/issues/32552",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-38646.yaml",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/38963.txt",
@@ -93403,8 +93483,9 @@
   },
   {
     "cve": "CVE-2023-39361",
-    "desc": "Cacti is an open source operational monitoring and fault management framework. Affected versions are subject to a SQL injection discovered in graph_view.php. Since guest users can access graph_view.php without authentication by default, if guest users are being utilized in an enabled state, there could be the potential for significant damage. Attackers may exploit this vulnerability, and there may be possibilities for actions such as the usurpation of administrative privileges or remote code execution. This issue has been addressed in version 1.2.25. Users are advised to upgrade. There are no known workarounds for this vulnerability.",
+    "desc": "Cacti graph_view.php SQL注入导致远程代码执行漏洞 CVE-2023-39361\u0026CVE-2024-31459",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Cacti%20graph_view.php%20SQL%E6%B3%A8%E5%85%A5%E5%AF%BC%E8%87%B4%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-39361\u0026CVE-2024-31459.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-39361.yaml",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/Cacti/cacti/blob/develop/docs/CHANGELOG",
@@ -103542,11 +103623,12 @@
   },
   {
     "cve": "CVE-2023-41892",
-    "desc": "This module exploits Remote Code Execution vulnerability (CVE-2023-41892) in Craft CMS which is a popular\n          content management system. Craft CMS versions between 4.0.0-RC1 - 4.4.14 are  affected by this vulnerability\n          allowing attackers to execute arbitrary code remotely, potentially compromising the security and integrity\n          of the application.\n\n          The vulnerability occurs using a PHP object creation in the `\\craft\\controllers\\ConditionsController` class\n          which allows to run arbitrary PHP code by escalating the object creation calling some methods available in\n          `\\GuzzleHttp\\Psr7\\FnStream`. Using this vulnerability in combination with The Imagick Extension and MSL which\n          stands for Magick Scripting Language, a full RCE can be achieved. MSL is a built-in ImageMagick language that\n          facilitates the reading of images, performance of image processing tasks, and writing of results back\n          to the filesystem. This can be leveraged to create a dummy image containing malicious PHP code using the\n          Imagick constructor class delivering a webshell that can be accessed by the attacker, thereby executing the\n          malicious PHP code and gaining access to the system.\n\n          Because of this, any remote attacker, without authentication, can exploit this vulnerability to gain\n          access to the underlying operating system as the user that the web services are running as (typically www-data).",
+    "desc": "CraftCMS 未授权远程代码执行漏洞 CVE-2023-41892",
     "poc": [
       "https://github.com/craftcms/cms/commit/7359d18d46389ffac86c2af1e0cd59e37c298857",
       "https://github.com/craftcms/cms/commit/a270b928f3d34ad3bd953b81c304424edd57355e",
       "https://github.com/craftcms/cms/commit/c0a37e15cc925c473e60e27fe64054993b867ac1",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/CMS%E6%BC%8F%E6%B4%9E/CraftCMS%20%E6%9C%AA%E6%8E%88%E6%9D%83%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-41892.md",
       "http://packetstormsecurity.com/files/176303/Craft-CMS-4.4.14-Remote-Code-Execution.html",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/39480.txt",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-41892.yaml",
@@ -106454,8 +106536,9 @@
   },
   {
     "cve": "CVE-2023-42793",
-    "desc": "This module exploits an authentication bypass vulnerability to achieve unauthenticated remote code execution\n          against a vulnerable JetBrains TeamCity server. All versions of TeamCity prior to version 2023.05.4 are\n          vulnerable to this issue. The vulnerability was originally discovered by SonarSource.",
+    "desc": "Jetbrains TeamCity 认证绕过导致远程命令执行漏洞 CVE-2023-42793",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Jetbrains%20TeamCity%20%E8%AE%A4%E8%AF%81%E7%BB%95%E8%BF%87%E5%AF%BC%E8%87%B4%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-42793.md",
       "https://www.rapid7.com/blog/post/2023/09/25/etr-cve-2023-42793-critical-authentication-bypass-in-jetbrains-teamcity-ci-cd-servers/",
       "https://www.securityweek.com/recently-patched-teamcity-vulnerability-exploited-to-hack-servers/",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/39082.txt",
@@ -106763,8 +106846,10 @@
   },
   {
     "cve": "CVE-2023-42820",
+    "desc": "JumpServer 随机数种子泄露导致账户劫持漏洞 CVE-2023-42820",
     "poc": [
       "https://github.com/jumpserver/jumpserver/commit/42337f0d00b2a8d45ef063eb5b7deeef81597da5",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/JumpServer%20%E9%9A%8F%E6%9C%BA%E6%95%B0%E7%A7%8D%E5%AD%90%E6%B3%84%E9%9C%B2%E5%AF%BC%E8%87%B4%E8%B4%A6%E6%88%B7%E5%8A%AB%E6%8C%81%E6%BC%8F%E6%B4%9E%20CVE-2023-42820.md",
       "https://github.com/Awrrays/FrameVul",
       "https://github.com/bakery312/Vulhub-Reproduce",
       "https://github.com/C1ph3rX13/CVE-2023-42819",
@@ -112780,8 +112865,10 @@
   },
   {
     "cve": "CVE-2023-4450",
-    "desc": "A vulnerability was found in jeecgboot JimuReport up to 1.6.0. It has been declared as critical. Affected by this vulnerability is an unknown functionality of the component Template Handler. The manipulation leads to injection. The attack can be launched remotely. The exploit has been disclosed to the public and may be used.",
+    "desc": "JimuReport FreeMarker 服务端模板注入命令执行 CVE-2023-4450",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/JimuReport%20FreeMarker%20%E6%9C%8D%E5%8A%A1%E7%AB%AF%E6%A8%A1%E6%9D%BF%E6%B3%A8%E5%85%A5%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%20CVE-2023-4450.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/JeecgBoot%20SSTI%20CVE-2023-4450.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-4450.yaml",
       "https://github.com/bigblackhat/oFx",
       "https://github.com/chennbnbnb/JDoop-release",
@@ -120863,8 +120950,10 @@
   },
   {
     "cve": "CVE-2023-46604",
-    "desc": "This module exploits a deserialization vulnerability in the OpenWire transport unmarshaller in Apache\n          ActiveMQ. Affected versions include 5.18.0 through to 5.18.2, 5.17.0 through to 5.17.5, 5.16.0 through to\n          5.16.6, and all versions before 5.15.16.",
+    "desc": "Apache ActiveMQ OpenWire 协议反序列化命令执行漏洞 CVE-2023-46604",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20ActiveMQ%20OpenWire%20%E5%8D%8F%E8%AE%AE%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-46604.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20ActiveMQ%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-46604.md",
       "https://vulncheck.com/xdb/7adf2c60412f",
       "https://vulncheck.com/xdb/bf84564c744c",
       "https://vulncheck.com/xdb/ac860bc0b755",
@@ -123829,8 +123918,10 @@
   },
   {
     "cve": "CVE-2023-4714",
-    "desc": "A vulnerability was found in PlayTube 3.0.1 and classified as problematic. This issue affects some unknown processing of the component Redirect Handler. The manipulation leads to information disclosure. The attack may be initiated remotely.",
+    "desc": "Milesight Router httpd.log 信息泄漏漏洞 CVE-2023-4714",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/iot/Milesight/Milesight%20Router%20httpd.log%20%E4%BF%A1%E6%81%AF%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E%20CVE-2023-4714.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/Milesight%20Router%20httpd.log%20%E4%BF%A1%E6%81%AF%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E%20CVE-2023-4714.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/39012.txt",
       "http://packetstormsecurity.com/files/174446/PlayTube-3.0.1-Information-Disclosure.html",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-4714.yaml",
@@ -129615,8 +129706,7 @@
       "https://github.com/lili2311/dockerfiles/pull/892",
       "https://github.com/pcaruana/origin/pull/265",
       "https://github.com/whitedragon206/airbyte/pull/216",
-      "https://github.com/advisories/GHSA-qmrr-rfcw-67r3",
-      "https://github.com/cugerQDHJ/cve/blob/main/rce.md"
+      "https://github.com/advisories/GHSA-qmrr-rfcw-67r3"
     ]
   },
   {
@@ -131082,8 +131172,9 @@
   },
   {
     "cve": "CVE-2023-49070",
-    "desc": "This module exploits a Java deserialization vulnerability in Apache\n          OFBiz's unauthenticated XML-RPC endpoint /webtools/control/xmlrpc for\n          versions prior to 17.12.01 using the ROME gadget chain.\n\n          Versions up to 18.12.11 are exploitable utilizing an auth bypass CVE-2023-51467\n          and use the CommonsBeanutils1 gadget chain.\n\n          Verified working on 18.12.09, 17.12.01, and 15.12",
+    "desc": "Apache OfBiz 反序列化命令执行漏洞 CVE-2023-49070",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Apache%20OfBiz%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-49070.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-49070.yaml",
       "https://www.vicarius.io/vsociety/posts/apache-ofbiz-authentication-bypass-vulnerability-cve-2023-49070-and-cve-2023-51467",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/39211.txt",
@@ -131427,8 +131518,9 @@
   },
   {
     "cve": "CVE-2023-49103",
-    "desc": "Docker containers of ownCloud compiled after February 2023, which have version 0.2.0 before 0.2.1 or 0.3.0 before 0.3.1 of the app `graph` installed\n          contain a test file which prints `phpinfo()` to an unauthenticated user. A post file name must be appended to the URL to bypass the login filter.\n          Docker may export sensitive environment variables including ownCloud, DB, redis, SMTP, and S3 credentials, as well as other host information.",
+    "desc": "ownCloud graphapi 信息泄露漏洞 CVE-2023-49103",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/ownCloud%20graphapi%20%E4%BF%A1%E6%81%AF%E6%B3%84%E9%9C%B2%E6%BC%8F%E6%B4%9E%20CVE-2023-49103.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-49103.yaml",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/39185.txt",
       "https://github.com/afonsovitorio/cve_sandbox",
@@ -133527,7 +133619,9 @@
   },
   {
     "cve": "CVE-2023-49442",
+    "desc": "Jeecg jeecgFormDemoController JNDI 代码执行漏洞 CVE-2023-49442",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Jeecg%20jeecgFormDemoController%20JNDI%20%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-49442.md",
       "https://github.com/ahisec/nuclei-tps",
       "https://github.com/Co5mos/nuclei-tps",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
@@ -134201,7 +134295,7 @@
   },
   {
     "cve": "CVE-2023-4966",
-    "desc": "This module scans for a vulnerability that allows a remote, unauthenticated attacker to leak memory for a\n          target Citrix ADC server. The leaked memory is then scanned for session cookies which can be hijacked if found.",
+    "desc": "Citrix NetScaler ADC \u0026 Gateway 信息泄露漏洞 CVE-2023-4966",
     "poc": [
       "https://github.com/Armur-Ai/Pentest-Swarm-AI/commit/7a6628b169eef0961458723d464c556d1ff421a7",
       "https://github.com/bugsyhewitt/hellhound/commit/a44a6ccbf4b5b90f8787548245d777867135abdf",
@@ -134233,6 +134327,7 @@
       "https://github.com/Wyle09/kev-check/commit/51a626ccec6064603d855af5ebe56bacf2da60f7",
       "https://github.com/zarguell/kevrichment/commit/6d61625978a2f4a246ed774354d4a4886e24433d",
       "https://github.com/zarguell/tia-n-list/commit/6d61625978a2f4a246ed774354d4a4886e24433d",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/Citrix%20NetScaler%20ADC%20\u0026%20Gateway%20%E4%BF%A1%E6%81%AF%E6%B3%84%E9%9C%B2%E6%BC%8F%E6%B4%9E%20CVE-2023-4966.md",
       "https://github.com/aleff-github/my-flipper-shits/blob/fbebb9f0e41495646e8f18dd32a2ba92219c8743/README.md",
       "https://github.com/ARPSyndicate/vedas-signatures/blob/5696828cc01170be3e65072c67038360d3c26b70/suricata/2023/CVE-2023-4966.rules",
       "https://github.com/assetnote/exploits/blob/40e2ae7d98f3124c3305d8a1c94f9b8bdfeeb350/citrix/CVE-2023-4966/README.md",
@@ -136115,7 +136210,9 @@
   },
   {
     "cve": "CVE-2023-5002",
+    "desc": "pgAdmin ≤ 7.6 后台远程命令执行漏洞 CVE-2023-5002",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/pgAdmin%20%E2%89%A4%207.6%20%E5%90%8E%E5%8F%B0%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-5002.md",
       "https://github.com/pgadmin-org/pgadmin4/issues/6763",
       "https://github.com/danielpacak/vulnerable-kubernetes-deployments",
       "https://github.com/J1ezds/Vulnerability-Wiki-page",
@@ -136490,8 +136587,9 @@
   },
   {
     "cve": "CVE-2023-50164",
-    "desc": "This module exploits a path traversal in the legacy FileUploadInterceptor of\n          Apache Struts 2 (S2-067 / CVE-2024-53677), an incomplete-fix bypass of S2-066\n          (CVE-2023-50164).\n\n          When an action uses the legacy FileUploadInterceptor, a multipart file field\n          named X exposes the action properties X, XFileName and XContentType, which the\n          parameters interceptor binds via OGNL. By prefixing the file-name override key\n          with the OGNL `top.` expression (e.g. `top.\u003cfield\u003eFileName`), an unauthenticated\n          attacker re-sets the destination file name to a traversal path after the\n          accepted-parameter-name filter has run, so the uploaded temporary file is moved\n          outside the intended upload directory into a web-reachable location, yielding JSP\n          code execution.\n\n          Affects Struts 2.0.0-2.3.37, 2.5.0-2.5.33 and 6.0.0-6.3.0.2 when an action uses\n          the legacy FileUploadInterceptor. Note that upgrading to 6.4.0 alone is NOT\n          sufficient: the action must be migrated to the new Action File Upload mechanism\n          (the legacy interceptor is only removed in 7.0.0).\n\n          The upload endpoint (TARGETURI) and the action file-upload field name\n          (UPLOAD_FIELD) are target-specific and are normally recovered from the target's\n          upload form. The default TRAVERSAL of `../` and web retrieval path land the file\n          in the web root, which matches the vulhub struts2:s2-067 reference application\n          (Struts 2.5.33); deeper deployments may require tuning TRAVERSAL and WEB_PATH.",
+    "desc": "Apache Struts S2-066 远程代码执行漏洞 CVE-2023-50164",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Struts%20S2-066%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2023-50164.md",
       "http://packetstormsecurity.com/files/176157/Struts-S2-066-File-Upload-Remote-Code-Execution.html",
       "http://packetstormsecurity.com/files/176157/Struts-S2-066-File-Upload-Remote-Code-Execution.html",
       "https://github.com/0day404/HV-2024-POC",
@@ -141008,10 +141106,11 @@
   },
   {
     "cve": "CVE-2023-51449",
-    "desc": "Gradio LFI when auth is not enabled, affects versions 4.0 - 4.10, also works against Gradio \u003c 3.33",
+    "desc": "Python Gradio 目录穿越漏洞 CVE-2023-51449",
     "poc": [
       "https://github.com/gradio-app/gradio/commit/1b9d4234d6c25ef250d882c7b90e1f4039ed2d76",
       "https://github.com/gradio-app/gradio/commit/7ba8c5da45b004edd12c0460be9222f5b5f5f055",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E8%AF%AD%E8%A8%80%E6%BC%8F%E6%B4%9E/Python%20Gradio%20%E7%9B%AE%E5%BD%95%E7%A9%BF%E8%B6%8A%E6%BC%8F%E6%B4%9E%20CVE-2023-51449.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-51449.yaml",
       "https://github.com/g1san/Agents-for-Vulnerable-Dockers-and-related-Benchmarks",
       "https://github.com/google/tsunami-security-scanner-plugins",
@@ -141068,8 +141167,9 @@
   },
   {
     "cve": "CVE-2023-51467",
-    "desc": "This module exploits a Java deserialization vulnerability in Apache\n          OFBiz's unauthenticated XML-RPC endpoint /webtools/control/xmlrpc for\n          versions prior to 17.12.01 using the ROME gadget chain.\n\n          Versions up to 18.12.11 are exploitable utilizing an auth bypass CVE-2023-51467\n          and use the CommonsBeanutils1 gadget chain.\n\n          Verified working on 18.12.09, 17.12.01, and 15.12",
+    "desc": "Apache OfBiz 鉴权绕过导致命令执行 CVE-2023-51467",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Apache%20OfBiz%20%E9%89%B4%E6%9D%83%E7%BB%95%E8%BF%87%E5%AF%BC%E8%87%B4%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%20CVE-2023-51467.md",
       "https://www.vicarius.io/vsociety/posts/apache-ofbiz-authentication-bypass-vulnerability-cve-2023-49070-and-cve-2023-51467",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-51467.yaml",
       "https://github.com/0day404/HV-2024-POC",
@@ -150118,7 +150218,6 @@
     "cve": "CVE-2023-54400",
     "poc": [
       "https://www.vulncheck.com/advisories/fumeng-cloud-sql-injection-via-ajaxmethod-ashx-getempbyname",
-      "https://github.com/emadshanab/goby-poc/blob/main/fumengyun%20%20AjaxMethod.ashx%20SQL%20injection.json",
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/vulnerabilities/other/voyager-lfi.yaml"
     ]
   },
@@ -152028,8 +152127,7 @@
       "https://github.com/temporalio/github-repo-notion-sync/pull/11",
       "https://github.com/VSCodeConfigHelper/v4/pull/45",
       "https://github.com/Zosgit/WMS-system/pull/1",
-      "https://github.com/advisories/GHSA-229m-w66g-mjph",
-      "https://github.com/Chef003/cve/blob/main/rce.md"
+      "https://github.com/advisories/GHSA-229m-w66g-mjph"
     ]
   },
   {

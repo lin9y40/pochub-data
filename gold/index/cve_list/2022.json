@@ -12,7 +12,11 @@
   },
   {
     "cve": "CNVD-2022-10270",
-    "desc": "Sunlogin Sunflower Simplified (aka Sunflower Simple and Personal) 1.0.1.43315 is vulnerable to a path traversal issue. A remote and unauthenticated attacker can execute arbitrary programs on the victim host by sending a crafted HTTP request, as demonstrated by /check?cmd=ping../ followed by the pathname of the powershell.exe program.",
+    "desc": "向日葵 check 远程命令执行漏洞 CNVD-2022-10270",
+    "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/serverapp/%E5%90%91%E6%97%A5%E8%91%B5/%E5%90%91%E6%97%A5%E8%91%B5%20check%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2022-10270.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/%E5%90%91%E6%97%A5%E8%91%B5%20check%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2022-10270.md"
+    ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2022/CVE-2022-48323.yaml"
     ],
@@ -35,7 +39,10 @@
   },
   {
     "cve": "CNVD-2022-42853",
-    "desc": "ZenTao CMS contains a SQL injection vulnerability. An attacker can possibly obtain sensitive information from a database, modify data, and execute unauthorized administrative operations in the context of the affected site.",
+    "desc": "禅道 v16.5 前台 SQL 注入 CNVD-2022-42853",
+    "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/%E7%A6%85%E9%81%93%20v16.5%20%E5%89%8D%E5%8F%B0%20SQL%20%E6%B3%A8%E5%85%A5%20CNVD-2022-42853.md"
+    ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cnvd/2022/CNVD-2022-42853.yaml"
     ],
@@ -52,6 +59,13 @@
     ]
   },
   {
+    "cve": "CNVD-2022-44615",
+    "desc": "Vite 开发服务器任意文件读取漏洞 CNVD-2022-44615",
+    "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Vite%20%E5%BC%80%E5%8F%91%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CNVD-2022-44615.md"
+    ]
+  },
+  {
     "cve": "CNVD-2022-60632",
     "collections": [
       "https://github.com/XiaomingX/data-cve-poc/blob/c62c25f0cb33a77767316a959df20a05cad620fe/frog-poc/CNVD/2022/CNVD-2022-60632.yaml",
@@ -60,7 +74,10 @@
   },
   {
     "cve": "CNVD-2022-86535",
-    "desc": "ThinkPHP has a command execution vulnerability because the multi-language function is enabled and the parameter passing of parameter lang is not strictly filtered. Attackers can use this vulnerability to execute commands.",
+    "desc": "ThinkPHP 命令执行漏洞 CNVD-2022-86535",
+    "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/ThinkPHP%20%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2022-86535.md"
+    ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cnvd/2022/CNVD-2022-86535.yaml"
     ]
@@ -3128,8 +3145,9 @@
   },
   {
     "cve": "CVE-2022-0492",
-    "desc": "This exploit module takes advantage of a Docker image which has either the privileged flag, or SYS_ADMIN Linux capability.\n          If the host kernel is vulnerable, its possible to escape the Docker image and achieve root on the host operating system.\n\n          A vulnerability was found in the Linux kernel's cgroup_release_agent_write in the kernel/cgroup/cgroup-v1.c function.\n          This flaw, under certain circumstances, allows the use of the cgroups v1 release_agent feature to escalate privileges\n          and bypass the namespace isolation unexpectedly.\n\n          More simply put, cgroups v1 has a feature called release_agent that runs a program when a process in the cgroup terminates.\n          If notify_on_release is enabled, the kernel runs the release_agent binary as root. By editing the release_agent file,\n          an attacker can execute their own binary with elevated privileges, taking control of the system. However, the release_agent\n          file is owned by root, so only a user with root access can modify it.",
+    "desc": "Linux 内核 cgroup v1 逻辑错误导致容器逃逸 CVE-2022-0492",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%BA%91%E5%AE%89%E5%85%A8%E6%BC%8F%E6%B4%9E/Linux%20%E5%86%85%E6%A0%B8%20cgroup%20v1%20%E9%80%BB%E8%BE%91%E9%94%99%E8%AF%AF%E5%AF%BC%E8%87%B4%E5%AE%B9%E5%99%A8%E9%80%83%E9%80%B8%20CVE-2022-0492.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/39184.txt",
       "https://git.kernel.org/pub/scm/linux/kernel/git/torvalds/linux.git/commit/?id=0b29669c065f60501e7289e1950fa2a618962358",
       "http://packetstormsecurity.com/files/167386/Kernel-Live-Patch-Security-Notice-LSN-0086-1.html",
@@ -3633,8 +3651,10 @@
   },
   {
     "cve": "CVE-2022-0543",
-    "desc": "This module exploits CVE-2022-0543, a Lua-based Redis sandbox escape. The\n          vulnerability was introduced by Debian and Ubuntu Redis packages that\n          insufficiently sanitized the Lua environment. The maintainers failed to\n          disable the package interface, allowing attackers to load arbitrary libraries.\n\n          On a typical `redis` deployment (not docker), this module achieves execution\n          as the `redis` user. Debian/Ubuntu packages run Redis using systemd with the\n          \"MemoryDenyWriteExecute\" permission, which limits some of what an attacker can\n          do. For example, staged meterpreter will fail when attempting to use mprotect.\n          As such, stageless meterpreter is the preferred payload.\n\n          Redis can be configured with authentication or not. This module will work with\n          either configuration (provided you provide the correct authentication details).\n          This vulnerability could theoretically be exploited across a few architectures:\n          i386, arm, ppc, etc. However, the module only supports x86_64, which is likely\n          to be the most popular version.",
+    "desc": "Redis Lua 沙箱绕过 远程命令执行 CVE-2022-0543",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/serverapp/Redis/Redis%20Lua%20%E6%B2%99%E7%AE%B1%E7%BB%95%E8%BF%87%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%20CVE-2022-0543.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%BC%8F%E6%B4%9E/Redis%20Lua%20%E6%B2%99%E7%9B%92%E7%BB%95%E8%BF%87%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%20CVE-2022-0543.md",
       "https://www.ubercomp.com/posts/2022-01-20_redis_on_debian_rce",
       "http://packetstormsecurity.com/files/166885/Redis-Lua-Sandbox-Escape.html",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/network/cves/2022/CVE-2022-0543.yaml",
@@ -6085,9 +6105,11 @@
   },
   {
     "cve": "CVE-2022-0824",
-    "desc": "In Webmin version 1.984, any authenticated low privilege user without access rights to\n          the File Manager module could interact with file manager functionalities such as downloading files from remote URLs and\n          changing file permissions. It is possible to achieve Remote Code Execution via a crafted .cgi file by chaining those\n          functionalities in the file manager.",
+    "desc": "Webmin update.cgi 后台远程命令执行漏洞 CVE-2022-0824",
     "poc": [
       "https://github.com/webmin/webmin/commit/39ea464f0c40b325decd6a5bfb7833fa4a142e38",
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/Webmin/Webmin%20update.cgi%20%E5%90%8E%E5%8F%B0%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-0824.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Webmin%20update.cgi%20%E5%90%8E%E5%8F%B0%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-0824.md",
       "http://packetstormsecurity.com/files/169700/Webmin-1.984-File-Manager-Remote-Code-Execution.html",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/38052.txt",
       "https://huntr.dev/bounties/d0049a96-de90-4b1a-9111-94de1044f295",
@@ -6332,8 +6354,10 @@
   },
   {
     "cve": "CVE-2022-0847",
-    "desc": "This exploit targets a vulnerability in the Linux kernel since 5.8, that allows\n          writing of read only or immutable memory.\n\n          The vulnerability was fixed in Linux 5.16.11, 5.15.25 and 5.10.102.\n          The module exploits this vulnerability by overwriting a suid binary with the\n          payload, executing it, and then writing the original data back.\n\n          There are two major limitations of this exploit: the offset cannot be on a page\n          boundary (it needs to write one byte before the offset to add a reference to\n          this page to the pipe), and the write cannot cross a page boundary.\n          This means the payload must be less than the page size (4096 bytes).",
+    "desc": "Linux DirtyPipe权限提升漏洞 CVE-2022-0847",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/system/Linux/Linux%20DirtyPipe%E6%9D%83%E9%99%90%E6%8F%90%E5%8D%87%E6%BC%8F%E6%B4%9E%20CVE-2022-0847.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E6%BC%8F%E6%B4%9E/Linux%20DirtyPipe%20%E6%9D%83%E9%99%90%E6%8F%90%E5%8D%87%E6%BC%8F%E6%B4%9E%20CVE-2022-0847.md",
       "http://packetstormsecurity.com/files/166230/Dirty-Pipe-SUID-Binary-Hijack-Privilege-Escalation.html",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/37461.txt",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/37460.txt",
@@ -9197,8 +9221,10 @@
   },
   {
     "cve": "CVE-2022-1119",
-    "desc": "WordPress Simple File List before 3.2.8 is vulnerable to local file inclusion via the eeFile parameter in the ~/includes/ee-downloader.php due to missing controls which make it possible for unauthenticated attackers retrieve arbitrary files.",
+    "desc": "WordPress Simple File List ee-downloader.php 任意文件读取漏洞 CVE-2022-1119",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/serverapp/WordPress/WordPress%20Simple%20File%20List%20ee-downloader.php%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2022-1119.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/CMS%E6%BC%8F%E6%B4%9E/WordPress%20Simple%20File%20List%20ee-downloader.php%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2022-1119.md",
       "https://docs.google.com/document/d/1qIZXTzEpI4tO6832vk1KfsSAroT0FY2l--THlhJ8z3c/edit",
       "https://wpscan.com/vulnerability/075a3cc5-1970-4b64-a16f-3ec97e22b606",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-1119.yaml",
@@ -11104,8 +11130,10 @@
   },
   {
     "cve": "CVE-2022-1388",
-    "desc": "This module exploits an authentication bypass vulnerability\n          in the F5 BIG-IP iControl REST service to gain access to the\n          admin account, which is capable of executing commands\n          through the /mgmt/tm/util/bash endpoint.\n\n          Successful exploitation results in remote code execution\n          as the root user.",
+    "desc": "F5 BIG-IP iControl REST身份认证绕过漏洞 CVE-2022-1388",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/F5-BIG-IP/F5%20BIG-IP%20iControl%20REST%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2022-1388.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/F5%20BIG-IP%20iControl%20REST%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2022-1388.md",
       "http://packetstormsecurity.com/files/167150/F5-BIG-IP-iControl-Remote-Code-Execution.html",
       "https://www.secpod.com/blog/critical-f5-big-ip-remote-code-execution-vulnerability-patch-now/",
       "http://packetstormsecurity.com/files/167007/F5-BIG-IP-Remote-Code-Execution.html",
@@ -20872,8 +20900,10 @@
   },
   {
     "cve": "CVE-2022-21371",
-    "desc": "An easily exploitable local file inclusion vulnerability allows unauthenticated attackers with network access via HTTP to compromise Oracle WebLogic Server. Supported versions that are affected are 12.1.3.0.0, 12.2.1.3.0, 12.2.1.4.0 and 14.1.1.0.0. Successful attacks of this vulnerability can result in unauthorized and sometimes complete access to critical data.",
+    "desc": "WebLogic Local File Inclusion 本地文件包含漏洞 CVE-2022-21371",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Weblogic/WebLogic%20Local%20File%20Inclusion%20%E6%9C%AC%E5%9C%B0%E6%96%87%E4%BB%B6%E5%8C%85%E5%90%AB%E6%BC%8F%E6%B4%9E%20CVE-2022-21371.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/WebLogic%20Local%20File%20Inclusion%20%E6%9C%AC%E5%9C%B0%E6%96%87%E4%BB%B6%E5%8C%85%E5%90%AB%E6%BC%8F%E6%B4%9E%20CVE-2022-21371.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/37286.txt",
       "http://packetstormsecurity.com/files/165736/Oracle-WebLogic-Server-14.1.1.0.0-Local-File-Inclusion.html",
       "https://www.oracle.com/security-alerts/cpujan2022.html",
@@ -26789,9 +26819,10 @@
   },
   {
     "cve": "CVE-2022-21661",
-    "desc": "WordPress before 5.8.3 is susceptible to SQL injection through multiple plugins or themes due to improper sanitization in WP_Query, An attacker can potentially obtain sensitive information, modify data, and/or execute unauthorized administrative operations in the context of the affected site.",
+    "desc": "WordPress WP_Query SQL 注入漏洞 CVE-2022-21661",
     "poc": [
       "https://github.com/WordPress/wordpress-develop/commit/17efac8c8ec64555eff5cf51a3eff81e06317214",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/CMS%E6%BC%8F%E6%B4%9E/WordPress%20WP_Query%20SQL%20%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2022-21661.md",
       "https://www.exploit-db.com/exploits/50663",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-21661.yaml",
       "http://packetstormsecurity.com/files/165540/WordPress-Core-5.8.2-SQL-Injection.html",
@@ -28071,8 +28102,10 @@
   },
   {
     "cve": "CVE-2022-21882",
-    "desc": "A vulnerability exists within win32k that can be leveraged by an attacker to escalate privileges to those of\n            NT AUTHORITY\\SYSTEM. The flaw exists in how the WndExtra field of a window can be manipulated into being\n            treated as an offset despite being populated by an attacker-controlled value. This can be leveraged to\n            achieve an out of bounds write operation, eventually leading to privilege escalation.\n\n            This flaw was originally identified as CVE-2021-1732 and was patched by Microsoft on February 9th, 2021.\n            In early 2022, a technique to bypass the patch was identified and assigned CVE-2022-21882. The root cause is\n            is the same for both vulnerabilities. This exploit combines the patch bypass with the original exploit to\n            function on a wider range of Windows 10 targets.",
+    "desc": "Windows Win32k 内核提权漏洞 CVE-2022-21882",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/system/Windows/Windows%20Win32k%20%E5%86%85%E6%A0%B8%E6%8F%90%E6%9D%83%E6%BC%8F%E6%B4%9E%20CVE-2022-21882.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E6%BC%8F%E6%B4%9E/Windows%20Win32k%20%E5%86%85%E6%A0%B8%E6%8F%90%E6%9D%83%E6%BC%8F%E6%B4%9E%20CVE-2022-21882.md",
       "http://packetstormsecurity.com/files/166169/Win32k-ConsoleControl-Offset-Confusion-Privilege-Escalation.html",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/37433.txt",
       "http://packetstormsecurity.com/files/166169/Win32k-ConsoleControl-Offset-Confusion-Privilege-Escalation.html",
@@ -32244,8 +32277,10 @@
   },
   {
     "cve": "CVE-2022-22947",
-    "desc": "This module exploits an unauthenticated remote code execution vulnerability in Spring Cloud Gateway\n          versions = 3.1.0 and 3.0.0 to 3.0.6. The vulnerability can be exploited when the Gateway Actuator\n          endpoint is enabled, exposed and unsecured. An unauthenticated attacker can use SpEL\n          expressions to execute code and take control of the victim machine.",
+    "desc": "Spring Cloud Gateway表达式注入 远程命令执行漏洞 CVE-2022-22947",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/frame/SpringBoot/Spring%20Cloud%20Gateway%E8%A1%A8%E8%BE%BE%E5%BC%8F%E6%B3%A8%E5%85%A5%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-22947.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Spring%20Cloud%20Gateway%20Actuator%20API%20SpEL%E8%A1%A8%E8%BE%BE%E5%BC%8F%E6%B3%A8%E5%85%A5%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%20CVE-2022-22947.md",
       "https://www.oracle.com/security-alerts/cpuapr2022.html",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/37446.txt",
       "http://packetstormsecurity.com/files/168742/Spring-Cloud-Gateway-3.1.0-Remote-Code-Execution.html",
@@ -32572,8 +32607,10 @@
   },
   {
     "cve": "CVE-2022-22954",
-    "desc": "This module exploits CVE-2022-22954, an unauthenticated server-side\n          template injection (SSTI) in VMware Workspace ONE Access, to execute\n          shell commands as the \"horizon\" user.",
+    "desc": "VMware Workspace ONE Access SSTI漏洞 CVE-2022-22954",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/serverapp/VMware/VMware%20Workspace%20ONE%20Access%20SSTI%E6%BC%8F%E6%B4%9E%20CVE-2022-22954.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/VMware%20Workspace%20ONE%20Access%20SSTI%E6%BC%8F%E6%B4%9E%20CVE-2022-22954.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-22954.yaml",
       "http://packetstormsecurity.com/files/166935/VMware-Workspace-ONE-Access-Template-Injection-Command-Execution.html",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/37684.txt",
@@ -32803,8 +32840,9 @@
   },
   {
     "cve": "CVE-2022-22963",
-    "desc": "Spring Cloud Function versions prior to 3.1.7 and 3.2.3 are vulnerable to remote code execution due to using\n          an unsafe evaluation context with user-provided queries. By crafting a request to the application and setting\n          the spring.cloud.function.routing-expression header, an unauthenticated attacker can gain remote code\n          execution. Both patched and unpatched servers will respond with a 500 server error and a JSON encoded message.",
+    "desc": "Spring Cloud Function SpEL表达式命令注入 CVE-2022-22963",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Spring%20Cloud%20Function%20SpEL%E8%A1%A8%E8%BE%BE%E5%BC%8F%E5%91%BD%E4%BB%A4%E6%B3%A8%E5%85%A5%20CVE-2022-22963.md",
       "https://www.oracle.com/security-alerts/cpuapr2022.html",
       "https://www.exploit-db.com/exploits/51577",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/37565.txt",
@@ -33016,8 +33054,9 @@
   },
   {
     "cve": "CVE-2022-22965",
-    "desc": "Spring Framework versions 5.3.0 to 5.3.17, 5.2.0 to 5.2.19, and older versions when running on JDK 9 or above\n          and specifically packaged as a traditional WAR and deployed in a standalone Tomcat instance are vulnerable\n          to remote code execution due to an unsafe data binding used to populate an object from request parameters\n          to set a Tomcat specific ClassLoader. By crafting a request to the application and referencing the\n          org.apache.catalina.valves.AccessLogValve class through the classLoader with parameters such as the following:\n          class.module.classLoader.resources.context.parent.pipeline.first.suffix=.jsp, an unauthenticated attacker can\n          gain remote code execution.",
+    "desc": "Spring Data Binding与JDK 9+导致的远程代码执行漏洞 CVE-2022-22965",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Spring%20Data%20Binding%E4%B8%8EJDK%209+%E5%AF%BC%E8%87%B4%E7%9A%84%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-22965.md",
       "https://www.oracle.com/security-alerts/cpuapr2022.html",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/37692.txt",
       "http://packetstormsecurity.com/files/166713/Spring4Shell-Code-Execution.html",
@@ -33691,7 +33730,9 @@
   },
   {
     "cve": "CVE-2022-22978",
+    "desc": "VMware Spring Security 身份认证绕过漏洞 CVE-2022-22978",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/VMware%20Spring%20Security%20%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2022-22978.md",
       "https://www.oracle.com/security-alerts/cpujul2022.html",
       "https://github.com/0day404/vulnerability-poc",
       "https://github.com/aeifkz/CVE-2022-22978",
@@ -34640,8 +34681,10 @@
   },
   {
     "cve": "CVE-2022-23131",
-    "desc": "When SAML SSO authentication is enabled (non-default), session data can be modified by a malicious actor because a user login stored in the session was not verified.",
+    "desc": "Zabbix SAML身份绕过漏洞 CVE-2022-23131",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Zabbix/Zabbix%20SAML%E8%BA%AB%E4%BB%BD%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2022-23131.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Zabbix%20SAML%E8%BA%AB%E4%BB%BD%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2022-23131.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-23131.yaml",
       "https://github.com/0day404/vulnerability-poc",
       "https://github.com/0tt7/CVE-2022-23131",
@@ -34879,8 +34922,10 @@
   },
   {
     "cve": "CVE-2022-23178",
-    "desc": "An issue was discovered on Crestron HD-MD4X2-4K-E 1.0.0.2159 devices. When the administrative web interface of the HDMI switcher is accessed unauthenticated, user credentials are disclosed that are valid to authenticate to the web interface. Specifically, aj.html sends a JSON document with uname and upassword fields.",
+    "desc": "Crestron aj.html 账号密码泄漏漏洞 CVE-2022-23178",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/iot/Crestron/Crestron%20aj.html%20%E8%B4%A6%E5%8F%B7%E5%AF%86%E7%A0%81%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E%20CVE-2022-23178.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/Crestron%20aj.html%20%E8%B4%A6%E5%8F%B7%E5%AF%86%E7%A0%81%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E%20CVE-2022-23178.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/37248.txt",
       "https://www.exploit-db.com/exploits/50675",
       "https://www.redteam-pentesting.de/advisories/rt-sa-2021-009",
@@ -35009,7 +35054,7 @@
   },
   {
     "cve": "CVE-2022-23221",
-    "desc": "H2 Database from 1.4.198 up to (but not including) 2.1.210 is affected by a pre-authentication remote code execution in the web console. The 1.4.198 fix for CVE-2018-10054 appends FORBID_CREATION=TRUE to the JDBC URL, but it can be bypassed by ending the URL with a backslash. Combined with a JDBC URL that defines an INIT trigger running a JavaScript block, an unauthenticated attacker who can reach the console runs arbitrary OS commands; the command output is reflected in the error response.",
+    "desc": "H2 Database Web Console 未授权 JDBC 攻击导致远程代码执行 CVE-2022-23221",
     "poc": [
       "https://github.com/agp-hailmary/sonatype-agp-demo2/commit/5512df4de67c1c35e0fc6b41dace0994261679e9",
       "https://github.com/agp-hailmary/sonatype-agp-demo3/commit/5512df4de67c1c35e0fc6b41dace0994261679e9",
@@ -35043,6 +35088,7 @@
       "https://github.com/yacine-maghezzi-sonarsource/JmonitoringAppSC/commit/823b4d59343e85ba1f9a87c3b92f9f842bb553a2",
       "https://github.com/0x727/FingerprintHub/blob/8e277bd1ba6d615594186613369b71179bef3beb/plugins/h2database/h2/CVE-2022-23221.yaml",
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2022/CVE-2022-23221.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%BC%8F%E6%B4%9E/H2%20Database%20Web%20Console%20%E6%9C%AA%E6%8E%88%E6%9D%83%20JDBC%20%E6%94%BB%E5%87%BB%E5%AF%BC%E8%87%B4%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%20CVE-2022-23221.md",
       "https://github.com/apache/skywalking/blob/3d54482514094ba401bd8f020b6f4326cb99eac6/docs/en/changes/changes-9.0.0.md",
       "https://github.com/Ares-X/VulWiki/blob/cad67c2dfd4e2fa5740e45b7ec9620847f48f4f8/Web安全/数据库/H2 Database/H2-Database-Web-Console-未授权-JDBC-攻击导致远程代码执行-CVE-2022-23221.md",
       "https://github.com/canonical/ubuntu-security-notices/blob/27173ee9e449d1078b42f40a1bcc104ad72b050a/osv/cve/2022/UBUNTU-CVE-2022-23221.json",
@@ -35153,7 +35199,10 @@
   },
   {
     "cve": "CVE-2022-23222",
+    "desc": "Linux eBPF权限提升漏洞 CVE-2022-23222",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/system/Linux/Linux%20eBPF%E6%9D%83%E9%99%90%E6%8F%90%E5%8D%87%E6%BC%8F%E6%B4%9E%20CVE-2022-23222.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E6%BC%8F%E6%B4%9E/Linux%20eBPF%20%E6%9D%83%E9%99%90%E6%8F%90%E5%8D%87%E6%BC%8F%E6%B4%9E%20CVE-2022-23222.md",
       "https://github.com/0day404/vulnerability-poc",
       "https://github.com/0xMarcio/pocindex",
       "https://github.com/0xsmirk/vehicle-kernel-exploit",
@@ -38605,8 +38654,10 @@
   },
   {
     "cve": "CVE-2022-23854",
-    "desc": "AVEVA InTouch Access Anywhere Secure Gateway is vulnerable to local file inclusion.",
+    "desc": "AVEVA InTouch安全网关 AccessAnywhere 任意文件读取漏洞 CVE-2022-23854",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/AVEVA/AVEVA%20InTouch%E5%AE%89%E5%85%A8%E7%BD%91%E5%85%B3%20AccessAnywhere%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2022-23854.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/AVEVA%20InTouch%E5%AE%89%E5%85%A8%E7%BD%91%E5%85%B3%20AccessAnywhere%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2022-23854.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/38061.txt",
       "https://crisec.de/advisory-aveva-intouch-access-anywhere-secure-gateway-path-traversal",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/37950.txt",
@@ -40003,8 +40054,9 @@
   },
   {
     "cve": "CVE-2022-24124",
-    "desc": "Casdoor version 1.13.0 suffers from a remote unauthenticated SQL injection vulnerability via the query API in Casdoor before 1.13.1 related to the field and value parameters, as demonstrated by api/get-organizations.",
+    "desc": "Casdoor get-organizations SQL注入漏洞 CVE-2022-24124",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/Casbin/Casdoor%20get-organizations%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2022-24124.md",
       "https://github.com/casdoor/casdoor/issues/439",
       "https://www.exploit-db.com/exploits/50792",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-24124.yaml",
@@ -40169,8 +40221,10 @@
   },
   {
     "cve": "CVE-2022-2414",
-    "desc": "Access to external entities when parsing XML documents can lead to XML external entity (XXE) attacks. This flaw allows a remote attacker to potentially retrieve the content of arbitrary files by sending specially crafted HTTP requests.",
+    "desc": "Dogtag PKI XML实体注入漏洞 CVE-2022-2414",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/Dogtag/Dogtag%20PKI%20XML%E5%AE%9E%E4%BD%93%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2022-2414.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Dogtag%20PKI%20XML%E5%AE%9E%E4%BD%93%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2022-2414.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-2414.yaml",
       "https://github.com/dogtagpki/pki/pull/4021",
       "https://github.com/0day404/vulnerability-poc",
@@ -42921,8 +42975,11 @@
   },
   {
     "cve": "CVE-2022-24706",
-    "desc": "In Apache CouchDB prior to 3.2.2, an attacker can access an improperly secured default installation without\n          authenticating and gain admin privileges.",
+    "desc": "Apache CouchDB epmd 远程命令执行漏洞 CVE-2022-24706",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Apache/Apache%20CouchDB%20epmd%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-24706.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%BC%8F%E6%B4%9E/Apache%20CouchDB%20epmd%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-24706.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%BC%8F%E6%B4%9E/Apache%20CouchDB%20%E5%88%86%E5%B8%83%E5%BC%8F%E5%8D%8F%E8%AE%AE%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%20CVE-2022-24706.md",
       "https://www.exploit-db.com/exploits/50914",
       "http://packetstormsecurity.com/files/167032/Apache-CouchDB-3.2.1-Remote-Code-Execution.html",
       "https://medium.com/@_sadshade/couchdb-erlang-and-cookies-rce-on-default-settings-b1e9173a4bcd",
@@ -44142,9 +44199,10 @@
   },
   {
     "cve": "CVE-2022-24816",
-    "desc": "Programs run on GeoServer before 1.2.2 which use jt-jiffle and allow Jiffle script to be provided via network request are susceptible to remote code execution. The Jiffle script is compiled into Java code via Janino, and executed. In particular, this affects downstream GeoServer 1.1.22.",
+    "desc": "GeoServer JAI-EXT 导致远程代码注入漏洞 CVE-2022-24816 CVE-2023-35042",
     "poc": [
       "https://github.com/geosolutions-it/jai-ext/commit/cb1d6565d38954676b0a366da4f965fef38da1cb",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/GeoServer%20JAI-EXT%20%E5%AF%BC%E8%87%B4%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2022-24816%20CVE-2023-35042.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-24816.yaml",
       "https://github.com/ARPSyndicate/kenzer-templates",
       "https://github.com/c1ph3rbyt3/CVE-2022-24816",
@@ -45461,8 +45519,10 @@
   },
   {
     "cve": "CVE-2022-24989",
-    "desc": "This module exploits an unauthenticated remote code execution vulnerability in TerraMaster TOS 4.2.29\n          and lower by chaining two existing vulnerabilities, CVE-2022-24990 \"Leaking sensitive information\"\n          and CVE-2022-24989, \"Authenticated remote code execution\".\n          Exploiting vulnerable endpoint `api.php?mobile/webNasIPS` leaking sensitive information such as admin password\n          hash and mac address, the attacker can achieve unauthenticated access and use another vulnerable endpoint\n          `api.php?mobile/createRaid` with POST parameters `raidtype` and `diskstring` to execute remote code as root\n          on TerraMaster NAS devices.",
+    "desc": "TerraMaster TOS createRaid 远程命令执行漏洞 CVE-2022-24989",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/TerraMaster/TerraMaster%20TOS%20createRaid%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-24989.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/TerraMaster%20TOS%20createRaid%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-24989.md",
       "https://packetstormsecurity.com/files/172904",
       "https://octagon.net/blog/2022/03/07/cve-2022-24990-terrmaster-tos-unauthenticated-remote-command-execution-via-php-object-instantiation",
       "https://attackerkb.com/topics/h8YKVKx21t/cve-2022-24990",
@@ -45492,8 +45552,10 @@
   },
   {
     "cve": "CVE-2022-24990",
-    "desc": "This module exploits an unauthenticated remote code execution vulnerability in TerraMaster TOS 4.2.29\n          and lower by chaining two existing vulnerabilities, CVE-2022-24990 \"Leaking sensitive information\"\n          and CVE-2022-24989, \"Authenticated remote code execution\".\n          Exploiting vulnerable endpoint `api.php?mobile/webNasIPS` leaking sensitive information such as admin password\n          hash and mac address, the attacker can achieve unauthenticated access and use another vulnerable endpoint\n          `api.php?mobile/createRaid` with POST parameters `raidtype` and `diskstring` to execute remote code as root\n          on TerraMaster NAS devices.",
+    "desc": "TerraMaster TOS 信息泄漏漏洞 CVE-2022-24990",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/TerraMaster/TerraMaster%20TOS%20%E4%BF%A1%E6%81%AF%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E%20CVE-2022-24990.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/TerraMaster%20TOS%20%E4%BF%A1%E6%81%AF%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E%20CVE-2022-24990.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-24990.yaml",
       "http://packetstormsecurity.com/files/172904/TerraMaster-TOS-4.2.29-Remote-Code-Execution.html",
       "https://octagon.net/blog/2022/03/07/cve-2022-24990-terrmaster-tos-unauthenticated-remote-command-execution-via-php-object-instantiation",
@@ -46043,7 +46105,10 @@
   },
   {
     "cve": "CVE-2022-25084",
+    "desc": "TOTOLink 多个设备 download.cgi 远程命令执行漏洞 CVE-2022-25084",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/iot/TOTOLink/TOTOLink%20%E5%A4%9A%E4%B8%AA%E8%AE%BE%E5%A4%87%20download.cgi%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-25084.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/TOTOLink%20%E5%A4%9A%E4%B8%AA%E8%AE%BE%E5%A4%87%20download.cgi%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-25084.md",
       "https://github.com/0day404/vulnerability-poc",
       "https://github.com/ArrestX/--POC",
       "https://github.com/AzhariRamadhan/CVE-tplink-cp210-Command-Injection",
@@ -48608,8 +48673,10 @@
   },
   {
     "cve": "CVE-2022-25568",
-    "desc": "MotionEye v0.42.1 and below allows attackers to access sensitive information via a GET request to /config/list. To exploit this vulnerability, a regular user password must be unconfigured.",
+    "desc": "MotionEye 视频监控组件 list 信息泄漏洞 CVE-2022-25568",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/frame/MotionEye/MotionEye%20%E8%A7%86%E9%A2%91%E7%9B%91%E6%8E%A7%E7%BB%84%E4%BB%B6%20list%20%E4%BF%A1%E6%81%AF%E6%B3%84%E6%BC%8F%E6%B4%9E%20CVE-2022-25568.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/MotionEye%20%E8%A7%86%E9%A2%91%E7%9B%91%E6%8E%A7%E7%BB%84%E4%BB%B6%20list%20%E4%BF%A1%E6%81%AF%E6%B3%84%E6%BC%8F%E6%B4%9E%20CVE-2022-25568.md",
       "https://github.com/ccrisan/motioneye/issues/2292",
       "https://www.pizzapower.me/2022/02/17/motioneye-config-info-disclosure/",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-25568.yaml",
@@ -50166,9 +50233,11 @@
   },
   {
     "cve": "CVE-2022-25845",
+    "desc": "Fastjson 远程代码执行漏洞 CVE-2022-25845",
     "poc": [
       "https://github.com/alibaba/fastjson/commit/35db4adad70c32089542f23c272def1ad920a60d",
       "https://github.com/alibaba/fastjson/commit/8f3410f81cbd437f7c459f8868445d50ad301f15",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Fastjson%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-25845.md",
       "https://snyk.io/vuln/SNYK-JAVA-COMALIBABA-2859222",
       "https://www.ddosi.org/fastjson-poc/",
       "https://www.oracle.com/security-alerts/cpujul2022.html",
@@ -51690,7 +51759,9 @@
   },
   {
     "cve": "CVE-2022-26133",
+    "desc": "Atlassian Bitbucket Data Center 远程代码执行漏洞 CVE-2022-26133",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Atlassian%20Bitbucket%20Data%20Center%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-26133.md",
       "https://github.com/0xAbbarhSF/CVE-2022-26133",
       "https://github.com/0xStarFord/CVE-2022-26133",
       "https://github.com/abbarhissarh/CVE-2022-26133",
@@ -51729,8 +51800,10 @@
   },
   {
     "cve": "CVE-2022-26134",
-    "desc": "This module exploits an OGNL injection in Atlassian Confluence servers. A specially crafted URI can be used to\n          evaluate an OGNL expression resulting in OS command execution.",
+    "desc": "Atlassian Confluence OGNL注入漏洞 CVE-2022-26134",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/AtlassianConfluence/Atlassian%20Confluence%20OGNL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2022-26134.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Atlassian%20Confluence%20OGNL%E8%A1%A8%E8%BE%BE%E5%BC%8F%E6%B3%A8%E5%85%A5%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-26134.md",
       "https://vulncheck.com/xdb/4a62fb975d25",
       "https://vulncheck.com/xdb/d0540ce1cb8d",
       "https://vulncheck.com/xdb/eda8223e977d",
@@ -52114,7 +52187,9 @@
   },
   {
     "cve": "CVE-2022-26135",
+    "desc": "Atlassian Jira Mobile Plugin SSRF漏洞 CVE-2022-26135",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Atlassian%20Jira%20Mobile%20Plugin%20SSRF%E6%BC%8F%E6%B4%9E%20CVE-2022-26135.md",
       "https://github.com/andraxsnakesecurity/CVE-PoC-in-GitHub",
       "https://github.com/assetnote/jira-mobile-ssrf-exploit",
       "https://github.com/d4n-sec/d4n-sec.github.io",
@@ -52142,8 +52217,9 @@
   },
   {
     "cve": "CVE-2022-26138",
-    "desc": "Atlassian Questions For Confluence contains a hardcoded credentials vulnerability. When installing versions 2.7.34, 2.7.35, and 3.0.2, a Confluence user account is created in the confluence-users group with the username disabledsystemuser and a hardcoded password. A remote, unauthenticated attacker with knowledge of the hardcoded password can exploit this vulnerability to log into Confluence and access all content accessible to users in the confluence-users group.",
+    "desc": "Atlassian Questions For Confluence 身份认证绕过漏洞 CVE-2022-26138",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Atlassian%20Questions%20For%20Confluence%20%E8%BA%AB%E4%BB%BD%E8%AE%A4%E8%AF%81%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2022-26138.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-26138.yaml",
       "https://github.com/0day404/vulnerability-poc",
       "https://github.com/1mxml/CVE-2022-26138",
@@ -53122,8 +53198,10 @@
   },
   {
     "cve": "CVE-2022-2633",
-    "desc": "WordPress All-in-One Video Gallery plugin through 2.6.0 is susceptible to arbitrary file download and server-side request forgery (SSRF) via the 'dl' parameter found in the ~/public/video.php file. An attacker can download sensitive files hosted on the affected server and forge requests to the server.",
+    "desc": "WordPress All-in-One Video Gallery video.php 任意文件读取漏洞 CVE-2022-2633",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/serverapp/WordPress/WordPress%20All-in-One%20Video%20Gallery%20video.php%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2022-2633.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/CMS%E6%BC%8F%E6%B4%9E/WordPress%20All-in-One%20Video%20Gallery%20video.php%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2022-2633.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-2633.yaml",
       "https://github.com/0day404/vulnerability-poc",
       "https://github.com/ARPSyndicate/kenzer-templates",
@@ -53407,9 +53485,11 @@
   },
   {
     "cve": "CVE-2022-2639",
-    "desc": "CVE-2022-2639: Linux kernel openvswitch local privilege escalation.",
+    "desc": "Linux openvswitch权限提升漏洞 CVE-2022-2639",
     "poc": [
       "https://github.com/torvalds/linux/commit/cefa91b2332d7009bc0be5d951d6cbbf349f90f8",
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/system/Linux/Linux%20openvswitch%E6%9D%83%E9%99%90%E6%8F%90%E5%8D%87%E6%BC%8F%E6%B4%9E%20CVE-2022-2639.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E6%BC%8F%E6%B4%9E/Linux%20openvswitch%20%E6%9D%83%E9%99%90%E6%8F%90%E5%8D%87%E6%BC%8F%E6%B4%9E%20CVE-2022-2639.md",
       "https://github.com/0day404/vulnerability-poc",
       "https://github.com/a-roshbaik/Linux-Privilege-Escalation-Exploits",
       "https://github.com/aix567/Aurora",
@@ -66553,8 +66633,9 @@
   },
   {
     "cve": "CVE-2022-29266",
-    "desc": "awesome cloud security 收集一些国内外不错的云安全资源，该项目主要面向国内的安全人员",
+    "desc": "Apache APISIX jwt-auth 插件存在 JWT sceret 泄漏 CVE-2022-29266",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/Apache%20APISIX%20jwt-auth%20%E6%8F%92%E4%BB%B6%E5%AD%98%E5%9C%A8%20JWT%20sceret%20%E6%B3%84%E6%BC%8F%20CVE-2022-29266.md",
       "https://github.com/43622283/cloud-security-guides",
       "https://github.com/J1ezds/Vulnerability-Wiki-page",
       "https://github.com/karimhabush/cyberowl",
@@ -66729,8 +66810,9 @@
   },
   {
     "cve": "CVE-2022-29303",
-    "desc": "SolarView Compact 6.00 was discovered to contain a command injection vulnerability via conf_mail.php.",
+    "desc": "SolarView Compact conf_mail.php 远程命令执行漏洞 CVE-2022-29303",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/SolarView/SolarView%20Compact%20conf_mail.php%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-29303.md",
       "https://www.exploit-db.com/exploits/50940",
       "http://packetstormsecurity.com/files/167183/SolarView-Compact-6.0-Command-Injection.html",
       "https://drive.google.com/drive/folders/1tGr-WExbpfvhRg31XCoaZOFLWyt3r60g?usp=sharing",
@@ -67709,8 +67791,10 @@
   },
   {
     "cve": "CVE-2022-29464",
-    "desc": "This module abuses a vulnerability in certain WSO2 products that allow unrestricted file\n          upload with resultant remote code execution. This affects WSO2 API Manager 2.2.0 and\n          above through 4.0.0; WSO2 Identity Server 5.2.0 and above through 5.11.0; WSO2 Identity Server\n          Analytics 5.4.0, 5.4.1, 5.5.0, and 5.6.0; WSO2 Identity Server as Key Manager 5.3.0 and above\n          through 5.10.0; and WSO2 Enterprise Integrator 6.2.0 and above through 6.6.0.",
+    "desc": "WSO2 fileupload 任意文件上传漏洞 CVE-2022-29464",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/WSO2/WSO2%20fileupload%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E6%BC%8F%E6%B4%9E%20CVE-2022-29464.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/WSO2%20fileupload%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E6%BC%8F%E6%B4%9E%20CVE-2022-29464.md",
       "https://security.docs.wso2.com/en/latest/security-announcements/security-advisories/2022/WSO2-2021-1738/",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/37681.txt",
       "http://www.openwall.com/lists/oss-security/2022/04/22/7",
@@ -72821,8 +72905,9 @@
   },
   {
     "cve": "CVE-2022-30525",
-    "desc": "This module exploits CVE-2022-30525, an unauthenticated remote\n          command injection vulnerability affecting Zyxel firewalls with zero\n          touch provisioning (ZTP) support. By sending a malicious setWanPortSt\n          command containing an mtu field with a crafted OS command to the\n          /ztp/cgi-bin/handler page, an attacker can gain remote command execution\n          as the nobody user.\n\n          Affected Zyxel models are:\n\n          * USG FLEX 50, 50W, 100W, 200, 500, 700 using firmware 5.21 and below\n          * USG20-VPN and USG20W-VPN using firmware 5.21 and below\n          * ATP 100, 200, 500, 700, 800 using firmware 5.21 and below",
+    "desc": "Zyxel USG FLEX handler 远程命令执行漏洞 CVE-2022-30525",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/iot/Zyxel/Zyxel%20USG%20FLEX%20handler%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-30525.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/37766.txt",
       "https://www.exploit-db.com/exploits/50946",
       "http://packetstormsecurity.com/files/168202/Zyxel-Firewall-SUID-Binary-Privilege-Escalation.html",
@@ -76498,9 +76583,11 @@
   },
   {
     "cve": "CVE-2022-31137",
-    "desc": "This module exploits an unauthenticated command injection vulnerability in Roxy-WI\n          prior to version 6.1.1.0. Successful exploitation results in remote code execution\n          under the context of the web server user.\n\n          Roxy-WI is an interface for managing HAProxy, Nginx and Keepalived servers.",
+    "desc": "Roxy-Wi options.py 远程命令执行漏洞 CVE-2022-31137",
     "poc": [
       "https://github.com/hap-wi/roxy-wi/commit/82666df1e60c45dd6aa533b01a392f015d32f755",
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/RoxyWi/Roxy-Wi%20options.py%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-31137.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Roxy-Wi%20options.py%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-31137.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/38730.txt",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-31137.yaml",
       "http://packetstormsecurity.com/files/172547/Roxy-WI-6.1.0.0-Remote-Command-Execution.html",
@@ -80210,8 +80297,10 @@
   },
   {
     "cve": "CVE-2022-31793",
-    "desc": "muhttpd 1.1.5 and before are vulnerable to unauthenticated local file inclusion. The vulnerability allows retrieval of files from the file system.",
+    "desc": "muhttpd 任意文件读取漏洞 CVE-2022-31793",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/muhttpd/muhttpd%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2022-31793.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/muhttpd%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2022-31793.md",
       "https://derekabdine.com/blog/2022-arris-advisory",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/network/cves/2022/CVE-2022-31793.yaml",
       "https://blog.malwarebytes.com/exploits-and-vulnerabilities/2022/08/millions-of-arris-routers-are-vulnerable-to-path-traversal-attacks/",
@@ -88105,8 +88194,10 @@
   },
   {
     "cve": "CVE-2022-33891",
-    "desc": "This module exploits an unauthenticated command injection vulnerability in Apache Spark.\n          Successful exploitation results in remote code execution under the context of the Spark application user.\n\n          The command injection occurs because Spark checks the group membership of the user passed\n          in the ?doAs parameter by using a raw Linux command.\n\n          It is triggered by a non-default setting called spark.acls.enable.\n          This configuration setting spark.acls.enable should be set true in the Spark configuration to make the application vulnerable for this attack.\n\n          Apache Spark versions 3.0.3 and earlier, versions 3.1.1 to 3.1.2, and versions 3.2.0 to 3.2.1 are affected by this vulnerability.",
+    "desc": "Apache Spark doAs 远程命令执行漏洞 CVE-2022-33891",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Apache/Apache%20Spark%20doAs%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-33891.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Apache%20Spark%20doAs%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-33891.md",
       "http://packetstormsecurity.com/files/168309/Apache-Spark-Unauthenticated-Command-Injection.html",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-33891.yaml",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/37945.txt",
@@ -88518,7 +88609,9 @@
   },
   {
     "cve": "CVE-2022-33980",
+    "desc": "Apache Commons Configuration 远程命令执行漏洞 CVE-2022-33980",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Apache%20Commons%20Configuration%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-33980.md",
       "https://packetstorm.news/files/id/170029",
       "https://packetstorm.news/files/id/172142",
       "https://packetstorm.news/files/id/241938",
@@ -89541,8 +89634,9 @@
   },
   {
     "cve": "CVE-2022-34265",
-    "desc": "An issue was discovered in Django 3.2 before 3.2.14 and 4.0 before 4.0.6. The Trunc() and Extract() database functions are subject to SQL injection if untrusted data is used as a kind/lookup_name value. Applications that constrain the lookup name and kind choice to a known safe list are unaffected.",
+    "desc": "Django Trunc(kind) and Extract(lookup_name) SQL注入漏洞 CVE-2022-34265",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Django%20Trunc%28kind%29%20and%20Extract%28lookup_name%29%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2022-34265.md",
       "https://github.com/aeyesec/CVE-2022-34265",
       "https://github.com/amakhu/cdp",
       "https://github.com/andraxsnakesecurity/CVE-PoC-in-GitHub",
@@ -96444,8 +96538,10 @@
   },
   {
     "cve": "CVE-2022-35914",
-    "desc": "This exploit takes advantage of a unauthenticated php command injection available\n          from GLPI versions 10.0.2 and below to execute a command.",
+    "desc": "GLPI htmLawedTest.php 远程命令执行漏洞 CVE-2022-35914",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/GLPI/GLPI%20htmLawedTest.php%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-35914.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/GLPI%20htmLawedTest.php%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-35914.md",
       "http://packetstormsecurity.com/files/169501/GLPI-10.0.2-Command-Injection.html",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/39620.txt",
       "https://www.exploit-db.com/exploits/52023",
@@ -98624,7 +98720,9 @@
   },
   {
     "cve": "CVE-2022-36157",
+    "desc": "XXL-JOB 垂直越权漏洞 CVE-2022-36157",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/XXL-JOB%20%E5%9E%82%E7%9B%B4%E8%B6%8A%E6%9D%83%E6%BC%8F%E6%B4%9E%20CVE-2022-36157.md",
       "https://github.com/Richard-Muzi/vulnerability/issues/1",
       "https://github.com/J1ezds/Vulnerability-Wiki-page",
       "https://github.com/Threekiii/Awesome-POC",
@@ -102168,8 +102266,10 @@
   },
   {
     "cve": "CVE-2022-36804",
-    "desc": "Various versions of Bitbucket Server and Data Center are vulnerable to\n          an unauthenticated command injection vulnerability in multiple API endpoints.\n\n          The `/rest/api/latest/projects/{projectKey}/repos/{repositorySlug}/archive` endpoint\n          creates an archive of the repository, leveraging the `git-archive` command to do so.\n          Supplying NULL bytes to the request enables the passing of additional arguments to the\n          command, ultimately enabling execution of arbitrary commands.",
+    "desc": "Atlassian Bitbucket archive 远程命令执行漏洞 CVE-2022-36804",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/Atlassian%20Bitbucket/Atlassian%20Bitbucket%20archive%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-36804.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Atlassian%20Bitbucket%20archive%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-36804.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/38290.txt",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-36804.yaml",
       "https://www.exploit-db.com/exploits/51040",
@@ -110800,8 +110900,10 @@
   },
   {
     "cve": "CVE-2022-38817",
-    "desc": "Dapr Dashboard 0.1.0 through 0.10.0 is susceptible to improper access control. An attacker can possibly obtain sensitive information, modify data, and/or execute unauthorized operations.",
+    "desc": "Dapr Dashboard configurations 未授权访问漏洞 CVE-2022-38817",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/Dapr/Dapr%20Dashboard%20configurations%20%E6%9C%AA%E6%8E%88%E6%9D%83%E8%AE%BF%E9%97%AE%E6%BC%8F%E6%B4%9E%20CVE-2022-38817.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Dapr%20Dashboard%20configurations%20%E6%9C%AA%E6%8E%88%E6%9D%83%E8%AE%BF%E9%97%AE%E6%BC%8F%E6%B4%9E%20CVE-2022-38817.md",
       "https://github.com/dapr/dashboard/issues/222",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-38817.yaml",
       "https://github.com/0day404/vulnerability-poc",
@@ -116761,8 +116863,9 @@
   },
   {
     "cve": "CVE-2022-40127",
-    "desc": "A vulnerability in Example Dags of Apache Airflow allows an attacker with UI access who can trigger DAGs, to execute arbitrary commands via manually provided run_id parameter. This issue affects Apache Airflow Apache Airflow versions prior to 2.4.0.",
+    "desc": "Apache Airflow 远程代码执行漏洞 CVE-2022-40127",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Apache%20Airflow%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-40127.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-40127.yaml",
       "https://github.com/apache/airflow/pull/25960",
       "https://github.com/0x783kb/Threat-Analysis-Handbook",
@@ -119013,8 +119116,10 @@
   },
   {
     "cve": "CVE-2022-40684",
-    "desc": "This module exploits an authentication bypass vulnerability\n          in the Fortinet FortiOS, FortiProxy, and FortiSwitchManager API\n          to gain access to a chosen account. And then add a SSH key to the\n          authorized_keys file of the chosen account, allowing\n          to login to the system with the chosen account.\n\n          Successful exploitation results in remote code execution.",
+    "desc": "Fortinet FortiOS admin 远程命令执行漏洞 CVE-2022-40684",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/iot/Fortinet/Fortinet%20FortiOS%20admin%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-40684.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/Fortinet%20FortiOS%20admin%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-40684.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-40684.yaml",
       "https://www.exploit-db.com/exploits/51092",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/38336.txt",
@@ -119400,8 +119505,10 @@
   },
   {
     "cve": "CVE-2022-40734",
-    "desc": "Laravel Filemanager (aka UniSharp) through version 2.5.1 is vulnerable to local file inclusion via download?working_dir=%2F.",
+    "desc": "Laravel Filemanager插件 download 任意文件读取漏洞 CVE-2022-40734",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/frame/Laravel/Laravel%20Filemanager%E6%8F%92%E4%BB%B6%20download%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2022-40734.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Laravel%20Filemanager%E6%8F%92%E4%BB%B6%20download%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2022-40734.md",
       "https://github.com/UniSharp/laravel-filemanager/issues/1150",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-40734.yaml",
       "https://github.com/0day404/vulnerability-poc",
@@ -120036,7 +120143,10 @@
   },
   {
     "cve": "CVE-2022-40871",
+    "desc": "Dolibarr edit.php 远程命令执行漏洞 CVE-2022-40871",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/Dolibarr/Dolibarr%20edit.php%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-40871.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Dolibarr%20edit.php%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-40871.md",
       "https://github.com/0day404/vulnerability-poc",
       "https://github.com/d4n-sec/d4n-sec.github.io",
       "https://github.com/intercladire/Awesome-POC",
@@ -120120,8 +120230,10 @@
   },
   {
     "cve": "CVE-2022-40881",
-    "desc": "SolarView Compact 6.00 is vulnerable to a command injection via network_test.php.",
+    "desc": "SolarView network_test.php 远程命令执行漏洞 CVE-2022-40881",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/SolarView/SolarView%20network_test.php%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-40881.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/SolarView%20Compact%20%E5%91%BD%E4%BB%A4%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2022-40881.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-40881.yaml",
       "https://github.com/0day404/vulnerability-poc",
       "https://github.com/ARPSyndicate/kenzer-templates",
@@ -124705,8 +124817,9 @@
   },
   {
     "cve": "CVE-2022-41678",
-    "desc": "Once an user is authenticated on Jolokia, he can potentially trigger arbitrary code execution.  In details, in ActiveMQ configurations, jetty allows org.jolokia.http.AgentServlet to handler request to /api/jolokia org.jolokia.http.HttpRequestHandler#handlePostRequest is able to create JmxRequest through JSONObject. And calls to org.jolokia.http.HttpRequestHandler#executeRequest. Into deeper calling stacks, org.jolokia.handler.ExecHandler#doHandleRequest can be invoked through refection. This could lead to RCE through via various mbeans. One example is unrestricted deserialization in jdk.management.jfr.FlightRecorderMXBeanImpl which exists on Java version above 11. 1 Call newRecording. 2 Call setConfiguration. And a webshell data hides in it. 3 Call startRecording. 4 Call copyTo method. The webshell will be written to a .jsp file. The mitigation is to restrict (by default) the actions authorized on Jolokia, or disable Jolokia. A more restrictive Jolokia configuration has been defined in default ActiveMQ distribution. We encourage users to upgrade to ActiveMQ distributions version including updated Jolokia configuration: 5.16.6, 5.17.4, 5.18.0, 6.0.0.",
+    "desc": "Apache ActiveMQ Jolokia 后台远程代码执行漏洞 CVE-2022-41678",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20ActiveMQ%20Jolokia%20%E5%90%8E%E5%8F%B0%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-41678.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-41678.yaml",
       "https://github.com/0day404/HV-2024-POC",
       "https://github.com/12442RF/POC",
@@ -125472,8 +125585,9 @@
   },
   {
     "cve": "CVE-2022-41840",
-    "desc": "Welcart eCommerce 2.7.7 and before are vulnerable to unauthenticated local file inclusion.",
+    "desc": "WordPress Welcart e-Commerce progress-check.php 任意文件读取漏洞 CVE-2022-41840",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/serverapp/WordPress/WordPress%20Welcart%20e-Commerce%20progress-check.php%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2022-41840.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-41840.yaml",
       "https://github.com/ARPSyndicate/kenzer-templates",
       "https://github.com/d4n-sec/d4n-sec.github.io",
@@ -127863,8 +127977,9 @@
   },
   {
     "cve": "CVE-2022-4223",
-    "desc": "pgAdmin prior to 6.17 contains an insecure HTTP API caused by improper access control, letting unauthenticated users execute arbitrary external utilities via path manipulation, exploit requires no authentication.",
+    "desc": "pgAdmin ≤ 6.16 无授权远程命令执行漏洞 CVE-2022-4223",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/pgAdmin%20%E2%89%A4%206.16%20%E6%97%A0%E6%8E%88%E6%9D%83%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-4223.md",
       "https://github.com/pgadmin-org/pgadmin4/issues/5593",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-4223.yaml",
       "https://github.com/J1ezds/Vulnerability-Wiki-page",
@@ -130479,8 +130594,9 @@
   },
   {
     "cve": "CVE-2022-42889",
-    "desc": "This exploit takes advantage of the StringSubstitutor interpolator class,\n          which is included in the Commons Text library. A default interpolator\n          allows for string lookups that can lead to Remote Code Execution. This\n          is due to a logic flaw that makes the \"script\", \"dns\" and \"url\" lookup\n          keys interpolated by default, as opposed to what it should be, according\n          to the documentation of the StringLookupFactory class. Those keys allow\n          an attacker to execute arbitrary code via lookups primarily using the\n          \"script\" key.\n\n          In order to exploit the vulnerabilities, the following requirements must\n          be met:\n\n          Run a version of Apache Commons Text from version 1.5 to 1.9\n          Use the StringSubstitutor interpolator\n          Target should run JDK \u003c 15",
+    "desc": "Apache Commons Text 远程代码执行漏洞 CVE-2022-42889",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Apache%20Commons%20Text%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-42889.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/39257.txt",
       "https://vulncheck.com/xdb/314dca672d04",
       "https://packetstorm.news/files/id/172142",
@@ -132468,7 +132584,9 @@
   },
   {
     "cve": "CVE-2022-43183",
+    "desc": "XXL-JOB SSRF 漏洞泄露 Token 导致 RCE CVE-2022-43183",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/XXL-JOB%20SSRF%20%E6%BC%8F%E6%B4%9E%E6%B3%84%E9%9C%B2%20Token%20%E5%AF%BC%E8%87%B4%20RCE%20CVE-2022-43183.md",
       "https://github.com/xuxueli/xxl-job/issues/3002",
       "https://github.com/J1ezds/Vulnerability-Wiki-page",
       "https://github.com/Live-Hack-CVE/CVE-2022-43183",
@@ -136999,7 +137117,9 @@
   },
   {
     "cve": "CVE-2022-44268",
+    "desc": "ImageMagick任意文件读取漏洞 CVE-2022-44268",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/ImageMagick%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2022-44268.md",
       "https://www.metabaseq.com/imagemagick-zero-days/",
       "https://www.exploit-db.com/exploits/51261",
       "http://packetstormsecurity.com/files/171727/ImageMagick-7.1.0-48-Arbitrary-File-Read.html",
@@ -138587,7 +138707,9 @@
   },
   {
     "cve": "CVE-2022-44645",
+    "desc": "Apache Linkis MySQL JDBC 数据源反序列化远程代码执行漏洞 CVE-2022-44645",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Linkis%20MySQL%20JDBC%20%E6%95%B0%E6%8D%AE%E6%BA%90%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-44645.md",
       "https://github.com/Live-Hack-CVE/CVE-2022-44645",
       "https://github.com/rggu2zr/rggu2zr"
     ]
@@ -145515,11 +145637,13 @@
   },
   {
     "cve": "CVE-2022-46169",
-    "desc": "This module exploits an unauthenticated command injection\n          vulnerability in Cacti through 1.2.22 (CVE-2022-46169) in\n          order to achieve unauthenticated remote code execution as the\n          www-data user.\n\n          The module first attempts to obtain the Cacti version to see\n          if the target is affected. If LOCAL_DATA_ID and/or HOST_ID\n          are not set, the module will try to bruteforce the missing\n          value(s). If a valid combination is found, the module will\n          use these to attempt exploitation. If LOCAL_DATA_ID and/or\n          HOST_ID are both set, the module will immediately attempt\n          exploitation.\n\n          During exploitation, the module sends a GET request to\n          /remote_agent.php with the action parameter set to polldata\n          and the X-Forwarded-For header set to the provided value for\n          X_FORWARDED_FOR_IP (by default 127.0.0.1). In addition, the\n          poller_id parameter is set to the payload and the host_id\n          and local_data_id parameters are set to the bruteforced or\n          provided values. If X_FORWARDED_FOR_IP is set to an address\n          that is resolvable to a hostname in the poller table, and the\n          local_data_id and host_id values are vulnerable, the payload\n          set for poller_id will be executed by the target.\n\n          This module has been successfully tested against Cacti\n          version 1.2.22 running on Ubuntu 21.10 (vulhub docker image)",
+    "desc": "Cacti remote_agent.php 远程命令执行漏洞 CVE-2022-46169",
     "poc": [
       "https://github.com/Cacti/cacti/commit/7f0e16312dd5ce20f93744ef8b9c3b0f1ece2216",
       "https://github.com/Cacti/cacti/commit/a8d59e8fa5f0054aa9c6981b1cbe30ef0e2a0ec9",
       "https://github.com/Cacti/cacti/commit/b43f13ae7f1e6bfe4e8e56a80a7cd867cf2db52b",
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/Cacti/Cacti%20remote_agent.php%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2022-46169.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Cacti%20remote_agent.php%20%E5%89%8D%E5%8F%B0%E5%91%BD%E4%BB%A4%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2022-46169.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2022/CVE-2022-46169.yaml",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/38171.txt",
       "https://www.exploit-db.com/exploits/51166",
@@ -146823,7 +146947,9 @@
   },
   {
     "cve": "CVE-2022-46463",
+    "desc": "Harbor 公开镜像仓库未授权访问 CVE-2022-46463",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Harbor%20%E5%85%AC%E5%BC%80%E9%95%9C%E5%83%8F%E4%BB%93%E5%BA%93%E6%9C%AA%E6%8E%88%E6%9D%83%E8%AE%BF%E9%97%AE%20CVE-2022-46463.md",
       "https://github.com/lanqingaa/123/tree/bb48caa844d88b0e41e69157f2a2734311abf02d",
       "https://github.com/Vad1mo",
       "https://github.com/404tk/CVE-2022-46463",

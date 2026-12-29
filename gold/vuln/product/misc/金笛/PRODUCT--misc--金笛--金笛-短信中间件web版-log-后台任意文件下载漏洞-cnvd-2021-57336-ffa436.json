@@ -1,0 +1,103 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--金笛--金笛-短信中间件web版-log-后台任意文件下载漏洞-cnvd-2021-57336-ffa436",
+  "content_hash": "fadd65daac3c8be84d00bbbbb76df4f9d604ad245c22ed07e9da44f9f585b5e5",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--金笛--金笛-短信中间件web版-log-后台任意文件下载漏洞-cnvd-2021-57336-ffa436"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-29",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "writeup",
+    "label_counts": {
+      "writeup": 1
+    },
+    "max_label_actionable": "writeup",
+    "counts": {},
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "productlib"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-29"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "file:github.com/PeiQi0/PeiQi-WIKI-Book@a64c2943f64d7c57edf243900df02dc92a7709e1/docs/wiki/webapp/金笛/金笛 短信中间件Web版 log 后台任意文件下载漏洞 CNVD-2021-57336.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "PeiQi0/PeiQi-WIKI-Book",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/%E9%87%91%E7%AC%9B/%E9%87%91%E7%AC%9B%20%E7%9F%AD%E4%BF%A1%E4%B8%AD%E9%97%B4%E4%BB%B6Web%E7%89%88%20log%20%E5%90%8E%E5%8F%B0%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E4%B8%8B%E8%BD%BD%E6%BC%8F%E6%B4%9E%20CNVD-2021-57336.md",
+      "title": "金笛 短信中间件Web版 log 后台任意文件下载漏洞 CNVD-2021-57336",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "产品词表命中 misc/金笛: 金笛 短信中间件Web版 log 后台任意文件下载漏洞 CNVD-2021-57336",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 misc/金笛，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2019-32204",
-  "content_hash": "9570a80d6379ace439c2908f47ce3927f5125628751299870c32f21e4c7a8a1e",
+  "content_hash": "0149c88049868b2655ee9544e31ea45b49133b7d9cb0b61452e74276757fa045",
   "ids": {
     "cnvd": [
       "CNVD-2019-32204"
@@ -15,14 +15,16 @@
     "maturity_level": 3,
     "max_label": "poc",
     "label_counts": {
-      "poc": 1
+      "poc": 1,
+      "writeup": 2
     },
     "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
     "buckets": {
-      "collections": 1
+      "collections": 1,
+      "poc": 2
     },
     "flags": {
       "has_detection": false,
@@ -43,7 +45,8 @@
     },
     "risk": {},
     "sources": [
-      "collections"
+      "collections",
+      "productlib"
     ],
     "scanners": [],
     "scanner_counts": {},
@@ -89,6 +92,84 @@
       "label_basis": "collections.path 含 CVE + 代码扩展名",
       "label_rule": "R-COLL-04",
       "evidence_level": "structured",
+      "scope": "vuln-specific"
+    }
+  ],
+  "other": [
+    {
+      "aid": "file:github.com/PeiQi0/PeiQi-WIKI-Book@27d9b3e7ea224dbeef8d818ce51b173eb882e53a/docs/wiki/oa/泛微OA/泛微OA E-Cology BshServlet 远程代码执行漏洞 CNVD-2019-32204.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "PeiQi0/PeiQi-WIKI-Book",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/oa/%E6%B3%9B%E5%BE%AEOA/%E6%B3%9B%E5%BE%AEOA%20E-Cology%20BshServlet%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2019-32204.md",
+      "title": "泛微OA E-Cology BshServlet 远程代码执行漏洞 CNVD-2019-32204",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2019-32204",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 weaver/oa，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Awesome-POC@4ecf7724dd81464fad3c7ce472aa9458d2cb5dcc/OA产品漏洞/泛微OA E-Cology BshServlet 远程代码执行漏洞 CNVD-2019-32204.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Awesome-POC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/OA%E4%BA%A7%E5%93%81%E6%BC%8F%E6%B4%9E/%E6%B3%9B%E5%BE%AEOA%20E-Cology%20BshServlet%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2019-32204.md",
+      "title": "泛微OA E-Cology BshServlet 远程代码执行漏洞 CNVD-2019-32204",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2019-32204",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 weaver/e-cology，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
       "scope": "vuln-specific"
     }
   ],

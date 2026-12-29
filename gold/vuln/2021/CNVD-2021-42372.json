@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2021-42372",
-  "content_hash": "f1c428627ef75a56169986bdd8838c8e608d16f7f4c39e3fd268c8b4d49a66b7",
+  "content_hash": "49d11a9d49665edc03ef46f48f442446808b1ef465c1303e582065f22bb69e50",
   "ids": {
     "cnvd": [
       "CNVD-2021-42372"
@@ -16,7 +16,8 @@
     "max_label": "poc",
     "label_counts": {
       "detection": 1,
-      "poc": 1
+      "poc": 1,
+      "writeup": 2
     },
     "max_label_actionable": "poc",
     "counts": {
@@ -24,7 +25,8 @@
       "poc": 1
     },
     "buckets": {
-      "collections": 2
+      "collections": 2,
+      "poc": 2
     },
     "flags": {
       "has_detection": true,
@@ -47,7 +49,8 @@
       "safe-to-run": 1
     },
     "sources": [
-      "collections"
+      "collections",
+      "productlib"
     ],
     "scanners": [],
     "scanner_counts": {},
@@ -137,6 +140,84 @@
       "label_basis": "collections 仓级默认 detection（扫描器模板仓）",
       "label_rule": "R-COLL-02",
       "evidence_level": "structured",
+      "scope": "vuln-specific"
+    }
+  ],
+  "other": [
+    {
+      "aid": "file:github.com/PeiQi0/PeiQi-WIKI-Book@89f57c2c8d10e4c40aff0efc75681cd37766d734/docs/wiki/iot/Finetree/Finetree 5MP 摄像机 user_pop.php 任意用户添加漏洞 CNVD-2021-42372.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "PeiQi0/PeiQi-WIKI-Book",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/iot/Finetree/Finetree%205MP%20%E6%91%84%E5%83%8F%E6%9C%BA%20user_pop.php%20%E4%BB%BB%E6%84%8F%E7%94%A8%E6%88%B7%E6%B7%BB%E5%8A%A0%E6%BC%8F%E6%B4%9E%20CNVD-2021-42372.md",
+      "title": "Finetree 5MP 摄像机 user_pop.php 任意用户添加漏洞 CNVD-2021-42372",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2021-42372",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 misc/finetree，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Awesome-POC@dc896216567ad77a7dd3adf033b43c25cbdce6b8/网络设备漏洞/Finetree 5MP 摄像机 user_pop.php 任意用户添加漏洞 CNVD-2021-42372.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Awesome-POC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/Finetree%205MP%20%E6%91%84%E5%83%8F%E6%9C%BA%20user_pop.php%20%E4%BB%BB%E6%84%8F%E7%94%A8%E6%88%B7%E6%B7%BB%E5%8A%A0%E6%BC%8F%E6%B4%9E%20CNVD-2021-42372.md",
+      "title": "Finetree 5MP 摄像机 user_pop.php 任意用户添加漏洞 CNVD-2021-42372",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2021-42372",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
       "scope": "vuln-specific"
     }
   ],

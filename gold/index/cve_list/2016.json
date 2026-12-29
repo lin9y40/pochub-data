@@ -1,6 +1,11 @@
 [
   {
     "cve": "CNNVD-201610-923",
+    "desc": "用友 GRP-U8 Proxy SQL注入 CNNVD-201610-923",
+    "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/oa/%E7%94%A8%E5%8F%8BOA/%E7%94%A8%E5%8F%8B%20GRP-U8%20Proxy%20SQL%E6%B3%A8%E5%85%A5%20CNNVD-201610-923.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/OA%E4%BA%A7%E5%93%81%E6%BC%8F%E6%B4%9E/%E7%94%A8%E5%8F%8B%20GRP-U8%20Proxy%20SQL%E6%B3%A8%E5%85%A5%20CNNVD-201610-923.md"
+    ],
     "collections": [
       "https://github.com/XiaomingX/data-cve-poc/blob/c62c25f0cb33a77767316a959df20a05cad620fe/frog-poc/CNVD/2016/CNNVD-201610-923.yaml"
     ]
@@ -3938,8 +3943,9 @@
   },
   {
     "cve": "CVE-2016-0792",
-    "desc": "This module exploits CVE-2016-0792 a vulnerability in Jenkins versions older than 1.650 and Jenkins LTS versions\n          older than 1.642.2 which is caused by unsafe deserialization in XStream with Groovy in the classpath,\n          which allows remote arbitrary code execution. The issue affects default installations. Authentication\n          is not required to exploit the vulnerability.",
+    "desc": "Jenkins XStream 反序列化漏洞 CVE-2016-0792",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Jenkins%20XStream%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E%20CVE-2016-0792.md",
       "https://www.exploit-db.com/exploits/42394",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/29260.txt",
       "https://www.exploit-db.com/exploits/43375/",
@@ -7186,8 +7192,9 @@
   },
   {
     "cve": "CVE-2016-10134",
-    "desc": "This module will exploit a SQL injection in Zabbix 3.0.3 and\n          likely prior in order to save the current usernames and\n          password hashes from the database to a JSON file.",
+    "desc": "Zabbix latest.php SQL注入漏洞 CVE-2016-10134",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Zabbix%20latest.php%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2016-10134.md",
       "https://code610.blogspot.com/2017/10/zbx-11023-quick-autopsy.html",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2016/CVE-2016-10134.yaml",
       "https://github.com/0ps/pocassistdb",
@@ -15065,7 +15072,9 @@
   },
   {
     "cve": "CVE-2016-1897",
+    "desc": "FFmpeg 任意文件读取漏洞SSRF漏洞 CVE-2016-1897+CVE-2016-1898",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/FFmpeg%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9ESSRF%E6%BC%8F%E6%B4%9E%20CVE-2016-1897+CVE-2016-1898.md",
       "http://www.ubuntu.com/usn/USN-2944-1",
       "https://www.kb.cert.org/vuls/id/772447",
       "http://habrahabr.ru/company/mailru/blog/274855",
@@ -15081,7 +15090,9 @@
   },
   {
     "cve": "CVE-2016-1898",
+    "desc": "FFmpeg 任意文件读取漏洞SSRF漏洞 CVE-2016-1897+CVE-2016-1898",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/FFmpeg%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9ESSRF%E6%BC%8F%E6%B4%9E%20CVE-2016-1897+CVE-2016-1898.md",
       "http://www.ubuntu.com/usn/USN-2944-1",
       "https://www.kb.cert.org/vuls/id/772447",
       "http://habrahabr.ru/company/mailru/blog/274855",
@@ -20443,8 +20454,9 @@
   },
   {
     "cve": "CVE-2016-3081",
-    "desc": "This module exploits a remote command execution vulnerability in Apache Struts\n          version between 2.3.20 and 2.3.28 (except 2.3.20.2 and 2.3.24.2). Remote Code\n          Execution can be performed via method: prefix when Dynamic Method Invocation\n          is enabled.",
+    "desc": "Apache Struts2 S2-032 远程代码执行漏洞 CVE-2016-3081",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Struts2%20S2-032%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2016-3081.md",
       "http://www.oracle.com/technetwork/security-advisory/cpuoct2016-2881722.html",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2016/CVE-2016-3081.yaml",
       "http://www.securityfocus.com/bid/91787",
@@ -20549,8 +20561,9 @@
   },
   {
     "cve": "CVE-2016-3088",
-    "desc": "The Fileserver web application in Apache ActiveMQ 5.x before 5.14.0\n          allows remote attackers to upload and execute arbitrary files via an\n          HTTP PUT followed by an HTTP MOVE request.",
+    "desc": "Apache ActiveMQ 任意文件写入漏洞 CVE-2016-3088",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20ActiveMQ%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E5%86%99%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2016-3088.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/26461.txt",
       "https://www.exploit-db.com/exploits/40857",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2016/CVE-2016-3088.yaml",
@@ -22915,8 +22928,9 @@
   },
   {
     "cve": "CVE-2016-3510",
-    "desc": "An unauthenticated attacker with network access to the Oracle Weblogic Server T3\n          interface can send a serialized object (weblogic.corba.utils.MarshalledObject)\n          to the interface to execute code on vulnerable hosts.",
+    "desc": "WebLogic T3 反序列化漏洞 CVE-2016-3510",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/WebLogic%20T3%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E%20CVE-2016-3510.md",
       "http://www.securityfocus.com/bid/91787",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/32465.txt",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/network/cves/2016/CVE-2016-3510.yaml",
@@ -28248,8 +28262,9 @@
   },
   {
     "cve": "CVE-2016-4437",
-    "desc": "This vulnerability allows remote attackers to execute arbitrary code on vulnerable\n          installations of Apache Shiro v1.2.4. Note that other versions of Apache Shiro may\n          also be exploitable if the encryption key used by Shiro to encrypt rememberMe\n          cookies is known.\n\n          The gadget chain used for Java deserialization must be present on the target's classpath.",
+    "desc": "Apache Shiro 1.2.4 反序列化漏洞 CVE-2016-4437",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Shiro%201.2.4%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E6%BC%8F%E6%B4%9E%20CVE-2016-4437.md",
       "http://packetstormsecurity.com/files/157497/Apache-Shiro-1.2.4-Remote-Code-Execution.html",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2016/CVE-2016-4437.yaml",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/34340.txt",
@@ -30117,8 +30132,9 @@
   },
   {
     "cve": "CVE-2016-4977",
-    "desc": "Spring Security OAuth versions 2.0.0 to 2.0.9 and 1.0.0 to 1.0.5 contain a remote command execution vulnerability. When processing authorization requests using the whitelabel views, the response_type parameter value was executed as Spring SpEL which enabled a malicious user to trigger remote command execution via the crafting of the value for response_type.",
+    "desc": "Spring Security OAuth2 远程命令执行漏洞 CVE-2016-4977",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Spring%20Security%20OAuth2%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2016-4977.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2016/CVE-2016-4977.yaml",
       "https://github.com/0day666/Vulnerability-verification",
       "https://github.com/0ps/pocassistdb",
@@ -32423,7 +32439,9 @@
   },
   {
     "cve": "CVE-2016-5385",
+    "desc": "HTTPoxy CGI 漏洞 CVE-2016-5385",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/HTTPoxy%20CGI%20%E6%BC%8F%E6%B4%9E%20CVE-2016-5385.md",
       "http://www.oracle.com/technetwork/topics/security/linuxbulletinjul2016-3090544.html",
       "http://www.oracle.com/technetwork/security-advisory/cpujul2017-3236622.html",
       "http://www.oracle.com/technetwork/security-advisory/cpujan2018-3236628.html",
@@ -45611,7 +45629,9 @@
   },
   {
     "cve": "CVE-2016-9086",
+    "desc": "GitLab 任意文件读取漏洞 CVE-2016-9086",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/GitLab%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2016-9086.md",
       "https://hackerone.com/reports/178152",
       "https://github.com/bakery312/Vulhub-Reproduce",
       "https://github.com/brunsu/woodswiki",

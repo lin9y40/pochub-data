@@ -16608,8 +16608,9 @@
   },
   {
     "cve": "CVE-2010-2861",
-    "desc": "This module attempts to exploit the directory traversal in the 'locale'\n        attribute.  According to the advisory the following versions are vulnerable:\n\n        ColdFusion MX6 6.1 base patches,\n        ColdFusion MX7 7,0,0,91690 base patches,\n        ColdFusion MX8 8,0,1,195765 base patches,\n        ColdFusion MX8 8,0,1,195765 with Hotfix4.\n\n        Adobe released patches for ColdFusion 8.0, 8.0.1, and 9 but ColdFusion 9 is reported\n        to have directory traversal protections in place, subsequently this module does NOT\n        work against ColdFusion 9.  Adobe did not release patches for ColdFusion 6.1 or\n        ColdFusion 7.\n\n        It is not recommended to set FILE when doing scans across a group of servers where the OS\n        may vary; otherwise, the file requested may not make sense for the OS",
+    "desc": "Adobe ColdFusion 文件读取漏洞 CVE-2010-2861",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Adobe%20ColdFusion%20%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2010-2861.md",
       "https://www.exploit-db.com/exploits/16985",
       "http://www.gnucitizen.org/blog/coldfusion-directory-traversal-faq-cve-2010-2861/",
       "https://www.exploit-db.com/exploits/14641",
@@ -21715,7 +21716,9 @@
   },
   {
     "cve": "CVE-2010-3863",
+    "desc": "Apache Shiro 认证绕过漏洞 CVE-2010-3863",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Shiro%20%E8%AE%A4%E8%AF%81%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2010-3863.md",
       "https://www.exploit-db.com/exploits/34952",
       "https://github.com/12442RF/Learn",
       "https://github.com/bakery312/Vulhub-Reproduce",

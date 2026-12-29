@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2022-86535",
-  "content_hash": "4ce42e1abeba7e14a1531b6973416b819afb865da8732518b48e9208f42b789c",
+  "content_hash": "d9e105eacc1eafdc5ece36fc0594790f54a53c73074d33d65981508b0dee7b8c",
   "ids": {
     "cnvd": [
       "CNVD-2022-86535"
@@ -15,14 +15,16 @@
     "maturity_level": 2,
     "max_label": "detection",
     "label_counts": {
-      "detection": 1
+      "detection": 1,
+      "writeup": 1
     },
     "max_label_actionable": "detection",
     "counts": {
       "detection": 1
     },
     "buckets": {
-      "nuclei": 1
+      "nuclei": 1,
+      "poc": 1
     },
     "flags": {
       "has_detection": true,
@@ -45,7 +47,8 @@
       "safe-to-run": 1
     },
     "sources": [
-      "nuclei"
+      "nuclei",
+      "productlib"
     ],
     "scanners": [
       "nuclei"
@@ -100,6 +103,46 @@
       "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
       "label_rule": "R-NUC-03",
       "evidence_level": "structured",
+      "scope": "vuln-specific"
+    }
+  ],
+  "other": [
+    {
+      "aid": "file:github.com/Threekiii/Awesome-POC@1e9609dc0d66bf557b697ce785f5beca41ae3cc6/开发框架漏洞/ThinkPHP 命令执行漏洞 CNVD-2022-86535.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Awesome-POC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/ThinkPHP%20%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2022-86535.md",
+      "title": "ThinkPHP 命令执行漏洞 CNVD-2022-86535",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2022-86535",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
       "scope": "vuln-specific"
     }
   ],

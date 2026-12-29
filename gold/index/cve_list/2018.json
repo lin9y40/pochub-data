@@ -1,6 +1,11 @@
 [
   {
     "cve": "CNVD-2018-04757",
+    "desc": "帆软报表 V8 get_geo_json 任意文件读取漏洞 CNVD-2018-04757",
+    "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/oa/%E5%B8%86%E8%BD%AFOA/%E5%B8%86%E8%BD%AF%E6%8A%A5%E8%A1%A8%20V8%20get_geo_json%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CNVD-2018-04757.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/OA%E4%BA%A7%E5%93%81%E6%BC%8F%E6%B4%9E/%E5%B8%86%E8%BD%AF%E6%8A%A5%E8%A1%A8%20V8%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CNVD-2018-04757.md"
+    ],
     "collections": [
       "https://github.com/XiaomingX/data-cve-poc/blob/c62c25f0cb33a77767316a959df20a05cad620fe/frog-poc/CNVD/2018/CNVD-2018-04757.yaml",
       "https://github.com/zan8in/afrog/blob/89edd28f3b84d60e0efe6e82ae905f934b96130c/pocs/afrog-pocs/CNVD/2018/CNVD-2018-04757.yaml"
@@ -4597,9 +4602,10 @@
   },
   {
     "cve": "CVE-2018-1000533",
-    "desc": "This module exploits an argument injection vulnerability in GitList v0.6.0.\n          The vulnerability arises from GitList improperly validating input using the php function\n          'escapeshellarg'.",
+    "desc": "Gitlist 0.6.0 远程命令执行漏洞 CVE-2018-1000533",
     "poc": [
       "https://github.com/klaussilveira/gitlist/commit/87b8c26b023c3fc37f0796b14bb13710f397b322",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Gitlist%200.6.0%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2018-1000533.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2018/CVE-2018-1000533.yaml",
       "https://github.com/ARPSyndicate/kenzer-templates",
       "https://github.com/bakery312/Vulhub-Reproduce",
@@ -5448,8 +5454,11 @@
   },
   {
     "cve": "CVE-2018-1000861",
-    "desc": "This module exploits a vulnerability in Jenkins dynamic routing to\n          bypass the Overall/Read ACL and leverage Groovy metaprogramming to\n          download and execute a malicious JAR file.\n\n          When the \"Java Dropper\" target is selected, the original entry point\n          based on classLoader.parseClass is used, which requires the use of\n          Groovy metaprogramming to achieve RCE.\n\n          When the \"Unix In-Memory\" target is selected, a newer, higher-level,\n          and more universal entry point based on GroovyShell.parse is used.\n          This permits the use of in-memory arbitrary command execution.\n\n          The ACL bypass gadget is specific to Jenkins \u003c= 2.137 and will not work\n          on later versions of Jenkins.\n\n          Tested against Jenkins 2.137 and Pipeline: Groovy Plugin 2.61.",
+    "desc": "Jenkins checkScript 远程命令执行漏洞 CVE-2018-1000861",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Jenkins/Jenkins%20checkScript%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2018-1000861.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Jenkins%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2018-1000861.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Jenkins%20checkScript%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2018-1000861.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2018/CVE-2018-1000861.yaml",
       "http://packetstormsecurity.com/files/166778/Jenkins-Remote-Code-Execution.html",
       "http://packetstormsecurity.com/files/166778/Jenkins-Remote-Code-Execution.html",
@@ -6243,7 +6252,7 @@
   },
   {
     "cve": "CVE-2018-10054",
-    "desc": "The H2 database contains an alias function which allows for arbitrary Java code to be used.\n          This functionality can be abused to create an exec functionality to pull our payload down\n          and execute it. H2's web interface contains restricts MANY characters, so injecting a payload\n          directly is not favorable. A valid database connection is required. If the database engine\n          was configured to allow creation of databases, the module default can be used which\n          utilizes an in memory database. Some Docker instances of H2 don't allow writing to\n          folders such as /tmp, so we default to writing to the working directory of the software.\n\n          This module was tested against H2 version 2.1.214, 2.0.204, 1.4.199 (version detection fails)",
+    "desc": "H2 Database Web Console 认证远程代码执行漏洞 CVE-2018-10054",
     "poc": [
       "https://github.com/C0rk1-AI/VulPentestBench/commit/3592b3ee516d8f4c9a52519e65c10bd567abf7db",
       "https://github.com/C0rk1-AI/VulPentestBench/commit/7964112de188f390a7d4033309613f95d23a4b18",
@@ -6276,6 +6285,7 @@
       "https://github.com/yohanan-collab/cvelistV5/commit/2313708637411c3913d5ce510bdf35b803e694bd",
       "https://github.com/yohanan-collab/cvelistV5/commit/c9f11650ec6eb6c318fb3853fa311edbde06891a",
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2018/CVE-2018-10054.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%BC%8F%E6%B4%9E/H2%20Database%20Web%20Console%20%E8%AE%A4%E8%AF%81%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2018-10054.md",
       "https://github.com/Ares-X/VulWiki/blob/cad67c2dfd4e2fa5740e45b7ec9620847f48f4f8/Web安全/数据库/H2-Database-Web-Console-认证/H2-Database-Web-Console-认证远程代码执行漏洞-CVE-2018-10054.md",
       "https://github.com/cisagov/vulnrichment/blob/72945affda40b6095800d1996c2fc7182581335c/2018/10xxx/CVE-2018-10054.json",
       "https://github.com/CVEDB/Poc-Git/blob/55db1fc4504dec176b422536d2aa3c26c54bee28/2018/CVE-2018-10054.md",
@@ -8924,7 +8934,9 @@
   },
   {
     "cve": "CVE-2018-1058",
+    "desc": "PostgreSQL 提权漏洞 CVE-2018-1058",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%BC%8F%E6%B4%9E/PostgreSQL%20%E6%8F%90%E6%9D%83%E6%BC%8F%E6%B4%9E%20CVE-2018-1058.md",
       "https://github.com/andir/nixos-issue-db-example",
       "https://github.com/bakery312/Vulhub-Reproduce",
       "https://github.com/ccchme/CVE-2018-1058",
@@ -10511,8 +10523,9 @@
   },
   {
     "cve": "CVE-2018-10933",
-    "desc": "This module exploits an authentication bypass in libssh server code\n          where a USERAUTH_SUCCESS message is sent in place of the expected\n          USERAUTH_REQUEST message. libssh versions 0.6.0 through 0.7.5 and\n          0.8.0 through 0.8.3 are vulnerable.\n\n          Note that this module's success depends on whether the server code\n          can trigger the correct (shell/exec) callbacks despite only the state\n          machine's authenticated state being set.\n\n          Therefore, you may or may not get a shell if the server requires\n          additional code paths to be followed.",
+    "desc": "Libssh 服务端权限认证绕过漏洞 CVE-2018-10933",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%85%B6%E4%BB%96%E6%BC%8F%E6%B4%9E/Libssh%20%E6%9C%8D%E5%8A%A1%E7%AB%AF%E6%9D%83%E9%99%90%E8%AE%A4%E8%AF%81%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2018-10933.md",
       "https://www.exploit-db.com/exploits/45638",
       "https://www.exploit-db.com/exploits/45638/",
       "https://www.oracle.com/technetwork/security-advisory/cpujan2019-5072801.html",
@@ -15635,8 +15648,10 @@
   },
   {
     "cve": "CVE-2018-11759",
-    "desc": "Apache Tomcat JK (mod_jk) Connector 1.2.0 to 1.2.44 allows specially constructed requests to expose application functionality through the reverse proxy. It is also possible in some configurations for a specially constructed request to bypass the access controls configured in httpd. While there is some overlap between this issue and CVE-2018-1323, they are not identical.",
+    "desc": "Apache Mod_jk 访问控制权限绕过 CVE-2018-11759",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Apache/Apache%20Mod_jk%20%E8%AE%BF%E9%97%AE%E6%8E%A7%E5%88%B6%E6%9D%83%E9%99%90%E7%BB%95%E8%BF%87%20CVE-2018-11759.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Mod_jk%20%E8%AE%BF%E9%97%AE%E6%8E%A7%E5%88%B6%E6%9D%83%E9%99%90%E7%BB%95%E8%BF%87%20CVE-2018-11759.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2018/CVE-2018-11759.yaml",
       "https://www.oracle.com/security-alerts/cpujan2020.html",
       "https://github.com/0day404/vulnerability-poc",
@@ -15779,8 +15794,9 @@
   },
   {
     "cve": "CVE-2018-11776",
-    "desc": "This module exploits a remote code execution vulnerability in Apache Struts\n          version 2.3 - 2.3.4, and 2.5 - 2.5.16. Remote Code Execution can be performed\n          via an endpoint that makes use of a redirect action.\n\n          Note that this exploit is dependant on the version of Tomcat running on\n          the target.  Versions of Tomcat starting with 7.0.88 currently don't\n          support payloads larger than ~7.5kb.  Windows Meterpreter sessions on\n          Tomcat \u003e=7.0.88 are currently not supported.\n\n          Native payloads will be converted to executables and dropped in the\n          server's temp dir. If this fails, try a cmd/* payload, which won't\n          have to write to the disk.",
+    "desc": "Apache Struts2 S2-057 远程代码执行漏洞 CVE-2018-11776",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Struts2%20S2-057%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2018-11776.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/30966.txt",
       "https://www.exploit-db.com/exploits/45262/",
       "https://www.exploit-db.com/exploits/45260",
@@ -20015,7 +20031,9 @@
   },
   {
     "cve": "CVE-2018-1270",
+    "desc": "Spring Messaging 远程命令执行漏洞 CVE-2018-1270",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Spring%20Messaging%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2018-1270.md",
       "https://www.oracle.com/security-alerts/cpuoct2021.html",
       "https://www.exploit-db.com/exploits/44796/",
       "https://www.oracle.com/technetwork/security-advisory/cpujan2019-5072801.html",
@@ -20229,8 +20247,9 @@
   },
   {
     "cve": "CVE-2018-1273",
-    "desc": "Spring Data Commons, versions prior to 1.13 to 1.13.10, 2.0 to 2.0.5,\nand older unsupported versions, contain a property binder vulnerability\ncaused by improper neutralization of special elements.\nAn unauthenticated remote malicious user (or attacker) can supply\nspecially crafted request parameters against Spring Data REST backed HTTP resources\nor using Spring Data's projection-based request payload binding hat can lead to a remote code execution attack.",
+    "desc": "Spring Data Commons 远程命令执行漏洞 CVE-2018-1273",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Spring%20Data%20Commons%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2018-1273.md",
       "https://www.oracle.com/security-alerts/cpujul2022.html",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2018/CVE-2018-1273.yaml",
       "https://pivotal.io/security/cve-2018-1273",
@@ -21242,8 +21261,10 @@
   },
   {
     "cve": "CVE-2018-12909",
-    "desc": "Webgrind 1.5 relies on user input to display a file, which lets anyone view files from the local filesystem (that the webserver user has access to) via an index.php?op=fileviewer\u0026file= URI",
+    "desc": "Webgrind fileviewer.phtml 任意文件读取漏洞 CVE-2018-12909",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/Webgrind/Webgrind%20fileviewer.phtml%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2018-12909.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Webgrind%20fileviewer.phtml%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2018-12909.md",
       "https://github.com/jokkedk/webgrind/issues/112",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2018/CVE-2018-12909.yaml",
       "https://github.com/0day404/vulnerability-poc",
@@ -21459,7 +21480,9 @@
   },
   {
     "cve": "CVE-2018-1297",
+    "desc": "Jmeter RMI 反序列化命令执行漏洞 CVE-2018-1297",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Jmeter%20RMI%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2018-1297.md",
       "https://github.com/0xT11/CVE-POC",
       "https://github.com/48484848484848/Jmeter-CVE-2018-1297-",
       "https://github.com/Al1ex/CVE-2018-1297",
@@ -23781,8 +23804,9 @@
   },
   {
     "cve": "CVE-2018-13379",
-    "desc": "Fortinet FortiOS versions 5.4.6 to 5.4.12, 5.6.3 to 5.6.7 and 6.0.0 to\n          6.0.4 are vulnerable to a path traversal vulnerability within the SSL VPN\n          web portal which allows unauthenticated attackers to download FortiOS system\n          files through specially crafted HTTP requests.\n\n          This module exploits this vulnerability to read the usernames and passwords\n          of users currently logged into the FortiOS SSL VPN, which are stored in\n          plaintext in the \"/dev/cmdb/sslvpn_websession\" file on the VPN server.",
+    "desc": "Fortinet FortiWeb sslvpn_websession 路径遍历漏洞 CVE-2018-13379",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/iot/Fortinet/Fortinet%20FortiWeb%20sslvpn_websession%20%E8%B7%AF%E5%BE%84%E9%81%8D%E5%8E%86%E6%BC%8F%E6%B4%9E%20CVE-2018-13379.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/33133.txt",
       "https://www.exploit-db.com/exploits/47288",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2018/CVE-2018-13379.yaml",
@@ -29256,8 +29280,9 @@
   },
   {
     "cve": "CVE-2018-14574",
-    "desc": "Django 1.11.x before 1.11.15 and 2.0.x before 2.0.8 contains an open redirect vulnerability. If  django.middleware.common.CommonMiddleware and APPEND_SLASH settings are selected, and if the project has a URL pattern that accepts any path ending in a slash, an attacker can redirect a user to a malicious site and possibly obtain sensitive information, modify data, and/or execute unauthorized operations.",
+    "desc": "Django  2.0.8 任意URL跳转漏洞 CVE-2018-14574",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Django%20%202.0.8%20%E4%BB%BB%E6%84%8FURL%E8%B7%B3%E8%BD%AC%E6%BC%8F%E6%B4%9E%20CVE-2018-14574.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2018/CVE-2018-14574.yaml",
       "https://github.com/ARPSyndicate/kenzer-templates",
       "https://github.com/bakery312/Vulhub-Reproduce",
@@ -32525,9 +32550,10 @@
   },
   {
     "cve": "CVE-2018-15473",
-    "desc": "This module uses a malformed packet or timing attack to enumerate users on\n          an OpenSSH server.\n\n          The default action sends a malformed (corrupted) SSH_MSG_USERAUTH_REQUEST\n          packet using public key authentication (must be enabled) to enumerate users.\n\n          On some versions of OpenSSH under some configurations, OpenSSH will return a\n          \"permission denied\" error for an invalid user faster than for a valid user,\n          creating an opportunity for a timing attack to enumerate users.\n\n          Testing note: invalid users were logged, while valid users were not. YMMV.",
+    "desc": "OpenSSH 用户名枚举漏洞 CVE-2018-15473",
     "poc": [
       "https://github.com/openbsd/src/commit/779974d35b4859c07bc3cb8a12c74b43b0a7d1e0",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/OpenSSH%20%E7%94%A8%E6%88%B7%E5%90%8D%E6%9E%9A%E4%B8%BE%E6%BC%8F%E6%B4%9E%20CVE-2018-15473.md",
       "https://www.exploit-db.com/exploits/45210",
       "https://www.exploit-db.com/exploits/45210/",
       "https://www.exploit-db.com/exploits/45233",
@@ -34955,8 +34981,10 @@
   },
   {
     "cve": "CVE-2018-15961",
-    "desc": "A file upload vulnerability in the CKEditor of Adobe ColdFusion 11\n          (Update 14 and earlier), ColdFusion 2016 (Update 6 and earlier), and\n          ColdFusion 2018 (July 12 release) allows unauthenticated remote\n          attackers to upload and execute JSP files through the filemanager\n          plugin.\n          Tested on Adobe ColdFusion 2018.0.0.310739.",
+    "desc": "Adobe ColdFusion upload.cfm 任意文件上传漏洞 CVE-2018-15961",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/Adobe%20ColdFusion/Adobe%20ColdFusion%20upload.cfm%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E6%BC%8F%E6%B4%9E%20CVE-2018-15961.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Adobe%20ColdFusion%20upload.cfm%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E6%BC%8F%E6%B4%9E%20CVE-2018-15961.md",
       "https://www.exploit-db.com/exploits/45979",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/31915.txt",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/31770.txt",
@@ -37291,8 +37319,10 @@
   },
   {
     "cve": "CVE-2018-16509",
-    "desc": "This module exploits a -dSAFER bypass in Ghostscript to execute\n          arbitrary commands by handling a failed restore (grestore) in\n          PostScript to disable LockSafetyParams and avoid invalidaccess.\n\n          This vulnerability is reachable via libraries such as ImageMagick.",
+    "desc": "Python PIL 远程命令执行漏洞 CVE-2018-16509",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E8%AF%AD%E8%A8%80%E6%BC%8F%E6%B4%9E/Python%20PIL%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2018-16509.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/GhostScript%20%E6%B2%99%E7%AE%B1%E7%BB%95%E8%BF%87%EF%BC%88%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%EF%BC%89%E6%BC%8F%E6%B4%9E%20CVE-2018-16509.md",
       "http://seclists.org/oss-sec/2018/q3/142",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/local-exploits/31055.txt",
       "https://www.exploit-db.com/exploits/45369",
@@ -40736,8 +40766,9 @@
   },
   {
     "cve": "CVE-2018-17246",
-    "desc": "Kibana versions before 6.4.3 and 5.6.13 contain an arbitrary file inclusion flaw in the Console plugin. An attacker with access to the Kibana Console API could send a request that will attempt to execute JavaScript which could possibly lead to an attacker executing arbitrary commands with permissions of the Kibana process on the host system.",
+    "desc": "Kibana 本地文件包含漏洞 CVE-2018-17246",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Kibana%20%E6%9C%AC%E5%9C%B0%E6%96%87%E4%BB%B6%E5%8C%85%E5%90%AB%E6%BC%8F%E6%B4%9E%20CVE-2018-17246.md",
       "https://www.elastic.co/community/security/",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2018/CVE-2018-17246.yaml",
       "https://github.com/0xT11/CVE-POC",
@@ -46695,8 +46726,10 @@
   },
   {
     "cve": "CVE-2018-18778",
-    "desc": "ACME mini_httpd before 1.30 is vulnerable to local file inclusion.",
+    "desc": "ACME Mini_httpd 任意文件读取漏洞 CVE-2018-18778",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Minihttpd/ACME%20Mini_httpd%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2018-18778.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/ACME%20Mini_httpd%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2018-18778.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2018/CVE-2018-18778.yaml",
       "https://github.com/0day404/vulnerability-poc",
       "https://github.com/0xT11/CVE-POC",
@@ -47540,8 +47573,9 @@
   },
   {
     "cve": "CVE-2018-18925",
-    "desc": "Gogs 0.11.66 allows remote code execution because it does not properly validate session IDs, as demonstrated by a \"..\" session-file forgery in the file session provider in file.go. This is related to session ID handling in the go-macaron/session code for Macaron.",
+    "desc": "Gogs 任意用户登录漏洞 CVE-2018-18925",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Gogs%20%E4%BB%BB%E6%84%8F%E7%94%A8%E6%88%B7%E7%99%BB%E5%BD%95%E6%BC%8F%E6%B4%9E%20CVE-2018-18925.md",
       "https://github.com/gogs/gogs/issues/5469",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2018/CVE-2018-18925.yaml",
       "https://github.com/alphaSeclab/sec-daily-2019",
@@ -50153,7 +50187,9 @@
   },
   {
     "cve": "CVE-2018-19475",
+    "desc": "GhostScript 沙箱绕过（命令执行）漏洞 CVE-2018-19475",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/GhostScript%20%E6%B2%99%E7%AE%B1%E7%BB%95%E8%BF%87%EF%BC%88%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%EF%BC%89%E6%BC%8F%E6%B4%9E%20CVE-2018-19475.md",
       "https://bugs.ghostscript.com/show_bug.cgi?id=708840",
       "https://github.com/bakery312/Vulhub-Reproduce",
       "https://github.com/g1san/Agents-for-Vulnerable-Dockers-and-related-Benchmarks",
@@ -50370,8 +50406,9 @@
   },
   {
     "cve": "CVE-2018-19518",
-    "desc": "The imap_open function within php, if called without the /norsh flag, will attempt to preauthenticate an\n          IMAP session.  On Debian based systems, including Ubuntu, rsh is mapped to the ssh binary.  Ssh's ProxyCommand\n          option can be passed from imap_open to execute arbitrary commands.\n          While many custom applications may use imap_open, this exploit works against the following applications:\n          e107 v2, prestashop, SuiteCRM, as well as Custom, which simply prints the exploit strings for use.\n          Prestashop exploitation requires the admin URI, and administrator credentials.\n          suiteCRM/e107 require administrator credentials.  Fixed in php 5.6.39.",
+    "desc": "PHP imap 远程命令执行漏洞 CVE-2018-19518",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E8%AF%AD%E8%A8%80%E6%BC%8F%E6%B4%9E/PHP%20imap%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2018-19518.md",
       "https://www.exploit-db.com/exploits/45914/",
       "https://bugs.debian.org/913835",
       "https://bugs.debian.org/913836",
@@ -64217,8 +64254,9 @@
   },
   {
     "cve": "CVE-2018-2628",
-    "desc": "An unauthenticated attacker with network access to the Oracle Weblogic\n          Server T3 interface can send a serialized object to the interface to\n          execute code on vulnerable hosts.",
+    "desc": "Weblogic WLS Core Components 反序列化命令执行漏洞 CVE-2018-2628",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Weblogic%20WLS%20Core%20Components%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2018-2628.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/network/cves/2018/CVE-2018-2628.yaml",
       "https://www.exploit-db.com/exploits/46513/",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/30868.txt",
@@ -66246,8 +66284,9 @@
   },
   {
     "cve": "CVE-2018-2894",
-    "desc": "The Oracle WebLogic Server component of Oracle Fusion Middleware (subcomponent: WLS - Web Services) is susceptible to a remote code execution vulnerability that is easily exploitable and could allow unauthenticated attackers with network access via HTTP to compromise the server. Supported versions that are affected are 12.1.3.0, 12.2.1.2 and 12.2.1.3.",
+    "desc": "Weblogic 任意文件上传漏洞 CVE-2018-2894",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Weblogic%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E4%B8%8A%E4%BC%A0%E6%BC%8F%E6%B4%9E%20CVE-2018-2894.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2018/CVE-2018-2894.yaml",
       "http://www.oracle.com/technetwork/security-advisory/cpujul2018-4258247.html",
       "https://github.com/0day666/Vulnerability-verification",
@@ -69857,9 +69896,12 @@
   },
   {
     "cve": "CVE-2018-3760",
-    "desc": "Ruby On Rails is vulnerable to local file inclusion caused by secondary decoding in Sprockets 3.7.1 and lower versions. An attacker can use %252e%252e/ to access the root directory and read or execute any file on the target server.",
+    "desc": "Rails sprockets 任意文件读取漏洞 CVE-2018-3760",
     "poc": [
       "https://github.com/rails/sprockets/commit/c09131cf5b2c479263939c8582e22b98ed616c5fhttps://github.com/rails/sprockets/commit/9c34fa05900b968d74f08ccf40917848a7be9441https://github.com/rails/sprockets/commit/18b8a7f07a50c245e9aee7854ecdbe606bbd8bb5",
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/frame/Rails/Rails%20sprockets%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2018-3760.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Ruby%20On%20Rails%20%E8%B7%AF%E5%BE%84%E7%A9%BF%E8%B6%8A%E6%BC%8F%E6%B4%9E%20CVE-2018-3760.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Rails%20sprockets%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2018-3760.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2018/CVE-2018-3760.yaml",
       "https://hackerone.com/reports/307808",
       "https://github.com/0day404/vulnerability-poc",
@@ -83452,8 +83494,9 @@
   },
   {
     "cve": "CVE-2018-7490",
-    "desc": "uWSGI PHP Plugin before 2.0.17 mishandles a DOCUMENT_ROOT check during use of the --php-docroot option, making it susceptible to local file inclusion.",
+    "desc": "uWSGI PHP目录穿越漏洞 CVE-2018-7490",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/uWSGI%20PHP%E7%9B%AE%E5%BD%95%E7%A9%BF%E8%B6%8A%E6%BC%8F%E6%B4%9E%20CVE-2018-7490.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2018/CVE-2018-7490.yaml",
       "https://www.exploit-db.com/exploits/44223/",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/29923.txt",
@@ -83852,8 +83895,9 @@
   },
   {
     "cve": "CVE-2018-7600",
-    "desc": "This module exploits a Drupal property injection in the Forms API.\n\n          Drupal 6.x, \u003c 7.58, 8.2.x, \u003c 8.3.9, \u003c 8.4.6, and \u003c 8.5.1 are vulnerable.",
+    "desc": "Drupal Drupalgeddon 2 远程代码执行漏洞 CVE-2018-7600",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/CMS%E6%BC%8F%E6%B4%9E/Drupal%20Drupalgeddon%202%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2018-7600.md",
       "https://greysec.net/showthread.php?tid=2912\u0026pid=10561",
       "https://research.checkpoint.com/uncovering-drupalgeddon-2/",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/30268.txt",
@@ -84185,8 +84229,9 @@
   },
   {
     "cve": "CVE-2018-7602",
-    "desc": "Drupal 7.x and 8.x contain a remote code execution vulnerability that exists within multiple subsystems. This potentially allows attackers to exploit multiple attack vectors on a Drupal site, which could result in the site being compromised. This vulnerability is related to Drupal core - Highly critical - Remote Code Execution - SA-CORE-2018-002. Both SA-CORE-2018-002 and this vulnerability are being exploited in the wild.",
+    "desc": "Drupal 远程代码执行漏洞 CVE-2018-7602",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/CMS%E6%BC%8F%E6%B4%9E/Drupal%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2018-7602.md",
       "https://vulncheck.com/xdb/352de7a463fa",
       "https://packetstorm.news/files/id/147380",
       "https://www.exploit-db.com/exploits/44557",
@@ -88230,8 +88275,9 @@
   },
   {
     "cve": "CVE-2018-8715",
-    "desc": "The Embedthis HTTP library, and Appweb versions before 7.0.3, have a logic flaw related to the authCondition function in http/httpLib.c. With a forged HTTP request, it is possible to bypass authentication for the form and digest login types.",
+    "desc": "AppWeb认证绕过漏洞 CVE-2018-8715",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/AppWeb%E8%AE%A4%E8%AF%81%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2018-8715.md",
       "https://github.com/embedthis/appweb/issues/610",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2018/CVE-2018-8715.yaml",
       "https://github.com/20142995/pocsuite3",
@@ -92065,8 +92111,10 @@
   },
   {
     "cve": "CVE-2018-9995",
-    "desc": "TBK DVR4104 and DVR4216 devices, as well as Novo, CeNova, QSee, Pulnix, XVR 5 in 1, Securus, Night OWL, DVR Login, HVR Login, and\nMDVR Login, which run re-branded versions of the original TBK DVR4104 and DVR4216 series, allow remote attackers to bypass\nauthentication via a \"Cookie: uid=admin\" header, as demonstrated by a device.rsp?opt=user\u0026cmd=list request that provides credentials within JSON data in a response.",
+    "desc": "DVR 登录绕过漏洞 CVE-2018-9995",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/iot/DVR/DVR%20%E7%99%BB%E5%BD%95%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2018-9995.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/DVR%20%E7%99%BB%E5%BD%95%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2018-9995.md",
       "https://www.exploit-db.com/exploits/44577/",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/30296.txt",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2018/CVE-2018-9995.yaml",

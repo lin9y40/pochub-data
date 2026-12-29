@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2021-09650",
-  "content_hash": "76375d2f4c8891319d282a948bbf1b6eae791894c433a106f7ca6327d47215d2",
+  "content_hash": "2c7460af394141c2fa8f2f2e797fde4e8ad42c5f817dd76f09331bed633c8459",
   "ids": {
     "cnvd": [
       "CNVD-2021-09650"
@@ -16,7 +16,8 @@
     "max_label": "poc",
     "label_counts": {
       "detection": 2,
-      "poc": 2
+      "poc": 2,
+      "writeup": 2
     },
     "max_label_actionable": "poc",
     "counts": {
@@ -24,7 +25,8 @@
       "poc": 2
     },
     "buckets": {
-      "collections": 4
+      "collections": 4,
+      "poc": 2
     },
     "flags": {
       "has_detection": true,
@@ -47,7 +49,8 @@
       "safe-to-run": 2
     },
     "sources": [
-      "collections"
+      "collections",
+      "productlib"
     ],
     "scanners": [],
     "scanner_counts": {},
@@ -217,6 +220,84 @@
       "label_basis": "collections 仓级默认 detection（扫描器模板仓）",
       "label_rule": "R-COLL-02",
       "evidence_level": "structured",
+      "scope": "vuln-specific"
+    }
+  ],
+  "other": [
+    {
+      "aid": "file:github.com/PeiQi0/PeiQi-WIKI-Book@eaf0fecb811e22b45c113670e736058eece6a9c6/docs/wiki/iot/锐捷/锐捷 NBR 路由器 guestIsUp.php 远程命令执行漏洞 CNVD-2021-09650.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "PeiQi0/PeiQi-WIKI-Book",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/iot/%E9%94%90%E6%8D%B7/%E9%94%90%E6%8D%B7%20NBR%20%E8%B7%AF%E7%94%B1%E5%99%A8%20guestIsUp.php%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2021-09650.md",
+      "title": "锐捷 NBR 路由器 guestIsUp.php 远程命令执行漏洞 CNVD-2021-09650",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2021-09650",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 misc/锐捷，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Awesome-POC@bce333bb8485fd06057b903a567389e01630b50c/网络设备漏洞/锐捷 NBR路由器 远程命令执行漏洞 CNVD-2021-09650.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Awesome-POC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/%E9%94%90%E6%8D%B7%20NBR%E8%B7%AF%E7%94%B1%E5%99%A8%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2021-09650.md",
+      "title": "锐捷 NBR路由器 远程命令执行漏洞 CNVD-2021-09650",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2021-09650",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
       "scope": "vuln-specific"
     }
   ],

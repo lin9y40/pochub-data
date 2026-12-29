@@ -951,8 +951,11 @@
   },
   {
     "cve": "CVE-2014-0160",
-    "desc": "This module implements the OpenSSL Heartbleed attack. The problem\n        exists in the handling of heartbeat requests, where a fake length can\n        be used to leak memory data in the response. Services that support\n        STARTTLS may also be vulnerable.\n\n        The module supports several actions, allowing for scanning, dumping of\n        memory contents to loot, and private key recovery.\n\n        The LEAK_COUNT option can be used to specify leaks per SCAN or DUMP.\n\n        The repeat command can be used to make running the SCAN or DUMP many\n        times more powerful. As in:\n            repeat -t 60 run; sleep 2\n        To run every two seconds for one minute.",
+    "desc": "OpenSSL 心脏滴血漏洞 CVE-2014-0160",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/serverapp/Openssl/OpenSSL%20%E5%BF%83%E8%84%8F%E6%BB%B4%E8%A1%80%E6%BC%8F%E6%B4%9E%20CVE-2014-0160.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/OpenSSL%20%E5%BF%83%E8%84%8F%E6%BB%B4%E8%A1%80%E6%BC%8F%E6%B4%9E%20CVE-2014-0160.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/OpenSSL%20%E5%BF%83%E8%84%8F%E5%87%BA%E8%A1%80%E6%BC%8F%E6%B4%9E%20CVE-2014-0160.md",
       "https://gist.github.com/chapmajs/10473815",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/22114.txt",
       "http://www.vmware.com/security/advisories/VMSA-2014-0012.html",
@@ -16113,8 +16116,9 @@
   },
   {
     "cve": "CVE-2014-3704",
-    "desc": "This module exploits the Drupal HTTP Parameter Key/Value SQL Injection\n          (aka Drupageddon) in order to achieve a remote shell on the vulnerable\n          instance. This module was tested against Drupal 7.0 and 7.31 (was fixed\n          in 7.32).\n\n          Two methods are available to trigger the PHP payload on the target:\n\n          - set TARGET 0:\n          Form-cache PHP injection method (default).\n          This uses the SQLi to upload a malicious form to Drupal's cache,\n          then trigger the cache entry to execute the payload using a POP chain.\n\n          - set TARGET 1:\n          User-post injection method.\n          This creates a new Drupal user, adds it to the administrators group,\n          enable Drupal's PHP module, grant the administrators the right to\n          bundle PHP code in their post, create a new post containing the\n          payload and preview it to trigger the payload execution.",
+    "desc": "Drupal  7.32 “Drupalgeddon” SQL注入漏洞 CVE-2014-3704",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/CMS%E6%BC%8F%E6%B4%9E/Drupal%20%207.32%20%E2%80%9CDrupalgeddon%E2%80%9D%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2014-3704.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/22771.txt",
       "https://www.exploit-db.com/exploits/34993",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/30061.txt",
@@ -18685,8 +18689,10 @@
   },
   {
     "cve": "CVE-2014-4210",
-    "desc": "An unspecified vulnerability in the Oracle WebLogic Server component in Oracle Fusion Middleware 10.0.2.0 and 10.3.6.0 allows remote attackers to affect confidentiality via vectors related to WLS - Web Services.",
+    "desc": "Weblogic SSRF漏洞 CVE-2014-4210",
     "poc": [
+      "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webserver/Weblogic/Weblogic%20SSRF%E6%BC%8F%E6%B4%9E%20CVE-2014-4210.md",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Weblogic%20uddiexplorer%20SSRF%E6%BC%8F%E6%B4%9E%20CVE-2014-4210.md",
       "http://www.vmware.com/security/advisories/VMSA-2014-0012.html",
       "http://www.oracle.com/technetwork/topics/security/cpujul2014-1972956.html",
       "http://seclists.org/fulldisclosure/2014/Dec/23",
@@ -29051,8 +29057,9 @@
   },
   {
     "cve": "CVE-2014-6271",
-    "desc": "This module scans for the Shellshock vulnerability, a flaw in how the Bash shell\n          handles external environment variables. This module targets CGI scripts in the\n          Apache web server by setting the HTTP_USER_AGENT environment variable to a\n          malicious function definition.\n\n          PROTIP: Use exploit/multi/handler with a PAYLOAD appropriate to your\n          CMD, set ExitOnSession false, run -j, and then run this module to create\n          sessions on vulnerable hosts.\n\n          Note that this is not the recommended method for obtaining shells.\n          If you require sessions, please use the apache_mod_cgi_bash_env_exec\n          exploit module instead.",
+    "desc": "Shellshock 破壳漏洞 CVE-2014-6271",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E6%BC%8F%E6%B4%9E/Shellshock%20%E7%A0%B4%E5%A3%B3%E6%BC%8F%E6%B4%9E%20CVE-2014-6271.md",
       "https://www.exploit-db.com/exploits/37816",
       "https://vulncheck.com/xdb/6af12f28ca11",
       "https://vulncheck.com/xdb/38bec3f859fb",

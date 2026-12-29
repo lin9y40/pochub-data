@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2024-15077",
-  "content_hash": "cda48743b05316d4a671480cc978474f0a56c341d81f261b3d09ca3d2deae0ba",
+  "content_hash": "826946cc0b4c15a267d98ce30896290567a9f3c3ef932580e0c7ca18a669ae91",
   "ids": {
     "cnvd": [
       "CNVD-2024-15077"
@@ -15,14 +15,16 @@
     "maturity_level": 2,
     "max_label": "detection",
     "label_counts": {
-      "detection": 2
+      "detection": 2,
+      "writeup": 1
     },
     "max_label_actionable": "detection",
     "counts": {
       "detection": 2
     },
     "buckets": {
-      "nuclei": 2
+      "nuclei": 2,
+      "poc": 1
     },
     "flags": {
       "has_detection": true,
@@ -45,7 +47,8 @@
       "safe-to-run": 2
     },
     "sources": [
-      "nuclei"
+      "nuclei",
+      "productlib"
     ],
     "scanners": [
       "nuclei"
@@ -144,6 +147,46 @@
       "label_rule": "R-NUC-03",
       "evidence_level": "structured",
       "scope": "multi-vuln"
+    }
+  ],
+  "other": [
+    {
+      "aid": "file:github.com/Threekiii/Awesome-POC@b22814b2fe10dddf972f6a79449e3fc81f0ca89b/Web应用漏洞/AJ-Report 认证绕过与远程代码执行漏洞 CNVD-2024-15077.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Awesome-POC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/AJ-Report%20%E8%AE%A4%E8%AF%81%E7%BB%95%E8%BF%87%E4%B8%8E%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2024-15077.md",
+      "title": "AJ-Report 认证绕过与远程代码执行漏洞 CNVD-2024-15077",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2024-15077",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
     }
   ],
   "repro": {

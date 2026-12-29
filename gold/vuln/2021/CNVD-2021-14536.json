@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2021-14536",
-  "content_hash": "39fab2470335b079037c348236c9630fa05d611d88fed3d98df137e83e1a3819",
+  "content_hash": "d515fd78066316c96ed8d3dd006dda603683e202787a2f68b4e87861e7db8d1a",
   "ids": {
     "cnvd": [
       "CNVD-2021-14536"
@@ -17,7 +17,8 @@
     "label_counts": {
       "detection": 3,
       "poc": 1,
-      "unknown": 1
+      "unknown": 1,
+      "writeup": 2
     },
     "max_label_actionable": "poc",
     "counts": {
@@ -27,7 +28,7 @@
     "buckets": {
       "collections": 3,
       "nuclei": 1,
-      "poc": 1
+      "poc": 3
     },
     "flags": {
       "has_detection": true,
@@ -52,7 +53,8 @@
     "sources": [
       "collections",
       "nuclei",
-      "poc-in-github"
+      "poc-in-github",
+      "productlib"
     ],
     "scanners": [
       "nuclei"
@@ -235,6 +237,82 @@
     }
   ],
   "other": [
+    {
+      "aid": "file:github.com/PeiQi0/PeiQi-WIKI-Book@eb7d257c39d147c6f2743a986e96328a8aaa7659/docs/wiki/iot/锐捷/锐捷 RG-UAC 账号密码信息泄露 CNVD-2021-14536.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "PeiQi0/PeiQi-WIKI-Book",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/iot/%E9%94%90%E6%8D%B7/%E9%94%90%E6%8D%B7%20RG-UAC%20%E8%B4%A6%E5%8F%B7%E5%AF%86%E7%A0%81%E4%BF%A1%E6%81%AF%E6%B3%84%E9%9C%B2%20CNVD-2021-14536.md",
+      "title": "锐捷 RG-UAC 账号密码信息泄露 CNVD-2021-14536",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2021-14536",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 misc/锐捷，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Awesome-POC@d161cfdf1f43f1d64ef3586ae7bd644e9b35f335/网络设备漏洞/锐捷 RG-UAC 账号密码信息泄露 CNVD-2021-14536.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Awesome-POC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/%E9%94%90%E6%8D%B7%20RG-UAC%20%E8%B4%A6%E5%8F%B7%E5%AF%86%E7%A0%81%E4%BF%A1%E6%81%AF%E6%B3%84%E9%9C%B2%20CNVD-2021-14536.md",
+      "title": "锐捷 RG-UAC 账号密码信息泄露 CNVD-2021-14536",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2021-14536",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
     {
       "aid": "repo:github.com/1n7erface/poclist",
       "kind": "repo",

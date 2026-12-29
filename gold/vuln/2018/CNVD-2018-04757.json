@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2018-04757",
-  "content_hash": "9948d186c04dbb462df4dfb1976253753385a02a14399a012b67372c57f9de08",
+  "content_hash": "a3711344bb72169e47f2826ed59c794b9a3897011080387b586fc9ad0a350a6e",
   "ids": {
     "cnvd": [
       "CNVD-2018-04757"
@@ -16,7 +16,8 @@
     "max_label": "poc",
     "label_counts": {
       "detection": 1,
-      "poc": 1
+      "poc": 1,
+      "writeup": 2
     },
     "max_label_actionable": "poc",
     "counts": {
@@ -24,7 +25,8 @@
       "poc": 1
     },
     "buckets": {
-      "collections": 2
+      "collections": 2,
+      "poc": 2
     },
     "flags": {
       "has_detection": true,
@@ -47,7 +49,8 @@
       "safe-to-run": 1
     },
     "sources": [
-      "collections"
+      "collections",
+      "productlib"
     ],
     "scanners": [],
     "scanner_counts": {},
@@ -137,6 +140,84 @@
       "label_basis": "collections 仓级默认 detection（扫描器模板仓）",
       "label_rule": "R-COLL-02",
       "evidence_level": "structured",
+      "scope": "vuln-specific"
+    }
+  ],
+  "other": [
+    {
+      "aid": "file:github.com/PeiQi0/PeiQi-WIKI-Book@2b0dec21ba4a8832641270b1af59d55dab72a30d/docs/wiki/oa/帆软OA/帆软报表 V8 get_geo_json 任意文件读取漏洞 CNVD-2018-04757.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "PeiQi0/PeiQi-WIKI-Book",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/oa/%E5%B8%86%E8%BD%AFOA/%E5%B8%86%E8%BD%AF%E6%8A%A5%E8%A1%A8%20V8%20get_geo_json%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CNVD-2018-04757.md",
+      "title": "帆软报表 V8 get_geo_json 任意文件读取漏洞 CNVD-2018-04757",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2018-04757",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 misc/帆软oa，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Awesome-POC@89cf9866b047457a424e8cbb1b8963ca55ad9434/OA产品漏洞/帆软报表 V8 任意文件读取漏洞 CNVD-2018-04757.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Awesome-POC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/OA%E4%BA%A7%E5%93%81%E6%BC%8F%E6%B4%9E/%E5%B8%86%E8%BD%AF%E6%8A%A5%E8%A1%A8%20V8%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CNVD-2018-04757.md",
+      "title": "帆软报表 V8 任意文件读取漏洞 CNVD-2018-04757",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2018-04757",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
       "scope": "vuln-specific"
     }
   ],

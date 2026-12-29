@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2022-10270",
-  "content_hash": "e79769b23e8d88b99eb1bde9542bbd7501e5fcdf92b8929288c88eeb8dd06e9d",
+  "content_hash": "6139717cbe22e8108cb30548c069192da68bdf4e0ea743af3f22ddbc21a2f0aa",
   "ids": {
     "cnvd": [
       "CNVD-2022-10270"
@@ -16,7 +16,8 @@
     "max_label": "poc",
     "label_counts": {
       "detection": 2,
-      "poc": 6
+      "poc": 6,
+      "writeup": 2
     },
     "max_label_actionable": "poc",
     "counts": {
@@ -25,7 +26,8 @@
     },
     "buckets": {
       "collections": 7,
-      "nuclei": 1
+      "nuclei": 1,
+      "poc": 2
     },
     "flags": {
       "has_detection": true,
@@ -49,7 +51,8 @@
     },
     "sources": [
       "collections",
-      "nuclei"
+      "nuclei",
+      "productlib"
     ],
     "scanners": [
       "nuclei"
@@ -377,6 +380,84 @@
       "label_rule": "R-NUC-03",
       "evidence_level": "structured",
       "scope": "multi-vuln"
+    }
+  ],
+  "other": [
+    {
+      "aid": "file:github.com/PeiQi0/PeiQi-WIKI-Book@9e88cba074c59cfa45a4a627342ee9a2898489c3/docs/wiki/serverapp/向日葵/向日葵 check 远程命令执行漏洞 CNVD-2022-10270.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "PeiQi0/PeiQi-WIKI-Book",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/serverapp/%E5%90%91%E6%97%A5%E8%91%B5/%E5%90%91%E6%97%A5%E8%91%B5%20check%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2022-10270.md",
+      "title": "向日葵 check 远程命令执行漏洞 CNVD-2022-10270",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2022-10270",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 misc/向日葵，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Awesome-POC@3c3a6964d1a248632d6499b1cd2fe23bb68f704d/Web应用漏洞/向日葵 check 远程命令执行漏洞 CNVD-2022-10270.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Awesome-POC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/%E5%90%91%E6%97%A5%E8%91%B5%20check%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CNVD-2022-10270.md",
+      "title": "向日葵 check 远程命令执行漏洞 CNVD-2022-10270",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2022-10270",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
     }
   ],
   "repro": {

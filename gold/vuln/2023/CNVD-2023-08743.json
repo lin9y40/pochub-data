@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2023-08743",
-  "content_hash": "29a86f4cd1dbe7092828b7a561bf552a39a7557c24ac645de188f66aae6d4371",
+  "content_hash": "f9a3d82f069fd1da3a79a253e6b2e61e1a6e363770f472df8a82cc146d4a9f8b",
   "ids": {
     "cnvd": [
       "CNVD-2023-08743"
@@ -16,7 +16,8 @@
     "max_label": "poc",
     "label_counts": {
       "detection": 1,
-      "poc": 1
+      "poc": 1,
+      "writeup": 1
     },
     "max_label_actionable": "poc",
     "counts": {
@@ -24,7 +25,8 @@
       "poc": 1
     },
     "buckets": {
-      "collections": 2
+      "collections": 2,
+      "poc": 1
     },
     "flags": {
       "has_detection": true,
@@ -47,7 +49,8 @@
       "safe-to-run": 1
     },
     "sources": [
-      "collections"
+      "collections",
+      "productlib"
     ],
     "scanners": [],
     "scanner_counts": {},
@@ -137,6 +140,46 @@
       "label_basis": "collections 仓级默认 detection（扫描器模板仓）",
       "label_rule": "R-COLL-02",
       "evidence_level": "structured",
+      "scope": "vuln-specific"
+    }
+  ],
+  "other": [
+    {
+      "aid": "file:github.com/PeiQi0/PeiQi-WIKI-Book@0a0dcbba63630968984abde9b38116dd2b1e03ce/docs/wiki/webapp/宏景/宏景 HCM codesettree SQL注入漏洞 CNVD-2023-08743.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "PeiQi0/PeiQi-WIKI-Book",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/%E5%AE%8F%E6%99%AF/%E5%AE%8F%E6%99%AF%20HCM%20codesettree%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CNVD-2023-08743.md",
+      "title": "宏景 HCM codesettree SQL注入漏洞 CNVD-2023-08743",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2023-08743",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 misc/宏景，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
       "scope": "vuln-specific"
     }
   ],

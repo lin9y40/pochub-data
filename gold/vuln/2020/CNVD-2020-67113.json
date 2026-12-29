@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "CNVD-2020-67113",
-  "content_hash": "83d9c9c20781eae9395e5f80a0b07e90da1be9dba3ec1d532dd3c4e8cec2a08b",
+  "content_hash": "68ec049fb280100f1e6a70d0aaa361fbec6de22f46b2015a417318e13d1d6842",
   "ids": {
     "cnvd": [
       "CNVD-2020-67113"
@@ -16,7 +16,8 @@
     "max_label": "poc",
     "label_counts": {
       "detection": 3,
-      "poc": 1
+      "poc": 1,
+      "writeup": 2
     },
     "max_label_actionable": "poc",
     "counts": {
@@ -25,7 +26,8 @@
     },
     "buckets": {
       "collections": 3,
-      "nuclei": 1
+      "nuclei": 1,
+      "poc": 2
     },
     "flags": {
       "has_detection": true,
@@ -49,7 +51,8 @@
     },
     "sources": [
       "collections",
-      "nuclei"
+      "nuclei",
+      "productlib"
     ],
     "scanners": [
       "nuclei"
@@ -228,6 +231,84 @@
       "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
       "label_rule": "R-NUC-03",
       "evidence_level": "structured",
+      "scope": "vuln-specific"
+    }
+  ],
+  "other": [
+    {
+      "aid": "file:github.com/PeiQi0/PeiQi-WIKI-Book@e999999ea313da0cfd759741a7908fed1470ca3a/docs/wiki/webapp/零视科技/零视科技 H5S视频平台 GetUserInfo 信息泄漏漏洞  CNVD-2020-67113.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "PeiQi0/PeiQi-WIKI-Book",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/PeiQi0/PeiQi-WIKI-Book/blob/f4596359a8b7b31ae4d231eeaec711706b892ed2/docs/wiki/webapp/%E9%9B%B6%E8%A7%86%E7%A7%91%E6%8A%80/%E9%9B%B6%E8%A7%86%E7%A7%91%E6%8A%80%20H5S%E8%A7%86%E9%A2%91%E5%B9%B3%E5%8F%B0%20GetUserInfo%20%E4%BF%A1%E6%81%AF%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E%20%20CNVD-2020-67113.md",
+      "title": "零视科技 H5S视频平台 GetUserInfo 信息泄漏漏洞  CNVD-2020-67113",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2020-67113",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 misc/零视科技，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    },
+    {
+      "aid": "file:github.com/Threekiii/Awesome-POC@ffc499ffcb0b3a981824250f9a395b178812b404/Web应用漏洞/零视科技 H5S视频平台 GetUserInfo 信息泄漏漏洞 CNVD-2020-67113.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Awesome-POC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/%E9%9B%B6%E8%A7%86%E7%A7%91%E6%8A%80%20H5S%E8%A7%86%E9%A2%91%E5%B9%B3%E5%8F%B0%20GetUserInfo%20%E4%BF%A1%E6%81%AF%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E%20CNVD-2020-67113.md",
+      "title": "零视科技 H5S视频平台 GetUserInfo 信息泄漏漏洞 CNVD-2020-67113",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "productlib 路径扫描: 路径含 CNVD-2020-67113",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 /，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
       "scope": "vuln-specific"
     }
   ],

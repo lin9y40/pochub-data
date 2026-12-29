@@ -1,5 +1,12 @@
 [
   {
+    "cve": "CNVD-2025-04094",
+    "desc": "Ollama 未授权访问漏洞 CNVD-2025-04094",
+    "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%BC%8F%E6%B4%9E/Ollama%20%E6%9C%AA%E6%8E%88%E6%9D%83%E8%AE%BF%E9%97%AE%E6%BC%8F%E6%B4%9E%20CNVD-2025-04094.md"
+    ]
+  },
+  {
     "cve": "CNVD-2025-16450",
     "poc": [
       "https://github.com/IHK-ONE/CVE-2025-2502"
@@ -24040,8 +24047,9 @@
   },
   {
     "cve": "CVE-2025-13780",
-    "desc": "pgAdmin 4 up to 9.10, running in server mode, restores PLAIN-format dump files by running psql on the uploaded file. The check that blocks psql meta-commands only looks for a backslash at the start of a line after a newline (\\n), so a meta-command separated by a carriage return (\\r) is not detected. psql still executes it, and the \\! meta-command lets an authenticated user run arbitrary OS commands on the pgAdmin server.",
+    "desc": "pgAdmin4 ≤ 9.10 后台 Restore 工具命令注入漏洞 CVE-2025-13780",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/pgAdmin4%20%E2%89%A4%209.10%20%E5%90%8E%E5%8F%B0%20Restore%20%E5%B7%A5%E5%85%B7%E5%91%BD%E4%BB%A4%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2025-13780.md",
       "https://github.com/pgadmin-org/pgadmin4/issues/9368",
       "https://github.com/Ashwesker/Blackash-CVE-2025-13780",
       "https://github.com/meenakshisl/PoC-CVE-2025-13780",
@@ -29068,8 +29076,9 @@
   },
   {
     "cve": "CVE-2025-14847",
-    "desc": "This module exploits a memory disclosure vulnerability in MongoDB's zlib\n          decompression handling (CVE-2025-14847). By sending crafted OP_COMPRESSED\n          messages with inflated BSON document lengths, the server reads beyond the\n          decompressed buffer and returns leaked memory contents in error messages.\n\n          The vulnerability allows unauthenticated remote attackers to leak server\n          memory which may contain sensitive information such as credentials, session\n          tokens, encryption keys, or other application data.",
+    "desc": "MongoDB Zlib 压缩协议堆内存信息泄露漏洞 CVE-2025-14847",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%95%B0%E6%8D%AE%E5%BA%93%E6%BC%8F%E6%B4%9E/MongoDB%20Zlib%20%E5%8E%8B%E7%BC%A9%E5%8D%8F%E8%AE%AE%E5%A0%86%E5%86%85%E5%AD%98%E4%BF%A1%E6%81%AF%E6%B3%84%E9%9C%B2%E6%BC%8F%E6%B4%9E%20CVE-2025-14847.md",
       "https://packetstorm.news/files/id/215465",
       "https://vulncheck.com/xdb/a49c59c0e531",
       "https://vulncheck.com/xdb/f4566076abb2",
@@ -35761,8 +35770,9 @@
   },
   {
     "cve": "CVE-2025-1974",
-    "desc": "A security issue was discovered in Kubernetes where under certain conditions, an unauthenticated attacker with access to the pod network can achieve arbitrary code execution in the context of the ingress-nginx controller. This can lead to disclosure of Secrets accessible to the controller. (Note that in the default installation, the controller can access all Secrets cluster-wide.)",
+    "desc": "Kubernetes Ingress-nginx admission 远程代码执行漏洞 CVE-2025-1974",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%BA%91%E5%AE%89%E5%85%A8%E6%BC%8F%E6%B4%9E/Kubernetes%20Ingress-nginx%20admission%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2025-1974.md",
       "https://packetstorm.news/files/id/193492",
       "https://vulncheck.com/xdb/e8a931da70da",
       "https://vulncheck.com/xdb/890c51cb6a52",
@@ -57212,8 +57222,9 @@
   },
   {
     "cve": "CVE-2025-24071",
-    "desc": "PoC - CVE-2025-24071 / CVE-2025-24054, NTMLv2 hash'",
+    "desc": "Windows 文件资源管理器欺骗漏洞 CVE-2025-24071",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E6%93%8D%E4%BD%9C%E7%B3%BB%E7%BB%9F%E6%BC%8F%E6%B4%9E/Windows%20%E6%96%87%E4%BB%B6%E8%B5%84%E6%BA%90%E7%AE%A1%E7%90%86%E5%99%A8%E6%AC%BA%E9%AA%97%E6%BC%8F%E6%B4%9E%20CVE-2025-24071.md",
       "https://www.exploit-db.com/exploits/52325",
       "https://www.vicarius.io/vsociety/posts/cve-2025-24071-spoofing-vulnerability-in-microsoft-windows-file-explorer-mitigation-script",
       "https://www.exploit-db.com/exploits/52310",
@@ -58554,9 +58565,10 @@
   },
   {
     "cve": "CVE-2025-24367",
-    "desc": "This module exploits an authenticated remote code execution vulnerability in Cacti versions prior to 1.2.29.\n          Authenticated users can upload a graph template through the /graph_templates.php endpoint. The right_axis_label\n          parameter is vulnerable to code injection, allowing attackers to execute arbitrary commands on the server.\n          The payload is length limited, due to this constraint the module starts an HTTP server and hosts the payload.\n          The initial payload downloads the full payload using curl from the attacker's server and saves it to the\n          web root of the cacti server before executing.",
+    "desc": "Cacti RRDTool 后台参数注入导致远程代码执行 CVE-2025-24367",
     "poc": [
       "https://github.com/Cacti/cacti/commit/c7e4ee798d263a3209ae6e7ba182c7b65284d8f0",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Cacti%20RRDTool%20%E5%90%8E%E5%8F%B0%E5%8F%82%E6%95%B0%E6%B3%A8%E5%85%A5%E5%AF%BC%E8%87%B4%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%20CVE-2025-24367.md",
       "https://github.com/Cacti/cacti/blob/develop/docs/CHANGELOG",
       "https://github.com/dantedansh/CVE-2025-24367-Cacti-Exploit",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
@@ -61257,8 +61269,9 @@
   },
   {
     "cve": "CVE-2025-24813",
-    "desc": "This module exploits a Java deserialization vulnerability in Apache\n          Tomcat's session restoration functionality that can be exploited with a partial HTTP PUT request to\n          place an attacker controlled deserialization payload in the \u003ctomcat_root_dir\u003e/webapps/ROOT/ directory.\n\n          For the exploit to succeed, writes must be enabled for the default servlet,\n          and org.apache.catalina.session.PersistentManager must be configured to use\n          org.apache.catalina.session.FileStore.\n\n          Verified working on 10.1.16-1",
+    "desc": "Apache Tomcat 远程代码执行漏洞 CVE-2025-24813",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Tomcat%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2025-24813.md",
       "https://www.vicarius.io/vsociety/posts/cve-2025-24813-detect-apache-tomcat-rce",
       "https://vulncheck.com/xdb/6ca8e745ffa0",
       "https://vulncheck.com/xdb/afb2366289d2",
@@ -64221,8 +64234,10 @@
   },
   {
     "cve": "CVE-2025-25295",
+    "desc": "Label Studio 任意文件读取漏洞 CVE-2025-25295",
     "poc": [
       "https://github.com/HumanSignal/label-studio-sdk/commit/4a9715c6b0b619371e89c09ea8d1c86ce5c880df",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%BC%8F%E6%B4%9E/Label%20Studio%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2025-25295.md",
       "https://github.com/HumanSignal/label-studio/blob/1.8.2/label_studio/users/functions.py#L18-L49"
     ]
   },
@@ -73831,8 +73846,9 @@
   },
   {
     "cve": "CVE-2025-27817",
-    "desc": "Apache Kafka Client contains arbitrary file read and server-side request forgery caused by untrusted configuration of sasl.oauthbearer.token.endpoint.url and sasl.oauthbearer.jwks.endpoint.url, letting attackers read files or send requests to unintended locations, exploit requires untrusted party to specify client configurations.",
+    "desc": "Apache Kafka Clients 任意文件读取与SSRF 漏洞 CVE-2025-27817",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Kafka%20Clients%20%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E4%B8%8ESSRF%20%E6%BC%8F%E6%B4%9E%20CVE-2025-27817.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2025/CVE-2025-27817.yaml",
       "https://github.com/anders-wartoft/LogGenerator",
       "https://github.com/iSee857/CVE-2025-27817",
@@ -77669,8 +77685,9 @@
   },
   {
     "cve": "CVE-2025-2945",
-    "desc": "This module exploits a vulnerability in pgAdmin where an authenticated user can establish a connection to the query tool\n          and send a specific payload in the query_commited POST parameter. This payload is directly executed via a Python eval()\n          statement, resulting in remote code execution in versions prior to 9.2.\n\n          To exploit this vulnerability, pgAdmin credentials are required. Additionally, in order to interact with the vulnerable\n          SQL editor component, valid database credentials are necessary to initialize a session and obtain a transaction ID,\n          which is required for the exploit.",
+    "desc": "pgAdmin4＜9.2 后台远程代码执行漏洞 CVE-2025-2945",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/pgAdmin4%EF%BC%9C9.2%20%E5%90%8E%E5%8F%B0%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2025-2945.md",
       "https://github.com/pgadmin-org/pgadmin4/issues/8603",
       "https://github.com/abrewer251/CVE-2025-2945_PgAdmin_PoC",
       "https://github.com/Cycloctane/cve-2025-2945-poc",
@@ -79038,10 +79055,11 @@
   },
   {
     "cve": "CVE-2025-29927",
-    "desc": "This module detects self-hosted Next.js applications affected by\n          CVE-2025-29927, an authorization bypass in the middleware layer. Next.js\n          tags its own internal subrequests with the x-middleware-subrequest header\n          and skips middleware when it sees it. The header is trusted without\n          verifying it originated internally, so an external client that supplies it\n          causes middleware to be skipped entirely, bypassing any authentication,\n          authorization, or redirects implemented there. Affected self-hosted\n          versions are \u003c 12.3.5, \u003c 13.5.9, \u003c 14.2.25, and \u003c 15.2.3.\n\n          The module performs a differential check: it sends a baseline request to a\n          user-supplied, normally middleware-gated path (expecting a redirect or a\n          401/403), then repeats the request with a crafted x-middleware-subrequest\n          header. If the gate disappears (the protected resource is served, or the\n          middleware redirect to login is gone), the target is reported vulnerable.\n          This is detection only; the module does not act on the bypassed response.",
+    "desc": "Next.js 中间件鉴权绕过漏洞 CVE-2025-29927",
     "poc": [
       "https://github.com/vercel/next.js/commit/52a078da3884efe6501613c7834a3d02a91676d2",
       "https://github.com/vercel/next.js/commit/5fd3ae8f8542677c6294f32d18022731eab6fe48",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Next.js%20%E4%B8%AD%E9%97%B4%E4%BB%B6%E9%89%B4%E6%9D%83%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2025-29927.md",
       "https://vulncheck.com/xdb/834958d12e1f",
       "https://vulncheck.com/xdb/09bd205a0be2",
       "https://vulncheck.com/xdb/879c5a216a90",
@@ -80872,13 +80890,14 @@
   },
   {
     "cve": "CVE-2025-30208",
-    "desc": "Vite, a provider of frontend development tooling, has a vulnerability in versions prior to 6.2.3, 6.1.2, 6.0.12, 5.4.15, and 4.5.10. `@fs` denies access to files outside of Vite serving allow list. Adding `?raw??` or `?import\u0026raw??` to the URL bypasses this limitation and returns the file content if it exists. This bypass exists because trailing separators such as `?` are removed in several places, but are not accounted for in query string regexes. The contents of arbitrary files can be returned to the browser. Only apps explicitly exposing the Vite dev server to the network (using `--host` or `server.host` config option) are affected. Versions 6.2.3, 6.1.2, 6.0.12, 5.4.15, and 4.5.10 fix the issue.",
+    "desc": "Vite 开发服务器任意文件读取漏洞绕过 CVE-2025-30208",
     "poc": [
       "https://github.com/vitejs/vite/commit/315695e9d97cc6cfa7e6d9e0229fb50cdae3d9f4",
       "https://github.com/vitejs/vite/commit/80381c38d6f068b12e6e928cd3c616bd1d64803c",
       "https://github.com/vitejs/vite/commit/807d7f06d33ab49c48a2a3501da3eea1906c0d41",
       "https://github.com/vitejs/vite/commit/92ca12dc79118bf66f2b32ff81ed09e0d0bd07ca",
       "https://github.com/vitejs/vite/commit/f234b5744d8b74c95535a7b82cc88ed2144263c1",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Vite%20%E5%BC%80%E5%8F%91%E6%9C%8D%E5%8A%A1%E5%99%A8%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%E7%BB%95%E8%BF%87%20CVE-2025-30208.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2025/CVE-2025-30208.yaml",
       "https://www.exploit-db.com/exploits/52111",
       "https://github.com/0xMarcio/pocindex",
@@ -92264,9 +92283,10 @@
   },
   {
     "cve": "CVE-2025-32395",
-    "desc": "Vite versions prior to 6.2.6, 6.1.5, 6.0.15, 5.4.18, and 4.5.13 contain a file exposure vulnerability caused by improper handling of request URLs with '#' in the dev server running on Node or Bun, letting attackers access arbitrary files, exploit requires the server to be exposed to the network and running on Node or Bun.",
+    "desc": "Vite 开发服务器通过 Hash 字符绕过任意文件读取漏洞 CVE-2025-32395",
     "poc": [
       "https://github.com/vitejs/vite/commit/175a83909f02d3b554452a7bd02b9f340cdfef70",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Vite%20%E5%BC%80%E5%8F%91%E6%9C%8D%E5%8A%A1%E5%99%A8%E9%80%9A%E8%BF%87%20Hash%20%E5%AD%97%E7%AC%A6%E7%BB%95%E8%BF%87%E4%BB%BB%E6%84%8F%E6%96%87%E4%BB%B6%E8%AF%BB%E5%8F%96%E6%BC%8F%E6%B4%9E%20CVE-2025-32395.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2025/CVE-2025-32395.yaml",
       "https://github.com/FlowerWitch/my_poc-exp",
       "https://github.com/nkuty/CVE-2025-30208-31125-31486-32395",
@@ -92519,9 +92539,10 @@
   },
   {
     "cve": "CVE-2025-32432",
-    "desc": "This module exploits an unauthenticated remote code execution vulnerability\n          in Craft CMS versions 3.x, 4.x, and 5.x \u003c 5.6.17 via the image transform endpoint.\n          It injects a PHP Meterpreter payload into the Craft session, then triggers its execution\n          by abusing the Yii behavior gadget chain (PhpManager) on the generate-transform endpoint.\n          Discovered in the wild by Orange Cyberdefense CSIRT and assigned CVE-2025-32432.",
+    "desc": "Craft CMS generate-transform 反序列化代码执行漏洞 CVE-2025-32432",
     "poc": [
       "https://github.com/craftcms/cms/commit/e1c85441fa47eeb7c688c2053f25419bc0547b47",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/CMS%E6%BC%8F%E6%B4%9E/Craft%20CMS%20generate-transform%20%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2025-32432.md",
       "https://vulncheck.com/xdb/607359dbad90",
       "https://vulncheck.com/xdb/298d32565f13",
       "https://vulncheck.com/xdb/20a318144b85",
@@ -92599,11 +92620,12 @@
   },
   {
     "cve": "CVE-2025-32433",
-    "desc": "This module detect and exploits CVE-2025-32433, a pre-authentication vulnerability in Erlang-based SSH\n          servers that allows remote command execution. By sending crafted SSH packets, it executes a payload to\n          establish a reverse shell on the target system.\n\n          The exploit leverages a flaw in the SSH protocol handling to execute commands via the Erlang `os:cmd`\n          function without requiring authentication.",
+    "desc": "Erlang OTP SSH未授权远程代码执行漏洞 CVE-2025-32433",
     "poc": [
       "https://github.com/erlang/otp/commit/0fcd9c56524b28615e8ece65fc0c3f66ef6e4c12",
       "https://github.com/erlang/otp/commit/6eef04130afc8b0ccb63c9a0d8650209cf54892f",
       "https://github.com/erlang/otp/commit/b1924d37fd83c070055beb115d5d6a6a9490b891",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%85%B6%E4%BB%96%E6%BC%8F%E6%B4%9E/Erlang%20OTP%20SSH%E6%9C%AA%E6%8E%88%E6%9D%83%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2025-32433.md",
       "https://vulncheck.com/xdb/38c75d4fe3df",
       "https://vulncheck.com/xdb/774a5554920f",
       "https://packetstorm.news/files/id/207184",
@@ -93347,8 +93369,9 @@
   },
   {
     "cve": "CVE-2025-3248",
-    "desc": "Langflow versions prior to 1.3.0 are susceptible to code injection in the /api/v1/validate/code endpoint.\n          A remote and unauthenticated attacker can send crafted HTTP requests to execute arbitrary code.",
+    "desc": "Langflow code API 未授权远程代码执行漏洞 CVE-2025-3248",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%BC%8F%E6%B4%9E/Langflow%20code%20API%20%E6%9C%AA%E6%8E%88%E6%9D%83%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2025-3248.md",
       "https://vulncheck.com/xdb/684115e325db",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2025/CVE-2025-3248.yaml",
       "https://vulncheck.com/xdb/bc487190c5b1",
@@ -95979,8 +96002,9 @@
   },
   {
     "cve": "CVE-2025-32966",
-    "desc": "DataEase prior to version 2.10.8 contains a remote code execution caused by insecure backend JDBC link handling, letting authenticated users execute arbitrary code, exploit requires user authentication.",
+    "desc": "DataEase H2 JDBC 远程命令执行漏洞 CVE-2025-32966",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/DataEase%20H2%20JDBC%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2025-32966.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2025/CVE-2025-32966.yaml",
       "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41",
       "https://github.com/tanjiti/sec_profile"
@@ -99953,8 +99977,9 @@
   },
   {
     "cve": "CVE-2025-34291",
-    "desc": "Langflow AI versions 1.6.9 and earlier are vulnerable to a CORS misconfiguration that allows any origin to make credentialed requests. Combined with SameSite=None cookies, this enables cross-origin token theft and subsequent remote code execution via the /api/v1/validate/code endpoint.",
+    "desc": "Langflow ≤ 1.6.9 CORS 配置错误导致令牌劫持和远程命令执行漏洞 CVE-2025-34291",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%BC%8F%E6%B4%9E/Langflow%20%E2%89%A4%201.6.9%20CORS%20%E9%85%8D%E7%BD%AE%E9%94%99%E8%AF%AF%E5%AF%BC%E8%87%B4%E4%BB%A4%E7%89%8C%E5%8A%AB%E6%8C%81%E5%92%8C%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2025-34291.md",
       "https://www.obsidiansecurity.com/blog/cve-2025-34291-critical-account-takeover-and-rce-vulnerability-in-the-langflow-ai-agent-workflow-platform",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2025/CVE-2025-34291.yaml",
       "https://github.com/amnnrth/CVE-2025-34291_cors_security_scanner",
@@ -112738,8 +112763,9 @@
   },
   {
     "cve": "CVE-2025-41242",
-    "desc": "Spring Framework MVC applications deployed as WAR or with embedded Servlet containers that do not reject suspicious URI sequences and serve static resources with Spring resource handling contain a path traversal vulnerability, letting attackers access unauthorized files, exploit requires non-compliant Servlet container configuration.",
+    "desc": "Spring 框架因 Jetty URI 解析不一致导致的路径穿越漏洞 CVE-2025-41242",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Spring%20%E6%A1%86%E6%9E%B6%E5%9B%A0%20Jetty%20URI%20%E8%A7%A3%E6%9E%90%E4%B8%8D%E4%B8%80%E8%87%B4%E5%AF%BC%E8%87%B4%E7%9A%84%E8%B7%AF%E5%BE%84%E7%A9%BF%E8%B6%8A%E6%BC%8F%E6%B4%9E%20CVE-2025-41242.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2025/CVE-2025-41242.yaml",
       "https://github.com/bhagyahosur18/banking-app",
       "https://github.com/dashaun-tanzu/spring-office-hours",
@@ -132119,8 +132145,9 @@
   },
   {
     "cve": "CVE-2025-49001",
-    "desc": "DataEase \u003c 2.10.10 contains a broken authentication caused by ineffective secret verification, letting users forge JWT tokens, exploit requires no special privileges.",
+    "desc": "DataEase JWT 认证绕过漏洞 CVE-2025-49001",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/DataEase%20JWT%20%E8%AE%A4%E8%AF%81%E7%BB%95%E8%BF%87%E6%BC%8F%E6%B4%9E%20CVE-2025-49001.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2025/CVE-2025-49001.yaml",
       "https://github.com/dataease/dataease/blob/dev/backend/src/main/java/io/dataease/controller/panel/AppLogController.java#L41",
       "https://github.com/tanjiti/sec_profile",
@@ -150832,9 +150859,10 @@
   },
   {
     "cve": "CVE-2025-54068",
-    "desc": "Livewire v3 (Laravel) contains a vulnerability in its component hydration/update mechanism that can be exploited to reach remote command execution (RCE) without authentication under certain conditions.",
+    "desc": "Livewire 组件属性 hydrate 远程代码执行漏洞 CVE-2025-54068",
     "poc": [
       "https://github.com/livewire/livewire/commit/ef04be759da41b14d2d129e670533180a44987dc",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E5%BC%80%E5%8F%91%E6%A1%86%E6%9E%B6%E6%BC%8F%E6%B4%9E/Livewire%20%E7%BB%84%E4%BB%B6%E5%B1%9E%E6%80%A7%20hydrate%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2025-54068.md",
       "https://vulncheck.com/xdb/43ea4490d769",
       "https://packetstorm.news/files/id/217087",
       "https://packetstorm.news/files/id/236097",
@@ -155969,8 +155997,9 @@
   },
   {
     "cve": "CVE-2025-55182",
-    "desc": "A critical unauthenticated Remote Code Execution (RCE) vulnerability exists in React Server\n          Components (RSC) Flight protocol. The vulnerability allows attackers to achieve prototype\n          pollution during deserialization of RSC payloads by sending specially crafted multipart\n          requests with \"__proto__\", \"constructor\", or \"prototype\" as module names.\n\n          This module supports multiple vulnerable frameworks including Next.js and Waku.",
+    "desc": "React Server Components Flight 协议反序列化代码执行 CVE-2025-55182",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/React%20Server%20Components%20Flight%20%E5%8D%8F%E8%AE%AE%E5%8F%8D%E5%BA%8F%E5%88%97%E5%8C%96%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%20CVE-2025-55182.md",
       "https://vulncheck.com/xdb/34b2d5de2c39",
       "https://vulncheck.com/xdb/b8091e76b073",
       "https://vulncheck.com/xdb/9b9a3adb0063",
@@ -183833,8 +183862,10 @@
   },
   {
     "cve": "CVE-2025-62712",
+    "desc": "JumpServer 连接令牌泄漏漏洞 CVE-2025-62712",
     "poc": [
       "https://github.com/jumpserver/jumpserver/commit/453ad331eec9d9667a38de735d6612608e558491",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/JumpServer%20%E8%BF%9E%E6%8E%A5%E4%BB%A4%E7%89%8C%E6%B3%84%E6%BC%8F%E6%BC%8F%E6%B4%9E%20CVE-2025-62712.md",
       "https://github.com/jumpserver/jumpserver/blob/v3.6.1/apps/terminal/api/session/session.py#L91"
     ]
   },
@@ -199013,8 +199044,9 @@
   },
   {
     "cve": "CVE-2025-67303",
-    "desc": "ComfyUI-Manager \u003c 3.38 contains an insecure file storage vulnerability caused by storing files in an insufficiently protected location accessible via the web interface, letting remote attackers manipulate configuration and critical data, exploit requires web access.",
+    "desc": "ComfyUI-Manager 远程代码执行漏洞 CVE-2025-67303",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/ComfyUI-Manager%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2025-67303.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2025/CVE-2025-67303.yaml",
       "https://github.com/Comfy-Org/ComfyUI-Manager/pull/2338/commits/e44c5cef58fb4973670b86433b9d24d077b44a26",
       "https://github.com/1nhann/cm-cve-2025-67303-node",
@@ -203180,7 +203212,9 @@
   },
   {
     "cve": "CVE-2025-68477",
+    "desc": "Langflow 服务器端请求伪造漏洞 CVE-2025-68477",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%BA%BA%E5%B7%A5%E6%99%BA%E8%83%BD%E6%BC%8F%E6%B4%9E/Langflow%20%E6%9C%8D%E5%8A%A1%E5%99%A8%E7%AB%AF%E8%AF%B7%E6%B1%82%E4%BC%AA%E9%80%A0%E6%BC%8F%E6%B4%9E%20CVE-2025-68477.md",
       "https://github.com/langflow-ai/langflow"
     ]
   },
@@ -203231,8 +203265,9 @@
   },
   {
     "cve": "CVE-2025-68493",
-    "desc": "Apache Struts 2.0.0 \u003c 2.2.1 and 2.2.1 \u003c= versions \u003c= 6.1.0 contain an XML external entity injection caused by missing XML validation, letting attackers potentially disclose files or cause denial of service, exploit requires crafted XML input",
+    "desc": "Apache Struts S2-069 XML 外部实体注入漏洞 CVE-2025-68493",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E4%B8%AD%E9%97%B4%E4%BB%B6%E6%BC%8F%E6%B4%9E/Apache%20Struts%20S2-069%20XML%20%E5%A4%96%E9%83%A8%E5%AE%9E%E4%BD%93%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2025-68493.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2025/CVE-2025-68493.yaml",
       "https://github.com/hsltz/CVE-2025-68493"
     ],
@@ -204040,11 +204075,12 @@
   },
   {
     "cve": "CVE-2025-68613",
-    "desc": "This module exploits a critical remote code execution vulnerability (CVE-2025-68613)\n          in the n8n workflow automation platform. The vulnerability exists in the workflow\n          expression evaluation system where user-supplied expressions enclosed in {{ }}\n          are evaluated in an execution context that is not sufficiently isolated from the\n          underlying Node.js runtime.\n\n          An authenticated attacker can create a workflow containing malicious expressions\n          that access the Node.js process object via this.process.mainModule.require (or via\n          the constructor) to load child_process and execute arbitrary system commands.\n          This module uses a Schedule Trigger node to automatically fire and evaluate the\n          malicious payload. This requires valid credentials to create workflows.\n\n          Successful exploitation may lead to full compromise of the n8n instance,\n          including unauthorized access to sensitive data, modification of workflows,\n          and execution of system-level operations.\n\n          Affected versions: \u003e= 0.211.0 and \u003c 1.120.4, \u003c 1.121.1, \u003c 1.122.0",
+    "desc": "n8n 表达式沙箱逃逸导致远程代码执行漏洞 CVE-2025-68613",
     "poc": [
       "https://github.com/n8n-io/n8n/commit/08f332015153decdda3c37ad4fcb9f7ba13a7c79",
       "https://github.com/n8n-io/n8n/commit/1c933358acef527ff61466e53268b41a04be1000",
       "https://github.com/n8n-io/n8n/commit/39a2d1d60edde89674ca96dcbb3eb076ffff6316",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/n8n%20%E8%A1%A8%E8%BE%BE%E5%BC%8F%E6%B2%99%E7%AE%B1%E9%80%83%E9%80%B8%E5%AF%BC%E8%87%B4%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2025-68613.md",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2025/CVE-2025-68613.yaml",
       "https://github.com/111ddea/CVE-2025-68613",
       "https://github.com/AbdulRKB/n8n-RCE",
@@ -204330,7 +204366,9 @@
   },
   {
     "cve": "CVE-2025-68668",
+    "desc": "n8n Pyodide 沙箱逃逸导致远程代码执行漏洞 CVE-2025-68668",
     "poc": [
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/n8n%20Pyodide%20%E6%B2%99%E7%AE%B1%E9%80%83%E9%80%B8%E5%AF%BC%E8%87%B4%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2025-68668.md",
       "https://www.smartkeyss.com/post/cve-2025-68668-breaking-out-of-the-python-sandbox-in-n8n"
     ]
   },
@@ -220602,9 +220640,10 @@
   },
   {
     "cve": "CVE-2025-8110",
-    "desc": "This module exploits CVE-2025-8110, an authenticated Remote Code Execution\n          vulnerability in Gogs git service. An authenticated attacker can:\n\n          1. Create a repository and push a symbolic link that points to .git/config\n          of another repository.\n          2. Use the Gogs API to overwrite the target config file through the symlink.\n          3. Inject a malicious sshCommand directive into .git/config.\n          4. Trigger execution when Gogs performs a Git operation that invokes SSH\n          transport, resulting in arbitrary command execution on the server.\n\n          This vulnerability affects Gogs \u003c= 0.13.3 and stems from a path traversal\n          flaw in the content API that does not validate symlink targets before writing.",
+    "desc": "Gogs 符号链接导致远程命令注入漏洞 CVE-2025-8110",
     "poc": [
       "https://github.com/gogs/gogs/commit/553707f3fd5f68f47f531cfcff56aa3ec294c6f6",
+      "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/Web%E5%BA%94%E7%94%A8%E6%BC%8F%E6%B4%9E/Gogs%20%E7%AC%A6%E5%8F%B7%E9%93%BE%E6%8E%A5%E5%AF%BC%E8%87%B4%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E%20CVE-2025-8110.md",
       "https://vulncheck.com/xdb/4c10f660ef24",
       "https://vulncheck.com/xdb/de4a1007db99",
       "https://vulncheck.com/xdb/ead9b44096c4",
