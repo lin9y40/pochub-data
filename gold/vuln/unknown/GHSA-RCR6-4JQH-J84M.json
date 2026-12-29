@@ -1,50 +1,54 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-RCR6-4JQH-J84M",
-  "content_hash": "3c456cd3308b1925bd797da99585cd15d3ce4cad5e9062446af5ad28d81ba620",
+  "content_hash": "0c8ed9f025dfb001bca0f1b9c17146ac0f07f1ca854a885a9b14bf6027fb3964",
   "ids": {
     "ghsa": [
       "GHSA-RCR6-4JQH-J84M"
     ]
   },
   "published": null,
-  "poc_observed": "2026-12-24",
+  "poc_observed": "2026-07-30",
   "newest_basis": "poc_observed",
   "supply": {
-    "max_maturity": "detection",
-    "maturity_level": 2,
-    "max_label": "detection",
+    "max_maturity": "weaponized",
+    "maturity_level": 5,
+    "max_label": "weaponized",
     "label_counts": {
-      "detection": 1
+      "detection": 1,
+      "weaponized": 1
     },
-    "max_label_actionable": "detection",
+    "max_label_actionable": "weaponized",
     "counts": {
-      "detection": 1
+      "detection": 1,
+      "weaponized": 1
     },
     "buckets": {
+      "msf": 1,
       "nuclei": 1
     },
     "flags": {
       "has_detection": true,
-      "has_exploit": false,
-      "has_poc": false,
+      "has_exploit": true,
+      "has_poc": true,
       "has_repro_env": false,
-      "has_weaponized": false
+      "has_weaponized": true
     },
     "derived": {
       "danger": false,
       "detection_ready": true,
-      "exploit_ready": false,
+      "exploit_ready": true,
       "fix_available": false,
       "repro_ready": false,
       "scanner_rule": true,
       "suspicious": false,
-      "weaponized_ready": false
+      "weaponized_ready": true
     },
     "risk": {
       "safe-to-run": 1
     },
     "sources": [
+      "metasploit",
       "nuclei"
     ],
     "scanners": [
@@ -54,10 +58,49 @@
       "nuclei": 1
     },
     "timeline": {
-      "first_public_exploit_at": "2026-12-24"
+      "first_public_exploit_at": "2026-07-30"
     },
     "code_audited": false
   },
+  "exploits": [
+    {
+      "aid": "msf:exploit/multi/http/forgejo_diffpatch_hook_rce",
+      "kind": "module",
+      "artifact_level": "repository",
+      "maturity": "weaponized",
+      "form": "module",
+      "native_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/multi/http/forgejo_diffpatch_hook_rce.rb",
+      "title": "Forgejo Diffpatch Git Hook Remote Code Execution",
+      "source": "metasploit",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "weaponized",
+        "form": "module",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "released": "2026-07-30T00:00:00Z",
+      "evidence": "modules_metadata_base.json: references[] / fullname / description",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
+    }
+  ],
   "detections": [
     {
       "aid": "nuclei:CVE-2026-60004",
@@ -106,7 +149,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 2
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
