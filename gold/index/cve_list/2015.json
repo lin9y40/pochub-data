@@ -545,7 +545,6 @@
   },
   {
     "cve": "CVE-2015-0204",
-    "desc": "A2SV = Auto Scanning to SSL Vulnerability HeartBleed, CCS Injection, SSLv3 POODLE, FREAK... etc Support Vulnerability [CVE-2007-1858] Anonymous Cipher [CVE-2012-4929] CRIME(SPDY) [CVE-2014-0160] CCS Injection [CVE-2014-0224] HeartBleed [CVE-2014-3566] SSLv3 POODLE [CVE-2015-0204] FREAK Attack [CVE-2015-4000] LOGJAM Attack [CVE-2016-0800] SSLv2 DROWN Installation : $ apt update \u0026\u0026 apt upgrade $ apt install git $ apt install python2 $ apt install python $ git clone https://github.com/hahwul/ a2sv $ cd a2sv $ chmod +x * $ pip2 install -r requirements.txt usage : $ python2 a2sv.py -h It shows all commands how we can use this tool $ python a2sv.py -t 127.0.0.1 127.0.0.1 = target means here own device",
     "poc": [
       "https://github.com/openssl/openssl/commit/ce325c60c74b0fa784f5872404b722e120e5cab0",
       "http://www.oracle.com/technetwork/security-advisory/cpuoct2017-3236626.html",
@@ -9017,7 +9016,6 @@
   },
   {
     "cve": "CVE-2015-1805",
-    "desc": "Root the GT-I9500 on official Lollipop firmware via CVE-2015-1805 without tripping the KNOX e-fuse",
     "poc": [
       "https://github.com/torvalds/linux/commit/637b58c2887e5e57850865839cc75f59184b23d1",
       "https://github.com/torvalds/linux/commit/f0d1bec9d58d4c038d0ac958c9af82be6eb18045",
@@ -17994,7 +17992,6 @@
   },
   {
     "cve": "CVE-2015-3636",
-    "desc": "Expolit for android (goldfish kernel v3.10.0+) on arm64 with PXN\u0026SELinux Bypassed. Based on fi01's code.",
     "poc": [
       "https://github.com/torvalds/linux/commit/a134f083e79fb4c3d0a925691e732c56911b4326",
       "http://www.ubuntu.com/usn/USN-2632-1",
