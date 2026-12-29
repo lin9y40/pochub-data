@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-Q747-MQGR-4GH7",
-  "content_hash": "b2e199950609a056b347be6a3a899a34e6f6708afbe37cc3851a10bae4d8ce36",
+  "content_hash": "95b048aa2a71e8feff5c8e33fd9f79c4e472893b275ef70d8fe9de55ab550fe2",
   "ids": {
     "ghsa": [
       "GHSA-Q747-MQGR-4GH7"
@@ -92,11 +92,11 @@
         "code_audited=false"
       ],
       "label": "unknown",
-      "label_basis": "尚未 code check",
-      "label_rule": "R-REPO-PENDING",
+      "label_basis": "根目录无代码但有子目录，无法判定",
+      "label_rule": "R-REPO-CODE-UNKNOWN",
       "evidence_level": "heuristic",
       "scope": "multi-vuln",
-      "unknown_reason": "pending_code_check",
+      "unknown_reason": "code_unknown",
       "label_hint": "probable-poc",
       "label_hint_rule": "H-POC-WORD",
       "label_hint_basis": "命中利用意图词 poc"

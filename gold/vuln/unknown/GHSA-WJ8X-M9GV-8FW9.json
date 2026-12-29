@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-WJ8X-M9GV-8FW9",
-  "content_hash": "e09747fbeff53b6d5f6888928f6e24fa81509cd352b62cdf092f3f7dd918962a",
+  "content_hash": "2d1382b5e7cb80c57a769cf888aa53c21f2b9fc1ce8178ec69e7cac6017052a2",
   "ids": {
     "ghsa": [
       "GHSA-WJ8X-M9GV-8FW9"
@@ -15,14 +15,14 @@
     "maturity_level": 2,
     "max_label": "detection",
     "label_counts": {
-      "detection": 1
+      "detection": 2
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "detection",
     "counts": {
-      "detection": 1
+      "detection": 2
     },
     "buckets": {
-      "nuclei": 1
+      "nuclei": 2
     },
     "flags": {
       "has_detection": true,
@@ -42,7 +42,7 @@
       "weaponized_ready": false
     },
     "risk": {
-      "safe-to-run": 1
+      "safe-to-run": 2
     },
     "sources": [
       "nuclei"
@@ -51,7 +51,7 @@
       "nuclei"
     ],
     "scanner_counts": {
-      "nuclei": 1
+      "nuclei": 2
     },
     "timeline": {
       "first_public_exploit_at": "2026-12-24"
@@ -59,6 +59,49 @@
     "code_audited": false
   },
   "detections": [
+    {
+      "aid": "nuclei:CVE-2026-150156",
+      "kind": "template",
+      "artifact_level": "file",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-150156.yaml",
+      "title": "OpenCloud \u003e= 5.0.0 - Proxy Authentication Bypass to CalDAV/CardDAV",
+      "source": "nuclei",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "scanner": [
+          "nuclei"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "evidence": "info.name / info.description / info.reference 正则命中",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "multi-vuln"
+    },
     {
       "aid": "nuclei:opencloud-caldav-auth-bypass",
       "kind": "template",
@@ -106,7 +149,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 2
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
