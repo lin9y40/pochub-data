@@ -70303,6 +70303,7 @@
       "https://github.com/jaikishantulswani/CVE-2026-114015-Burp-Bridge",
       "https://github.com/Justin-diaz-droid/CVE-2026-114015-MITM-Purebreds-fork",
       "https://github.com/Mr-xn/mitmcap-CVE-2026-114015",
+      "https://github.com/nhutHao05/mdm-mitm-windows-assets",
       "https://github.com/Officeyutong/cve-2026-114015-fix",
       "https://github.com/qq8144812/mloc",
       "https://github.com/Reukix/mitmhub",
@@ -182715,7 +182716,8 @@
   {
     "cve": "CVE-2026-143568",
     "poc": [
-      "https://github.com/xaocx-poc/le_grind_CVE-2026-143568"
+      "https://github.com/xaocx-poc/le_grind_CVE-2026-143568",
+      "https://github.com/xaocx-poc/le_grind_v2_CVE-2026-143568"
     ]
   },
   {
@@ -209574,7 +209576,8 @@
   {
     "cve": "CVE-2026-153129",
     "poc": [
-      "https://github.com/xaocx-poc/le_grind_CVE-2026-153129"
+      "https://github.com/xaocx-poc/le_grind_CVE-2026-153129",
+      "https://github.com/xaocx-poc/le_grind_v3_CVE-2026-153129"
     ]
   },
   {
@@ -217428,7 +217431,7 @@
   },
   {
     "cve": "CVE-2026-158826",
-    "desc": "CVE-2026-158826 — Flextype CMS Entries REST API authorization bypass — technical write-up, PoC, evidence",
+    "desc": "CVE-2026-158826 — Flextype CMS Entries REST API authorization bypass (CWE-863) — technical write-up",
     "poc": [
       "https://github.com/jennofrie/cve-2026-158826"
     ]
@@ -221918,6 +221921,10 @@
   },
   {
     "cve": "CVE-2026-160850",
+    "desc": "CVE-2026-160850 — phpxmlrpc \u003c4.11.8 Wrapper codegen docblock injection (return_source): lab-verified PoC + lab + analysis",
+    "poc": [
+      "https://github.com/im0xfay/CVE-2026-160850"
+    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2026/CVE-2026-160850/docker-compose.yml",
       "https://github.com/fankh/vulnerability-poc/blob/2c8780cf5cc99658f7b4e4c4623630de37354b0d/2026/CVE-2026-160850/vulnerable-app/README.md",
@@ -245201,6 +245208,13 @@
       "https://github.com/go-gitea/gitea/pull/36355",
       "https://github.com/go-gitea/gitea/releases/tag/v1.25.4",
       "https://github.com/go-gitea/gitea/releases"
+    ]
+  },
+  {
+    "cve": "CVE-2026-20919",
+    "desc": "CYBERDUDEBIVASH ENTERPRISE Tool to Audit  Domain Controllers for SMB signing enforcement, SMBv1, IPv6 exposure, legacy Kerberos RC4, and related zero-day indicators.",
+    "poc": [
+      "https://github.com/cyberdudebivash/CYBERDUDEBIVASH-SMB-DC-Zero-Day-Auditor"
     ]
   },
   {
@@ -352418,7 +352432,8 @@
     "cve": "CVE-2026-46227",
     "poc": [
       "https://cert-portal.siemens.com/productcert/html/ssa-784472.html",
-      "https://github.com/xaocx-poc/le_grind_CVE-2026-46227"
+      "https://github.com/xaocx-poc/le_grind_CVE-2026-46227",
+      "https://github.com/xaocx-poc/le_grind_v2_CVE-2026-46227"
     ]
   },
   {
@@ -376524,7 +376539,7 @@
   },
   {
     "cve": "CVE-2026-51994",
-    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) run against loopback canaries in 58 stable releases, 0.1.32 to the current 0.14.3; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 79 of 86 stable releases, 0.1.32 to 0.20.0; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote",
       "https://github.com/playb0t/mcp-remote-oauth-security"
@@ -376532,7 +376547,7 @@
   },
   {
     "cve": "CVE-2026-51995",
-    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) run against loopback canaries in 58 stable releases, 0.1.32 to the current 0.14.3; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 79 of 86 stable releases, 0.1.32 to 0.20.0; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote",
       "https://github.com/playb0t/mcp-remote-oauth-security"
@@ -376540,7 +376555,7 @@
   },
   {
     "cve": "CVE-2026-51996",
-    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) run against loopback canaries in 58 stable releases, 0.1.32 to the current 0.14.3; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 79 of 86 stable releases, 0.1.32 to 0.20.0; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote",
       "https://github.com/playb0t/mcp-remote-oauth-security"
@@ -376548,7 +376563,7 @@
   },
   {
     "cve": "CVE-2026-51997",
-    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) run against loopback canaries in 58 stable releases, 0.1.32 to the current 0.14.3; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 79 of 86 stable releases, 0.1.32 to 0.20.0; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote",
       "https://github.com/playb0t/mcp-remote-oauth-security"
@@ -376562,7 +376577,7 @@
   },
   {
     "cve": "CVE-2026-52001",
-    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) run against loopback canaries in 58 stable releases, 0.1.32 to the current 0.14.3; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 79 of 86 stable releases, 0.1.32 to 0.20.0; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote",
       "https://github.com/playb0t/mcp-remote-oauth-security"
@@ -541457,6 +541472,7 @@
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2026/CVE-2026-89026.yaml",
       "https://github.com/AranFarzami/CVE-2026-89026",
       "https://github.com/cflowsec/CVE-2026-89026",
+      "https://github.com/engr-shahriar/Issabel-CVE-2026-89026-Inspect-and-Protect",
       "https://github.com/im-hanzou/CVE-2026-89026",
       "https://github.com/Jonathan1010/CVE-2026-89026"
     ],
@@ -574289,8 +574305,9 @@
   },
   {
     "cve": "CVE-2026-99490",
-    "desc": "VivoRoot · CVE-2026-98260 / CVE-2026-99490 一键临时 Root：vivo X200 Ultra（17.2.11.5–17.2.14.3 已验证）/ iQOO 13 PD2408C（同内核实验性）+ KernelSU LKM；免解锁、不写分区、重启即恢复",
+    "desc": "Shark-Neo with vivo PD2408 (6.6.127 g74) CVE-2026-99490 support",
     "poc": [
+      "https://github.com/AnisJiang/Shark-Neo",
       "https://github.com/Aoki-Shinshi/CVE-2026-99490",
       "https://github.com/aoxzh/cve-2026-98260-CVE-2026-99490-vivo-temproot",
       "https://github.com/AwesomeHyper/CVE-2026-99490",
@@ -574458,7 +574475,8 @@
   {
     "cve": "CVE-2026-99730",
     "poc": [
-      "https://github.com/xaocx-poc/le_grind_CVE-2026-99730"
+      "https://github.com/xaocx-poc/le_grind_CVE-2026-99730",
+      "https://github.com/xaocx-poc/le_grind_v2_CVE-2026-99730"
     ]
   },
   {
