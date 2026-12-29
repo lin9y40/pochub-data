@@ -34,7 +34,9 @@ jobs:
     steps:
       - name: Checkout data
         uses: actions/checkout@v6
+        timeout-minutes: 5
         with:
+          ref: main
           path: data
           fetch-depth: 1
 
