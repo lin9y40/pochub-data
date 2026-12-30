@@ -48,7 +48,7 @@ jobs:
           for f in pochub-linux-amd64 SHA256SUMS; do
             curl -fL --retry 3 --retry-delay 5 "$base/$f" -o ".runtime/$f"
           done
-          for f in sources.yaml labels.yaml taxonomy.yaml products.yaml; do
+          for f in sources.yaml labels.yaml taxonomy.yaml products.yaml products-learned.yaml; do
             curl -fL --retry 3 --retry-delay 5 "$base/$f" -o "config/$f"
           done
           cp .runtime/pochub-linux-amd64 ./pochub
