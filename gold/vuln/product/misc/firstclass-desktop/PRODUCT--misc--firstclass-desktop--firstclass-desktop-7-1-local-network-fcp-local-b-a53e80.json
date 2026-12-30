@@ -1,0 +1,104 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--firstclass-desktop--firstclass-desktop-7-1-local-network-fcp-local-b-a53e80",
+  "content_hash": "975aba759c86d6b2c6ddcf545a21859820767f7174f3e1dd9cedbb9e1919abd4",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--firstclass-desktop--firstclass-desktop-7-1-local-network-fcp-local-b-a53e80"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2004-04-07",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "exploit",
+    "maturity_level": 4,
+    "max_label": "exploit",
+    "label_counts": {
+      "exploit": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "exploit": 1
+    },
+    "buckets": {
+      "edb": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": true,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": true,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "exploitdb"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2004-04-07"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "edb:172",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "exploit",
+      "form": "script",
+      "native_url": "https://www.exploit-db.com/exploits/172",
+      "title": "FirstClass Desktop 7.1 - 'Local Network.FCP' Local Buffer Overflow",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "exploit",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2004-04-07T00:00:00Z",
+      "evidence": "longtail 回填（title-struct）: misc/firstclass-desktop ← FirstClass Desktop 7.1 - 'Local Network.FCP' Local Buffer Overflow",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "exploit",
+      "label_basis": "edb.type=local,verified=1",
+      "label_rule": "R-EDB-01",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

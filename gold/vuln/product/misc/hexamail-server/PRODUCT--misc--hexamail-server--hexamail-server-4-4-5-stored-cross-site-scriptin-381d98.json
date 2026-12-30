@@ -1,0 +1,104 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--hexamail-server--hexamail-server-4-4-5-stored-cross-site-scriptin-381d98",
+  "content_hash": "ceb336a2c390711cddedb1721066fb91c915cc4f2ea76b0139129dc44c7c35b7",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--hexamail-server--hexamail-server-4-4-5-stored-cross-site-scriptin-381d98"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2012-06-04",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "exploit",
+    "maturity_level": 4,
+    "max_label": "exploit",
+    "label_counts": {
+      "exploit": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "exploit": 1
+    },
+    "buckets": {
+      "edb": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": true,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": true,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "exploitdb"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2012-06-04"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "edb:18982",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "exploit",
+      "form": "snippet",
+      "native_url": "https://www.exploit-db.com/exploits/18982",
+      "title": "Hexamail Server 4.4.5 - Stored Cross-Site Scripting (XSS)",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "exploit",
+        "form": "snippet",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2012-06-04T00:00:00Z",
+      "evidence": "longtail 回填（title-struct）: misc/hexamail-server ← Hexamail Server 4.4.5 - Stored Cross-Site Scripting (XSS)",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "exploit",
+      "label_basis": "edb.type=webapps,verified=1",
+      "label_rule": "R-EDB-01",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

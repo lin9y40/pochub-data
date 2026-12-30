@@ -1,0 +1,104 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--mailsweeper-smtp-f-secure-anti-virus--mailsweeper-smtp-4-2-1-f-secure-anti-virus-5-0-2-e67db6",
+  "content_hash": "2af33a75c9e5f6a9e74dc2c414fa1c2fef7fe4592353584e9f974b6583738b60",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--mailsweeper-smtp-f-secure-anti-virus--mailsweeper-smtp-4-2-1-f-secure-anti-virus-5-0-2-e67db6"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2001-07-12",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "poc": 1
+    },
+    "buckets": {
+      "edb": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "exploitdb"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2001-07-12"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "edb:21006",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "poc",
+      "form": "snippet",
+      "native_url": "https://www.exploit-db.com/exploits/21006",
+      "title": "MAILsweeper SMTP 4.2.1 + F-Secure Anti-Virus 5.0.2/5.2.1 - File Scanner Malicious Archive Denial of Service (DoS)",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "snippet",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2001-07-12T00:00:00Z",
+      "evidence": "longtail 回填（title-struct）: misc/mailsweeper-smtp-f-secure-anti-virus ← MAILsweeper SMTP 4.2.1 + F-Secure Anti-Virus 5.0.2/5.2.1 - File Scanner Malicious Archive Denial of Service (DoS)",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=dos",
+      "label_rule": "R-EDB-03",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

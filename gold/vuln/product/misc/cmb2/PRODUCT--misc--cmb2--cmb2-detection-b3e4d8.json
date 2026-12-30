@@ -1,0 +1,116 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--cmb2--cmb2-detection-b3e4d8",
+  "content_hash": "8b89f091b46a4b2144780a5fb9d55498ac41009fb2586f2313820b00ba78841a",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--cmb2--cmb2-detection-b3e4d8"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-24",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "detection",
+    "maturity_level": 2,
+    "max_label": "detection",
+    "label_counts": {
+      "detection": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "detection": 1
+    },
+    "buckets": {
+      "nuclei": 1
+    },
+    "flags": {
+      "has_detection": true,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": true,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": true,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {
+      "safe-to-run": 1
+    },
+    "sources": [
+      "nuclei"
+    ],
+    "scanners": [
+      "nuclei"
+    ],
+    "scanner_counts": {
+      "nuclei": 1
+    },
+    "timeline": {
+      "first_public_exploit_at": "2026-12-24"
+    },
+    "code_audited": false
+  },
+  "detections": [
+    {
+      "aid": "nuclei:wordpress-cmb2",
+      "kind": "template",
+      "artifact_level": "file",
+      "maturity": "detection",
+      "form": "template",
+      "native_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/technologies/wordpress/plugins/cmb2.yaml",
+      "title": "CMB2 Detection",
+      "source": "nuclei",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "detection",
+        "form": "template",
+        "relation": [
+          "detects"
+        ],
+        "risk": [
+          "safe-to-run"
+        ],
+        "scanner": [
+          "nuclei"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "evidence": "longtail 回填（title-struct）: misc/cmb2 ← CMB2 Detection",
+      "relation": "detects",
+      "link_confidence": "unverified",
+      "warnings": [
+        "safe-to-run",
+        "code_audited=false"
+      ],
+      "label": "detection",
+      "label_basis": "nuclei.template(无 code 协议/无 rce+payloads)",
+      "label_rule": "R-NUC-03",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

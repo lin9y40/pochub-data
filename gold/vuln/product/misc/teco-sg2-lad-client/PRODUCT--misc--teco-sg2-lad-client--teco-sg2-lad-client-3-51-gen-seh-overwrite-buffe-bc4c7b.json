@@ -1,0 +1,104 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--teco-sg2-lad-client--teco-sg2-lad-client-3-51-gen-seh-overwrite-buffe-bc4c7b",
+  "content_hash": "6da1ea194ab978f2f0c83758315004e67b57af99d1224ff693653196badb950b",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--teco-sg2-lad-client--teco-sg2-lad-client-3-51-gen-seh-overwrite-buffe-bc4c7b"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2015-11-16",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "exploit",
+    "maturity_level": 4,
+    "max_label": "exploit",
+    "label_counts": {
+      "exploit": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "exploit": 1
+    },
+    "buckets": {
+      "edb": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": true,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": true,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "exploitdb"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2015-11-16"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "edb:38700",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "exploit",
+      "form": "script",
+      "native_url": "https://www.exploit-db.com/exploits/38700",
+      "title": "TECO SG2 LAD Client 3.51 - '.gen' SEH Overwrite Buffer Overflow",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "exploit",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2015-11-16T00:00:00Z",
+      "evidence": "longtail 回填（title-struct）: misc/teco-sg2-lad-client ← TECO SG2 LAD Client 3.51 - '.gen' SEH Overwrite Buffer Overflow",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "exploit",
+      "label_basis": "edb.type=local,verified=1",
+      "label_rule": "R-EDB-01",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

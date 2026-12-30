@@ -1,0 +1,104 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-chmod-0777-etc-passwd-sys-chmod-syscal-a25971",
+  "content_hash": "c1138629ce439201ecc8d46ef494436b7a87f8b20f1e3518a3666a452dff3b53",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--linux-x86--linux-x86-chmod-0777-etc-passwd-sys-chmod-syscal-a25971"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2010-05-31",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "poc": 1
+    },
+    "buckets": {
+      "edb": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "exploitdb"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2010-05-31"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "edb:13725",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://www.exploit-db.com/exploits/13725",
+      "title": "Linux/x86 - chmod 0777 /etc/passwd (sys_chmod syscall) + Null-Free Shellcode (39 bytes)",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2010-05-31T00:00:00Z",
+      "evidence": "longtail 回填（title-struct）: misc/linux-x86 ← Linux/x86 - chmod 0777 /etc/passwd (sys_chmod syscall) + Null-Free Shellcode (39 bytes)",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=",
+      "label_rule": "R-EDB-05",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

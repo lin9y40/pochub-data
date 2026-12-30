@@ -1,0 +1,109 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--drupal-security-checks--drupal-security-checks-3677d0",
+  "content_hash": "69e175b9273417890d0f8e56a16a01de9ed1706a7668a93f6377531b6ba4cbf2",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--drupal-security-checks--drupal-security-checks-3677d0"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-24",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "tool",
+    "label_counts": {
+      "tool": 1
+    },
+    "max_label_actionable": "",
+    "counts": {},
+    "buckets": {
+      "nuclei": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": true,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "nuclei"
+    ],
+    "scanners": [
+      "nuclei"
+    ],
+    "scanner_counts": {
+      "nuclei": 1
+    },
+    "timeline": {
+      "first_public_exploit_at": "2026-12-24"
+    },
+    "code_audited": false
+  },
+  "related_tools": [
+    {
+      "aid": "nuclei:drupal-workflow",
+      "kind": "template",
+      "artifact_level": "file",
+      "maturity": "none",
+      "form": "template",
+      "native_url": "https://github.com/projectdiscovery/nuclei-templates/blob/main/workflows/drupal-workflow.yaml",
+      "title": "Drupal Security Checks",
+      "source": "nuclei",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "none",
+        "form": "template",
+        "relation": [
+          "references"
+        ],
+        "scanner": [
+          "nuclei"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "evidence": "longtail 回填（title-struct）: misc/drupal-security-checks ← Drupal Security Checks",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "tool",
+      "label_basis": "nuclei.path=workflows/",
+      "label_rule": "R-NUC-04",
+      "evidence_level": "structured",
+      "scope": "generic",
+      "tool_kind": "framework"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 1
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

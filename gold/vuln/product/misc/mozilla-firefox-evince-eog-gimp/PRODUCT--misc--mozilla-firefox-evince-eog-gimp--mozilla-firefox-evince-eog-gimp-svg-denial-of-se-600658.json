@@ -1,0 +1,104 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--mozilla-firefox-evince-eog-gimp--mozilla-firefox-evince-eog-gimp-svg-denial-of-se-600658",
+  "content_hash": "6fdea1bb57a37c75f292ab19f6bfb9453e6c5ab02207d2e7d2fab8fd0b8d2e62",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--mozilla-firefox-evince-eog-gimp--mozilla-firefox-evince-eog-gimp-svg-denial-of-se-600658"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2008-07-08",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "poc": 1
+    },
+    "buckets": {
+      "edb": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "exploitdb"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2008-07-08"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "edb:6029",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "poc",
+      "form": "snippet",
+      "native_url": "https://www.exploit-db.com/exploits/6029",
+      "title": "Mozilla Firefox/Evince/EOG/Gimp - '.SVG' Denial of Service (DoS) (PoC)",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "snippet",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2008-07-08T00:00:00Z",
+      "evidence": "longtail 回填（title-struct）: misc/mozilla-firefox-evince-eog-gimp ← Mozilla Firefox/Evince/EOG/Gimp - '.SVG' Denial of Service (DoS) (PoC)",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=dos",
+      "label_rule": "R-EDB-03",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

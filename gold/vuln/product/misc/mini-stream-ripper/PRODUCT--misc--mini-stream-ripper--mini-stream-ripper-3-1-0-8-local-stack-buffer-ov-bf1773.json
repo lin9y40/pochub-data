@@ -1,0 +1,104 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--mini-stream-ripper--mini-stream-ripper-3-1-0-8-local-stack-buffer-ov-bf1773",
+  "content_hash": "8e93e4274e3eda90f7a5c9aa5aef577df549834e3c365f4d2649ad21aab531e3",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--mini-stream-ripper--mini-stream-ripper-3-1-0-8-local-stack-buffer-ov-bf1773"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2010-03-28",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "exploit",
+    "maturity_level": 4,
+    "max_label": "exploit",
+    "label_counts": {
+      "exploit": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "exploit": 1
+    },
+    "buckets": {
+      "edb": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": true,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": true,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "exploitdb"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2010-03-28"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "edb:11909",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "exploit",
+      "form": "script",
+      "native_url": "https://www.exploit-db.com/exploits/11909",
+      "title": "Mini-stream Ripper 3.1.0.8 - Local Stack Buffer Overflow",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "exploit",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2010-03-28T00:00:00Z",
+      "evidence": "longtail 回填（title-struct）: misc/mini-stream-ripper ← Mini-stream Ripper 3.1.0.8 - Local Stack Buffer Overflow",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "exploit",
+      "label_basis": "edb.type=local,verified=1",
+      "label_rule": "R-EDB-01",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

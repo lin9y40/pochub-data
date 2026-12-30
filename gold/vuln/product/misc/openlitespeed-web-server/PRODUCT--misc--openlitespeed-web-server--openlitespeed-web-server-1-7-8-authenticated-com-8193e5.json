@@ -1,0 +1,104 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--openlitespeed-web-server--openlitespeed-web-server-1-7-8-authenticated-com-8193e5",
+  "content_hash": "566802f9ee2064e1d91fe8a220f963641ba0fd7997a0fef1ba74cbbe86317b4b",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--openlitespeed-web-server--openlitespeed-web-server-1-7-8-authenticated-com-8193e5"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2021-01-27",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "exploit",
+    "maturity_level": 4,
+    "max_label": "exploit",
+    "label_counts": {
+      "exploit": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "exploit": 1
+    },
+    "buckets": {
+      "edb": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": true,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": true,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "exploitdb"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2021-01-27"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "edb:49483",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "exploit",
+      "form": "snippet",
+      "native_url": "https://www.exploit-db.com/exploits/49483",
+      "title": "OpenLiteSpeed Web Server 1.7.8 - Authenticated Command Injection",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "exploit",
+        "form": "snippet",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2021-01-27T00:00:00Z",
+      "evidence": "longtail 回填（title-struct）: misc/openlitespeed-web-server ← OpenLiteSpeed Web Server 1.7.8 - Authenticated Command Injection",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "exploit",
+      "label_basis": "edb.type=webapps,verified=1",
+      "label_rule": "R-EDB-01",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

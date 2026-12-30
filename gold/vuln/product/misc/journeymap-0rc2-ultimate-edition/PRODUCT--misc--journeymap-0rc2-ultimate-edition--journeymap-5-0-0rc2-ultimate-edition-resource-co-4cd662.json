@@ -1,0 +1,104 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--journeymap-0rc2-ultimate-edition--journeymap-5-0-0rc2-ultimate-edition-resource-co-4cd662",
+  "content_hash": "45f23db0f9f3cc9856955b11593bc1b9397d9b00d3cff77d0fd174aaf27b8da3",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--journeymap-0rc2-ultimate-edition--journeymap-5-0-0rc2-ultimate-edition-resource-co-4cd662"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2014-11-24",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "poc": 1
+    },
+    "buckets": {
+      "edb": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "exploitdb"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2014-11-24"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "edb:35339",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "poc",
+      "form": "snippet",
+      "native_url": "https://www.exploit-db.com/exploits/35339",
+      "title": "JourneyMap 5.0.0RC2 Ultimate Edition - Resource Consumption Denial of Service (DoS)",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "snippet",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2014-11-24T00:00:00Z",
+      "evidence": "longtail 回填（title-struct）: misc/journeymap-0rc2-ultimate-edition ← JourneyMap 5.0.0RC2 Ultimate Edition - Resource Consumption Denial of Service (DoS)",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=dos",
+      "label_rule": "R-EDB-03",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

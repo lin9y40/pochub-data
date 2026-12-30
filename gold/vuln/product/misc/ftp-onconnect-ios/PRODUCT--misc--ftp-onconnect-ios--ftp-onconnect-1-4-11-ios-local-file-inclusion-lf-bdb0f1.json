@@ -1,0 +1,110 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--ftp-onconnect-ios--ftp-onconnect-1-4-11-ios-local-file-inclusion-lf-bdb0f1",
+  "content_hash": "dca609220215ac31073dd6d8779edeb335d46055beee13edf0ccefe43a5facfe",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--ftp-onconnect-ios--ftp-onconnect-1-4-11-ios-local-file-inclusion-lf-bdb0f1"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2013-08-07",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "poc": 1
+    },
+    "buckets": {
+      "edb": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": true,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {
+      "exfil": 1
+    },
+    "sources": [
+      "exploitdb"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2013-08-07"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "edb:27376",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "poc",
+      "form": "snippet",
+      "native_url": "https://www.exploit-db.com/exploits/27376",
+      "title": "FTP OnConnect 1.4.11 iOS - Local File Inclusion (LFI) / Arbitrary File Upload / Stored Cross-Site Scripting (XSS)",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "snippet",
+        "relation": [
+          "exploits"
+        ],
+        "risk": [
+          "exfil"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2013-08-07T00:00:00Z",
+      "evidence": "longtail 回填（title-struct）: misc/ftp-onconnect-ios ← FTP OnConnect 1.4.11 iOS - Local File Inclusion (LFI) / Arbitrary File Upload / Stored Cross-Site Scripting (XSS)",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "exfil",
+        "code_audited=false"
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=webapps,verified=0",
+      "label_rule": "R-EDB-02",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

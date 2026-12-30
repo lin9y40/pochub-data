@@ -1,0 +1,104 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--stradus-cms-1-0beta4--stradus-cms-1-0beta4-arbitrary-file-upload-cross-a40252",
+  "content_hash": "97c3498e54985ea47274288cdc68e9adb76f14613a89784a72c10cff1460f796",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--stradus-cms-1-0beta4--stradus-cms-1-0beta4-arbitrary-file-upload-cross-a40252"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2013-03-22",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "exploit",
+    "maturity_level": 4,
+    "max_label": "exploit",
+    "label_counts": {
+      "exploit": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "exploit": 1
+    },
+    "buckets": {
+      "edb": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": true,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": true,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "exploitdb"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2013-03-22"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "edb:24873",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "exploit",
+      "form": "snippet",
+      "native_url": "https://www.exploit-db.com/exploits/24873",
+      "title": "Stradus CMS 1.0beta4 - Arbitrary File Upload / Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "exploit",
+        "form": "snippet",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2013-03-22T00:00:00Z",
+      "evidence": "longtail 回填（title-struct）: misc/stradus-cms-1-0beta4 ← Stradus CMS 1.0beta4 - Arbitrary File Upload / Cross-Site Scripting (XSS) / SQL Injection (SQLi)",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "exploit",
+      "label_basis": "edb.type=webapps,verified=1",
+      "label_rule": "R-EDB-01",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

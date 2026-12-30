@@ -1,0 +1,104 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--coppermine-photo-gallery--coppermine-photo-gallery-1-3-2-zipdownload-php-s-83971b",
+  "content_hash": "c48f7f361b74a872203f37bd63e36125b1fc4e9ea323a4b1dfa9fb0980d24f4c",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--coppermine-photo-gallery--coppermine-photo-gallery-1-3-2-zipdownload-php-s-83971b"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2005-11-13",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "exploit",
+    "maturity_level": 4,
+    "max_label": "exploit",
+    "label_counts": {
+      "exploit": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "exploit": 1
+    },
+    "buckets": {
+      "edb": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": true,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": true,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "exploitdb"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2005-11-13"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "edb:1317",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "exploit",
+      "form": "script",
+      "native_url": "https://www.exploit-db.com/exploits/1317",
+      "title": "Coppermine Photo Gallery 1.3.2 - 'zipdownload.php' SQL Injection (SQLi) / Arbitrary File Read",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "exploit",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2005-11-13T00:00:00Z",
+      "evidence": "longtail 回填（title-struct）: misc/coppermine-photo-gallery ← Coppermine Photo Gallery 1.3.2 - 'zipdownload.php' SQL Injection (SQLi) / Arbitrary File Read",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "exploit",
+      "label_basis": "edb.type=webapps,verified=1",
+      "label_rule": "R-EDB-01",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}
