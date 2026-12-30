@@ -100,6 +100,10 @@ jobs:
         continue-on-error: true
         run: ./pochub discover --data-dir data --budget 50
 
+      - name: Backfill product links for longtail
+        continue-on-error: true
+        run: ./pochub product-backfill --data-dir data --write
+
       - name: Build gold
         run: ./pochub build --data-dir data
 
