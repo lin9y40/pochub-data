@@ -126408,11 +126408,19 @@
     ]
   },
   {
+    "cve": "CVE-2026-127506",
+    "desc": "Zero-dependency Post-Quantum \u0026 Multi-Cloud Oracle Database (11g–26ai) security engine covering 20 topologies, 179 deterministic rules, 16 CVEs (incl. Dec 2026 CSPU CVE-2026-127506 9.9 \u0026 Oracle24Shell CVE-2026-127507 9.8), 14 compliance frameworks, live RFC 8446 ML-KEM/ezTLS/XDB wire probing, 5-tier attack-path Min-Cut \u0026 CBAC solver, AI Ve",
+    "poc": [
+      "https://github.com/arrowv14342492abdoul-ship-it/syzygy-oracle-hardening"
+    ]
+  },
+  {
     "cve": "CVE-2026-127507",
     "desc": "Oracle Database 19.3-19.32, 21.3-21.24 and 23.4.0-23.26.3 contains a memory corruption in the XML DB AWS authorization parser caused by an unchecked username length, letting unauthenticated attackers reach the flaw over TNS (PRESENTATION=HTTP) or the XDB HTTP port.",
     "poc": [
       "https://github.com/achrafzaryouh/CVE-2026-127507",
       "https://github.com/al4n4n/achilles-heel",
+      "https://github.com/arrowv14342492abdoul-ship-it/syzygy-oracle-hardening",
       "https://github.com/ashrafzaryouh/CVE-2026-127507",
       "https://github.com/bdziyi/CVE-2026-127507",
       "https://github.com/dinosn/CVE-2026-127507",
@@ -210459,6 +210467,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-154017",
+    "desc": "Remote Code Execution (RCE) vulnerability in ExifTool (versions 12.82 - 13.53)",
+    "poc": [
+      "https://github.com/roman-sv-sec/CVE-2026-154017"
+    ]
+  },
+  {
     "cve": "CVE-2026-15402",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/6ff1d92f339e89d8e8d95b54fd5eb033f35c9aac/nuclei-templates/2026/CVE-2026-15402-wp_event_solution-a07070b6-37d2-4ccf-ae81-a08ac7b76241.yaml"
@@ -223557,6 +223572,13 @@
     "poc": [
       "https://github.com/sipeed/picoclaw/issues/3076",
       "https://github.com/sipeed/picoclaw/"
+    ]
+  },
+  {
+    "cve": "CVE-2026-161950",
+    "desc": "Twenty before 2.36.0: improper authentication via approved access domain sign-up (CWE-287); differential lab proves auto-approve bypass on vulnerable build and block on fixed build.",
+    "poc": [
+      "https://github.com/googlesky/CVE-2026-161950"
     ]
   },
   {
@@ -339859,6 +339881,7 @@
       "https://github.com/djakh564/LIO-AL00-Proot",
       "https://github.com/dmcdtc/openvz-cve-patch-2026",
       "https://github.com/dnlid/CVE-2026-43499",
+      "https://github.com/donturimon/GhostLock-CVE-2026-43499-Mate-40-Pro-NOH-NX9",
       "https://github.com/dorlow/hazel-cve-2026-43499",
       "https://github.com/Dytchem/honor-pad-v8pro-gms",
       "https://github.com/E-R-Butch/F9360-CVE43499",
@@ -339929,6 +339952,7 @@
       "https://github.com/kurtulusakyuz/IonStack_S21",
       "https://github.com/L-1124/RootMyVivo-Exploit",
       "https://github.com/L-1124/RootMyVivo-rs",
+      "https://github.com/Lasar105ch/ghostlock-y2s",
       "https://github.com/LeslieChou7/GhostLock-umi-mi10",
       "https://github.com/li-dahua/s25u-ghostlock-kernelsu-lkm",
       "https://github.com/LinkCo-null/ghostlock-rmx2051",
@@ -460039,6 +460063,12 @@
     "cve": "CVE-2026-6937",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/6ff1d92f339e89d8e8d95b54fd5eb033f35c9aac/nuclei-templates/2026/CVE-2026-6937-simply_schedule_appointments-ef0f5f9d-788a-4cf8-9747-ada076a69a1f.yaml"
+    ]
+  },
+  {
+    "cve": "CVE-2026-69384",
+    "poc": [
+      "https://github.com/kamil-sawicki/kamil-sawicki"
     ]
   },
   {
