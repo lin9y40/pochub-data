@@ -1,0 +1,105 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--iterators--emptyiterator-f1d202",
+  "content_hash": "58c3930f78331abf9b04362d0754241fc1918bea61d977f173c75f9030de9af5",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--iterators--emptyiterator-f1d202"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-30",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
+    "counts": {
+      "poc": 1
+    },
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "productlib"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-30"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "file:github.com/wukong-bin/PeiQi-0day@d8b5eb19901b02afe7649897845bed6680c2b1f5/JbossAS/JbossAS_v5.x_v6.x_CVE-2017-12149/利用工具源码/src/org/apache/commons/collections/iterators/EmptyIterator.java",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "wukong-bin/PeiQi-0day",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/JbossAS/JbossAS_v5.x_v6.x_CVE-2017-12149/%E5%88%A9%E7%94%A8%E5%B7%A5%E5%85%B7%E6%BA%90%E7%A0%81/src/org/apache/commons/collections/iterators/EmptyIterator.java",
+      "title": "EmptyIterator",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "标题结构推断产品（自动扩充，未命中词表）misc/iterators: EmptyIterator",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "poc",
+      "label_basis": "产品词表命中 misc/iterators，含可执行代码文件",
+      "label_rule": "R-PROD-CODE",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

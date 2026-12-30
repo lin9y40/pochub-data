@@ -1,0 +1,105 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--instr-set--opcodes-fpu-ba904b",
+  "content_hash": "ff6ac97a58c14822b38d79d641caff9d18c6c40a508887f2a913fb38e5e5b2d4",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--instr-set--opcodes-fpu-ba904b"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-30",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
+    "counts": {
+      "poc": 1
+    },
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "productlib"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-30"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "file:github.com/wukong-bin/PeiQi-0day@2f7d87ce55c6908e8e3baf310656eef32f7aa25a/97-Windows提权/MS12-042/sysret-source/junk/sources/beaengineSources/Includes/instr_set/opcodes_FPU.c",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "wukong-bin/PeiQi-0day",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/97-Windows%E6%8F%90%E6%9D%83/MS12-042/sysret-source/junk/sources/beaengineSources/Includes/instr_set/opcodes_FPU.c",
+      "title": "opcodes_FPU",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "标题结构推断产品（自动扩充，未命中词表）misc/instr-set: opcodes_FPU",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "poc",
+      "label_basis": "产品词表命中 misc/instr-set，含可执行代码文件",
+      "label_rule": "R-PROD-CODE",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

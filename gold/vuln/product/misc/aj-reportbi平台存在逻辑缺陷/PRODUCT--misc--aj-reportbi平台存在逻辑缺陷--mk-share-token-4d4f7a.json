@@ -1,0 +1,105 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--misc--aj-reportbi平台存在逻辑缺陷--mk-share-token-4d4f7a",
+  "content_hash": "ecb5652739d8ccb2f3899393fd7fa7aa5d1b6a58703d8f00741510e0ca0f97ad",
+  "ids": {
+    "product": [
+      "PRODUCT--misc--aj-reportbi平台存在逻辑缺陷--mk-share-token-4d4f7a"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-30",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
+    "counts": {
+      "poc": 1
+    },
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "productlib"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-30"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "file:github.com/SourByte05/Vulnerability-Wiki-PoC@11d9df6f7dbfd87bf5cd7679026a311480c87a06/2026/09/AJ-ReportBI平台存在逻辑缺陷漏洞/mk_share_token.py",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "SourByte05/Vulnerability-Wiki-PoC",
+      "maturity": "poc",
+      "form": "script",
+      "native_url": "https://github.com/SourByte05/Vulnerability-Wiki-PoC/blob/7b9cd36c7a9b98a8e80338bd26ffc42da277eb38/2026/09/AJ-ReportBI%E5%B9%B3%E5%8F%B0%E5%AD%98%E5%9C%A8%E9%80%BB%E8%BE%91%E7%BC%BA%E9%99%B7%E6%BC%8F%E6%B4%9E/mk_share_token.py",
+      "title": "mk_share_token",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "script",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "标题结构推断产品（自动扩充，未命中词表）misc/aj-reportbi平台存在逻辑缺陷: mk_share_token",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "poc",
+      "label_basis": "产品词表命中 misc/aj-reportbi平台存在逻辑缺陷，含可执行代码文件",
+      "label_rule": "R-PROD-CODE",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}
