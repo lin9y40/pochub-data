@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "RUSTSEC-2026-0305",
-  "content_hash": "5a7e58daf8f677338b26603e4d168b099c948f6623b6472535a029e5c8e8da87",
+  "content_hash": "da34817724a3c246187d51935638a68b1fd163eb6a63fa904df08c7cabf3b209",
   "ids": {
     "osv": [
       "RUSTSEC-2026-0305"
@@ -60,7 +60,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/lion9453/CVE-2026-96889-nextjs-rce",
-      "title": "CVE-2026-96889-nextjs-rce",
+      "title": "lion9453/CVE-2026-96889-nextjs-rce exploit repository",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -73,12 +73,11 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": true
+          "has_usage_doc": false
         }
       },
       "confidence": "unverified",
-      "released": "2026-10-16T06:31:29Z",
-      "pushed": "2026-10-16T06:31:37Z",
+      "released": "2026-10-16T00:00:00Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -97,7 +96,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 0
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
