@@ -1,0 +1,103 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--landray--eis--蓝凌eis智慧协同平台-dingusers-aspx-sql注入漏洞-3b2a70",
+  "content_hash": "8e5d96e0c657bd7ad1dd67e644102569e9b9cbbd103fcffa3188f5f1ef063786",
+  "ids": {
+    "product": [
+      "PRODUCT--landray--eis--蓝凌eis智慧协同平台-dingusers-aspx-sql注入漏洞-3b2a70"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-30",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "writeup",
+    "label_counts": {
+      "writeup": 1
+    },
+    "max_label_actionable": "writeup",
+    "counts": {},
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "productlib"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-30"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "file:github.com/SourByte05/Vulnerability-Wiki-PoC@967718f22f2a1f925452b5034d6feec9437e7f06/2025/蓝凌EIS智慧协同平台 DingUsers.aspx SQL注入漏洞/蓝凌EIS智慧协同平台 DingUsers.aspx SQL注入漏洞.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "SourByte05/Vulnerability-Wiki-PoC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/SourByte05/Vulnerability-Wiki-PoC/blob/7b9cd36c7a9b98a8e80338bd26ffc42da277eb38/2025/%E8%93%9D%E5%87%8CEIS%E6%99%BA%E6%85%A7%E5%8D%8F%E5%90%8C%E5%B9%B3%E5%8F%B0%20DingUsers.aspx%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E/%E8%93%9D%E5%87%8CEIS%E6%99%BA%E6%85%A7%E5%8D%8F%E5%90%8C%E5%B9%B3%E5%8F%B0%20DingUsers.aspx%20SQL%E6%B3%A8%E5%85%A5%E6%BC%8F%E6%B4%9E.md",
+      "title": "蓝凌EIS智慧协同平台 DingUsers.aspx SQL注入漏洞",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "产品词表命中 landray/eis: 蓝凌EIS智慧协同平台 DingUsers.aspx SQL注入漏洞",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 landray/eis，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

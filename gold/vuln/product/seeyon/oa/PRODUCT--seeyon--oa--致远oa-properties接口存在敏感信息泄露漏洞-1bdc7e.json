@@ -1,0 +1,103 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--seeyon--oa--致远oa-properties接口存在敏感信息泄露漏洞-1bdc7e",
+  "content_hash": "1055549a674ca2536b942ecc2278d5c5d9ae001fb42d2f6a637966a9cb763a1a",
+  "ids": {
+    "product": [
+      "PRODUCT--seeyon--oa--致远oa-properties接口存在敏感信息泄露漏洞-1bdc7e"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-30",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "writeup",
+    "label_counts": {
+      "writeup": 1
+    },
+    "max_label_actionable": "writeup",
+    "counts": {},
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "productlib"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-30"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "file:github.com/SourByte05/Vulnerability-Wiki-PoC@49cb8827aa367c138ee1c68383a34e5f193561c9/2024/致远OA properties接口存在敏感信息泄露漏洞/致远OA properties接口存在敏感信息泄露漏洞.pdf",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "SourByte05/Vulnerability-Wiki-PoC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/SourByte05/Vulnerability-Wiki-PoC/blob/7b9cd36c7a9b98a8e80338bd26ffc42da277eb38/2024/%E8%87%B4%E8%BF%9COA%20properties%E6%8E%A5%E5%8F%A3%E5%AD%98%E5%9C%A8%E6%95%8F%E6%84%9F%E4%BF%A1%E6%81%AF%E6%B3%84%E9%9C%B2%E6%BC%8F%E6%B4%9E/%E8%87%B4%E8%BF%9COA%20properties%E6%8E%A5%E5%8F%A3%E5%AD%98%E5%9C%A8%E6%95%8F%E6%84%9F%E4%BF%A1%E6%81%AF%E6%B3%84%E9%9C%B2%E6%BC%8F%E6%B4%9E.pdf",
+      "title": "致远OA properties接口存在敏感信息泄露漏洞",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "产品词表命中 seeyon/oa: 致远OA properties接口存在敏感信息泄露漏洞",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 seeyon/oa，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

@@ -1,0 +1,105 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--yonyou--nc--xve-2024-13067-939a6d",
+  "content_hash": "7f3f982d8564f2be76556b97fe7aff18674191e842253889402870450fcc6f7b",
+  "ids": {
+    "product": [
+      "PRODUCT--yonyou--nc--xve-2024-13067-939a6d"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-30",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "poc",
+    "counts": {
+      "poc": 1
+    },
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "productlib"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-30"
+    },
+    "code_audited": false
+  },
+  "exploits": [
+    {
+      "aid": "file:github.com/SourByte05/Vulnerability-Wiki-PoC@1bc1beb5d647d61e97337aeaa211a9fa9f8cdedc/2024/用友NC pagesServlet SQL注入致RCE漏洞(XVE-2024-13067)/xve-2024-13067.yaml",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "SourByte05/Vulnerability-Wiki-PoC",
+      "maturity": "poc",
+      "form": "template",
+      "native_url": "https://github.com/SourByte05/Vulnerability-Wiki-PoC/blob/7b9cd36c7a9b98a8e80338bd26ffc42da277eb38/2024/%E7%94%A8%E5%8F%8BNC%20pagesServlet%20SQL%E6%B3%A8%E5%85%A5%E8%87%B4RCE%E6%BC%8F%E6%B4%9E%28XVE-2024-13067%29/xve-2024-13067.yaml",
+      "title": "xve-2024-13067",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "template",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "产品词表命中 yonyou/nc: xve-2024-13067",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "poc",
+      "label_basis": "产品词表命中 yonyou/nc，含可执行代码文件",
+      "label_rule": "R-PROD-CODE",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}
