@@ -36481,6 +36481,7 @@
   },
   {
     "cve": "CVE-2025-2025",
+    "desc": "🔍 Demonstrate the CVE-2025-32463 privilege-escalation flaw in sudo's chroot feature with this minimal, reproducible proof of concept environment.",
     "poc": [
       "https://github.com/9988700/CVE-2025-55182-POC-NEXTJS",
       "https://github.com/ahmed-dev-op/CVE-2025-55182",
@@ -40491,7 +40492,7 @@
   },
   {
     "cve": "CVE-2025-21479",
-    "desc": "IQOO11Pro手机指定版本获取临时root权限以及解锁BL：CVE-2026-143204、CVE-2026-43499、CVE-2025-21479",
+    "desc": "Support OriginOS 4~ OriginOS 6(Some firmware requires manual, individual adaptation), using CVE-2025-21479，CVE-2026-43499",
     "poc": [
       "https://vulncheck.com/xdb/5b9d22c7580d",
       "https://vulncheck.com/xdb/eb7564623d6b",
@@ -57855,6 +57856,7 @@
   },
   {
     "cve": "CVE-2025-24203",
+    "desc": "Slightly improved exploit of the CVE-2025-24203 iOS vulnerability by Ian Beer of Google Project Zero",
     "poc": [
       "http://seclists.org/fulldisclosure/2025/Apr/10",
       "http://seclists.org/fulldisclosure/2025/Apr/10",
@@ -57885,6 +57887,7 @@
   },
   {
     "cve": "CVE-2025-24204",
+    "desc": "FairPlay decryptor (dump iPA) for iOS Application that running on macOS with SIP-enabled, using CVE-2025-24204. Support macOS 15.0-15.2",
     "poc": [
       "https://github.com/34306/decrypted",
       "https://github.com/bale170501/decrypted",
@@ -111711,7 +111714,6 @@
       "https://github.com/viluon/nixos/pull/930",
       "https://github.com/viluon/nixos/pull/931",
       "https://github.com/viluon/nixos/pull/933",
-      "https://github.com/advisories/GHSA-5gq3-mh83-6m28",
       "https://github.com/watchtowrlabs/watchTowr-vs-SolarWinds-WebHelpDesk-CVE-2025-40552-CVE-2025-40553"
     ],
     "nuclei": [
@@ -180038,6 +180040,7 @@
   },
   {
     "cve": "CVE-2025-61591",
+    "desc": "Layer-2 supply-chain hardening for MCP servers — Ed25519-signed tool manifests, runtime spawn-attestation, default-deny argument sanitizer. Defends against marketplace-poisoning + CVE-2025-69256 + CVE-2025-61591.",
     "poc": [
       "https://github.com/cursor/cursor/security/advisories/GHSA-vqv7-vq92-x87f",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
@@ -205527,6 +205530,7 @@
   },
   {
     "cve": "CVE-2025-68921",
+    "desc": "Local Privilege Escalation Affecting Millions of Gaming Laptops",
     "poc": [
       "https://gist.github.com/ZeroMemoryEx/93208b7e57a5444de3654816857ddef4",
       "https://github.com/kalibb/CVE-2025-68921",
@@ -207637,6 +207641,7 @@
   },
   {
     "cve": "CVE-2025-69256",
+    "desc": "Layer-2 supply-chain hardening for MCP servers — Ed25519-signed tool manifests, runtime spawn-attestation, default-deny argument sanitizer. Defends against marketplace-poisoning + CVE-2025-69256 + CVE-2025-61591.",
     "poc": [
       "https://github.com/serverless/serverless/commit/681ca039550c7169369f98780c6301a00f2dc4c4",
       "https://github.com/serverless/serverless/blob/6213453da7df375aaf12fb3522ab8870488fc59a/packages/mcp/src/tools/list-projects.js#L68",

@@ -2696,6 +2696,7 @@
   },
   {
     "cve": "CVE-2026-0827",
+    "desc": "CVE-2026-0827 PoC",
     "poc": [
       "https://github.com/ZeroMemoryEx/CVE-2026-0827"
     ]
@@ -47899,6 +47900,7 @@
   },
   {
     "cve": "CVE-2026-10961",
+    "desc": "PHP2Shell (CVE-2026-109618 / CVE-2026-109619) Docker lab and PoC. Use-After-Free in PHP's session.upload_progress.",
     "poc": [
       "https://issues.chromium.org/issues/508281950",
       "https://github.com/0k1dok1/CVE-2026-109618-CHECK",
@@ -48923,7 +48925,7 @@
       "https://github.com/segfo/php2shell-poc",
       "https://github.com/seguridadentrerios/CVE-2026-109618-CVE-2026-109619",
       "https://github.com/semihyesilyurt/CVE-2026-109618-PoC",
-      "https://github.com/Senturkselim/am-i-infected",
+      "https://github.com/Senturkselim/Am-I-Infected",
       "https://github.com/seppegadeyne/php2shell-runcloud-builds",
       "https://github.com/serkanburat/php74-patched-windows",
       "https://github.com/Shadow-Pixxxel/php-advanced-hunting",
@@ -48982,7 +48984,7 @@
       "https://github.com/swap18plus/php2shell_CVE-2026-109618-and-CVE-2026-109619",
       "https://github.com/sweetpotatohack/CVE-2026-109618",
       "https://github.com/swguan325/php80-scl-el7-rebuild",
-      "https://github.com/Swordsec/php2shell-guard",
+      "https://github.com/SwordSec/php2shell-guard",
       "https://github.com/sxyrxyy/php2shell-cve-2026-109618-check",
       "https://github.com/syhunt/php2shell-protection",
       "https://github.com/syrex1013/CVE-2026-109618",
@@ -49797,7 +49799,7 @@
       "https://github.com/sedat0kara/php2shell-defense-toolkit",
       "https://github.com/segfo/php2shell-poc",
       "https://github.com/seguridadentrerios/CVE-2026-109618-CVE-2026-109619",
-      "https://github.com/Senturkselim/am-i-infected",
+      "https://github.com/Senturkselim/Am-I-Infected",
       "https://github.com/serkanburat/php74-patched-windows",
       "https://github.com/Shadow-Pixxxel/php-advanced-hunting",
       "https://github.com/shadowofleaf96/php2shell-php7-mitigation-kit",
@@ -49840,7 +49842,7 @@
       "https://github.com/swap18plus/php2shell_CVE-2026-109618-and-CVE-2026-109619",
       "https://github.com/sweetpotatohack/CVE-2026-109619",
       "https://github.com/swguan325/php80-scl-el7-rebuild",
-      "https://github.com/Swordsec/php2shell-guard",
+      "https://github.com/SwordSec/php2shell-guard",
       "https://github.com/sxyrxyy/php2shell-cve-2026-109618-check",
       "https://github.com/syhunt/php2shell-protection",
       "https://github.com/syrex1013/CVE-2026-109619",
@@ -64308,7 +64310,7 @@
   },
   {
     "cve": "CVE-2026-112615",
-    "desc": "iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape)",
+    "desc": "iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape) + CVE-2026-132470 (decmpfs KASLR leak)",
     "poc": [
       "https://github.com/3j27/sl0pra1n"
     ]
@@ -70131,7 +70133,7 @@
   },
   {
     "cve": "CVE-2026-113897",
-    "desc": "iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape)",
+    "desc": "iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape) + CVE-2026-132470 (decmpfs KASLR leak)",
     "poc": [
       "https://github.com/3j27/sl0pra1n"
     ]
@@ -74023,7 +74025,7 @@
   },
   {
     "cve": "CVE-2026-114938",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500, CVE-2026-134401, CVE-2026-132825, CVE-2026-114938, CVE-2026-104007",
+    "desc": "Spring Boot starter on Amazon Corretto 21 patched against Java4Shell (CVE-2026-114938)",
     "poc": [
       "https://github.com/Azure/azure-functions-java-worker/issues/909",
       "https://vulncheck.com/xdb/c18cf026c48e",
@@ -76108,7 +76110,7 @@
   },
   {
     "cve": "CVE-2026-115560",
-    "desc": "PHP 5.6.40 RPM packages with security backports addressing 12 CVEs for EL6 (RHEL/CentOS 6) and EL7 (RHEL/CentOS 7), based on Remi Collet's PHP 5.6 security backports and additional security patches.",
+    "desc": "Universal PHP security scanner \u0026 native EOL patches (PHP 5.2–8.1) for CVE-2026-109618, CVE-2026-109619 \u0026 CVE-2026-115560 across FastPanel, cPanel, Plesk, aaPanel, ISPmanager, DirectAdmin \u0026 System PHP.",
     "poc": [
       "https://github.com/aarsaputra/php2shell/commit/9d0adfddf79eba9b2557a82d4d4fa84f1a7f3c34",
       "https://github.com/andycungkrinx91/php-patch-collection/commit/650660913ed433c38f37a03b9558c0f062ab75b5",
@@ -77080,7 +77082,6 @@
       "https://github.com/tonyjoanes/patch-notes/pull/7",
       "https://github.com/TysonIsham7/vigil-public/pull/37",
       "https://github.com/zarguell/tia-n-list/pull/216",
-      "https://github.com/advisories/GHSA-4pxx-8frq-9r4j",
       "https://github.com/cveForge/CVE-2026-115731",
       "https://github.com/foxcornlab/puppet-enterprise-scanner"
     ],
@@ -131934,7 +131935,6 @@
       "https://github.com/ThomasPark20/Actioner-examples/pull/165",
       "https://github.com/ThomasPark20/Actioner-examples/pull/169",
       "https://github.com/TysonIsham7/vigil-public/pull/40",
-      "https://github.com/advisories/GHSA-pxp4-phq9-fx2q",
       "https://github.com/cveForge/CVE-2026-129448",
       "https://github.com/evenomn/CVE-2026-129448",
       "https://github.com/foxcornlab/apache-roller-scanner",
@@ -143502,7 +143502,7 @@
   },
   {
     "cve": "CVE-2026-132470",
-    "desc": "iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape)",
+    "desc": "iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape) + CVE-2026-132470 (decmpfs KASLR leak)",
     "poc": [
       "https://github.com/3j27/sl0pra1n",
       "https://github.com/ecc521/CVE-2026-132470"
@@ -160779,7 +160779,8 @@
     "poc": [
       "https://github.com/dexteon/CVE-2026-136270-poc",
       "https://github.com/Ssss4562/cve-2026-136270-poc",
-      "https://github.com/suominen/CVE-2026-136270"
+      "https://github.com/suominen/CVE-2026-136270",
+      "https://github.com/ul0gic/glibc-cve-2026-136270"
     ]
   },
   {
@@ -182488,6 +182489,7 @@
       "https://github.com/Type010/CVE-2026-143204-vivo",
       "https://github.com/u3211426934-ui/iqoo16-cve-2026-143204",
       "https://github.com/villager1314/CVE-2026-143204-Analysis",
+      "https://github.com/wzjwzjsd/cve-2026-143204-tcp-uaf",
       "https://github.com/xkou/Pixel4XL-CVE143204",
       "https://github.com/xplicit-dev/CVE-2026-143204-UAR-Android",
       "https://github.com/xplicit-dev/RebirthRoot",
@@ -216873,6 +216875,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-157840",
+    "desc": "CVE-2026-157840 ConfusedTCP POC",
+    "poc": [
+      "https://github.com/re4/ConfusedTCP-CVE-2026-157840-POC"
+    ]
+  },
+  {
     "cve": "CVE-2026-15785",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/6ff1d92f339e89d8e8d95b54fd5eb033f35c9aac/nuclei-templates/2026/CVE-2026-15785-creame_whatsapp_me-1dcf9af8-efdd-4f43-8d33-e62290c81ddd.yaml"
@@ -217085,6 +217094,13 @@
       "https://github.com/fankh/vulnerability-poc/blob/7ea3bc2c557cc18287287009f5bbbf129b94f698/2026/CVE-2026-15804/patched-app/Dockerfile",
       "https://github.com/fankh/vulnerability-poc/blob/7ea3bc2c557cc18287287009f5bbbf129b94f698/2026/CVE-2026-15804/vulnerable-app/Dockerfile",
       "https://github.com/fankh/vulnerability-poc/blob/7ea3bc2c557cc18287287009f5bbbf129b94f698/2026/CVE-2026-15804/vulnerable-app/app.py"
+    ]
+  },
+  {
+    "cve": "CVE-2026-158040",
+    "desc": "djl-serving RCE via model package option.customOpLibrary (CVE-2026-158040 fix bypass) - AWS VDP write-up",
+    "poc": [
+      "https://github.com/xnamishx/djl-serving-customoplibrary-rce"
     ]
   },
   {
@@ -219400,6 +219416,7 @@
       "https://github.com/superslop/CVE-2026-159651",
       "https://github.com/sweetpotatohack/CVE-2026-159651",
       "https://github.com/ul0gic/anacron-check",
+      "https://github.com/ul0gic/anacron-cve-2026-159651",
       "https://github.com/williamdocarmo/lab-porta-na-mensagem",
       "https://github.com/XsanFlip/anacron-cve-2026-159651-checker"
     ]
@@ -246269,7 +246286,6 @@
       "https://github.com/tabrezahmed51/deploy-to-azure/pull/1",
       "https://github.com/TeamStarWolf/TeamStarWolf/pull/242",
       "https://github.com/wss-qa/tka3872/pull/8",
-      "https://github.com/advisories/GHSA-5vr8-9cf6-r7px",
       "https://github.com/jenniferreire26/CVE-2026-20963",
       "https://github.com/Jonathan1010/CVE-2026-20963"
     ],
@@ -263734,8 +263750,9 @@
   },
   {
     "cve": "CVE-2026-25302",
-    "desc": "Repository based on another project, designed to make the CVE-2026-25302 vulnerability exploitable on any unpatched Samsung phone with a Qualcomm SoC.",
+    "desc": "Static audit: trying (and failing) to unlock a Galaxy M55s — toolsfv, CVE-2026-25302 and the Odin handler",
     "poc": [
+      "https://github.com/console-ramoops/m55s-unlock-research",
       "https://github.com/InformatiquePro/Unlock_Samsung",
       "https://github.com/plomens/fold6-toolsfv-unlock"
     ]
@@ -271276,7 +271293,6 @@
       "https://github.com/stubisdon/catsky.club/pull/8",
       "https://github.com/zcyberseclab/zscan/pull/765",
       "https://github.com/TryGhost/Ghost/releases/tag/v6.19.1",
-      "https://github.com/advisories/GHSA-w52v-v783-gw97",
       "https://github.com/ByteWraith1/CVE-2026-26980",
       "https://github.com/dinosn/ghost-cve-2026-26980",
       "https://github.com/EQSTLab/CVE-2026-26980",
@@ -276761,7 +276777,6 @@
       "https://github.com/viluon/nixos/pull/917",
       "https://github.com/viluon/nixos/pull/918",
       "https://github.com/viluon/nixos/pull/920",
-      "https://github.com/advisories/GHSA-3645-fxcv-hqr4",
       "https://github.com/Anon-Cyber-Team/CVE-2026-27966--RCE-in-Langflow",
       "https://github.com/langflow-ai/langflow",
       "https://github.com/rapid7/metasploit-framework/blob/master/modules/auxiliary/scanner/chargen/chargen_probe.rb",
@@ -289016,6 +289031,7 @@
   },
   {
     "cve": "CVE-2026-3143",
+    "desc": " Logic bug in the kernel's authencesn cryptographic template that escalate privilege",
     "poc": [
       "https://github.com/0xN7y/CVE-2026-31431",
       "https://github.com/361way/CVE-2026-31431",
@@ -310622,7 +310638,6 @@
       "https://github.com/Shamdon/dspy/pull/42",
       "https://github.com/Theomachia-Labs/ai_control/pull/43",
       "https://github.com/Theomachia-Labs/ai_control/pull/44",
-      "https://github.com/advisories/GHSA-53mr-6c8q-9789",
       "https://github.com/BerriAI/litellm/",
       "https://github.com/learner202649/CVE-2026-35029-PoC"
     ],
@@ -334941,7 +334956,6 @@
       "https://github.com/BerriAI/litellm/releases/tag/v1.83.7-stable",
       "https://github.com/0xBlackash/CVE-2026-42208",
       "https://github.com/achrafzaryouh/CVE-2026-42208",
-      "https://github.com/advisories/GHSA-r75f-5x8p-qvmc",
       "https://github.com/ashrafzaryouh/CVE-2026-42208",
       "https://github.com/BerriAI/litellm/",
       "https://github.com/HAERIN-L/poc_cve-2026-42208",
@@ -351204,7 +351218,6 @@
       "https://github.com/ihelfrich/worldscope/pull/43",
       "https://github.com/kapetanios55/SentinelCBContent/pull/1",
       "https://github.com/Zloool/manyfaced-honeypot/pull/404",
-      "https://github.com/advisories/GHSA-w3mh-jmwv-56f3",
       "https://github.com/amnsecurity/CVE-2026-45659-SharePoint-RCE",
       "https://github.com/HORKimhab/CVE-2026-45659",
       "https://github.com/jenniferreire26/CVE-2026-45659",
@@ -363082,7 +363095,6 @@
       "https://github.com/MahdiHedhli/threatpedia/pull/871",
       "https://github.com/MahdiHedhli/threatpedia/pull/991",
       "https://github.com/voxel51/fiftyone/pull/8378",
-      "https://github.com/advisories/GHSA-fxrh-cwjh-m33v",
       "https://github.com/fevar54/CVE-2026-48172---LiteSpeed-cPanel-Plugin-Version-Auditor",
       "https://github.com/HORKimhab/CVE-2026-48172",
       "https://github.com/retmakarunia/CVE-2026-48172"
@@ -373513,7 +373525,6 @@
       "https://vulncheck.com/xdb/38e8421a70df",
       "https://github.com/0x45dd/CVE-2026-50522",
       "https://github.com/4minx/CVE-2026-50522",
-      "https://github.com/advisories/GHSA-ww8x-9jc5-9v7f",
       "https://github.com/ChPratik/CVE-2026-50522",
       "https://github.com/darses/CVE-2026-50522",
       "https://github.com/HORKimhab/CVE-2026-50522",
@@ -377381,7 +377392,7 @@
   },
   {
     "cve": "CVE-2026-51994",
-    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 79 of 86 stable releases, 0.1.32 to 0.20.0; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 83 of 90 stable releases, 0.1.32 to 0.21.1; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote",
       "https://github.com/playb0t/mcp-remote-oauth-security"
@@ -377389,7 +377400,7 @@
   },
   {
     "cve": "CVE-2026-51995",
-    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 79 of 86 stable releases, 0.1.32 to 0.20.0; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 83 of 90 stable releases, 0.1.32 to 0.21.1; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote",
       "https://github.com/playb0t/mcp-remote-oauth-security"
@@ -377397,7 +377408,7 @@
   },
   {
     "cve": "CVE-2026-51996",
-    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 79 of 86 stable releases, 0.1.32 to 0.20.0; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 83 of 90 stable releases, 0.1.32 to 0.21.1; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote",
       "https://github.com/playb0t/mcp-remote-oauth-security"
@@ -377405,7 +377416,7 @@
   },
   {
     "cve": "CVE-2026-51997",
-    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 79 of 86 stable releases, 0.1.32 to 0.20.0; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 83 of 90 stable releases, 0.1.32 to 0.21.1; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote",
       "https://github.com/playb0t/mcp-remote-oauth-security"
@@ -377419,7 +377430,7 @@
   },
   {
     "cve": "CVE-2026-52001",
-    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 79 of 86 stable releases, 0.1.32 to 0.20.0; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 83 of 90 stable releases, 0.1.32 to 0.21.1; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote",
       "https://github.com/playb0t/mcp-remote-oauth-security"
@@ -380585,6 +380596,7 @@
   },
   {
     "cve": "CVE-2026-53266",
+    "desc": "Emergency Zero-Downtime Linux Kernel Defense \u0026 Attack-Surface Disarmer. Active hotpatching for CVE-2026-143466 (Use-After-Rebirth), CVE-2026-98432 (MPTCP RCE), CVE-2024-1086, CVE-2026-53266 \u0026 Seccomp sandboxing.",
     "poc": [
       "https://github.com/mc493/kshield",
       "https://github.com/mc493/linux-kernel-zero-day-mitigation-zero-downtime-kernel-defense-",
@@ -381065,7 +381077,6 @@
       "https://github.com/momo-tong/jenkins-2.275/issues/2",
       "https://github.com/opensearch-project/opensearch-build-libraries/issues/437",
       "https://github.com/updatecli-test/updatecli/pull/40",
-      "https://github.com/advisories/GHSA-g2xq-2v27-4rh3",
       "https://github.com/AmesianX/CVE-2026-53435",
       "https://github.com/BigColaXD/CVE-2026-53435"
     ]
@@ -438932,6 +438943,7 @@
   },
   {
     "cve": "CVE-2026-63137",
+    "desc": "Exploit POC for Wp2Shell,  CVE-2026-63030 + CVE-2026-63137",
     "poc": [
       "https://github.com/c0gnit00/Wp2Shell"
     ],
@@ -489917,7 +489929,6 @@
       "https://github.com/geotools/geotools/releases/tag/33.6",
       "https://github.com/geotools/geotools/releases/tag/34.5",
       "https://github.com/geotools/geotools/releases/tag/35.1",
-      "https://github.com/advisories/GHSA-mqjf-5f49-2fjh",
       "https://github.com/bickZero93/CVE-2026-76904",
       "https://github.com/geotools/geotools/security/advisories/GHSA-jvh2-668r-g75x",
       "https://github.com/himfatihoner/CVE-2026-76904",
@@ -503718,10 +503729,18 @@
     "cve": "CVE-2026-80325",
     "desc": "Incorrect Permission Assignment for Critical Resource vulnerability in PingIDM allows an authenticated user to use policy object validation to execute arbitrary scripts on the IDM server. This could allow a user to gain unauthorized control over the application.",
     "poc": [
-      "https://github.com/Jonathan1010/CVE-2026-80325"
+      "https://github.com/Jonathan1010/CVE-2026-80325",
+      "https://github.com/mayur-esh/PingIDM"
     ],
     "nuclei": [
       "https://github.com/projectdiscovery/nuclei-templates/blob/main/http/cves/2026/CVE-2026-80325.yaml"
+    ]
+  },
+  {
+    "cve": "CVE-2026-80326",
+    "desc": "Detection and hunting scripts referenced at https://pentestit.com/pingidm-cve-2026-80325-cve-2026-80326/",
+    "poc": [
+      "https://github.com/mayur-esh/PingIDM"
     ]
   },
   {
@@ -574819,7 +574838,7 @@
   },
   {
     "cve": "CVE-2026-98499",
-    "desc": "CVE-2026-98499 Wacom ToolSerial OOB read extensions: slide, heap base, 64-bit reads, ~12 KiB window (Android arm64).",
+    "desc": "基于 CVE-2026-99491 / CVE-2026-98499 的 Android 免解锁临时 root 实现：设备端 boot.img 标定引擎、执行后端与 Compose 界面",
     "poc": [
       "https://packetstorm.news/files/id/239190",
       "https://packetstorm.news/files/id/239189",
@@ -575361,7 +575380,7 @@
   },
   {
     "cve": "CVE-2026-99491",
-    "desc": "uses cve-2026-99491",
+    "desc": "基于 CVE-2026-99491 / CVE-2026-98499 的 Android 免解锁临时 root 实现：设备端 boot.img 标定引擎、执行后端与 Compose 界面",
     "poc": [
       "https://github.com/aapplle/uhidroot",
       "https://github.com/aeroheaven/cve-2026-99491-kernel-elevate",
