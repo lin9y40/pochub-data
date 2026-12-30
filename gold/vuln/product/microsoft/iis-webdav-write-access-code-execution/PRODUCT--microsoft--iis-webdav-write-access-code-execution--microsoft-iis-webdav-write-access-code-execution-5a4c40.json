@@ -1,0 +1,104 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--microsoft--iis-webdav-write-access-code-execution--microsoft-iis-webdav-write-access-code-execution-5a4c40",
+  "content_hash": "efad0e917fe35f2e03826239370b6398c96fb231954895fc126fc2d2cec9db6f",
+  "ids": {
+    "product": [
+      "PRODUCT--microsoft--iis-webdav-write-access-code-execution--microsoft-iis-webdav-write-access-code-execution-5a4c40"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2004-12-31",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "weaponized",
+    "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "weaponized": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "weaponized": 1
+    },
+    "buckets": {
+      "msf": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": true,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": true
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": true,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": true
+    },
+    "risk": {},
+    "sources": [
+      "metasploit"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2004-12-31"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "msf:exploit/windows/iis/iis_webdav_upload_asp",
+      "kind": "module",
+      "artifact_level": "repository",
+      "maturity": "weaponized",
+      "form": "module",
+      "native_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/iis/iis_webdav_upload_asp.rb",
+      "title": "Microsoft IIS WebDAV Write Access Code Execution",
+      "source": "metasploit",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "weaponized",
+        "form": "module",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "released": "2004-12-31T00:00:00Z",
+      "evidence": "longtail 回填（vendor-anchor）: microsoft/iis-webdav-write-access-code-execution ← Microsoft IIS WebDAV Write Access Code Execution",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 1
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

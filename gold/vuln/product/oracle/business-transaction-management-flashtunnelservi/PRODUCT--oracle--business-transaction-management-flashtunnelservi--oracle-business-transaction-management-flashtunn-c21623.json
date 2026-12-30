@@ -1,0 +1,110 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--oracle--business-transaction-management-flashtunnelservi--oracle-business-transaction-management-flashtunn-c21623",
+  "content_hash": "1c8a8c888d26df403193663a9b4f0b9cddcf1c1c82d8f807811e615e6e0abb29",
+  "ids": {
+    "product": [
+      "PRODUCT--oracle--business-transaction-management-flashtunnelservi--oracle-business-transaction-management-flashtunn-c21623"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2012-08-07",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "weaponized",
+    "maturity_level": 5,
+    "max_label": "weaponized",
+    "label_counts": {
+      "weaponized": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "weaponized": 1
+    },
+    "buckets": {
+      "msf": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": true,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": true
+    },
+    "derived": {
+      "danger": true,
+      "detection_ready": false,
+      "exploit_ready": true,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": true
+    },
+    "risk": {
+      "exfil": 1
+    },
+    "sources": [
+      "metasploit"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2012-08-07"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "msf:exploit/windows/http/oracle_btm_writetofile",
+      "kind": "module",
+      "artifact_level": "repository",
+      "maturity": "weaponized",
+      "form": "module",
+      "native_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/exploits/windows/http/oracle_btm_writetofile.rb",
+      "title": "Oracle Business Transaction Management FlashTunnelService Remote Code Execution",
+      "source": "metasploit",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "weaponized",
+        "form": "module",
+        "relation": [
+          "exploits"
+        ],
+        "risk": [
+          "exfil"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "released": "2012-08-07T00:00:00Z",
+      "evidence": "longtail 回填（vendor-anchor）: oracle/business-transaction-management-flashtunnelservi ← Oracle Business Transaction Management FlashTunnelService Remote Code Execution",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "exfil",
+        "code_audited=false"
+      ],
+      "label": "weaponized",
+      "label_basis": "msf.type=exploit,rank\u003e=500",
+      "label_rule": "R-MSF-01",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 1
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

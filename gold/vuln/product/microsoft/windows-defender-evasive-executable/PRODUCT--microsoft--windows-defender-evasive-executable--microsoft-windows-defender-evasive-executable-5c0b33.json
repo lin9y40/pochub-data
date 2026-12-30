@@ -1,0 +1,108 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--microsoft--windows-defender-evasive-executable--microsoft-windows-defender-evasive-executable-5c0b33",
+  "content_hash": "633fb5e98a93f4681359dc0f58c851ddb0ae1b77ab661762520aff7c45fb42de",
+  "ids": {
+    "product": [
+      "PRODUCT--microsoft--windows-defender-evasive-executable--microsoft-windows-defender-evasive-executable-5c0b33"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-24",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "tool",
+    "label_counts": {
+      "tool": 1
+    },
+    "max_label_actionable": "",
+    "counts": {},
+    "buckets": {
+      "msf": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": true,
+      "weaponized_ready": false
+    },
+    "risk": {
+      "obfuscated": 1
+    },
+    "sources": [
+      "metasploit"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-24"
+    },
+    "code_audited": false
+  },
+  "related_tools": [
+    {
+      "aid": "msf:evasion/windows/windows_defender_exe",
+      "kind": "module",
+      "artifact_level": "repository",
+      "maturity": "none",
+      "form": "component",
+      "native_url": "https://github.com/rapid7/metasploit-framework/blob/master/modules/evasion/windows/windows_defender_exe.rb",
+      "title": "Microsoft Windows Defender Evasive Executable",
+      "source": "metasploit",
+      "source_domain": "github.com",
+      "source_credibility": "security-vendor",
+      "tags": {
+        "maturity": "none",
+        "form": "component",
+        "relation": [
+          "references"
+        ],
+        "risk": [
+          "obfuscated"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": true
+        }
+      },
+      "confidence": "verified",
+      "evidence": "longtail 回填（vendor-anchor）: microsoft/windows-defender-evasive-executable ← Microsoft Windows Defender Evasive Executable",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "obfuscated",
+        "code_audited=false"
+      ],
+      "label": "tool",
+      "label_basis": "msf.type=evasion",
+      "label_rule": "R-MSF-06",
+      "evidence_level": "structured",
+      "scope": "generic",
+      "tool_kind": "evasion"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 1
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

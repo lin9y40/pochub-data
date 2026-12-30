@@ -1,0 +1,104 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--vmware--workstation-vmx86-sys-arbitrary-kernel-read--vmware-workstation-10-0-0-40273-vmx86-sys-arbitr-5762dc",
+  "content_hash": "3bb591e9d2cf84ad274570e95a357f5d48be38381e1920548dbf06950b809b8d",
+  "ids": {
+    "product": [
+      "PRODUCT--vmware--workstation-vmx86-sys-arbitrary-kernel-read--vmware-workstation-10-0-0-40273-vmx86-sys-arbitr-5762dc"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2014-11-06",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "poc",
+    "maturity_level": 3,
+    "max_label": "poc",
+    "label_counts": {
+      "poc": 1
+    },
+    "max_label_actionable": "",
+    "counts": {
+      "poc": 1
+    },
+    "buckets": {
+      "edb": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": true,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "exploitdb"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2014-11-06"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "edb:35182",
+      "kind": "edb-entry",
+      "artifact_level": "file",
+      "maturity": "poc",
+      "form": "snippet",
+      "native_url": "https://www.exploit-db.com/exploits/35182",
+      "title": "VMware Workstation 10.0.0.40273 - 'vmx86.sys' Arbitrary Kernel Read",
+      "source": "exploitdb",
+      "source_domain": "exploit-db.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "poc",
+        "form": "snippet",
+        "relation": [
+          "exploits"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "verified",
+      "released": "2014-11-06T00:00:00Z",
+      "evidence": "longtail 回填（vendor-anchor）: vmware/workstation-vmx86-sys-arbitrary-kernel-read ← VMware Workstation 10.0.0.40273 - 'vmx86.sys' Arbitrary Kernel Read",
+      "relation": "exploits",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "poc",
+      "label_basis": "edb.type=dos",
+      "label_rule": "R-EDB-03",
+      "evidence_level": "structured",
+      "scope": "generic"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}
