@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--oss-bucket-public-accessible--oss-bucket-public-accessible-f3853d",
-  "content_hash": "1cfd10895221ca2f1ccefcfbfae90f9dec8e4259453209c787c1ed53fd16d70b",
+  "content_hash": "c4390fc1a27fb94ac4dcf916fb9b21bfb320617d90e37b6d2c7b1d8d39d55451",
   "ids": {
     "product": [
       "PRODUCT--misc--oss-bucket-public-accessible--oss-bucket-public-accessible-f3853d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:oos-bucket-public-access",
       "kind": "template",

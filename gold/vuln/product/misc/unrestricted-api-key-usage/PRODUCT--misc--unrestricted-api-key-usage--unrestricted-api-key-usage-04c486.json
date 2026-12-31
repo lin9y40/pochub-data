@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-api-key-usage--unrestricted-api-key-usage-04c486",
-  "content_hash": "0746b316f724b55476786c9da05a623c27c593641dc976f63429ee1777e03ec2",
+  "content_hash": "9b194743eeb23d95461a8cfb447f6726062da0eae63021f9bec1431220a4e35b",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-api-key-usage--unrestricted-api-key-usage-04c486"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-api-key-unrestricted",
       "kind": "template",

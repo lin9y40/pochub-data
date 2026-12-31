@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-arm--linux-arm-chmod-etc-passwd-0777-null-free-shellc-492904",
-  "content_hash": "090a5c010ec071c448b3fbfd6d297e56adc7bcfe256c882ade2a411d2024d463",
+  "content_hash": "43282dd41decc80b6d09632d5515742d53731c1c4169f17c3b6220bcb36c5568",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-arm--linux-arm-chmod-etc-passwd-0777-null-free-shellc-492904"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43531",
       "kind": "edb-entry",

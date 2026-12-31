@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--filezilla-client-x--filezilla-client-2-2-x-remote-seh-buffer-overflo-38b4aa",
-  "content_hash": "cbfdd2cfb4a66df7df5356f088c2bbc19438a2db9c407e28451d7fcd455d7071",
+  "content_hash": "f83c145814f22866ad65a0132f77a2d7cbe640ca4d16088676cac99aeb55417b",
   "ids": {
     "product": [
       "PRODUCT--misc--filezilla-client-x--filezilla-client-2-2-x-remote-seh-buffer-overflo-38b4aa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:37729",
       "kind": "edb-entry",

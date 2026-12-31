@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vmss-public-ip-not-assigned--azure-vmss-public-ip-not-assigned-708f83",
-  "content_hash": "d3019b854446ea0339cc1282ff823fa1926a12d66bf05fd9c2dad1d7b20196dc",
+  "content_hash": "f604764ed0de72ca5dc11acb60a67f682ba96442ddf41c987943b0135e881bde",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vmss-public-ip-not-assigned--azure-vmss-public-ip-not-assigned-708f83"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vmss-public-ip-disabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--apple-mac-osx-xnu--apple-mac-osx-xnu-1228-9-59-kernel-local-privile-4b719e",
-  "content_hash": "052e52154148db5e23ad0e7f94b6c86f5777dd241ba11a9fac75c5684999479d",
+  "content_hash": "65d99068b786891c95761d265597bba21f92255828f7d8e060e6728269cc78af",
   "ids": {
     "product": [
       "PRODUCT--misc--apple-mac-osx-xnu--apple-mac-osx-xnu-1228-9-59-kernel-local-privile-4b719e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:8896",
       "kind": "edb-entry",

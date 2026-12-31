@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-unrestricted-inbound-access-on-uncommo--check-for-unrestricted-inbound-access-on-uncommo-c329a6",
-  "content_hash": "52a7cda4c18bc7b79cb09fc31c8dbbc6873ceeee69758f2f87051611f6e5f956",
+  "content_hash": "2b3ba1764c41f404f5be9ad1398593f8dc0b04cedb65c84100dfa69e39519ebc",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-unrestricted-inbound-access-on-uncommo--check-for-unrestricted-inbound-access-on-uncommo-c329a6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-unrestricted-inbound-uncommon-ports",
       "kind": "template",

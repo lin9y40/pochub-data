@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-sql-server-auditing-not-enabled--azure-sql-server-auditing-not-enabled-7ef499",
-  "content_hash": "1022374a2a4bf227bd4ffd8371702958854a02e0147325e6ca55add613edaa39",
+  "content_hash": "c527931afed6cb6a5c703ff9c367a042e1a1be8a82c8c44b6cd159cdbbe94e9e",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-sql-server-auditing-not-enabled--azure-sql-server-auditing-not-enabled-7ef499"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-sql-auditing-disabled",
       "kind": "template",

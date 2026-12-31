@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--enscript--enscript-privilege-escalation-63bb0b",
-  "content_hash": "0ebf8eb77407ad943c74f0c1faf54f0aac28f049ae6433f1e431d65f56ba1e0d",
+  "content_hash": "08e74cec1e955f1dde48365317327de307b6aec67067abd944781aa21d556f4a",
   "ids": {
     "product": [
       "PRODUCT--misc--enscript--enscript-privilege-escalation-63bb0b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-enscript",
       "kind": "template",

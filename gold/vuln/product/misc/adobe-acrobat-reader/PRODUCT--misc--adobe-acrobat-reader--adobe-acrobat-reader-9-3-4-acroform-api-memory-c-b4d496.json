@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--adobe-acrobat-reader--adobe-acrobat-reader-9-3-4-acroform-api-memory-c-b4d496",
-  "content_hash": "f7f85624f44ec1c331c281cda2a1b4ee723d0fea953ecf3bb4fe12956219e2da",
+  "content_hash": "ba88bb355222149dd8c6b18ee0211aaa350535a0ec569965d8f5c7d85086f42d",
   "ids": {
     "product": [
       "PRODUCT--misc--adobe-acrobat-reader--adobe-acrobat-reader-9-3-4-acroform-api-memory-c-b4d496"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:34528",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-finger-should-be-disabled--linux-finger-should-be-disabled-e9eab7",
-  "content_hash": "0cea995bd868c1e2df92490d60edbc90b3be2240282f35964cb78d0760aba489",
+  "content_hash": "5805bff115069a193bad7549796c258ef2ba0766cfc887cfedff14df78c9936b",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-finger-should-be-disabled--linux-finger-should-be-disabled-e9eab7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:finger-service-enabled",
       "kind": "template",

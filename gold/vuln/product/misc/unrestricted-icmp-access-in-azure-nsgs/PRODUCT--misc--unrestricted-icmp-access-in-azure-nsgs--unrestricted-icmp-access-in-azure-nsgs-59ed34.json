@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-icmp-access-in-azure-nsgs--unrestricted-icmp-access-in-azure-nsgs-59ed34",
-  "content_hash": "d9929d2442a4c9c8edacf62b5baf033b35675a078d4cf0905483e79c2c508c63",
+  "content_hash": "2e32745255c5aa9937f950033fb9af16f37ab2943dc77d17e9b87bef0862d5eb",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-icmp-access-in-azure-nsgs--unrestricted-icmp-access-in-azure-nsgs-59ed34"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-icmp-unrestricted",
       "kind": "template",

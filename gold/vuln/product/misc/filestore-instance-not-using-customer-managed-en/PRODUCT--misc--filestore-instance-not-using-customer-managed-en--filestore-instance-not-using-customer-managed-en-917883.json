@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--filestore-instance-not-using-customer-managed-en--filestore-instance-not-using-customer-managed-en-917883",
-  "content_hash": "b98bc1f64c00adc435c63dc1b6ed29867534dcd6a6da7db09d481533b84f157b",
+  "content_hash": "89760c7768745a31cc3bd40fb61d6a1e91ab529392f4dc259f56670d9e5851b8",
   "ids": {
     "product": [
       "PRODUCT--misc--filestore-instance-not-using-customer-managed-en--filestore-instance-not-using-customer-managed-en-917883"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-filestore-no-cmek",
       "kind": "template",

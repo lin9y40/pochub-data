@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--openssh-sftp--openssh-6-6-sftp-command-execution-93d724",
-  "content_hash": "5441a97c49d6c8d038b1b368d48b458eaa9245032681875bf644428811588ca6",
+  "content_hash": "8fafb8f788e18f29802cf140c8b1736cbe7315772e4a5967db1c179df464c902",
   "ids": {
     "product": [
       "PRODUCT--misc--openssh-sftp--openssh-6-6-sftp-command-execution-93d724"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45001",
       "kind": "edb-entry",

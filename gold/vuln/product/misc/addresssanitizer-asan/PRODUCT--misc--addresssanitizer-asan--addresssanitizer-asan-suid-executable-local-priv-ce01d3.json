@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--addresssanitizer-asan--addresssanitizer-asan-suid-executable-local-priv-ce01d3",
-  "content_hash": "fe6e1515439e4bb68039ed6587c00d5ddf7a6ae7a5ca783995ca71e4ea1b9bb3",
+  "content_hash": "068fca3aa566005ebeeda6c7deb1a20b4a37812e45f64446bfb1bde3475b6104",
   "ids": {
     "product": [
       "PRODUCT--misc--addresssanitizer-asan--addresssanitizer-asan-suid-executable-local-priv-ce01d3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46241",
       "kind": "edb-entry",

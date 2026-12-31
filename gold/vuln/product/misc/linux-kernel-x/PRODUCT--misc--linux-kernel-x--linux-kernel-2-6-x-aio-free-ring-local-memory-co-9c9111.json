@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel-x--linux-kernel-2-6-x-aio-free-ring-local-memory-co-9c9111",
-  "content_hash": "e9be6ee94f587a5122b58e6b993736a042d4c73a3193b844cc75aef5756c4d28",
+  "content_hash": "2e8a7fe0cb64761d44316e544340fa08560161d5e71e8941d2f708e91d4b0bab",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel-x--linux-kernel-2-6-x-aio-free-ring-local-memory-co-9c9111"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:24804",
       "kind": "edb-entry",

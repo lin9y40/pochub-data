@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--banmanager-webui--banmanager-webui-1-5-8-authenticated-php-code-in-03c9f5",
-  "content_hash": "1c8f6f9c68c2d3a1b084df59c4eb6748dfc10b3c53e0b34a3eb5a33fd66a4064",
+  "content_hash": "deeda3b4730cecd2c97acc10e48eb3016dd3129cce7be866d184ea7fb71bd403",
   "ids": {
     "product": [
       "PRODUCT--misc--banmanager-webui--banmanager-webui-1-5-8-authenticated-php-code-in-03c9f5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:41989",
       "kind": "edb-entry",

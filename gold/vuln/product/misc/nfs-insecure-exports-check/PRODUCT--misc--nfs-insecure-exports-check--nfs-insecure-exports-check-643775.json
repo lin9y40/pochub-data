@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--nfs-insecure-exports-check--nfs-insecure-exports-check-643775",
-  "content_hash": "b28988788a797db705ed53d5a4c82e999042c0a7d76311dc0c3dd5be4966e252",
+  "content_hash": "56b6afb36f4c711a7a9dfd6d30a73b00e2dea4ca4335b187cba2cb2719d771db",
   "ids": {
     "product": [
       "PRODUCT--misc--nfs-insecure-exports-check--nfs-insecure-exports-check-643775"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:nfs-insecure-exports",
       "kind": "template",

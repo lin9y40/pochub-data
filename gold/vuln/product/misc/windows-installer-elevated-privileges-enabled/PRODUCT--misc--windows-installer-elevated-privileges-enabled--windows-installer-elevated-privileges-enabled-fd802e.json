@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--windows-installer-elevated-privileges-enabled--windows-installer-elevated-privileges-enabled-fd802e",
-  "content_hash": "a02235c03914dabf5dd76b22875f95945d99a94c153714626a969a0304949fe7",
+  "content_hash": "c9411db98a2f74f10406644294dbab207237abb4c49be23f70d5955afdd2142a",
   "ids": {
     "product": [
       "PRODUCT--misc--windows-installer-elevated-privileges-enabled--windows-installer-elevated-privileges-enabled-fd802e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:windows-installer-elevated-privileges",
       "kind": "template",

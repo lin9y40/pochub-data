@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--sangfor--ssl-vpn--sonicwall-ssl-vpn-8-0-0-0-shellshock-unauthentic-7f4586",
-  "content_hash": "d5d8c4b914a0bcb677704d543b2af743435e9b727cb7e751af0ad5aadfc751bb",
+  "content_hash": "a020ba799fc8d8ca7fe68b7d62b3540daa86cccffb4a46fff597609be11e5023",
   "ids": {
     "product": [
       "PRODUCT--sangfor--ssl-vpn--sonicwall-ssl-vpn-8-0-0-0-shellshock-unauthentic-7f4586"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:49499",
       "kind": "edb-entry",

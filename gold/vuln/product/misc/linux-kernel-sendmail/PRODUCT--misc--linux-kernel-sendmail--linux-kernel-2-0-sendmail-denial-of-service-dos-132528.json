@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel-sendmail--linux-kernel-2-0-sendmail-denial-of-service-dos-132528",
-  "content_hash": "7796e4daea7068c26d838dda2da75f1e4586739b1f922a94cb57b12eb35cda2b",
+  "content_hash": "c59d0ef2b1a84a31546ae4c9529160f1d7b62c06307661032f8e3b3156d532f2",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel-sendmail--linux-kernel-2-0-sendmail-denial-of-service-dos-132528"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:19282",
       "kind": "edb-entry",

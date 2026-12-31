@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-netbios-access-in-ec2--unrestricted-netbios-access-in-ec2-ddc2c5",
-  "content_hash": "e54e3639b3656941fe0cea96f31b1c33e99c3c4f4b95a9d493c2489d25449db8",
+  "content_hash": "013c7a92840c7367d7612ad7ff9f572581b234d6bd14f50f9711fb3ea6c054a1",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-netbios-access-in-ec2--unrestricted-netbios-access-in-ec2-ddc2c5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ec2-unrestricted-netbios",
       "kind": "template",

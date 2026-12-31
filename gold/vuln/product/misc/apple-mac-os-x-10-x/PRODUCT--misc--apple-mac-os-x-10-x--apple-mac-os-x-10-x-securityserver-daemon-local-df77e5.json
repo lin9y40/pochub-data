@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--apple-mac-os-x-10-x--apple-mac-os-x-10-x-securityserver-daemon-local-df77e5",
-  "content_hash": "bef8093e56809f0b2d8c76fcdc3de3839225657386d7110c2bfd928e9ed2985d",
+  "content_hash": "dc98690992b010241058ab5c74e5fed17f4a9d17b3c3752c830fcf56bd14c149",
   "ids": {
     "product": [
       "PRODUCT--misc--apple-mac-os-x-10-x--apple-mac-os-x-10-x-securityserver-daemon-local-df77e5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23505",
       "kind": "edb-entry",

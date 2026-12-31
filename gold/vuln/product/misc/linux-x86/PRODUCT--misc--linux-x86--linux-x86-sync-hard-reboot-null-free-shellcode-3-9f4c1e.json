@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-sync-hard-reboot-null-free-shellcode-3-9f4c1e",
-  "content_hash": "e0400f19f3dd23e4560e8ea03ae93081b0b3de457d2443d9d3d1b43a8421d949",
+  "content_hash": "bad215dd03d142f6761361fae4914b5a6ce4893ad624bcd5c53fca2c19171cc7",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-sync-hard-reboot-null-free-shellcode-3-9f4c1e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13732",
       "kind": "edb-entry",

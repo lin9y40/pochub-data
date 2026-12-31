@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-postgresql-single-server-double-encryption--azure-postgresql-single-server-double-encryption-839c39",
-  "content_hash": "9d3e3f3713733087f8fdfc7c8a651686b0f997b2a80373a31d319c49b2293b75",
+  "content_hash": "fcee1d102a5e2c4e94ff21bfea34c8feeb0d743fcc0c482fe47fa01c6b62d155",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-postgresql-single-server-double-encryption--azure-postgresql-single-server-double-encryption-839c39"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-postgres-double-encryption-disabled",
       "kind": "template",

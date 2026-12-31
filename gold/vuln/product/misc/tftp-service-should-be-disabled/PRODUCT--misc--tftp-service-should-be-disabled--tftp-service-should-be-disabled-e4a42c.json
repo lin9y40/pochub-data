@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--tftp-service-should-be-disabled--tftp-service-should-be-disabled-e4a42c",
-  "content_hash": "9f05dce00ba9cb25bd9c532e84459ec1f5684c37d1a098e235763f1da5ed793e",
+  "content_hash": "8e0fd96cc1353d16179a3a70e788fb5ab953a98fb3384210535143f7b19d09b8",
   "ids": {
     "product": [
       "PRODUCT--misc--tftp-service-should-be-disabled--tftp-service-should-be-disabled-e4a42c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:tftp-service-enabled",
       "kind": "template",

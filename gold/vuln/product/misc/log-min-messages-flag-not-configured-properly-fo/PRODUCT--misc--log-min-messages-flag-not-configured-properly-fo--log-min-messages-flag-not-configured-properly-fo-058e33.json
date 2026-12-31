@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--log-min-messages-flag-not-configured-properly-fo--log-min-messages-flag-not-configured-properly-fo-058e33",
-  "content_hash": "039c79bc103b81339b72466724179e54cf66977f81462d6ff3555dc4ccbf45e3",
+  "content_hash": "20dec0716fbfbb837198e75bc97c4743b65bc90efa1e46c8c6de9b4314b72473",
   "ids": {
     "product": [
       "PRODUCT--misc--log-min-messages-flag-not-configured-properly-fo--log-min-messages-flag-not-configured-properly-fo-058e33"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-pg-log-min-messages-flag-not-configured",
       "kind": "template",

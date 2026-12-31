@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--windows-command-injection--windows-command-injection-generic-detection-648f58",
-  "content_hash": "3746db536c8bfe3e10119e90a3c3b35c5fbfed86ff22f8235f5816df2ed99efb",
+  "content_hash": "e64685424a5357146ee30ea671edb89ad2cbc94a8c736007fa6527177fc10bef",
   "ids": {
     "product": [
       "PRODUCT--misc--windows-command-injection--windows-command-injection-generic-detection-648f58"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:windows-command-injection",
       "kind": "template",

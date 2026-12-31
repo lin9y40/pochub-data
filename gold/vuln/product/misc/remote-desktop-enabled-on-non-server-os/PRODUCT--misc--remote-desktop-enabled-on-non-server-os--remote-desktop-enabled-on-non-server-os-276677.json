@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--remote-desktop-enabled-on-non-server-os--remote-desktop-enabled-on-non-server-os-276677",
-  "content_hash": "f9fc8a97974a79f9a4035852eae1088ba0c6320035176d9fd31a6d2a70690924",
+  "content_hash": "880265de9045ad140d7d4360b4494344a92a64565ace9479e9bff1e72bf2a8c2",
   "ids": {
     "product": [
       "PRODUCT--misc--remote-desktop-enabled-on-non-server-os--remote-desktop-enabled-on-non-server-os-276677"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:remote-desktop-enabled-non-server",
       "kind": "template",

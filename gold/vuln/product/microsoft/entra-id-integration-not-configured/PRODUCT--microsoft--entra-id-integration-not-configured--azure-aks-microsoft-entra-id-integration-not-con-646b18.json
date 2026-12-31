@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--entra-id-integration-not-configured--azure-aks-microsoft-entra-id-integration-not-con-646b18",
-  "content_hash": "3d159c0bde0611a4a68b72f539d735825445ff5ca18e58dd551a349a345711c2",
+  "content_hash": "42e45826426f355e3c06bf732b393afbacedff282adbc4ee06602177e0e7a74d",
   "ids": {
     "product": [
       "PRODUCT--microsoft--entra-id-integration-not-configured--azure-aks-microsoft-entra-id-integration-not-con-646b18"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-aks-entra-id-unintegrated",
       "kind": "template",

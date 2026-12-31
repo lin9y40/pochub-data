@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--xargs--xargs-privilege-escalation-dca489",
-  "content_hash": "b8c3f94d8a1f39f44d7b3157212cf3c567b0de4f97de175f038b0a97fc7593f0",
+  "content_hash": "e16fcb1a97afcfdfb4c10f67386a33e9281c7905d978c5af4c36ed7b605c87bb",
   "ids": {
     "product": [
       "PRODUCT--misc--xargs--xargs-privilege-escalation-dca489"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-xargs",
       "kind": "template",

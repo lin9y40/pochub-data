@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--restrict-ec2-telnet-access--restrict-ec2-telnet-access-759a3e",
-  "content_hash": "15ad18526d0b14312830983a5dcf62deafff573972743f9203214940a357ba02",
+  "content_hash": "2ad46596b9869e7384fdb2c522b246ca3bbdc4dafbc23ada3a8c6817f8dfe8f2",
   "ids": {
     "product": [
       "PRODUCT--misc--restrict-ec2-telnet-access--restrict-ec2-telnet-access-759a3e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ec2-unrestricted-telnet",
       "kind": "template",

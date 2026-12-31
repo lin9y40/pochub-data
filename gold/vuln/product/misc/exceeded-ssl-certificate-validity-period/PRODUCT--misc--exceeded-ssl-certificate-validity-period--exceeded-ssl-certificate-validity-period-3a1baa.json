@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--exceeded-ssl-certificate-validity-period--exceeded-ssl-certificate-validity-period-3a1baa",
-  "content_hash": "4445564b6f08ba2db14373d9ea91c22a816570f3af965c8f409746a8b928ef4e",
+  "content_hash": "e299caf2a42e3e69742e9db5a85fd0e84fddc0474987db1bf6da2a0719dbc1c6",
   "ids": {
     "product": [
       "PRODUCT--misc--exceeded-ssl-certificate-validity-period--exceeded-ssl-certificate-validity-period-3a1baa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-certificate-validity-exceeded",
       "kind": "template",

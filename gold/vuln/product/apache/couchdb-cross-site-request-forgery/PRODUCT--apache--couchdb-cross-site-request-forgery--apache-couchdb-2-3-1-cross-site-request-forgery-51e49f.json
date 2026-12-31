@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--couchdb-cross-site-request-forgery--apache-couchdb-2-3-1-cross-site-request-forgery-51e49f",
-  "content_hash": "0d2f9cd98a89f78a2ba4183248b7264fc218f67bb7ed3ad1a8c3d277600152d7",
+  "content_hash": "e0156b36d27d41db6d693ac78764f787427159f603b65e56846e6c002a35b01f",
   "ids": {
     "product": [
       "PRODUCT--apache--couchdb-cross-site-request-forgery--apache-couchdb-2-3-1-cross-site-request-forgery-51e49f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46595",
       "kind": "edb-entry",

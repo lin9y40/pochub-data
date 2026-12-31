@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd--freebsd-3-0-unix-domain-panic-denial-of-service-c89293",
-  "content_hash": "757a6d3d4e2a860a5bf4769d57f7446505897aaebae2b3697898c271fc5c7c91",
+  "content_hash": "169fca9eef936d54a557cd0e6d0e9878f92dcf4b8bcbd7abeb074d82ee534674",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd--freebsd-3-0-unix-domain-panic-denial-of-service-c89293"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:19130",
       "kind": "edb-entry",

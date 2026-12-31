@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--apple-mac-os-x--apple-mac-os-x-10-2-2-directory-kernel-panic-den-10351c",
-  "content_hash": "ce7367d2bd1e0fe928b9445e272b49f2ae0fb8c03a037c9e170d028d5bdf065a",
+  "content_hash": "9c38f8ae1e947ca90a17153abba23932bf98f539f8794f7a4c4ea475457596aa",
   "ids": {
     "product": [
       "PRODUCT--misc--apple-mac-os-x--apple-mac-os-x-10-2-2-directory-kernel-panic-den-10351c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:22074",
       "kind": "edb-entry",

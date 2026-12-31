@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--activesync-null-pointer-dereference--microsoft-activesync-3-5-null-pointer-dereferenc-ffc1d1",
-  "content_hash": "01e453d5841e17db28c87e26dd0653b9e48bd5a88b6f5b1a49faeda863df4e6a",
+  "content_hash": "d0089216a2e055a145a67225f4524419807ed9695bb470fa00272a0d739a6dd9",
   "ids": {
     "product": [
       "PRODUCT--microsoft--activesync-null-pointer-dereference--microsoft-activesync-3-5-null-pointer-dereferenc-ffc1d1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:22390",
       "kind": "edb-entry",

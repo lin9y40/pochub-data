@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-nacl-outbound-traffic--unrestricted-nacl-outbound-traffic-6fec14",
-  "content_hash": "e3af0536f14d099bf251f8a462e48d8bf07c4adc0bf572f07e5acb6d5809ec55",
+  "content_hash": "434685c7d917e641941d931b16f46fc5847fdc73b54b225badfec2db67498c46",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-nacl-outbound-traffic--unrestricted-nacl-outbound-traffic-6fec14"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:nacl-outbound-restrict",
       "kind": "template",

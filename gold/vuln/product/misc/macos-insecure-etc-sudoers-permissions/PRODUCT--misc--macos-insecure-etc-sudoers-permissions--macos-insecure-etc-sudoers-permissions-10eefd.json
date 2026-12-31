@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-insecure-etc-sudoers-permissions--macos-insecure-etc-sudoers-permissions-10eefd",
-  "content_hash": "028a81e175062b87ffb370764a4b912ef8328d7ca1b56f60fa3530729c6d54a6",
+  "content_hash": "a45be031288c6e1dc6e6e18e14c2ecaa1b510fc9529978c5581278dde5f18ac0",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-insecure-etc-sudoers-permissions--macos-insecure-etc-sudoers-permissions-10eefd"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:insecure-sudoers-permissions",
       "kind": "template",

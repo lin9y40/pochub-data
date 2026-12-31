@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-access-to-memcached--unrestricted-access-to-memcached-bf8d44",
-  "content_hash": "c43ccc771f1a9e5d74ec96d51918baada9c64c2243e819d86ba39be24dff83e3",
+  "content_hash": "ab2b02140fa79b65c59b219f65b0f0e3ddc850f26b7e7ce098c0003e293f06d3",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-access-to-memcached--unrestricted-access-to-memcached-bf8d44"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ec2-unrestricted-memcached",
       "kind": "template",

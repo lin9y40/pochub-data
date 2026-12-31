@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-mobile-overly-long-vcard-name-field--microsoft-windows-mobile-overly-long-vcard-name-ac5c89",
-  "content_hash": "bcc82ef2a9958076f9241326b555a53dff30f993654c69e83b1dc9c6c6dccb44",
+  "content_hash": "80d2f96499a4f87c46cafee541fc825bf780b55e1f53ed40189c395c5af2157c",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-mobile-overly-long-vcard-name-field--microsoft-windows-mobile-overly-long-vcard-name-ac5c89"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:34889",
       "kind": "edb-entry",

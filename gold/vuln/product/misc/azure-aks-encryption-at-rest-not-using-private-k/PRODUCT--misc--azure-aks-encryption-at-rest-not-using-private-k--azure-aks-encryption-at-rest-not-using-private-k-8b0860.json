@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-aks-encryption-at-rest-not-using-private-k--azure-aks-encryption-at-rest-not-using-private-k-8b0860",
-  "content_hash": "e506ac1035d7491a5d4c800ae6467b6cf8bd9810dc31c448d8f02714b4c0d899",
+  "content_hash": "2f52d9af0b65c114ae37fd6f5d57fe8ea33dded54ac52e73a5bd33b7479bad1e",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-aks-encryption-at-rest-not-using-private-k--azure-aks-encryption-at-rest-not-using-private-k-8b0860"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-aks-use-private-kv",
       "kind": "template",

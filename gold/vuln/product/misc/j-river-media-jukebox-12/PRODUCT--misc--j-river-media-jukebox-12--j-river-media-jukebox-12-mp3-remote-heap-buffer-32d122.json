@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--j-river-media-jukebox-12--j-river-media-jukebox-12-mp3-remote-heap-buffer-32d122",
-  "content_hash": "2c71e9a4cbedd9c77b5d8415316332d27400d78485312d761aefe0631228d30c",
+  "content_hash": "9320a959996af4afb02c06c7dd76f55af9f8e2fd3529a4e0061e974b7f001c84",
   "ids": {
     "product": [
       "PRODUCT--misc--j-river-media-jukebox-12--j-river-media-jukebox-12-mp3-remote-heap-buffer-32d122"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:33710",
       "kind": "edb-entry",

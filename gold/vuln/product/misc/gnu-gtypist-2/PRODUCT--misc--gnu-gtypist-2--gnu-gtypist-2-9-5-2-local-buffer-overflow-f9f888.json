@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gnu-gtypist-2--gnu-gtypist-2-9-5-2-local-buffer-overflow-f9f888",
-  "content_hash": "4514d9c85f1b6084494074109056bb356043f6df67c1417be3b3d4f8f595164a",
+  "content_hash": "1c0af4f81e2a6e49aba8c913f73da88af0149cb88db1cb78e7e69ea57263c1ea",
   "ids": {
     "product": [
       "PRODUCT--misc--gnu-gtypist-2--gnu-gtypist-2-9-5-2-local-buffer-overflow-f9f888"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40634",
       "kind": "edb-entry",

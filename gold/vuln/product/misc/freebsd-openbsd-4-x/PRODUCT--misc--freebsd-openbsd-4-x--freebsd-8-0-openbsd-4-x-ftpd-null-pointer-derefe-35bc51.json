@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd-openbsd-4-x--freebsd-8-0-openbsd-4-x-ftpd-null-pointer-derefe-35bc51",
-  "content_hash": "38d4511b08debfb079b0d18bbf929ce0ae5aa1986cada585e474d624ca470712",
+  "content_hash": "d6b4cffdc0ba811e03493b44ec29d8580b4b0ce34e8c757cac8f55463d552ea0",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd-openbsd-4-x--freebsd-8-0-openbsd-4-x-ftpd-null-pointer-derefe-35bc51"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:33708",
       "kind": "edb-entry",

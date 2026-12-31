@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--virtual-trusted-platform-module-not-enabled-for--virtual-trusted-platform-module-not-enabled-for-2ba791",
-  "content_hash": "418092f5b8f763a5f5f3b38e8a9e5a36019d1b842b330fda77049eab7e2e8866",
+  "content_hash": "92d7e52607efd00b0a2061cf6f5405c02d5759b7dc068a16b14f218a85f0b3b1",
   "ids": {
     "product": [
       "PRODUCT--misc--virtual-trusted-platform-module-not-enabled-for--virtual-trusted-platform-module-not-enabled-for-2ba791"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vertexai-vtpm",
       "kind": "template",

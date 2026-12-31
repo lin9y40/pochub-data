@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--w-agora--w-agora-4-1-5-multiple-local-file-inclusions-lfi-264ec9",
-  "content_hash": "9c4afe279a2e6dfa89af230f36c21d58a1bf5f0ae1a44d2d64bfda3a5d64123a",
+  "content_hash": "0012a5b9d9caa1b0abca717669206f3ece2187dcf73ba7eae8a235f05a698f42",
   "ids": {
     "product": [
       "PRODUCT--misc--w-agora--w-agora-4-1-5-multiple-local-file-inclusions-lfi-264ec9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:34939",
       "kind": "edb-entry",

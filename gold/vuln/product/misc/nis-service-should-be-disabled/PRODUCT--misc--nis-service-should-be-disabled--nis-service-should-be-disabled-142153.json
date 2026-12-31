@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--nis-service-should-be-disabled--nis-service-should-be-disabled-142153",
-  "content_hash": "a13193ffd6a8033b62d45ca9ff6c2df5646dab9b09b8ca082ba03baab3e223c2",
+  "content_hash": "f56e5fe71d3e2f9f44f8321303a658b82cfd4e2f380eb0c3d5093d9a1bd82d06",
   "ids": {
     "product": [
       "PRODUCT--misc--nis-service-should-be-disabled--nis-service-should-be-disabled-142153"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:linux-nisplus-service",
       "kind": "template",

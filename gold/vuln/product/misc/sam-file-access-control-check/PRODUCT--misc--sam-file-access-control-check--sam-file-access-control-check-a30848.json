@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sam-file-access-control-check--sam-file-access-control-check-a30848",
-  "content_hash": "94ef5a165259f6b17b8e0ef01028b4c9fa5c2e004b7959799e92fcd13474c6b7",
+  "content_hash": "b6e508e6e8199f78d839bc03190f26a10e061a4869aed18b67bc7f3458849cad",
   "ids": {
     "product": [
       "PRODUCT--misc--sam-file-access-control-check--sam-file-access-control-check-a30848"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:sam-file-access-control",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--slow-query-log-disabled-for-mysql-database-serve--slow-query-log-disabled-for-mysql-database-serve-8a609c",
-  "content_hash": "c6d84728bbe6ddbfd32fd0bb63889f6e41e6de228e3aab68efe0d85e055944fd",
+  "content_hash": "952c70625fe5244e19d8271260c4a00d9003e8031dca9473e456547cc250e739",
   "ids": {
     "product": [
       "PRODUCT--misc--slow-query-log-disabled-for-mysql-database-serve--slow-query-log-disabled-for-mysql-database-serve-8a609c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-mysql-slowquerylog-disabled",
       "kind": "template",

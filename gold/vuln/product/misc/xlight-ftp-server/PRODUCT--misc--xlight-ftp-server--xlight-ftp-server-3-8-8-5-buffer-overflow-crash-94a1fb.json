@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--xlight-ftp-server--xlight-ftp-server-3-8-8-5-buffer-overflow-crash-94a1fb",
-  "content_hash": "5ea019a22cb4a79d6582fd8b1eb6d4e8e5e2c62e963b3cbbdcddcf503404a1e6",
+  "content_hash": "b901cfeda85eb4ae0e45dc7136c88b539ddbc00e2af29a3cc5201096ef405c4b",
   "ids": {
     "product": [
       "PRODUCT--misc--xlight-ftp-server--xlight-ftp-server-3-8-8-5-buffer-overflow-crash-94a1fb"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43135",
       "kind": "edb-entry",

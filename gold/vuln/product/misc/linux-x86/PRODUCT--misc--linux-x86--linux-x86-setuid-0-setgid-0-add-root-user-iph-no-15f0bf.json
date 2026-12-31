@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-setuid-0-setgid-0-add-root-user-iph-no-15f0bf",
-  "content_hash": "759729b6a87447c8daddfd925a1a9b7a2a3bec53a420c6b6c4bb0559541d937d",
+  "content_hash": "8ff88d012f3259f48cc4fdac675aba86d2d69cb7ae4117d5cdcc7df521652386",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-setuid-0-setgid-0-add-root-user-iph-no-15f0bf"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:18294",
       "kind": "edb-entry",

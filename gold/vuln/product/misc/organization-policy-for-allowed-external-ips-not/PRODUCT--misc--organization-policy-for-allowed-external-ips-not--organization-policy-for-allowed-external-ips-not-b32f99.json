@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--organization-policy-for-allowed-external-ips-not--organization-policy-for-allowed-external-ips-not-b32f99",
-  "content_hash": "5e36fceb9692e69fbbda2bd7ba0b8304263e25a8f5396cd8d74a78f35062c2da",
+  "content_hash": "1da82c916e85f6c45962abb73e98523c7aac0256b2c585b747fd44f97cfdafc1",
   "ids": {
     "product": [
       "PRODUCT--misc--organization-policy-for-allowed-external-ips-not--organization-policy-for-allowed-external-ips-not-b32f99"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-org-allowed-external-ips",
       "kind": "template",

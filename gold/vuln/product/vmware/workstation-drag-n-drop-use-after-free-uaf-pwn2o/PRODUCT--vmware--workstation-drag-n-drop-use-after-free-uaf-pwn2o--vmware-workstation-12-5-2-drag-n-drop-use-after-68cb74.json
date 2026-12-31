@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--vmware--workstation-drag-n-drop-use-after-free-uaf-pwn2o--vmware-workstation-12-5-2-drag-n-drop-use-after-68cb74",
-  "content_hash": "3948cdcc07511ded8ab0db9ea75aa94e52e0d2b3540fe4ef373c19670f9339fd",
+  "content_hash": "1eb4c2bc341c8af393bba720e47b53e8dee9bb9d6dc04e012191485e8eecd1c7",
   "ids": {
     "product": [
       "PRODUCT--vmware--workstation-drag-n-drop-use-after-free-uaf-pwn2o--vmware-workstation-12-5-2-drag-n-drop-use-after-68cb74"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:44533",
       "kind": "edb-entry",

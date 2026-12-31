@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--pods-with-read-only-root-filesystem--pods-with-read-only-root-filesystem-864a46",
-  "content_hash": "5013f6797e3864525a47fd0377e6b95a0053880bbd1590525d89e7171d5acd79",
+  "content_hash": "39293f36a35f0bdbbae8487db4eec21f8d71da61b59f3899e77e1602ee5dd5e5",
   "ids": {
     "product": [
       "PRODUCT--misc--pods-with-read-only-root-filesystem--pods-with-read-only-root-filesystem-864a46"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-readonly-rootfs",
       "kind": "template",

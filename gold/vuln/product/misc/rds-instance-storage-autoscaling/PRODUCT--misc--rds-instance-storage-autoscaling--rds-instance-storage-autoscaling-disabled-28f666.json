@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-instance-storage-autoscaling--rds-instance-storage-autoscaling-disabled-28f666",
-  "content_hash": "7df000cb155a57ab1dd758561670ce6909fb01f969f8603e726a6e5e4bce65a0",
+  "content_hash": "95e08422398c66e656f171b2ddd2d6a31c0825ae1d8a8c9eb5bf74134cb250f7",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-instance-storage-autoscaling--rds-instance-storage-autoscaling-disabled-28f666"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-instance-autoscaling-disabled",
       "kind": "template",

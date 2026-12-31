@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--docker-daemon--docker-daemon-local-privilege-escalation-lpe-met-2d4ef3",
-  "content_hash": "9c8b4c961667df5b3b4572776c1829153ece403c9f215ca62f9b420d71393419",
+  "content_hash": "88ac0e33c58ec0b1319f53fbc7856dd141fa51c2981f9cdf305f0c09b0930efe",
   "ids": {
     "product": [
       "PRODUCT--misc--docker-daemon--docker-daemon-local-privilege-escalation-lpe-met-2d4ef3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40394",
       "kind": "edb-entry",

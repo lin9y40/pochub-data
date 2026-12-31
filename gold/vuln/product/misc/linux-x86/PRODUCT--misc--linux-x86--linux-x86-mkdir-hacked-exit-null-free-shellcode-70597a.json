@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-mkdir-hacked-exit-null-free-shellcode-70597a",
-  "content_hash": "7f6fb235500d0dcb8a7462409001df81b9c2f9b954ef1914d28cc72ba2e48e23",
+  "content_hash": "23fd89ddb2ea68e5d87d002f88f705637fbe560ae9ea12850f24282edc9ab8f9",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-mkdir-hacked-exit-null-free-shellcode-70597a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43707",
       "kind": "edb-entry",

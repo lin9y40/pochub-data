@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted--unrestricted-rdp-access-5d2312",
-  "content_hash": "1190dca2ec5ec8e040e8f1d3501093defc409b4e63f7a17cd4042a11596aae84",
+  "content_hash": "18b95b53c00d94702789ccb3ebe2e827a247d19a5c588e8a9093d9c393da1571",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted--unrestricted-rdp-access-5d2312"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:unrestricted-rdp-access",
       "kind": "template",

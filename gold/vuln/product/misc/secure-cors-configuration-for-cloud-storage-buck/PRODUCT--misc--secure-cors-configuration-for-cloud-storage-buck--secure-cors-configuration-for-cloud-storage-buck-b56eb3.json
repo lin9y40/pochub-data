@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--secure-cors-configuration-for-cloud-storage-buck--secure-cors-configuration-for-cloud-storage-buck-b56eb3",
-  "content_hash": "752e4d0f1a25bb55b7d75be5f0ce96d85105155f32804580e4065daa81be2350",
+  "content_hash": "4669bc9e9fb3552ec4d3439a741d9b08045ea3d820e58f74f81fd8e8e0bcfa84",
   "ids": {
     "product": [
       "PRODUCT--misc--secure-cors-configuration-for-cloud-storage-buck--secure-cors-configuration-for-cloud-storage-buck-b56eb3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-secure-cors-configuration",
       "kind": "template",

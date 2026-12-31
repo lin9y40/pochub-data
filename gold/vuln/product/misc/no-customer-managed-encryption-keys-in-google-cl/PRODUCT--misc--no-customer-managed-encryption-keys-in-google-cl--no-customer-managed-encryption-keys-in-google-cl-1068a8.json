@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--no-customer-managed-encryption-keys-in-google-cl--no-customer-managed-encryption-keys-in-google-cl-1068a8",
-  "content_hash": "9f0bd7c06ac217919dac3a4167bbe2064112d98c881f13c3e819d3cb3c450e9c",
+  "content_hash": "b0252ea048478de1da458aecac1d7d19d376a0f210e529503f19f88f63be4d2f",
   "ids": {
     "product": [
       "PRODUCT--misc--no-customer-managed-encryption-keys-in-google-cl--no-customer-managed-encryption-keys-in-google-cl-1068a8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-func-cmek-not-used",
       "kind": "template",

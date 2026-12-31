@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ami-block-public-access--ami-block-public-access-disabled-c9fd1a",
-  "content_hash": "2f6488a9650fcc63038813cc927aeb8618a1eeb0cd5dfcafc7bd82d5be198064",
+  "content_hash": "425c588f452cecbc53a19b951240f33e04055e7a9cb1d23196861a907fa7173f",
   "ids": {
     "product": [
       "PRODUCT--misc--ami-block-public-access--ami-block-public-access-disabled-c9fd1a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ami-block-public-access-disabled",
       "kind": "template",

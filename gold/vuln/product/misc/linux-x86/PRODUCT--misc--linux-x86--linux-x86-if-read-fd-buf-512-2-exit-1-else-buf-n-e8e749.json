@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-if-read-fd-buf-512-2-exit-1-else-buf-n-e8e749",
-  "content_hash": "3cf83f3562bc945c5649a9c41f4064907cf733af6b0b4699f05d576634c08c01",
+  "content_hash": "375d54bbe9404ac8aabd9be9fd2d45c145df6c9495d1cdebb39eb81afdc5baed",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-if-read-fd-buf-512-2-exit-1-else-buf-n-e8e749"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13404",
       "kind": "edb-entry",

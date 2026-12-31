@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-setuid-0-setgid-0-aslr-off-disable-asl-5b6e04",
-  "content_hash": "d9ef1fb2083465974315a65f09e0af171b7fa21702480a2678a294826ae2755f",
+  "content_hash": "72592426f776e2b8a8c5cfe88fa614e3839d72fdb0be958a57740c70847dd950",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-setuid-0-setgid-0-aslr-off-disable-asl-5b6e04"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13342",
       "kind": "edb-entry",

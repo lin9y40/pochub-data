@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--eclipse-mosquitto-mqtt-broker--eclipse-mosquitto-mqtt-broker-2-0-9-mosquitto-un-542800",
-  "content_hash": "4e25522e40bb92d2e0d611b9c0b86a9523f1be26e6c28005b429892cddfdb27a",
+  "content_hash": "bcca51a1b9c7084a6a3c9220c42b754889eb8d3200cb7b2c8b8947e405638b95",
   "ids": {
     "product": [
       "PRODUCT--misc--eclipse-mosquitto-mqtt-broker--eclipse-mosquitto-mqtt-broker-2-0-9-mosquitto-un-542800"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:49673",
       "kind": "edb-entry",

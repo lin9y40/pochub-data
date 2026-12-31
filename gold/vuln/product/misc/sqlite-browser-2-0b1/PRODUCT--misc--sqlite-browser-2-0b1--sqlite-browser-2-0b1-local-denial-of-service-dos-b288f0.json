@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sqlite-browser-2-0b1--sqlite-browser-2-0b1-local-denial-of-service-dos-b288f0",
-  "content_hash": "d7c109a5a1fcfef1cd81c1a4a4caa21de950b55c86d1185f14d0aa4a7108d4ca",
+  "content_hash": "8c601de2801ac654d5666d49af03e2bcfd345a5b4ec457e042e2f1c7fe51579f",
   "ids": {
     "product": [
       "PRODUCT--misc--sqlite-browser-2-0b1--sqlite-browser-2-0b1-local-denial-of-service-dos-b288f0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:11342",
       "kind": "edb-entry",

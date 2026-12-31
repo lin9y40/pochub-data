@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--remote-desktop-connections-allowed-without-passw--remote-desktop-connections-allowed-without-passw-744241",
-  "content_hash": "9afa2e1b3701fadd74b07f97265ecdab03d4454580b546747b4a2c5d5e6da602",
+  "content_hash": "22ddf9d01921c3f4b6b0c137b0f1facb2e241c1df1fed0f6f4992cd804f1ad4a",
   "ids": {
     "product": [
       "PRODUCT--misc--remote-desktop-connections-allowed-without-passw--remote-desktop-connections-allowed-without-passw-744241"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rdp-connections-without-password-allowed",
       "kind": "template",

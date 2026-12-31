@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-entra-id-guest-users-unmonitored--azure-entra-id-guest-users-unmonitored-7d687b",
-  "content_hash": "38363c588961576b3aded8d3dd0449e6e9b3c6d20a40fbe876506be96f6025cc",
+  "content_hash": "5295fb37b5d7ae6813c01d4af9763fda1926c8f447c2abdef4766e50b2bfc4c3",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-entra-id-guest-users-unmonitored--azure-entra-id-guest-users-unmonitored-7d687b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-entra-id-guest-users-unmonitored",
       "kind": "template",

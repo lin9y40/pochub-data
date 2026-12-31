@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-superh-sh4--linux-superh-sh4-setuid-0-chmod-etc-shadow-0666-59a945",
-  "content_hash": "395ac5bef54219502d4e9f948630c0f8a5a018f73d521a6b377696f0e07db52c",
+  "content_hash": "79321e18c0879b9f4e3a45c0bc9783c1ee53df118868914a11006e50cf2f21dc",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-superh-sh4--linux-superh-sh4-setuid-0-chmod-etc-shadow-0666-59a945"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:17432",
       "kind": "edb-entry",

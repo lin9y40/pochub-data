@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cross-db-ownership-chaining-enabled-in-sql-serve--cross-db-ownership-chaining-enabled-in-sql-serve-0b75be",
-  "content_hash": "03a8f273fee516f15595bb1a58375022329c67230cc517c3d52cb0aa85ad6f07",
+  "content_hash": "7e7e1b2c1b4b7f07f99e82bb36cd5ca8ab7f5426ad002c58a5c76e4b94a46821",
   "ids": {
     "product": [
       "PRODUCT--misc--cross-db-ownership-chaining-enabled-in-sql-serve--cross-db-ownership-chaining-enabled-in-sql-serve-0b75be"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-cross-db-ownership-chaining-enabled",
       "kind": "template",

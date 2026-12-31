@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gnu-indent--gnu-indent-2-2-9-local-heap-buffer-overflow-33c94a",
-  "content_hash": "f5c512753e416eaaf787566bca815853745744e2c749957c9643f93ae072d35a",
+  "content_hash": "63329083e645edbc6fe8727f5480cee202691939c0a48739c68fc88979cdd26f",
   "ids": {
     "product": [
       "PRODUCT--misc--gnu-indent--gnu-indent-2-2-9-local-heap-buffer-overflow-33c94a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23479",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-guest-user-enabled--macos-guest-user-enabled-7040bc",
-  "content_hash": "371a7cb584c046df2ac44b2657393d6bdebdc9d6823a62ab7d6efe3b72b9ff80",
+  "content_hash": "c6469f1c7c05e730db07dd7f7d8f82c35d90708c83abd7b22ddb5b5d9cf4e2a3",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-guest-user-enabled--macos-guest-user-enabled-7040bc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:guest-user-enabled",
       "kind": "template",

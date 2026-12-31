@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--logging-buckets-not-configured-with-global-locat--logging-buckets-not-configured-with-global-locat-9e5078",
-  "content_hash": "07287c3189a9329f12f1268bb29c6811616ee9483294f747d8fdb5b57f6a122c",
+  "content_hash": "67e9467f301e8589c8d07fe2ec446c9c2a7138091c60798537baa7a31e13910b",
   "ids": {
     "product": [
       "PRODUCT--misc--logging-buckets-not-configured-with-global-locat--logging-buckets-not-configured-with-global-locat-9e5078"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-logging-global-buckets-check",
       "kind": "template",

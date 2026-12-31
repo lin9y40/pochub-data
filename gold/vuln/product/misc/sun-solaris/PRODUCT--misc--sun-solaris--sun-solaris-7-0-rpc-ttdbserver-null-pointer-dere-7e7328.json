@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sun-solaris--sun-solaris-7-0-rpc-ttdbserver-null-pointer-dere-7e7328",
-  "content_hash": "2389636673c13c71288f197bda428163b2e19b9a62c8d8e44d4974c26eb3d8df",
+  "content_hash": "d6ddc06d35407cc6f57276ce41cb58f147b3c49fe2d02ebb68f43f4f49a1bdb7",
   "ids": {
     "product": [
       "PRODUCT--misc--sun-solaris--sun-solaris-7-0-rpc-ttdbserver-null-pointer-dere-7e7328"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:19635",
       "kind": "edb-entry",

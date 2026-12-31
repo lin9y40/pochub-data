@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--apple-macos-18g87--apple-macos-10-14-6-18g87-kernel-use-after-free-0bd67c",
-  "content_hash": "0f4469f0d8464f9161e9b939ead2da9d7e09fda28b4a8810def6d7cfb21ccd79",
+  "content_hash": "e078f85faa5ec6512285e6e7bd5bd46de53a743b7a847b04dc99c3b8264cdff6",
   "ids": {
     "product": [
       "PRODUCT--misc--apple-macos-18g87--apple-macos-10-14-6-18g87-kernel-use-after-free-0bd67c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47791",
       "kind": "edb-entry",

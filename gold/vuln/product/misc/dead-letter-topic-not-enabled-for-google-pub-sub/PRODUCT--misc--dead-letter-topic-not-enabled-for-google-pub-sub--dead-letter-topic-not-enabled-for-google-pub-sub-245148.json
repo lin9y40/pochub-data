@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dead-letter-topic-not-enabled-for-google-pub-sub--dead-letter-topic-not-enabled-for-google-pub-sub-245148",
-  "content_hash": "51d14fb862c77603983cad874559d35c1c60d61136c05b926dcbddeae688aa81",
+  "content_hash": "4aa89fec7b20a89bb8e8a60b55564f7c451f0fa1ece0620236731391a0910b71",
   "ids": {
     "product": [
       "PRODUCT--misc--dead-letter-topic-not-enabled-for-google-pub-sub--dead-letter-topic-not-enabled-for-google-pub-sub-245148"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-pubsub-deadletter-disabled",
       "kind": "template",

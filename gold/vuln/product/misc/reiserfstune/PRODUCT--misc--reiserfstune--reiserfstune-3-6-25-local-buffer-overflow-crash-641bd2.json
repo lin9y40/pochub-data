@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--reiserfstune--reiserfstune-3-6-25-local-buffer-overflow-crash-641bd2",
-  "content_hash": "1f03f1b92630086bc75711a1d1286a87d9164e5e4f821cec50b96b65f51d3b8d",
+  "content_hash": "bb114ecbd87d68caf2d672bc9437738356075b704847a5d46a54ffc550a1b152",
   "ids": {
     "product": [
       "PRODUCT--misc--reiserfstune--reiserfstune-3-6-25-local-buffer-overflow-crash-641bd2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:42110",
       "kind": "edb-entry",

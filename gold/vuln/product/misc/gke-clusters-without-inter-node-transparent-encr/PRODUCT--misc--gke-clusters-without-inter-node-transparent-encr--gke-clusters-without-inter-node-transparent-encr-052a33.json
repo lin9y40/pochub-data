@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-clusters-without-inter-node-transparent-encr--gke-clusters-without-inter-node-transparent-encr-052a33",
-  "content_hash": "96359c66ac3c2a38fc7a322310d052670006858e5ce34f8e5715a5c9ea107ee8",
+  "content_hash": "3d455b42a2f443772346975db4d7d077d9e2821fe11217e94d0cab065e753a90",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-clusters-without-inter-node-transparent-encr--gke-clusters-without-inter-node-transparent-encr-052a33"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-transparent-encryption-disabled",
       "kind": "template",

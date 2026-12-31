@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--sql-server-jet-database-engine-buffer-overrun-cr--microsoft-sql-server-7-0-2000-jet-database-engin-6138a4",
-  "content_hash": "42b2a9aefc7eed04a822cb8d65cd06db385ec56645c5c9cacef7c1c29c097e07",
+  "content_hash": "0c233ce7709dfc9572a7afe4ec78bd8a970d05dfe618afdbe105eae49dfd9200",
   "ids": {
     "product": [
       "PRODUCT--microsoft--sql-server-jet-database-engine-buffer-overrun-cr--microsoft-sql-server-7-0-2000-jet-database-engin-6138a4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:22576",
       "kind": "edb-entry",

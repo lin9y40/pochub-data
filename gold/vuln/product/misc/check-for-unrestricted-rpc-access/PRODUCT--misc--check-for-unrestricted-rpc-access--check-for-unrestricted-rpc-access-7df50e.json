@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-unrestricted-rpc-access--check-for-unrestricted-rpc-access-7df50e",
-  "content_hash": "e899a2b70943428b65773c4639ee11afb407ce095b00d2bec79c47d743bb5f54",
+  "content_hash": "1a33dfc7d1b25cfffecc52682e834a9b9fc1cc4e97b512c9f1b900b1eed20fea",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-unrestricted-rpc-access--check-for-unrestricted-rpc-access-7df50e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-unrestricted-rpc-access",
       "kind": "template",

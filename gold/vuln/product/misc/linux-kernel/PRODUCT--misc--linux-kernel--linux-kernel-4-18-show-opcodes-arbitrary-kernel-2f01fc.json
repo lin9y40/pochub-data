@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel--linux-kernel-4-18-show-opcodes-arbitrary-kernel-2f01fc",
-  "content_hash": "3acea5ebfbf3733978465d470a62e1305feedc17853d9ec3955dc662949d6aff",
+  "content_hash": "a35c33220895786414147ca77715c3676ee20bad9e65dda6b08c8d3afad5c91a",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel--linux-kernel-4-18-show-opcodes-arbitrary-kernel-2f01fc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45405",
       "kind": "edb-entry",

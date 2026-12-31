@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dell-sonicwall-scrutinizer--dell-sonicwall-scrutinizer-9-5-2-sql-injection-s-81148a",
-  "content_hash": "45da3dc0749d383c2a70f5bd79598be1484cc98898ca52ff5cf01c7c4b0e8811",
+  "content_hash": "12d1d559fc5eec53980f5e536bb2cd78e6cd6743bb6f0009021a2cd01c03cda0",
   "ids": {
     "product": [
       "PRODUCT--misc--dell-sonicwall-scrutinizer--dell-sonicwall-scrutinizer-9-5-2-sql-injection-s-81148a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:24496",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-chmod-0777-etc-passwd-sys-chmod-syscal-a25971",
-  "content_hash": "c1138629ce439201ecc8d46ef494436b7a87f8b20f1e3518a3666a452dff3b53",
+  "content_hash": "e690d3133e2d7423789a812932bdb996b564e99f33f5c4b87fa58c4131cd07e0",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-chmod-0777-etc-passwd-sys-chmod-syscal-a25971"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13725",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--wireshark--wireshark-get-t61-string-heap-out-of-bounds-read-32685f",
-  "content_hash": "8def86d21010202e1cca036ff672f55a42f078d13bf01cb4882dc01e04663b83",
+  "content_hash": "ac2477d7ce8853fd2102e5c3ae43f5713e7e51bcbdc10b6e62d33a5c972073a5",
   "ids": {
     "product": [
       "PRODUCT--misc--wireshark--wireshark-get-t61-string-heap-out-of-bounds-read-32685f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46096",
       "kind": "edb-entry",

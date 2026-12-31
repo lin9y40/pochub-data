@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--enable-object-encryption-with-customer-managed-k--enable-object-encryption-with-customer-managed-k-2f1668",
-  "content_hash": "b0968ef574db0b5c4cd202c844577e005e679548505a488daf3f8f9b4fc81122",
+  "content_hash": "8ae14badb3df2898aef329c442ff952ed365379f33a2ac6bcc16a6a20b017931",
   "ids": {
     "product": [
       "PRODUCT--misc--enable-object-encryption-with-customer-managed-k--enable-object-encryption-with-customer-managed-k-2f1668"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-object-encryption-cmk-not-enabled",
       "kind": "template",

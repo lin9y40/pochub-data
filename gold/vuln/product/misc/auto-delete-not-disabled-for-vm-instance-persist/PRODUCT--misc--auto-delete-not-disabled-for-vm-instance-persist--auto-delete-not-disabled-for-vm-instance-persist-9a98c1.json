@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--auto-delete-not-disabled-for-vm-instance-persist--auto-delete-not-disabled-for-vm-instance-persist-9a98c1",
-  "content_hash": "b9f701733e38a331eaa96115ef91b8cfe5920d616d1164b77d22bb3126951f09",
+  "content_hash": "e33f0960a98d1ede8caccf4ef9cb032077c3deecec732c033febb9b5bdec4be6",
   "ids": {
     "product": [
       "PRODUCT--misc--auto-delete-not-disabled-for-vm-instance-persist--auto-delete-not-disabled-for-vm-instance-persist-9a98c1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vm-disk-autodelete-enabled",
       "kind": "template",

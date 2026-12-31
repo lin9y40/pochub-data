@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--wildcard-acm-certificate-usage--wildcard-acm-certificate-usage-f3efd1",
-  "content_hash": "490ac1214872581ac264160847c3c290e7d078086e72518dc88bd118bbfe2ab9",
+  "content_hash": "373016c73c21013c7862a29afcb00bcf1885af646b23da872907fa91f5cba693",
   "ids": {
     "product": [
       "PRODUCT--misc--wildcard-acm-certificate-usage--wildcard-acm-certificate-usage-f3efd1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:acm-wildcard-cert",
       "kind": "template",

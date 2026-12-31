@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rizonesoft-notepad3--rizonesoft-notepad3-1-0-2-350-buffer-overflow-cr-ced8ce",
-  "content_hash": "a81f9f280b9ad77450709c9a3e1f1024fafe3de8555dc8ae93620635626f10d2",
+  "content_hash": "1fd2a14a169f0fc608c16656bc4f476f2d978aad4a7cd1bc0c559a1a3ba7b676",
   "ids": {
     "product": [
       "PRODUCT--misc--rizonesoft-notepad3--rizonesoft-notepad3-1-0-2-350-buffer-overflow-cr-ced8ce"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45869",
       "kind": "edb-entry",

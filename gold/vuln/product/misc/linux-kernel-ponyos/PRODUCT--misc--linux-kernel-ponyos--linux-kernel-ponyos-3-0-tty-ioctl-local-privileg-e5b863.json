@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel-ponyos--linux-kernel-ponyos-3-0-tty-ioctl-local-privileg-e5b863",
-  "content_hash": "80a8a037ecb51d9713b72483d339d9aa4315806d27cd3c0099368f204b4844e8",
+  "content_hash": "98944f39df81f5769c53b848a2a5bfb0c80dee01c908d0d8d0e8f44c77ff29ac",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel-ponyos--linux-kernel-ponyos-3-0-tty-ioctl-local-privileg-e5b863"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:37183",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--http-server-expect-header-cross-site-scripting--oracle-http-server-expect-header-cross-site-scri-8b076a",
-  "content_hash": "b09f3cf911545b6d456ae6b7543e0ef48357b1f3183cd787124e68d17a92df49",
+  "content_hash": "2819873e02d562bf412b9937e260e72f80f85382a1848f14f74b7f9f76a054ce",
   "ids": {
     "product": [
       "PRODUCT--oracle--http-server-expect-header-cross-site-scripting--oracle-http-server-expect-header-cross-site-scri-8b076a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:17393",
       "kind": "edb-entry",

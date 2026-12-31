@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-unrestricted-ftp-access--check-for-unrestricted-ftp-access-e5d75b",
-  "content_hash": "d4f4a6a51e1581fe155e0ea784231704cf394cbdb04e0757d60347317bd28f2c",
+  "content_hash": "74d8a595373032f1ccb5cc4fd13acead0684f873176a290a06d09bdbaf58e010",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-unrestricted-ftp-access--check-for-unrestricted-ftp-access-e5d75b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-unrestricted-ftp-access",
       "kind": "template",

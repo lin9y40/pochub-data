@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--guest-attributes-of-compute-engine-metadata-not--guest-attributes-of-compute-engine-metadata-not-5f7211",
-  "content_hash": "9c6e28b33ceec48488718cc299d29a4b5b83537d9edb10c260e05508137d943e",
+  "content_hash": "f205f533b596eca95c9e4a2957364e913cde83e0d60109504e52773d78521a99",
   "ids": {
     "product": [
       "PRODUCT--misc--guest-attributes-of-compute-engine-metadata-not--guest-attributes-of-compute-engine-metadata-not-5f7211"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-org-guest-attributes",
       "kind": "template",

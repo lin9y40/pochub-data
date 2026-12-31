@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--any-sound-recorder--any-sound-recorder-2-93-seh-buffer-overflow-cras-ec7d6d",
-  "content_hash": "c1ae300e81b3c88f2d443895a59a18c35e3d89f4b14efc3f92edc2134f69c822",
+  "content_hash": "06e63603e2145f46d026b405ed328a65c2de0d2a97c39c2fabf1b3dac7e0b569",
   "ids": {
     "product": [
       "PRODUCT--misc--any-sound-recorder--any-sound-recorder-2-93-seh-buffer-overflow-cras-ec7d6d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45356",
       "kind": "edb-entry",

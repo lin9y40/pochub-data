@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--detailed-audit-logging-mode-not-enabled--detailed-audit-logging-mode-not-enabled-b9165f",
-  "content_hash": "43b8820dc1d540a290a86c6e506467c48fe7c180ebc1fbbc76d7823eb2e08c0d",
+  "content_hash": "3062415cacb7131f296b2ffa2350aa32771cd671ecf1990ae04a46476ecf3951",
   "ids": {
     "product": [
       "PRODUCT--misc--detailed-audit-logging-mode-not-enabled--detailed-audit-logging-mode-not-enabled-b9165f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-org-detailed-audit-logging",
       "kind": "template",

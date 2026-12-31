@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-account-delete-alert-not-configure--azure-storage-account-delete-alert-not-configure-2434a2",
-  "content_hash": "19448fd26352c9e360e498ebf1344fb873479deb0710b5e5cf23db55f185a180",
+  "content_hash": "f6ffda163c59182afb7043109d98868376de47070efc5a49674c18109615c8de",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-account-delete-alert-not-configure--azure-storage-account-delete-alert-not-configure-2434a2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-account-delete-unalerted",
       "kind": "template",

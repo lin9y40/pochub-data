@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-app-service-client-certificate-not-require--azure-app-service-client-certificate-not-require-d19d29",
-  "content_hash": "0989cc5345d6f3e96d4d0763df390b0abf646b8005b03001d4636e91da281aa6",
+  "content_hash": "6cddbe9155faad875e1a5fa008e4d52423d027f2de7aba3ebcab73d3259c8c7c",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-app-service-client-certificate-not-require--azure-app-service-client-certificate-not-require-d19d29"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-appservice-client-cert-disabled",
       "kind": "template",

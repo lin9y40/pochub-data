@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--eks-long-running-pods--eks-long-running-pods-b0e12f",
-  "content_hash": "d6651a407b790994558d719cf6cd0d9ad813079cf4ccd3ed85baa8972bbb2db8",
+  "content_hash": "8280762cdd3723a2c98960cf67d5a23fe2411795206f6687b78880cf93528d10",
   "ids": {
     "product": [
       "PRODUCT--misc--eks-long-running-pods--eks-long-running-pods-b0e12f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:eks-long-running-pods",
       "kind": "template",

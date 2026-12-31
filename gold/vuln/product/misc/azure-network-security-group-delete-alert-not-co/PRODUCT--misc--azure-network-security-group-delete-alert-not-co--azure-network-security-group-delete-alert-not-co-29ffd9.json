@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-network-security-group-delete-alert-not-co--azure-network-security-group-delete-alert-not-co-29ffd9",
-  "content_hash": "f735a1bf265895f34ca4406369ccae088e9820ff7dc328776b5b8ce3bb9fd565",
+  "content_hash": "1f51b96684c815f9fe37733c8980664c7b19004be0da92d67f73a6c42a4de56a",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-network-security-group-delete-alert-not-co--azure-network-security-group-delete-alert-not-co-29ffd9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-delete-unalerted",
       "kind": "template",

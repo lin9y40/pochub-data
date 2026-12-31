@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--containers-sharing-host-ipc-namespace--containers-sharing-host-ipc-namespace-f48f38",
-  "content_hash": "07fb3c54a2752e1fc6b1b5604276370f6576d072a37d46aace5f08a934fa4662",
+  "content_hash": "ed8c0d6de8b151d23deeff9d8c98fa8540fb2ae8464e3f239ce46bcad3a43bed",
   "ids": {
     "product": [
       "PRODUCT--misc--containers-sharing-host-ipc-namespace--containers-sharing-host-ipc-namespace-f48f38"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-containers-share-host-ipc",
       "kind": "template",

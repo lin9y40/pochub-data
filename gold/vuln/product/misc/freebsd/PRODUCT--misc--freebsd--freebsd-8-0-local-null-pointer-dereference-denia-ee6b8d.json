@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd--freebsd-8-0-local-null-pointer-dereference-denia-ee6b8d",
-  "content_hash": "c747b5af055389af4003583ef7eb5cbbbc9c9e27aea1a43f9646e7d7e1ccdf60",
+  "content_hash": "fc476739b368dd11128cf38da5d24ae9967b13419b4077dd9c0b7d53ae65d4b7",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd--freebsd-8-0-local-null-pointer-dereference-denia-ee6b8d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:16064",
       "kind": "edb-entry",

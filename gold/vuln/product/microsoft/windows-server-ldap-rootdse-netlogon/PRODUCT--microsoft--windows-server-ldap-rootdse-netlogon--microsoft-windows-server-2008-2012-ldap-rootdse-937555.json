@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-server-ldap-rootdse-netlogon--microsoft-windows-server-2008-2012-ldap-rootdse-937555",
-  "content_hash": "ffcc2185994a0a28aff579d3a7b5118fb57dafaba4805ca0f407d9ad94b05b73",
+  "content_hash": "87b150518cf24241c60446d0dd8b37ded562b8ab5949f577f74a155b7b8562a9",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-server-ldap-rootdse-netlogon--microsoft-windows-server-2008-2012-ldap-rootdse-937555"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40703",
       "kind": "edb-entry",

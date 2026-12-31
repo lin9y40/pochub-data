@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ftp-access-control-check--ftp-access-control-check-db6601",
-  "content_hash": "f3424be6967be1623a1a75f79065a94ab74c18db2b5dd588ab43b333a8bd7684",
+  "content_hash": "d70c1488d8b8a9616abcbcba0d0635d3a4dea125c73501caf33ee7f532e99d9e",
   "ids": {
     "product": [
       "PRODUCT--misc--ftp-access-control-check--ftp-access-control-check-db6601"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ftp-access-control-check",
       "kind": "template",

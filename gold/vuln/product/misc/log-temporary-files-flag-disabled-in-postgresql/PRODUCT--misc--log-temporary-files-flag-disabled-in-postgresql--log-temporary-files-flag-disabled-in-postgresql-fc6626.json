@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--log-temporary-files-flag-disabled-in-postgresql--log-temporary-files-flag-disabled-in-postgresql-fc6626",
-  "content_hash": "beec4cffcc5d0122a522c6c9245e083ecbe11b3f97a406d3f16bf561df4c8768",
+  "content_hash": "3f64984ef7d8e2160fb76ee3f371ed017c684d1c7307b66400fc7041a236e749",
   "ids": {
     "product": [
       "PRODUCT--misc--log-temporary-files-flag-disabled-in-postgresql--log-temporary-files-flag-disabled-in-postgresql-fc6626"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-postgresql-logtempfiles-disabled",
       "kind": "template",

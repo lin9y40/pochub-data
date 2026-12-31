@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-xp-sp2-cmd-exe--microsoft-windows-xp-sp2-cmd-exe-buffer-overflow-9568f8",
-  "content_hash": "1bfe4611f288835a5b78bcf33e1510c06769acd03a745223f256449110a6e9bb",
+  "content_hash": "9fab02ffd89f0e54746942c109cf515d2be1e548f6249953489adced349b4cb2",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-xp-sp2-cmd-exe--microsoft-windows-xp-sp2-cmd-exe-buffer-overflow-9568f8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:28834",
       "kind": "edb-entry",

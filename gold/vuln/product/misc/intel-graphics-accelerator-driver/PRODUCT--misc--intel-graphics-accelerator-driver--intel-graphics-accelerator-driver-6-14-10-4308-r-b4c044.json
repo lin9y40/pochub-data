@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--intel-graphics-accelerator-driver--intel-graphics-accelerator-driver-6-14-10-4308-r-b4c044",
-  "content_hash": "ef8b5b3111141f5d573a2e49f9fb0aef249e90c5661e45d3a8122c8ef9093a92",
+  "content_hash": "1c59b027a7538376549d764b9442e45c85f3ffb389f4ebdf930265c3aebe8409",
   "ids": {
     "product": [
       "PRODUCT--misc--intel-graphics-accelerator-driver--intel-graphics-accelerator-driver-6-14-10-4308-r-b4c044"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:27026",
       "kind": "edb-entry",

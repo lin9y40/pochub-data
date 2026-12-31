@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rsh-service-should-be-disabled--rsh-service-should-be-disabled-3d7d6a",
-  "content_hash": "aac0586b0692c85a4d34230fc8e07ab63ec4470211b3e29ff47288681ff7dcbe",
+  "content_hash": "7e49d9301a08da13dfa654f11fedeb18314b61512eb090ff8d87221b038721e6",
   "ids": {
     "product": [
       "PRODUCT--misc--rsh-service-should-be-disabled--rsh-service-should-be-disabled-3d7d6a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:linux-rsh-service",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-remote-assistance-misconfiguration--check-remote-assistance-misconfiguration-cd7904",
-  "content_hash": "cea525b94e27ae7f18adc7afe687d6361e66d6140e4fb357712f1a3694a7e61a",
+  "content_hash": "4ad1d8fe93832223ce97c5c79f07d9ad1519d2c5b46152d7275211482f049253",
   "ids": {
     "product": [
       "PRODUCT--misc--check-remote-assistance-misconfiguration--check-remote-assistance-misconfiguration-cd7904"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:remote-assistance-enabled",
       "kind": "template",

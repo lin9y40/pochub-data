@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dokeos-lms--dokeos-lms-1-8-5-include-remote-code-execution-r-390d2d",
-  "content_hash": "26fed8476794dbfa8f7005bd58557a6a6a87c0b45a2bf08aaff3934861d245e3",
+  "content_hash": "48a8ee522a6d46a6f4e776f9ca0a7a45e5c24454393d775151dbe4ca7a5c7a7a",
   "ids": {
     "product": [
       "PRODUCT--misc--dokeos-lms--dokeos-lms-1-8-5-include-remote-code-execution-r-390d2d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:8513",
       "kind": "edb-entry",

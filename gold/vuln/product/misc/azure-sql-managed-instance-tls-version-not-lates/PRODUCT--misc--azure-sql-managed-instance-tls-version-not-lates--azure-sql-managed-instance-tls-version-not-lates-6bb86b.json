@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-sql-managed-instance-tls-version-not-lates--azure-sql-managed-instance-tls-version-not-lates-6bb86b",
-  "content_hash": "3b6028e8867cad629fe95f20f28b4677035091402444a8348f82a20b9159d9b0",
+  "content_hash": "a4f19fd0425492eeb07ddd38828c0a158339756de6dca67c9c7a6e783bfe8813",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-sql-managed-instance-tls-version-not-lates--azure-sql-managed-instance-tls-version-not-lates-6bb86b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-sql-mi-tls-version-outdated",
       "kind": "template",

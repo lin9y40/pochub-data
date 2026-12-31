@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vm-unmanaged-disk-volumes-detected--azure-vm-unmanaged-disk-volumes-detected-5098e5",
-  "content_hash": "4274e4bc3bfb6fbeefc98b64f08d9f14e9175af8e40ac07580f279659dc53337",
+  "content_hash": "44b823bb7df95f5e9407103e56bbaf800319495319ec669676a3fd77c0cbcb39",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vm-unmanaged-disk-volumes-detected--azure-vm-unmanaged-disk-volumes-detected-5098e5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-unmanaged-disk-volumes",
       "kind": "template",

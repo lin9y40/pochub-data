@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--external-ip-addresses-assigned-to-vertex-ai-note--external-ip-addresses-assigned-to-vertex-ai-note-320d59",
-  "content_hash": "6f26fa5cf089c6742a43a4e0701324377d83ef617deeebdee77881d0541bd19a",
+  "content_hash": "948aad65a564528db71ec3458809ac3a159fce84cf009314b7621fc87ca5aed6",
   "ids": {
     "product": [
       "PRODUCT--misc--external-ip-addresses-assigned-to-vertex-ai-note--external-ip-addresses-assigned-to-vertex-ai-note-320d59"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -58,7 +58,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vertexai-external-ip",
       "kind": "template",

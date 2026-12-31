@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--bigquery-dataset-encryption-with-customer-manage--bigquery-dataset-encryption-with-customer-manage-8cab03",
-  "content_hash": "656d0a15a7a9584d849b091b15a5b26e4ebe0da7fd684c24ccd8673912d108e7",
+  "content_hash": "fd3fd9c40db101445bf1d1c0464f0c40a60862376a962446da08cf6bef042730",
   "ids": {
     "product": [
       "PRODUCT--misc--bigquery-dataset-encryption-with-customer-manage--bigquery-dataset-encryption-with-customer-manage-8cab03"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-bigquery-cmek-not-enabled",
       "kind": "template",

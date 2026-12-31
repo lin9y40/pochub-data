@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--directwrite-afdko-use-of-uninitialized-memory-wh--microsoft-directwrite-afdko-use-of-uninitialized-23fd01",
-  "content_hash": "b323e9a5fb0215ee7c9c472e76222901ce436f1ba9ec17723861639a3b00d759",
+  "content_hash": "4003fa4f1cc3424f94b1bb80e086124c7571a448e3ba0c413ff3da3e50b5254a",
   "ids": {
     "product": [
       "PRODUCT--microsoft--directwrite-afdko-use-of-uninitialized-memory-wh--microsoft-directwrite-afdko-use-of-uninitialized-23fd01"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47090",
       "kind": "edb-entry",

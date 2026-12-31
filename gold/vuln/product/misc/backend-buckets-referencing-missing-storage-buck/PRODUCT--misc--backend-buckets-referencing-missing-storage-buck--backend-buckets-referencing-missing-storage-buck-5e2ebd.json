@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--backend-buckets-referencing-missing-storage-buck--backend-buckets-referencing-missing-storage-buck-5e2ebd",
-  "content_hash": "437938696e4140bbd4d3a75c27c510d550a4b46e6ff11dc6961b66e0fc184a3e",
+  "content_hash": "af17d9d9bcccf6c39a3d6b0a0a28c0f8284b6e4911c34b7a0799d1054a2acb6b",
   "ids": {
     "product": [
       "PRODUCT--misc--backend-buckets-referencing-missing-storage-buck--backend-buckets-referencing-missing-storage-buck-5e2ebd"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-backend-bucket-missing-storage",
       "kind": "template",

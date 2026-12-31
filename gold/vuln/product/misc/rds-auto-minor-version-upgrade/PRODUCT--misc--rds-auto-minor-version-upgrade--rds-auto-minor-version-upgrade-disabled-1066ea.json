@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-auto-minor-version-upgrade--rds-auto-minor-version-upgrade-disabled-1066ea",
-  "content_hash": "414638944339d13330315ac5c73beb1dfda38ff347760f4b8e355e325a45f4b1",
+  "content_hash": "acd80cf3551e4f921612eb2637fe5961ad635629306867e87543fdd850fc7048",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-auto-minor-version-upgrade--rds-auto-minor-version-upgrade-disabled-1066ea"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-auto-minor-upgrade-disabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--2-6-tcp-control-bit--2-6-tcp-control-bit-fuzzer-no-ecn-or-cwr-a9f36c",
-  "content_hash": "3e5dd6d44bf7b60ddcdabddd3be8036d184ed28b2bd5d06a8e06ee13f59ff2c3",
+  "content_hash": "449fe12942aa06187bd6ca9821c0928c32ccc1567d8f22f5435001fed8cc9a14",
   "ids": {
     "product": [
       "PRODUCT--misc--2-6-tcp-control-bit--2-6-tcp-control-bit-fuzzer-no-ecn-or-cwr-a9f36c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13588",
       "kind": "edb-entry",

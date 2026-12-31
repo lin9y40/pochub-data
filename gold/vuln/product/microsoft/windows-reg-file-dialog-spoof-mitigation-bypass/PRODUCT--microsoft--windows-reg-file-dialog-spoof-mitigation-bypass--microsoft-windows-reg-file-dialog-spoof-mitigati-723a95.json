@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-reg-file-dialog-spoof-mitigation-bypass--microsoft-windows-reg-file-dialog-spoof-mitigati-723a95",
-  "content_hash": "80973f660cf620b87db978adb36aadc1f07d4a5c8be2313e8829cb05a0083e3f",
+  "content_hash": "157bec687d60bd94360accc882c38b1f3c478bc16802719a1d4f71271b6075b8",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-reg-file-dialog-spoof-mitigation-bypass--microsoft-windows-reg-file-dialog-spoof-mitigati-723a95"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:50653",
       "kind": "edb-entry",

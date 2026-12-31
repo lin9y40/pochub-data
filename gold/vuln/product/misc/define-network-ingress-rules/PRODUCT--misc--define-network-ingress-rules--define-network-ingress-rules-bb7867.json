@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--define-network-ingress-rules--define-network-ingress-rules-bb7867",
-  "content_hash": "0c5cad33f2f1f6f8dfcde4e689169b4cf60154f274d76b6561d6b28042bba46e",
+  "content_hash": "b2cc20cb2b9614bf81233aac3f4877d6b5af65952c6ef8bc577cff12826b7c82",
   "ids": {
     "product": [
       "PRODUCT--misc--define-network-ingress-rules--define-network-ingress-rules-bb7867"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-network-ingress-rules",
       "kind": "template",

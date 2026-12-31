@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cpanel-x--cpanel-10-8-x-cpwrap-mysqlwrap-local-privilege-e-de26f9",
-  "content_hash": "1b7443cb9f4da1f780e0952b1fcd6e36c3b8f43c7cc5a97ddb3518745299785c",
+  "content_hash": "f1695516313d7cf9ff96b6fcccd35f72c716ce9a95fba75908e8db206e826b66",
   "ids": {
     "product": [
       "PRODUCT--misc--cpanel-x--cpanel-10-8-x-cpwrap-mysqlwrap-local-privilege-e-de26f9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:2554",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-world-writable-startup-items--macos-world-writable-startup-items-d18eca",
-  "content_hash": "756fea26b911e3e04ee5318ad34c674ee570d652cc94c5c3cd69eb81901bf497",
+  "content_hash": "fefe42a3dc218a964faec7987f4f8bb7c5ab4f4c2e9da15628d89ba1f5007e7b",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-world-writable-startup-items--macos-world-writable-startup-items-d18eca"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:insecure-startup-items",
       "kind": "template",

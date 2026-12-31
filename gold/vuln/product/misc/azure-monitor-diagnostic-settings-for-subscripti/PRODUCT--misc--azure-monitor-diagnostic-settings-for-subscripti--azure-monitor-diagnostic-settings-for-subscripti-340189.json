@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-monitor-diagnostic-settings-for-subscripti--azure-monitor-diagnostic-settings-for-subscripti-340189",
-  "content_hash": "74baf54b4f50feea768b954b0cc59d3a21e6ee396264866feb63295afd8ffba5",
+  "content_hash": "bbf16a69caf716d9304128fc53b538c78232b35802d60ace6a585f007e5eeb9a",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-monitor-diagnostic-settings-for-subscripti--azure-monitor-diagnostic-settings-for-subscripti-340189"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-monitor-diagnostic-unrestricted",
       "kind": "template",

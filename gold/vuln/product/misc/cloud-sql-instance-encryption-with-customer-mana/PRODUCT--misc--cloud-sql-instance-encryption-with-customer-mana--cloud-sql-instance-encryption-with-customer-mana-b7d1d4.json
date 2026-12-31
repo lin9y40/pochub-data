@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloud-sql-instance-encryption-with-customer-mana--cloud-sql-instance-encryption-with-customer-mana-b7d1d4",
-  "content_hash": "9c61611f6eb9899b19e7c52592dd1ec839723aedb478d9bf7094f061e40131f8",
+  "content_hash": "646198b21dec73018c9ea94abebce8af44c2968529abaa41533b97ce0cd03460",
   "ids": {
     "product": [
       "PRODUCT--misc--cloud-sql-instance-encryption-with-customer-mana--cloud-sql-instance-encryption-with-customer-mana-b7d1d4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-cmk-not-enabled",
       "kind": "template",

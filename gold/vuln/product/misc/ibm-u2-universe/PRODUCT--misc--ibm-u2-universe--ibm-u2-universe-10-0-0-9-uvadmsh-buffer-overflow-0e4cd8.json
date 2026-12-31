@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ibm-u2-universe--ibm-u2-universe-10-0-0-9-uvadmsh-buffer-overflow-0e4cd8",
-  "content_hash": "6eaec0267430c22e77ea6189650c4f3e4287c212a2248f4b7b868f5ea8d4ee54",
+  "content_hash": "b40db12ab8fb0bd1a14e302f46c95dcaf23ed47f5832227ccff72942424fec4c",
   "ids": {
     "product": [
       "PRODUCT--misc--ibm-u2-universe--ibm-u2-universe-10-0-0-9-uvadmsh-buffer-overflow-0e4cd8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:22920",
       "kind": "edb-entry",

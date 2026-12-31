@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--administrative-shares-enabled--administrative-shares-enabled-691796",
-  "content_hash": "dd1bbf424a828cd43ac0aa268a337b4ae146ef5f43fcec1cedb9b86efe5c426a",
+  "content_hash": "0119763aa472880b7b449a6c78c56a345f732cb776cadde8bc690772a76033d6",
   "ids": {
     "product": [
       "PRODUCT--misc--administrative-shares-enabled--administrative-shares-enabled-691796"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:windows-administrative-shares-enabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--amazon-inspector-2--amazon-inspector-2-disabled-1b746f",
-  "content_hash": "d31002f2393f1676d9d6b56663dc190cfd9a296566ab92507cd3e342db62ca04",
+  "content_hash": "f9a6a7380a186070f2159669a526b502ecadc3c3afaf9d88bd346fc056b7f061",
   "ids": {
     "product": [
       "PRODUCT--misc--amazon-inspector-2--amazon-inspector-2-disabled-1b746f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:inspector2-disabled",
       "kind": "template",

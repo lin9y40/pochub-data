@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--google-chrome-m72--google-chrome-m72-paymentrequest-use-after-free-eb6c95",
-  "content_hash": "5e5e22ee3460102858d52b39822d65a34f4e477440e63a905d3f0a675d583670",
+  "content_hash": "f9627174cdfc5866428b81641da50b862eb3d93d378e6a21116967282a8fb48e",
   "ids": {
     "product": [
       "PRODUCT--misc--google-chrome-m72--google-chrome-m72-paymentrequest-use-after-free-eb6c95"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46472",
       "kind": "edb-entry",

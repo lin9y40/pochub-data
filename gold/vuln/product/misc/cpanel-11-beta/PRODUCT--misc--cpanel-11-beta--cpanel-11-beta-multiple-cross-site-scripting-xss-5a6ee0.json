@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cpanel-11-beta--cpanel-11-beta-multiple-cross-site-scripting-xss-5a6ee0",
-  "content_hash": "a8e58540375fa96a13c6749c8ae78f22fbd6f4a8c1c18b0d81d2ae7ad7b9a94e",
+  "content_hash": "56bc930500f5b10c3fa3bc2da6203922afb6d96cdd3ab3e3a57cc0c8ee3d9940",
   "ids": {
     "product": [
       "PRODUCT--misc--cpanel-11-beta--cpanel-11-beta-multiple-cross-site-scripting-xss-5a6ee0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:29181",
       "kind": "edb-entry",

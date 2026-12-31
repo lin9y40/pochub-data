@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-removal-check--rds-removal-check-e946aa",
-  "content_hash": "328ded122b60f8cbca21f879f4e3eaf6d70e00c5273a410edce6c97e5889533c",
+  "content_hash": "93fa6d98a8e8e210b393de3e56e034cd285f19a1872e2162422d23f4207a3040",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-removal-check--rds-removal-check-e946aa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-removal-check",
       "kind": "template",

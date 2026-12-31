@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-unrestricted-rdp-access--check-for-unrestricted-rdp-access-de32b3",
-  "content_hash": "52bc417406627c05f2ca876128bca0b2cdb676de775c0083c9208821b435cce8",
+  "content_hash": "d7860f8b65e40634bcf433c8afd01e643fe9454fb40b308a2f0b577b13740b22",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-unrestricted-rdp-access--check-for-unrestricted-rdp-access-de32b3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-unrestricted-rdp-access",
       "kind": "template",

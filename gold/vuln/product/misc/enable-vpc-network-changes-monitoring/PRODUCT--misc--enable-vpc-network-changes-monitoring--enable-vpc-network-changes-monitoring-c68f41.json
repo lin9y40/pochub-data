@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--enable-vpc-network-changes-monitoring--enable-vpc-network-changes-monitoring-c68f41",
-  "content_hash": "fe88ca2bb30e8b38d5d1879245d4775f9554f9cf367857ba16d95ce7ce524edc",
+  "content_hash": "5f8d4181a01af8311963cd7bf5d79cde44337071bf0c4e444be86e5ab6c3fc93",
   "ids": {
     "product": [
       "PRODUCT--misc--enable-vpc-network-changes-monitoring--enable-vpc-network-changes-monitoring-c68f41"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vpc-network-changes-monitoring-not-enabled",
       "kind": "template",

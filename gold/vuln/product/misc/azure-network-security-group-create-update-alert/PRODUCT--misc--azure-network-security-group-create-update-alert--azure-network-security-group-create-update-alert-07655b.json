@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-network-security-group-create-update-alert--azure-network-security-group-create-update-alert-07655b",
-  "content_hash": "c1c3728900fd136e889b0d84469929f881c7d4d46e5c4e041f8dbc52d03db719",
+  "content_hash": "295ae44f4f0731601641832ed28f02bc051831b45f131d58d21b1536f87a59ad",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-network-security-group-create-update-alert--azure-network-security-group-create-update-alert-07655b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-create-update-unalerted",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unattached-static-external-ip-addresses--unattached-static-external-ip-addresses-fbb937",
-  "content_hash": "a77da88cf61e849b01260647b805912476535eb989c926946ba283bf41bfc58f",
+  "content_hash": "d251f53adcca1d5706311e01b5862bc8591995930fde4cf2400699e3a964c412",
   "ids": {
     "product": [
       "PRODUCT--misc--unattached-static-external-ip-addresses--unattached-static-external-ip-addresses-fbb937"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vpc-unattached-static-ips",
       "kind": "template",

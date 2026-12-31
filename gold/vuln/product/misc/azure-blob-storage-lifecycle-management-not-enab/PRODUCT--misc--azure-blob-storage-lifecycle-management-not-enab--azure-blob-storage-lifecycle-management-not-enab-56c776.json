@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-blob-storage-lifecycle-management-not-enab--azure-blob-storage-lifecycle-management-not-enab-56c776",
-  "content_hash": "b0d24c18237971d7a02af79fb15ba0cd33659d2dca41c8c670453db7f1d78064",
+  "content_hash": "0229b5122143ea126daffcb67bb85bf37ecdd682c25ef58702f0189b79287a67",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-blob-storage-lifecycle-management-not-enab--azure-blob-storage-lifecycle-management-not-enab-56c776"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-blob-lifecycle-not-enabled",
       "kind": "template",

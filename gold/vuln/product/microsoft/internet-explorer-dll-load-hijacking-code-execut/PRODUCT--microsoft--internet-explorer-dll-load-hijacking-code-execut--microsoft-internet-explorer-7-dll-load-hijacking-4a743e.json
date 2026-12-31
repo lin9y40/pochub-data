@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--internet-explorer-dll-load-hijacking-code-execut--microsoft-internet-explorer-7-dll-load-hijacking-4a743e",
-  "content_hash": "e5ad052f8a343b775b10ba1a7098290b751317c1b4cc0f68038126ca22cba7f8",
+  "content_hash": "e5ddb99b2cb13e51186de9191dfa7819a125e5d182779e556c6fb9be918b5331",
   "ids": {
     "product": [
       "PRODUCT--microsoft--internet-explorer-dll-load-hijacking-code-execut--microsoft-internet-explorer-7-dll-load-hijacking-4a743e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:2929",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-snapshot-encryption--rds-snapshot-encryption-b00141",
-  "content_hash": "88ef8973db74e63a6b8b10a9774298f7ea671453136a32e6ec584101b9347050",
+  "content_hash": "3e03988bd55952a6f7de3c0a79078313714b9fd49138b8bdde9421b7f94ed1a6",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-snapshot-encryption--rds-snapshot-encryption-b00141"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-snapshot-encryption",
       "kind": "template",

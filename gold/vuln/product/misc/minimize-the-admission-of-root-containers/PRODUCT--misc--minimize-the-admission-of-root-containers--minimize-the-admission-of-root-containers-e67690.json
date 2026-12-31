@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--minimize-the-admission-of-root-containers--minimize-the-admission-of-root-containers-e67690",
-  "content_hash": "b56e0386086804f5467e35ca96f94eba55bcef7f351e825dd21eb32b54c54cfd",
+  "content_hash": "d066d4f5891ce5b31ee2830a627f2869911a4558367b74399af07bc45b2d7bf0",
   "ids": {
     "product": [
       "PRODUCT--misc--minimize-the-admission-of-root-containers--minimize-the-admission-of-root-containers-e67690"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-root-container-admission",
       "kind": "template",

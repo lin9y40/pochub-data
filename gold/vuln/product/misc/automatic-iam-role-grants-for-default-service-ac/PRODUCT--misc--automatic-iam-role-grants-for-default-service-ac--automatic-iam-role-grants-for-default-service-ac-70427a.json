@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--automatic-iam-role-grants-for-default-service-ac--automatic-iam-role-grants-for-default-service-ac-70427a",
-  "content_hash": "5bf0706d3743ea51855c86bd21fa94e08c039174b374a68cd7cf0402be73d526",
+  "content_hash": "7b5e4fe468992a955e7db00a8c1c178a674b072cbe212107da4280c12489df96",
   "ids": {
     "product": [
       "PRODUCT--misc--automatic-iam-role-grants-for-default-service-ac--automatic-iam-role-grants-for-default-service-ac-70427a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-org-auto-iam-grants",
       "kind": "template",

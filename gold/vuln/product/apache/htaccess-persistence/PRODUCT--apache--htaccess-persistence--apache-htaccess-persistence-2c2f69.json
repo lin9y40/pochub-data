@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--htaccess-persistence--apache-htaccess-persistence-2c2f69",
-  "content_hash": "351170e87c5f3b0b0c6a62f4a1c1a765aff2c67e147f6b4caa04b55f8d086937",
+  "content_hash": "6885cc367e20d6fcb2729598c3afbfdee372ffd5b3f3d91034bc884ce7a0406e",
   "ids": {
     "product": [
       "PRODUCT--apache--htaccess-persistence--apache-htaccess-persistence-2c2f69"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/linux/persistence/apache_htaccess",
       "kind": "module",

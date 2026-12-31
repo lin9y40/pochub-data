@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-dns-server-service-is-not-installed--ensure-dns-server-service-is-not-installed-4f8cfe",
-  "content_hash": "9baea2705e64b8f819b1aba6afcba788ae3f6b1733a175234cc015d186d3680c",
+  "content_hash": "ecc1ba67d29cabff87daed7609d17e9d26cc0922aa369085c4f4a0227e82e89f",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-dns-server-service-is-not-installed--ensure-dns-server-service-is-not-installed-4f8cfe"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:dns-server",
       "kind": "template",

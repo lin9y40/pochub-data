@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--elasticache-redis-multi-az--elasticache-redis-multi-az-disabled-7d2e88",
-  "content_hash": "ff25b09bf737ea35de362235b935eee7a3695289d24a6146533dcf5ee290f93e",
+  "content_hash": "cf4367a0c9581e75df4206fe101f628cc3e0dfc44ed4addff07dd9c5ceed22fa",
   "ids": {
     "product": [
       "PRODUCT--misc--elasticache-redis-multi-az--elasticache-redis-multi-az-disabled-7d2e88"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cache-redis-multiaz-disabled",
       "kind": "template",

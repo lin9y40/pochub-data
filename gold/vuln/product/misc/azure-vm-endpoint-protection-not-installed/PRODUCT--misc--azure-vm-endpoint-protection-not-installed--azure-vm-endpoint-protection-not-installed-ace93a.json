@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vm-endpoint-protection-not-installed--azure-vm-endpoint-protection-not-installed-ace93a",
-  "content_hash": "8ef30629cb2f5b4dd61da2bdc73cfa3e2393795ef654d6721d111dba1ef7fb45",
+  "content_hash": "79505308a97138f9390c4af80f7b6c20377c9dc4a5763bf448489d284c1cc63e",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vm-endpoint-protection-not-installed--azure-vm-endpoint-protection-not-installed-ace93a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-endpoint-protection-missing",
       "kind": "template",

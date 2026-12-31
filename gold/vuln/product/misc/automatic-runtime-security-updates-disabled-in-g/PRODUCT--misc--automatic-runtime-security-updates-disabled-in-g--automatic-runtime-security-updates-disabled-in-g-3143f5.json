@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--automatic-runtime-security-updates-disabled-in-g--automatic-runtime-security-updates-disabled-in-g-3143f5",
-  "content_hash": "9960ed299df7817d3d3b04f4d9bfe5d86193aa07f6826d8dd8479a74dbcc2118",
+  "content_hash": "e205ff606be898e1064ac303478a6d8c447f528e199c0a43809fa7bd51067f0e",
   "ids": {
     "product": [
       "PRODUCT--misc--automatic-runtime-security-updates-disabled-in-g--automatic-runtime-security-updates-disabled-in-g-3143f5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-func-auto-runtime-updates-disabled",
       "kind": "template",

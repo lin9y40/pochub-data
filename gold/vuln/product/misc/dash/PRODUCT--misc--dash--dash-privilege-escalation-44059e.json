@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dash--dash-privilege-escalation-44059e",
-  "content_hash": "2a989abf59ff2dcd27b76b78ee0595a4080ff551aa3905c1b48c65d4ae08291a",
+  "content_hash": "670cc1748ea1755148714af5b94e8af6edf92e1341a23010014b99eef35809f7",
   "ids": {
     "product": [
       "PRODUCT--misc--dash--dash-privilege-escalation-44059e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-dash",
       "kind": "template",

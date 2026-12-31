@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--splunk--splunk-5-0-authenticated-custom-app-remote-code-8e5cb1",
-  "content_hash": "a596a964c31090242d5ace1c139456c861dccd0fcb5284064afe8cad0fd3a2ff",
+  "content_hash": "d1cc6cdead34bb1775bfa86ca782561f31b2935358d27bac0e5073b9e0d57c61",
   "ids": {
     "product": [
       "PRODUCT--misc--splunk--splunk-5-0-authenticated-custom-app-remote-code-8e5cb1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23224",
       "kind": "edb-entry",

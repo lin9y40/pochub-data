@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vmss-automatic-instance-repairs-not-enable--azure-vmss-automatic-instance-repairs-not-enable-5d228f",
-  "content_hash": "c97712f62b27ac668f95a48e915f963e318ebc8d02ccd3895d5f8144b9f021f1",
+  "content_hash": "564ddb3fe6a045ef457011fa3ab057885ce696f1bb8477da3854f1a30942ff6f",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vmss-automatic-instance-repairs-not-enable--azure-vmss-automatic-instance-repairs-not-enable-5d228f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vmss-auto-repairs-disabled",
       "kind": "template",

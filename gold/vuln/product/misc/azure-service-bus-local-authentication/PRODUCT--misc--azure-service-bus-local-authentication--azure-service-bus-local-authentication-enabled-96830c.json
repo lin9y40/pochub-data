@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-service-bus-local-authentication--azure-service-bus-local-authentication-enabled-96830c",
-  "content_hash": "59aa640c6ccece0322bd34eddd2893b751ef1e4748761caeda99c916ff435321",
+  "content_hash": "d1fd65bf8a40a6cca05181b794b7e3da8fce2fbf9a7d7df119f25648858bee40",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-service-bus-local-authentication--azure-service-bus-local-authentication-enabled-96830c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-servicebus-local-auth-enabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--acm-certificate-validation-check--acm-certificate-validation-check-f36216",
-  "content_hash": "c856ecb9272cba3c3be8e0dbfac4366bebf695f77d2f3108aee978dfca367f85",
+  "content_hash": "8a8ed89c0f1916c7a839b156cdf2feb93eed193dacf2f677f47126001f2b98d1",
   "ids": {
     "product": [
       "PRODUCT--misc--acm-certificate-validation-check--acm-certificate-validation-check-f36216"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:acm-cert-validation",
       "kind": "template",

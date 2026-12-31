@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--network-policies-define-egress-rules--network-policies-define-egress-rules-7f47f6",
-  "content_hash": "1900f6745a6dd1e7df352b1d5d50b64bc03abbcec850f25df8857ac9af2e69ab",
+  "content_hash": "1e3f4e6e3c537d4cbdf77de205a88c16bbbcbfb6185a34c789baa1e73ab50458",
   "ids": {
     "product": [
       "PRODUCT--misc--network-policies-define-egress-rules--network-policies-define-egress-rules-7f47f6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-netpol-egress-rules",
       "kind": "template",

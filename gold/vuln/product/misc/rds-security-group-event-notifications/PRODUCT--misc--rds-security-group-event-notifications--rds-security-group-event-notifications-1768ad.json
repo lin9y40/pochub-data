@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-security-group-event-notifications--rds-security-group-event-notifications-1768ad",
-  "content_hash": "63a5d6661cd352498f15fa4a7fbb66422b57897b87dab8f18fa156991318fa7f",
+  "content_hash": "bbb9f9c1ef9f08b05338e1116708b36caeaf05e0195dd3f91cebc51c5b8d1c69",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-security-group-event-notifications--rds-security-group-event-notifications-1768ad"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-event-sub",
       "kind": "template",

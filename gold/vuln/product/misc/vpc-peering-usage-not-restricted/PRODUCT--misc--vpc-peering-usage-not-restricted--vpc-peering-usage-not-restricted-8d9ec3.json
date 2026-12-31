@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--vpc-peering-usage-not-restricted--vpc-peering-usage-not-restricted-8d9ec3",
-  "content_hash": "9153abf63d0f7dc778bda822b2cc481b8f49719e440426b56e9c72ea5f0f59a5",
+  "content_hash": "c7895e3f6ac7f713cfb601155a4a431c7fb7ec6c3e228b348b0440c5dc275ecb",
   "ids": {
     "product": [
       "PRODUCT--misc--vpc-peering-usage-not-restricted--vpc-peering-usage-not-restricted-8d9ec3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-org-vpc-peering",
       "kind": "template",

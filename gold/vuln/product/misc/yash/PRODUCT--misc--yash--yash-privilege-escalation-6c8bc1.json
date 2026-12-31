@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--yash--yash-privilege-escalation-6c8bc1",
-  "content_hash": "808a2ae3b38bd12bcb5ecae3ee10b590ef8c4aef4bee7caea366665700319448",
+  "content_hash": "cd6d6a13122778fc03090e370083dbd20afe13831e3b9faa81473a0bbea4bc24",
   "ids": {
     "product": [
       "PRODUCT--misc--yash--yash-privilege-escalation-6c8bc1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-yash",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--h3c--imc--h3c-imc-remote-code-execution-4a7aaa",
-  "content_hash": "2d48625a481dbdfb0b42856dafa4a2b86e208e95ef260e32a026ea2733acf15b",
+  "content_hash": "159b30403c7ceb1e139b4bc127f9537899abe409da87b67cbeda6a1a66230e3a",
   "ids": {
     "product": [
       "PRODUCT--h3c--imc--h3c-imc-remote-code-execution-4a7aaa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:h3c-imc-rce",
       "kind": "template",

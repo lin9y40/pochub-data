@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--emc-alphastor-device-manager--emc-alphastor-device-manager-opcode-0x72-stack-b-cd0b97",
-  "content_hash": "ad0c5e3aaf2392235abb6364dea581b2d24a8e16c30cf07833d1d7d839fa7fb6",
+  "content_hash": "68afa909b9177580cf1cf315974054a715e2e32eadaee1af53701131013852b7",
   "ids": {
     "product": [
       "PRODUCT--misc--emc-alphastor-device-manager--emc-alphastor-device-manager-opcode-0x72-stack-b-cd0b97"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:42720",
       "kind": "edb-entry",

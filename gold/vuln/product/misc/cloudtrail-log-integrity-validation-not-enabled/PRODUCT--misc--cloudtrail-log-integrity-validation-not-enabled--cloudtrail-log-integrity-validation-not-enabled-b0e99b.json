@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudtrail-log-integrity-validation-not-enabled--cloudtrail-log-integrity-validation-not-enabled-b0e99b",
-  "content_hash": "c28d3e7f4a2411aed6dacd7b78e381dc54a02e1dda1c5d593fc9150178df3e58",
+  "content_hash": "e3e40d6cb9081a266429402fd1d49b6340598d4e23e97bdc0d8eda653f8599f2",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudtrail-log-integrity-validation-not-enabled--cloudtrail-log-integrity-validation-not-enabled-b0e99b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudtrail-log-integrity",
       "kind": "template",

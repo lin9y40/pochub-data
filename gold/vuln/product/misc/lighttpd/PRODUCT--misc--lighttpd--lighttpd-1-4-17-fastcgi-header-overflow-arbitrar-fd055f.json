@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--lighttpd--lighttpd-1-4-17-fastcgi-header-overflow-arbitrar-fd055f",
-  "content_hash": "b6f9b7f30c2fe1e5c3fccb07d415857e655b4796c947f5ebd912717b58243611",
+  "content_hash": "36e03c03aaef4a8dad336372a6d1e47ce0066030d1517b798c60d8fa537e327d",
   "ids": {
     "product": [
       "PRODUCT--misc--lighttpd--lighttpd-1-4-17-fastcgi-header-overflow-arbitrar-fd055f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:4437",
       "kind": "edb-entry",

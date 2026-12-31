@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-build-winsat-exe-uac-bypass-local--microsoft-windows-10-build-17134-winsat-exe-uac-bfdae4",
-  "content_hash": "88001b510b5289bc4bb470e1a78115a3c6e16be1c778f6ef32ec794d6e0f7a8d",
+  "content_hash": "95780f01ee521b3d728dfbb96bf47c4e38a6d9ace0862cc018d1484728b14208",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-build-winsat-exe-uac-bypass-local--microsoft-windows-10-build-17134-winsat-exe-uac-bfdae4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45805",
       "kind": "edb-entry",

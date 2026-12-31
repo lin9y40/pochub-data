@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unenforced-ssl-tls-on-cloud-cdn-backend-service--unenforced-ssl-tls-on-cloud-cdn-backend-service-3aa750",
-  "content_hash": "1bc743fde859ae8c96f503175ddd6af9ee2f1628f546ce83a0b58ab83c73a3a9",
+  "content_hash": "0521a61e3577b33f91545c426c234964d568565f6558d551820b3cfaafda8b81",
   "ids": {
     "product": [
       "PRODUCT--misc--unenforced-ssl-tls-on-cloud-cdn-backend-service--unenforced-ssl-tls-on-cloud-cdn-backend-service-3aa750"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-cdn-tls-unenforced",
       "kind": "template",

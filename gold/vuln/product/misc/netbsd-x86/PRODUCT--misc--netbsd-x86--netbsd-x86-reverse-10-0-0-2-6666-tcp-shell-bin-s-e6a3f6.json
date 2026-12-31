@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--netbsd-x86--netbsd-x86-reverse-10-0-0-2-6666-tcp-shell-bin-s-e6a3f6",
-  "content_hash": "209bc7039c54a5a21ccff24ad62ad66a151c6a195c4a43a87cafbc0dca707fcf",
+  "content_hash": "f198e97a23b83428bffc3e602b05398090158df33332231f5cbe15003883d424",
   "ids": {
     "product": [
       "PRODUCT--misc--netbsd-x86--netbsd-x86-reverse-10-0-0-2-6666-tcp-shell-bin-s-e6a3f6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13471",
       "kind": "edb-entry",

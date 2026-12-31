@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--phpjabbers-travel-tours-script--phpjabbers-travel-tours-script-2-0-sql-injection-bc53d9",
-  "content_hash": "eddc5f3fc253f94aaa70499db3afc4ad0a6e4efb89f21aca7de4a893afaff8e4",
+  "content_hash": "0ec13ebae2289363496b07ccc3fef64f60f455a9a1bae8186cb45ed58ca13d13",
   "ids": {
     "product": [
       "PRODUCT--misc--phpjabbers-travel-tours-script--phpjabbers-travel-tours-script-2-0-sql-injection-bc53d9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:41588",
       "kind": "edb-entry",

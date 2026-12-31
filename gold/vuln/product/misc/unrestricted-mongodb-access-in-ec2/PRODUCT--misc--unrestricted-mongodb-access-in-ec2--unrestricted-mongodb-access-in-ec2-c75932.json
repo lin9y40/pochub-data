@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-mongodb-access-in-ec2--unrestricted-mongodb-access-in-ec2-c75932",
-  "content_hash": "853d7183255b9df2232f199b9c089b28610c2ca9de5a1f411c35ef6ad5a28da4",
+  "content_hash": "566cd2a87c80f3b4fad5b09f44704892bcba437c5b0180b769f7b417486f6ca5",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-mongodb-access-in-ec2--unrestricted-mongodb-access-in-ec2-c75932"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ec2-unrestricted-mongodb",
       "kind": "template",

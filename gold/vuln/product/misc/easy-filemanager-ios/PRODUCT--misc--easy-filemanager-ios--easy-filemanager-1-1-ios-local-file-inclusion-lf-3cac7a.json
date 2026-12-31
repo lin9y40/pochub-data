@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--easy-filemanager-ios--easy-filemanager-1-1-ios-local-file-inclusion-lf-3cac7a",
-  "content_hash": "af123916deb05e8f0f7a4ae13d98134bf3de8d1ef44351e208d4a8d29c4d0d12",
+  "content_hash": "e499187b01aa31040033a27fbafd1f28e8201fc364fc1b145b3df25797d7d73c",
   "ids": {
     "product": [
       "PRODUCT--misc--easy-filemanager-ios--easy-filemanager-1-1-ios-local-file-inclusion-lf-3cac7a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:32559",
       "kind": "edb-entry",

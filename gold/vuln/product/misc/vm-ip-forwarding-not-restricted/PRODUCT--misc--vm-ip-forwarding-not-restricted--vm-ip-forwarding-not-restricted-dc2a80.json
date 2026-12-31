@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--vm-ip-forwarding-not-restricted--vm-ip-forwarding-not-restricted-dc2a80",
-  "content_hash": "01eb83c819b2733db78912b72f9c41dfa5b801566aa91018dc55957516e89b2e",
+  "content_hash": "c15d071e5f786adccfac92e9bcf554b7ec48adb5e848021245914ceffc2eb08a",
   "ids": {
     "product": [
       "PRODUCT--misc--vm-ip-forwarding-not-restricted--vm-ip-forwarding-not-restricted-dc2a80"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-org-ip-forwarding",
       "kind": "template",

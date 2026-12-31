@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel-rc1--linux-kernel-4-17-rc1-af-llc-double-free-crash-p-5eeab0",
-  "content_hash": "e3ed3469ad38a850fc336fd4252739eee99b6d0deac01b6a6ea33c7d5fa413cf",
+  "content_hash": "f40b32c2384db6883e496720d0766408d7ae4dbde12b9a3b462ebabd405d0a51",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel-rc1--linux-kernel-4-17-rc1-af-llc-double-free-crash-p-5eeab0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:44579",
       "kind": "edb-entry",

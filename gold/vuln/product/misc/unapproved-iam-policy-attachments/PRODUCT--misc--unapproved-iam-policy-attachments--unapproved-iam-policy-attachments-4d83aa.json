@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unapproved-iam-policy-attachments--unapproved-iam-policy-attachments-4d83aa",
-  "content_hash": "5bdadb66f51d5f7caef75cef20d31d1870fcaabbca7aeb87a9467a53be7ecf44",
+  "content_hash": "a35c7cd9a9eee41edb298df36d366832cc1eddebd1726db8ca885107590fdda7",
   "ids": {
     "product": [
       "PRODUCT--misc--unapproved-iam-policy-attachments--unapproved-iam-policy-attachments-4d83aa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:iam-unapproved-policy",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--excel-ms06-memory-corruption--microsoft-excel-95-97-2000-2002-2003-2004-ms06-0-f56753",
-  "content_hash": "6e58268dd9875b9a7687ba73d007de98182818b7cd088be9a8c971ac013a9023",
+  "content_hash": "53530a77c1f8c916456478399bc0110046ef11454971a18cc40685e846a96b9a",
   "ids": {
     "product": [
       "PRODUCT--microsoft--excel-ms06-memory-corruption--microsoft-excel-95-97-2000-2002-2003-2004-ms06-0-f56753"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:26869",
       "kind": "edb-entry",

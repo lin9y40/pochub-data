@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gns3-mac-os-x--gns3-mac-os-x-1-5-2-ubridge-arbitrary-file-write-a71fa1",
-  "content_hash": "f194705297b5763878e43d71b695b3fc718ee9061deebfc4ae060c72ee2e288c",
+  "content_hash": "8f291dad218bb713f060d0ba744a69d4a0f405fb9dd77d33103120259f11eea1",
   "ids": {
     "product": [
       "PRODUCT--misc--gns3-mac-os-x--gns3-mac-os-x-1-5-2-ubridge-arbitrary-file-write-a71fa1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:41873",
       "kind": "edb-entry",

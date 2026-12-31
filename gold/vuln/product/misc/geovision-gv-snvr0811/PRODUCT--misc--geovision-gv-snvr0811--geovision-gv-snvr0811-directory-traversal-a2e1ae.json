@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--geovision-gv-snvr0811--geovision-gv-snvr0811-directory-traversal-a2e1ae",
-  "content_hash": "c213f558c201b8c2a5b770741097961874f7c60957a691a4e1e6ea2ff67e543c",
+  "content_hash": "9ef429145a96f069ab227a3d32f0fd3d308d6508aa322c749e738002e49f5dea",
   "ids": {
     "product": [
       "PRODUCT--misc--geovision-gv-snvr0811--geovision-gv-snvr0811-directory-traversal-a2e1ae"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45065",
       "kind": "edb-entry",

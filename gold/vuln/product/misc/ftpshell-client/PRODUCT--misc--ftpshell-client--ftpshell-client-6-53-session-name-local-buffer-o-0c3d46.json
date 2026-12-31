@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ftpshell-client--ftpshell-client-6-53-session-name-local-buffer-o-0c3d46",
-  "content_hash": "66234bbf0b96e591e53ff96781cc6ee6f0ba7b25a1f49a83b25b8e3b8aa2d8b1",
+  "content_hash": "b5726f74e68dbb75ad12a665729dd8a9ca0403c01165c9bcbafb02687e9db888",
   "ids": {
     "product": [
       "PRODUCT--misc--ftpshell-client--ftpshell-client-6-53-session-name-local-buffer-o-0c3d46"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:41629",
       "kind": "edb-entry",

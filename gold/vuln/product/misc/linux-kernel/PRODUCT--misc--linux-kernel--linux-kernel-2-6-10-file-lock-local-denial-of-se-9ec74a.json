@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel--linux-kernel-2-6-10-file-lock-local-denial-of-se-9ec74a",
-  "content_hash": "f4188fede1f7b7af978f8786ea9891d873e628ddf0445ae9dbd38a85188cb8fa",
+  "content_hash": "c43b8b6590dcd2d12c6cea3dfcf6ac40b625148ddb907b6a973bc158064cb57f",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel--linux-kernel-2-6-10-file-lock-local-denial-of-se-9ec74a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:25322",
       "kind": "edb-entry",

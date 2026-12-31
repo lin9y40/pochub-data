@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unix-command-injection--unix-command-injection-generic-detection-ea590d",
-  "content_hash": "3388425e0f3d7014abdab99bebd75281a3c33dc35517e45b50a42361cbc2b025",
+  "content_hash": "0159b96292b158e2808492b57c674a130b069a28e96d2cdbc58898affdef0561",
   "ids": {
     "product": [
       "PRODUCT--misc--unix-command-injection--unix-command-injection-generic-detection-ea590d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:unix-command-injection",
       "kind": "template",

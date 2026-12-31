@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vm-premium-ssd-not-required--azure-vm-premium-ssd-not-required-28790e",
-  "content_hash": "ad805eacaa13c05e48c341ea621ca3fd69514f0bffc21432aaef1d5c45d48b26",
+  "content_hash": "997acfe4a87cb8ff25222c22649332abcfe88d9832b608743a484f05095d183f",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vm-premium-ssd-not-required--azure-vm-premium-ssd-not-required-28790e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-standard-ssd-required",
       "kind": "template",

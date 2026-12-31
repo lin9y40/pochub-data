@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mawk--mawk-privilege-escalation-db8ab7",
-  "content_hash": "8f3bfcd33fd631bf987043b708016045a253aa1becf84112db569f24c680edbe",
+  "content_hash": "c147eed6da2fd53934f408bfc5ab75281014c9a56dc642cdeb2b41df12e27854",
   "ids": {
     "product": [
       "PRODUCT--misc--mawk--mawk-privilege-escalation-db8ab7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-mawk",
       "kind": "template",

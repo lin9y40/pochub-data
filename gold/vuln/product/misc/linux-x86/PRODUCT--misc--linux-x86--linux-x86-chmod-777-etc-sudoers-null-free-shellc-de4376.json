@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-chmod-777-etc-sudoers-null-free-shellc-de4376",
-  "content_hash": "7f1fe0ea3c2658e19a9fa8a97a038def7b044d8e9419500560319888fadbc396",
+  "content_hash": "93057c2789b8adfd25c04bd957f5c748542a746652aa7986acc5f367479f9526",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-chmod-777-etc-sudoers-null-free-shellc-de4376"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43463",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-clusters-with-client-certificate-authenticat--gke-clusters-with-client-certificate-authenticat-89f75d",
-  "content_hash": "169c6a9dff55ad2332315b800a254c3465acf9a5fbf32b986544a6bce77c12c0",
+  "content_hash": "5749a04df3cc6153f680a4d14b4e6da107a17638f78dccb468c025c6ce26b8be",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-clusters-with-client-certificate-authenticat--gke-clusters-with-client-certificate-authenticat-89f75d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-client-certificate-enabled",
       "kind": "template",

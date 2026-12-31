@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--opac-kpwinsql--opac-kpwinsql-local-file-inclusion-lfi-cross-sit-63787e",
-  "content_hash": "bba0a9827212edcd13083c1f4408736bc266e365d085b8fc392167287b46ffa5",
+  "content_hash": "ae76776577be4a29c8bdd45b96b0bbbf0748f723e8ff1ebafab5dfaff2a521d1",
   "ids": {
     "product": [
       "PRODUCT--misc--opac-kpwinsql--opac-kpwinsql-local-file-inclusion-lfi-cross-sit-63787e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40068",
       "kind": "edb-entry",

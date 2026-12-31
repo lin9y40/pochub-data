@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel-arm-arm64--linux-kernel-arm-arm64-perf-event-open-arbitrary-ebaa95",
-  "content_hash": "4da233ba5920b6dfd23c5a859186d843c0dcbdfb02ba0d2d0e2d0044c627daea",
+  "content_hash": "ffc6f51343bf7ecebb715f2681152fa8f8a026f078a1aed50c62ae0f477dfde3",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel-arm-arm64--linux-kernel-arm-arm64-perf-event-open-arbitrary-ebaa95"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40182",
       "kind": "edb-entry",

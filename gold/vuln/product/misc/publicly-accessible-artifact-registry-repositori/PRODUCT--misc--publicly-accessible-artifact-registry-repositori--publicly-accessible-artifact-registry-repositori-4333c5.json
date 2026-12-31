@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--publicly-accessible-artifact-registry-repositori--publicly-accessible-artifact-registry-repositori-4333c5",
-  "content_hash": "41605f9be872b0c6d44a440d356abc09e69cea20cb1dc665a3c2f29af4e0fdf2",
+  "content_hash": "705d73ead6819834ee27e3468c87cd2f5a5b709e577406bb88008dca87c4a56d",
   "ids": {
     "product": [
       "PRODUCT--misc--publicly-accessible-artifact-registry-repositori--publicly-accessible-artifact-registry-repositori-4333c5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-artifact-registry-public",
       "kind": "template",

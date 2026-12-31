@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--openbsd-netbsd--openbsd-4-6-netbsd-5-0-1-printf-1-format-string-7e2a89",
-  "content_hash": "0a13ca5fe570c02070ba151df780a8ee949c1809ab013de4fc845ccfe613c026",
+  "content_hash": "480909f9a06e5faa01b4e82ea745dcdbf66fd8b2c5d8e325efc178eda3836d81",
   "ids": {
     "product": [
       "PRODUCT--misc--openbsd-netbsd--openbsd-4-6-netbsd-5-0-1-printf-1-format-string-7e2a89"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:33318",
       "kind": "edb-entry",

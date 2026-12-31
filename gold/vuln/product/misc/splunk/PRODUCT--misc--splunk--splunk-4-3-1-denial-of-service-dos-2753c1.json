@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--splunk--splunk-4-3-1-denial-of-service-dos-2753c1",
-  "content_hash": "9ff9e08df99faf635c243c29b5fa5cbeff6ed1e8343628b01dc0692009402dcc",
+  "content_hash": "d2a27ce3e684e4d01349f7542f8d8fd45eee29144f90dd32796939bf97df35d9",
   "ids": {
     "product": [
       "PRODUCT--misc--splunk--splunk-4-3-1-denial-of-service-dos-2753c1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:38038",
       "kind": "edb-entry",

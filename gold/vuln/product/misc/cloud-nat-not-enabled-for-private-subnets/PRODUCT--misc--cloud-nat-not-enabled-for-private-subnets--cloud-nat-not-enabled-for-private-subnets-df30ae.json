@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloud-nat-not-enabled-for-private-subnets--cloud-nat-not-enabled-for-private-subnets-df30ae",
-  "content_hash": "274a70116c54e79e59055509ce7a33bb4a02ca9d1fa36669b4f85baa51098d71",
+  "content_hash": "2c5c65946ef89feed42071996c007ccf6929a2ad076d02f4b521b336c315ec7f",
   "ids": {
     "product": [
       "PRODUCT--misc--cloud-nat-not-enabled-for-private-subnets--cloud-nat-not-enabled-for-private-subnets-df30ae"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-nat-private-subnet-disabled",
       "kind": "template",

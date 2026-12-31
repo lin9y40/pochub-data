@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--iis-http-request-memory-corruption-crash--microsoft-iis-5-1-http-request-memory-corruption-9738a7",
-  "content_hash": "47f4f60fef0d7d5f1afe10647d5be90241d9b3c3a91939e8c8ccca51e19ad782",
+  "content_hash": "42703c9ef0a59f1fcb1e95968bbcce8b7553d1648a6c5f3c844079c2be6de432",
   "ids": {
     "product": [
       "PRODUCT--microsoft--iis-http-request-memory-corruption-crash--microsoft-iis-5-1-http-request-memory-corruption-9738a7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:1396",
       "kind": "edb-entry",

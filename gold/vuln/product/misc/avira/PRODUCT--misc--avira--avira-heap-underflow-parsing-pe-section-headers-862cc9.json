@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--avira--avira-heap-underflow-parsing-pe-section-headers-862cc9",
-  "content_hash": "6a968d48609e13797f1c943dc55b9832ca628a05152cfc34a35941948f261a39",
+  "content_hash": "c4dc9e92badfd765365a09045ada1b57ad0563e0319dcbf27ca0f8a70933f67b",
   "ids": {
     "product": [
       "PRODUCT--misc--avira--avira-heap-underflow-parsing-pe-section-headers-862cc9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39600",
       "kind": "edb-entry",

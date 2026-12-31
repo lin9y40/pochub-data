@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--php--php-5-0-0-imap-mail-local-buffer-overflow-crash-19eb87",
-  "content_hash": "817947ad621e105dc432bc5b55c2bbc5921da43cc7e5d1cf5f11e89d6e3ae803",
+  "content_hash": "364bfc0561fffa07181d9876a710daf92bc7007269bcb3d21bf13361bc741c33",
   "ids": {
     "product": [
       "PRODUCT--misc--php--php-5-0-0-imap-mail-local-buffer-overflow-crash-19eb87"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40313",
       "kind": "edb-entry",

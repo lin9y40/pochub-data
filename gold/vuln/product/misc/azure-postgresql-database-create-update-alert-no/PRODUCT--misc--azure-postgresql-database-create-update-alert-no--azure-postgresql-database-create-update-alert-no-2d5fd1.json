@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-postgresql-database-create-update-alert-no--azure-postgresql-database-create-update-alert-no-2d5fd1",
-  "content_hash": "6385c9cc329e51c28ac046b750f31248129fa28b6a1626a82d1be60537d4da35",
+  "content_hash": "51b3182bb89a270cfd80e4cc2161ab587baf49cb2e71ff03a5365c42b7031024",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-postgresql-database-create-update-alert-no--azure-postgresql-database-create-update-alert-no-2d5fd1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-postgresql-db-update-unalerted",
       "kind": "template",

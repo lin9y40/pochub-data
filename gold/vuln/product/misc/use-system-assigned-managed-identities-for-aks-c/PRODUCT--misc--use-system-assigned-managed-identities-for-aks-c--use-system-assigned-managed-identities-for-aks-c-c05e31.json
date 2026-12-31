@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--use-system-assigned-managed-identities-for-aks-c--use-system-assigned-managed-identities-for-aks-c-c05e31",
-  "content_hash": "23654aadc8e8545103412346bcb933802dc55f78a021fce4205d40b480016224",
+  "content_hash": "4581f54ce8eae49eb9935d26572e057c57ecae77f0db05442ccc21dfb82525f7",
   "ids": {
     "product": [
       "PRODUCT--misc--use-system-assigned-managed-identities-for-aks-c--use-system-assigned-managed-identities-for-aks-c-c05e31"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-aks-managed-identity-unassigned",
       "kind": "template",

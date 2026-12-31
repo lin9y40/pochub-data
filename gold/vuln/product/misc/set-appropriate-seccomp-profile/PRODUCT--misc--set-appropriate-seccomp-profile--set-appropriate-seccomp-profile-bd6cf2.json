@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--set-appropriate-seccomp-profile--set-appropriate-seccomp-profile-bd6cf2",
-  "content_hash": "224c2c4260c9bd87a8ed5cd17b798995a5ecb6a018d86478d15b26ab6b898e02",
+  "content_hash": "1bfea92773a653e1ab62e44ad463637b248f95a2a4bd1761fd12110613ccfed8",
   "ids": {
     "product": [
       "PRODUCT--misc--set-appropriate-seccomp-profile--set-appropriate-seccomp-profile-bd6cf2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-seccomp-profile-set",
       "kind": "template",

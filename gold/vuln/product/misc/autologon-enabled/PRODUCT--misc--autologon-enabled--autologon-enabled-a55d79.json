@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--autologon-enabled--autologon-enabled-a55d79",
-  "content_hash": "41f12966ffce96865e41ef132fb621d26b8aaa2152c5c5bdcd442b3c9222edfe",
+  "content_hash": "88c7f8dd82364275bd072172fded031f89b8d11883174ebad6a1503039449f9a",
   "ids": {
     "product": [
       "PRODUCT--misc--autologon-enabled--autologon-enabled-a55d79"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:auto-logon-enabled",
       "kind": "template",

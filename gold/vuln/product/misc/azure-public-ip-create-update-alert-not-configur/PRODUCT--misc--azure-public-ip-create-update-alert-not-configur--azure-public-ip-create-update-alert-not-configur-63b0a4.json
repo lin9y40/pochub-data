@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-public-ip-create-update-alert-not-configur--azure-public-ip-create-update-alert-not-configur-63b0a4",
-  "content_hash": "a070399d7191b34973f2045a939a8022f58348687ea55a43a35f01dbccee1b14",
+  "content_hash": "7a06d18f00b640f4c693a65be1db16ab5625b6fe040d76d99aee692c277ec694",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-public-ip-create-update-alert-not-configur--azure-public-ip-create-update-alert-not-configur-63b0a4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-public-ip-update-unalerted",
       "kind": "template",

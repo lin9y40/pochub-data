@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--php-built-in-web-server--php-5-4-0-built-in-web-server-content-length-den-affcdc",
-  "content_hash": "a7e55ea931cbc9aa6db82f97d332ca79904f6e1b134396da0c108fe0160465d5",
+  "content_hash": "e81f63e57d7bb470104f6d59477b945a1d8876a15191d2d5c0b11e11d175114d",
   "ids": {
     "product": [
       "PRODUCT--misc--php-built-in-web-server--php-5-4-0-built-in-web-server-content-length-den-affcdc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:18665",
       "kind": "edb-entry",

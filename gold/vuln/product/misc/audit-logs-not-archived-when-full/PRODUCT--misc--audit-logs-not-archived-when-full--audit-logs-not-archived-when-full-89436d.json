@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--audit-logs-not-archived-when-full--audit-logs-not-archived-when-full-89436d",
-  "content_hash": "6a7941898809b7258cee4ee88ada37defe5a6546badf96592bdb9ff5c899a94f",
+  "content_hash": "e8693ccbad4ff547b1ec28712065108f96a078510e3c9d7d12d7cf8da95e4a0d",
   "ids": {
     "product": [
       "PRODUCT--misc--audit-logs-not-archived-when-full--audit-logs-not-archived-when-full-89436d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:audit-logs-not-archived",
       "kind": "template",

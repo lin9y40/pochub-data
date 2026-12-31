@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-selinux-permissive-mode-switcher-usr-s-7c8bf0",
-  "content_hash": "33a60231a34034f958c0366a1ec748e6e931b422b8faaabc28066be2b65768cc",
+  "content_hash": "0a4fed0fd6f054425b340984681300e0473d3e824573757b00e29ca11e3b463c",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-selinux-permissive-mode-switcher-usr-s-7c8bf0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:41403",
       "kind": "edb-entry",

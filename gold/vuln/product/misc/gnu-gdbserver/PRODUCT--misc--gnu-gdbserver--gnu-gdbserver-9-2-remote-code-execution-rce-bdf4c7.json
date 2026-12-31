@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gnu-gdbserver--gnu-gdbserver-9-2-remote-code-execution-rce-bdf4c7",
-  "content_hash": "980370aaf63894aea49641f51413f82e710a466e494940ee90c906d1c777df68",
+  "content_hash": "46c091c3df3a8bfef29c42201a297603852e39bd28a340bcbeb0d8d77cbb740e",
   "ids": {
     "product": [
       "PRODUCT--misc--gnu-gdbserver--gnu-gdbserver-9-2-remote-code-execution-rce-bdf4c7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:50539",
       "kind": "edb-entry",

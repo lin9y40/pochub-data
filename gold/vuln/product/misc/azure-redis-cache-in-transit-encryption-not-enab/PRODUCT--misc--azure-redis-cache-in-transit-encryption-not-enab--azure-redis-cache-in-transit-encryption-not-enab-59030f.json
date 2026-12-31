@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-redis-cache-in-transit-encryption-not-enab--azure-redis-cache-in-transit-encryption-not-enab-59030f",
-  "content_hash": "b4e89547d48e5663b13eeac832025b43513160b4146937980711c85639c51960",
+  "content_hash": "d916a1153be3e6ff742584c03b4bd0e32b66b825862828968fa3ae90b5f39e95",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-redis-cache-in-transit-encryption-not-enab--azure-redis-cache-in-transit-encryption-not-enab-59030f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-redis-nonssl-port-disabled",
       "kind": "template",

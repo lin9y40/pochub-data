@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel--linux-kernel-proc-pid-fd-file-descriptors-direct-8fb226",
-  "content_hash": "708f4792ff996d2ea5755703f4fac76cef50fddf8dc76cc6fd132784dce29317",
+  "content_hash": "481e6332daf67ba0d6ac48a0fda3b8a207f4e5ad8f49221b04ef051eff2de4a1",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel--linux-kernel-proc-pid-fd-file-descriptors-direct-8fb226"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:10038",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-fork-bomb-null-free-shellcode-7-bytes-592ab1",
-  "content_hash": "505e2de6bd251967c312c71365212b487125cbc76ea8011fa137d55cff3536f5",
+  "content_hash": "02c46a092e7467b2ed423008fd3042fe68052f088f950a65088710962114ee62",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-fork-bomb-null-free-shellcode-7-bytes-592ab1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13351",
       "kind": "edb-entry",

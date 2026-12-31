@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel--linux-kernel-2-4-36-9-2-6-27-5-unix-sockets-loca-fe67a6",
-  "content_hash": "7e42910e6fd3a2e2201283c8dd8bb91d89704dac6fc412d8c65816fa140389bc",
+  "content_hash": "410004e9857942e26123c11bcf0c1981e8dff5f511c22a967d7769ff42dc1e13",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel--linux-kernel-2-4-36-9-2-6-27-5-unix-sockets-loca-fe67a6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:7091",
       "kind": "edb-entry",

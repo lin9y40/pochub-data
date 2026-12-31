@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--default-google-managed-encryption-for-cloud-sql--default-google-managed-encryption-for-cloud-sql-74d040",
-  "content_hash": "a47533976d32621a687fb232f4b190b0bea5a69923a403a99cfe1fe9c5ecc54a",
+  "content_hash": "761441969216911fced3c165cd1572b75d9f0e7fbfe430e682dbfb6bdb83141e",
   "ids": {
     "product": [
       "PRODUCT--misc--default-google-managed-encryption-for-cloud-sql--default-google-managed-encryption-for-cloud-sql-74d040"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-org-sql-default-encryption",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--weak-service-binary-permissions--weak-service-binary-permissions-1df79f",
-  "content_hash": "b7df09d6641cac85d9eee9aacff73b9ca259286a60934dce9d399be649fe6ddd",
+  "content_hash": "566960e13e89d0eeb7ee7e8d943d1d08f6b12531cd1af343dc260df0786bf9da",
   "ids": {
     "product": [
       "PRODUCT--misc--weak-service-binary-permissions--weak-service-binary-permissions-1df79f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:weak-service-binary-permissions",
       "kind": "template",

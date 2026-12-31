@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-ssh-service-running--macos-ssh-service-running-88b86d",
-  "content_hash": "8a515275390cf2cca2166e814c62cda9ed763accbbad7f5b543478bbf9a58b63",
+  "content_hash": "4a159aaf28fd8f4ea29779db67f9f0327c5c5ad01c108fa09c38eee6a51bf2b6",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-ssh-service-running--macos-ssh-service-running-88b86d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ssh-service-running",
       "kind": "template",

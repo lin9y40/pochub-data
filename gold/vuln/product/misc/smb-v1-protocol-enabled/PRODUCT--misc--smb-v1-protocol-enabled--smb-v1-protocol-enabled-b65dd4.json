@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--smb-v1-protocol-enabled--smb-v1-protocol-enabled-b65dd4",
-  "content_hash": "eaeb695c0016696911a9a6878d6b025fd038734ebf782ccac90c8f9fec893fb6",
+  "content_hash": "0baf7277eb97a7c8555cf0a64122842000b52cefdffdb8a06bba8273a15a0bc7",
   "ids": {
     "product": [
       "PRODUCT--misc--smb-v1-protocol-enabled--smb-v1-protocol-enabled-b65dd4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:smb-v1-enabled",
       "kind": "template",

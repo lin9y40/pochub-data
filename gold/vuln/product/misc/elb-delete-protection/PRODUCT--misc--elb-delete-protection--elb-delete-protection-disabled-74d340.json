@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--elb-delete-protection--elb-delete-protection-disabled-74d340",
-  "content_hash": "8fc3c6d4726355621b3245dfbc5aa4899b7d19ac4d5567540be294a89f99b220",
+  "content_hash": "917b9477f12e659377cf56a81a877dee96089a655c027efd1459194f062e9351",
   "ids": {
     "product": [
       "PRODUCT--misc--elb-delete-protection--elb-delete-protection-disabled-74d340"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:elb-delete-protection-disabled",
       "kind": "template",

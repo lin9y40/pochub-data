@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--php-mbb-cms-004--php-mbb-cms-004-local-file-inclusion-lfi-sql-inj-9345d9",
-  "content_hash": "7a11f00d9f7cc329b8659bfee73b5161de187f0d8e33580537bf41d2b05f7509",
+  "content_hash": "e6bc8ed8e2f98cf3afc3b8a2e2873d560eae2fb3b10e7c8535621a76866a18c3",
   "ids": {
     "product": [
       "PRODUCT--misc--php-mbb-cms-004--php-mbb-cms-004-local-file-inclusion-lfi-sql-inj-9345d9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:30478",
       "kind": "edb-entry",

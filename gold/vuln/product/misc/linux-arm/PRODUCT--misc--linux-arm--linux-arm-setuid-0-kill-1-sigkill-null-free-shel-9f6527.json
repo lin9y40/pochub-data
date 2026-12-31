@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-arm--linux-arm-setuid-0-kill-1-sigkill-null-free-shel-9f6527",
-  "content_hash": "f69df981aeeebc50f29acee2ee89fd817cff5a438baebba83709dccb498d1425",
+  "content_hash": "cc11d291a13417cf6f33e8d9220a9e4002fe324acc48182022baf32556548c5d",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-arm--linux-arm-setuid-0-kill-1-sigkill-null-free-shel-9f6527"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:14116",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--saltstack--minion-payload-deployer--saltstack-minion-payload-deployer-bef456",
-  "content_hash": "8f4721887f01b71600bfbd0ef9e5b543ae26652370bc678287187c8b1f880155",
+  "content_hash": "1a9bc363d04646a182ff4bfb83f21acaba8a83a8f0197e1924497c2164036e41",
   "ids": {
     "product": [
       "PRODUCT--saltstack--minion-payload-deployer--saltstack-minion-payload-deployer-bef456"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/linux/local/saltstack_salt_minion_deployer",
       "kind": "module",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--enable-uniform-bucket-level-access-for-cloud-sto--enable-uniform-bucket-level-access-for-cloud-sto-1cbcda",
-  "content_hash": "9c02e3c8532c9ba228ca18e9401273222b833da132301f71d66c1adc893e2dd8",
+  "content_hash": "98e08611dd476675d219295b37343d8d1314fa4d8942eb43edd51bf48302bf9a",
   "ids": {
     "product": [
       "PRODUCT--misc--enable-uniform-bucket-level-access-for-cloud-sto--enable-uniform-bucket-level-access-for-cloud-sto-1cbcda"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-uniform-bucket-level-access-not-enabled",
       "kind": "template",

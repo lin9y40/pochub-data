@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--10g-r1-pitrig-truncate--oracle-10g-r1-pitrig-truncate-buffer-overflow-cr-2ac5e6",
-  "content_hash": "6cccfcf2b116b67560de2e46c6c47d8eb8ed56c8a2d856b7f0ff851fcf4c6359",
+  "content_hash": "aaa7c6b48831730c8c21c6e45202576edb9097473d0100e5076c20b95fdf4c35",
   "ids": {
     "product": [
       "PRODUCT--oracle--10g-r1-pitrig-truncate--oracle-10g-r1-pitrig-truncate-buffer-overflow-cr-2ac5e6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:4997",
       "kind": "edb-entry",

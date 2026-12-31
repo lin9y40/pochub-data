@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--remote-access-enabled-for-sql-server-database-in--remote-access-enabled-for-sql-server-database-in-b671fd",
-  "content_hash": "d0036ad888eb4d68f82dd89a90d629d431089e51a8c90e0ad333b9b299ab693e",
+  "content_hash": "c5921dfc9e26339406285ddc759cdc3f770f9e7ae6b2afa08783b70d1d906d15",
   "ids": {
     "product": [
       "PRODUCT--misc--remote-access-enabled-for-sql-server-database-in--remote-access-enabled-for-sql-server-database-in-b671fd"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-remote-access-enabled",
       "kind": "template",

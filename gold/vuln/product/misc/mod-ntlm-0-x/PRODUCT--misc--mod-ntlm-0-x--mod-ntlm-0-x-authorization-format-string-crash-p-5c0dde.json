@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mod-ntlm-0-x--mod-ntlm-0-x-authorization-format-string-crash-p-5c0dde",
-  "content_hash": "5185e0f7e9a8faa137d0cfe596416143983dcbda2c0baa470fdb65131fadfabd",
+  "content_hash": "b07a26b6de22fbbd2418563681b450df63b282d642be1e15918de9c8a50e42e8",
   "ids": {
     "product": [
       "PRODUCT--misc--mod-ntlm-0-x--mod-ntlm-0-x-authorization-format-string-crash-p-5c0dde"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:22514",
       "kind": "edb-entry",

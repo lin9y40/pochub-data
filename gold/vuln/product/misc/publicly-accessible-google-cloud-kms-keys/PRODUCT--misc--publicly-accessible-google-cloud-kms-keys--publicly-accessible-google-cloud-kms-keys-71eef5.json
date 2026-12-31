@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--publicly-accessible-google-cloud-kms-keys--publicly-accessible-google-cloud-kms-keys-71eef5",
-  "content_hash": "b54381a0df1ab01bc25c1ae2a0ec98a37391c98441e1e99b7f7f0374ac1324b0",
+  "content_hash": "d60bf84794521b8d49bd792379e9d1d28d3eed72c5cb632a0df836e756c05b33",
   "ids": {
     "product": [
       "PRODUCT--misc--publicly-accessible-google-cloud-kms-keys--publicly-accessible-google-cloud-kms-keys-71eef5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-kms-public-access",
       "kind": "template",

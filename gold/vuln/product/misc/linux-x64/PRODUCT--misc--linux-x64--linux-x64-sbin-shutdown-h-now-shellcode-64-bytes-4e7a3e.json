@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x64--linux-x64-sbin-shutdown-h-now-shellcode-64-bytes-4e7a3e",
-  "content_hash": "dc9ec51b69d94513e046bf6ffaa91c57845d9ba3ad73f99798cea1f616acb6a5",
+  "content_hash": "a8704c0f2a5c022da832b9d07067c21df50da020b082b3ca095fd19d5fabc3e0",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x64--linux-x64-sbin-shutdown-h-now-shellcode-64-bytes-4e7a3e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43556",
       "kind": "edb-entry",

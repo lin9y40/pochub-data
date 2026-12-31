@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--p2gchinchilla-http-server--p2gchinchilla-http-server-1-1-1-buffer-overflow-1da0fe",
-  "content_hash": "9af5adc92cc8178ce966e67b8004eb0e4340496c8a56110637ef7ba79497118d",
+  "content_hash": "09c6d17363ec4ed7a3fe7e9aedffd53218f53f0190056e62cad2b304cd0e7434",
   "ids": {
     "product": [
       "PRODUCT--misc--p2gchinchilla-http-server--p2gchinchilla-http-server-1-1-1-buffer-overflow-1da0fe"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:11254",
       "kind": "edb-entry",

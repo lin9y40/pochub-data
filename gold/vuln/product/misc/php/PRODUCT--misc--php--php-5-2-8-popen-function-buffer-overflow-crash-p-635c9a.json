@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--php--php-5-2-8-popen-function-buffer-overflow-crash-p-635c9a",
-  "content_hash": "9c3f77d457d1f886e068d4e4bb00f803761bc36d6470235fd0e4982c5222bbcd",
+  "content_hash": "3cdd467a2149446d57836a5d81be483c2dba7290c45f8d1f5be1546c51ed00f3",
   "ids": {
     "product": [
       "PRODUCT--misc--php--php-5-2-8-popen-function-buffer-overflow-crash-p-635c9a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:32715",
       "kind": "edb-entry",

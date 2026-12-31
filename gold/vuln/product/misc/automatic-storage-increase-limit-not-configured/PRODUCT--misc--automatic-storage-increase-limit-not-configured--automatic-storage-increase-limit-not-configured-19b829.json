@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--automatic-storage-increase-limit-not-configured--automatic-storage-increase-limit-not-configured-19b829",
-  "content_hash": "1b60dafd48dab2b415cdb27ee90695810e2dadb77578cc4b42eff0d697a49cf0",
+  "content_hash": "a2b4cd76bc9befc1da7e476e901b93ee20e639980e8026289de3b2ba35b01ec1",
   "ids": {
     "product": [
       "PRODUCT--misc--automatic-storage-increase-limit-not-configured--automatic-storage-increase-limit-not-configured-19b829"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-auto-storage-limit-not-configured",
       "kind": "template",

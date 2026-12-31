@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--database-access--check-for-unrestricted-oracle-database-access-45ca52",
-  "content_hash": "b00b8819beea404858960f1cf1e25986916974217981cd23184b864df815e614",
+  "content_hash": "2d78ec5676a93aa3786ac4777ddc0b992492c3a76b961dd857d0a7e4de8acb1b",
   "ids": {
     "product": [
       "PRODUCT--oracle--database-access--check-for-unrestricted-oracle-database-access-45ca52"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-unrestricted-oracle-db-access",
       "kind": "template",

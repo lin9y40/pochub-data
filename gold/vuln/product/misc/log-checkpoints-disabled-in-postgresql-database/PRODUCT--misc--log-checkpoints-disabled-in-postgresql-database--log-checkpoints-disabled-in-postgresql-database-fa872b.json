@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--log-checkpoints-disabled-in-postgresql-database--log-checkpoints-disabled-in-postgresql-database-fa872b",
-  "content_hash": "15aae870fed81e4ce5faae1c2b9a98a213b96cd0f9b9efd7a8988e4d1198c7e0",
+  "content_hash": "4eee398282aa16f41bd8a9a72eb6adb84b1a7ab8fab92a3cd803d671ab57cc46",
   "ids": {
     "product": [
       "PRODUCT--misc--log-checkpoints-disabled-in-postgresql-database--log-checkpoints-disabled-in-postgresql-database-fa872b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-log-checkpoints-disabled",
       "kind": "template",

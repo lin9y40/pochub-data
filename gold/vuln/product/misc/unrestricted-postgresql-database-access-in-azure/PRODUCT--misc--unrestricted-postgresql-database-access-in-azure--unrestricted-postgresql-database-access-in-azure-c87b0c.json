@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-postgresql-database-access-in-azure--unrestricted-postgresql-database-access-in-azure-c87b0c",
-  "content_hash": "161ee63b78df40bf02875de68147f9e05c82b827b09c48ef0f91925cc5b8de82",
+  "content_hash": "3a6619a11d3a443a838eaa826f9238f711f1ffbd863297496bc65b8a3a74b5a7",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-postgresql-database-access-in-azure--unrestricted-postgresql-database-access-in-azure-c87b0c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-postgresql-unrestricted",
       "kind": "template",

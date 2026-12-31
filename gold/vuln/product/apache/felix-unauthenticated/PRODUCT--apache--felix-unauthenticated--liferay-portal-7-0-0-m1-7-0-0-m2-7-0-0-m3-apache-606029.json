@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--felix-unauthenticated--liferay-portal-7-0-0-m1-7-0-0-m2-7-0-0-m3-apache-606029",
-  "content_hash": "7c68411393c542190757000136781e52465fec20088362b4ba12184bfd1f0315",
+  "content_hash": "b60e18f51dda3a86e547a3200c27337859818e7fc23b519ccb8967bf6da588bd",
   "ids": {
     "product": [
       "PRODUCT--apache--felix-unauthenticated--liferay-portal-7-0-0-m1-7-0-0-m2-7-0-0-m3-apache-606029"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:35652",
       "kind": "edb-entry",

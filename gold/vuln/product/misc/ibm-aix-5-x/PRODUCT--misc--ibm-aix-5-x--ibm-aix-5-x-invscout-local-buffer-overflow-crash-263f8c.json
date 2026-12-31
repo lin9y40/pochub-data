@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ibm-aix-5-x--ibm-aix-5-x-invscout-local-buffer-overflow-crash-263f8c",
-  "content_hash": "e14ec1e0406110c6e8bd0aaacedfc9a6f6669ffefb7c4cf1ae61000ca666ea74",
+  "content_hash": "a656ebedfe611dd0e3e5898556de14fcc1df33b4f7b70446b7788c04d43feaa6",
   "ids": {
     "product": [
       "PRODUCT--misc--ibm-aix-5-x--ibm-aix-5-x-invscout-local-buffer-overflow-crash-263f8c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:25807",
       "kind": "edb-entry",

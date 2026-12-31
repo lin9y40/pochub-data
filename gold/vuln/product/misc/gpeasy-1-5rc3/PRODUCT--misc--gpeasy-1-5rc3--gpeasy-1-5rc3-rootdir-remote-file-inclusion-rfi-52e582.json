@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gpeasy-1-5rc3--gpeasy-1-5rc3-rootdir-remote-file-inclusion-rfi-52e582",
-  "content_hash": "d9cf25b4af1679757a9d371e2eb2dc8f0a733bb8d05dc0c0079cb06082c12ba5",
+  "content_hash": "6089ad365c18651f87367f934459354a44bfe38618c2fe35563fccaaab6caae3",
   "ids": {
     "product": [
       "PRODUCT--misc--gpeasy-1-5rc3--gpeasy-1-5rc3-rootdir-remote-file-inclusion-rfi-52e582"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:10537",
       "kind": "edb-entry",

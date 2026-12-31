@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--word-malformed-document-memory-corruption-crash--microsoft-word-97-98-2002-malformed-document-mem-9144b8",
-  "content_hash": "8105f0baa79b7da31707a5cf09637daee378fb65af2541f16c40c79ac47d318b",
+  "content_hash": "36ec143b37428341866ecb911b3c19584c7e3c1f8aa3896fdaeb27822549e1a9",
   "ids": {
     "product": [
       "PRODUCT--microsoft--word-malformed-document-memory-corruption-crash--microsoft-word-97-98-2002-malformed-document-mem-9144b8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23216",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--splunk--splunk-4-3-3-authenticated-arbitrary-file-read-da7f7f",
-  "content_hash": "d4ec207a1187482c5829ee9cf04becb559f849133f1e8edadc16217639f67c5b",
+  "content_hash": "63e966e3ce6cc2bbd3786e84066f63e8f1eb9a6804a723eedddeaef8c67d6493",
   "ids": {
     "product": [
       "PRODUCT--misc--splunk--splunk-4-3-3-authenticated-arbitrary-file-read-da7f7f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:21053",
       "kind": "edb-entry",

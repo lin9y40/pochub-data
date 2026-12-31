@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--clusterroles-with-risky-nodes-proxy-get-permissi--clusterroles-with-risky-nodes-proxy-get-permissi-8613c1",
-  "content_hash": "6a87a4f3909d5077677b1d0fbe2831f0624d97d40650edaed2efcca69efd492e",
+  "content_hash": "497496f2cec642d31b00843dab664b1d8578d568350dde7481c710f7a5d3e8e1",
   "ids": {
     "product": [
       "PRODUCT--misc--clusterroles-with-risky-nodes-proxy-get-permissi--clusterroles-with-risky-nodes-proxy-get-permissi-8613c1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-clusterrole-nodes-proxy-rce",
       "kind": "template",

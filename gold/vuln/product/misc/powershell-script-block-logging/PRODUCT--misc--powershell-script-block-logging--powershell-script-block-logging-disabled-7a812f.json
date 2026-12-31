@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--powershell-script-block-logging--powershell-script-block-logging-disabled-7a812f",
-  "content_hash": "43d75d0a98b23400f89332460f7f83edbc223178b8bf71e61ee0235969f91bb3",
+  "content_hash": "327db1d1f03bdfb50fd7572db53b35b30ddbfa11afccda5b9ac0605e87c62c37",
   "ids": {
     "product": [
       "PRODUCT--misc--powershell-script-block-logging--powershell-script-block-logging-disabled-7a812f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:powershell-script-block-logging-disabled",
       "kind": "template",

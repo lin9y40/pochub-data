@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--time--time-privilege-escalation-f869a4",
-  "content_hash": "ba258f1a9367c39a5b3077a272925c2187bbe43ca89b3546e350bd5e4d9b8b13",
+  "content_hash": "e4b784c6af9fa8ffbeeb8a162bf7755945bae0f35e6b8a05906f9f3287ec7ffa",
   "ids": {
     "product": [
       "PRODUCT--misc--time--time-privilege-escalation-f869a4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-time",
       "kind": "template",

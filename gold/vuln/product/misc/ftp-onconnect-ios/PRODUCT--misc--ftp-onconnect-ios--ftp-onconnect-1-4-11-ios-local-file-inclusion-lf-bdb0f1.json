@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ftp-onconnect-ios--ftp-onconnect-1-4-11-ios-local-file-inclusion-lf-bdb0f1",
-  "content_hash": "dca609220215ac31073dd6d8779edeb335d46055beee13edf0ccefe43a5facfe",
+  "content_hash": "ffe32cdc148dbceb8a89f705f4e0bee220f26b67694d438bc39f7bbdd12f35e4",
   "ids": {
     "product": [
       "PRODUCT--misc--ftp-onconnect-ios--ftp-onconnect-1-4-11-ios-local-file-inclusion-lf-bdb0f1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:27376",
       "kind": "edb-entry",

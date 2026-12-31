@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--audacious-player--audacious-player-3-4-2-3-4-1-mp3-buffer-overflow-b4928b",
-  "content_hash": "bd152aeb9666884f22ee4c680faac848d9a60b784a78f0a9010acf315a2a1f23",
+  "content_hash": "8af60bd00ff947828db79e5d705ec4171daae00a0f89d5d66febaeb7fed44ed4",
   "ids": {
     "product": [
       "PRODUCT--misc--audacious-player--audacious-player-3-4-2-3-4-1-mp3-buffer-overflow-b4928b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:29926",
       "kind": "edb-entry",

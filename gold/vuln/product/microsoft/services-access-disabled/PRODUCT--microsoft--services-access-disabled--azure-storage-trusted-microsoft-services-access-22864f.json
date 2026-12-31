@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--services-access-disabled--azure-storage-trusted-microsoft-services-access-22864f",
-  "content_hash": "782ba0db88b4129ddb94683f2af1eb65f9e8b25d5479807e2789bdd6f03d4697",
+  "content_hash": "7f34a785c098062f8edd092f08519e5b0fb6fc357531e741846b2bd82c76ee3b",
   "ids": {
     "product": [
       "PRODUCT--microsoft--services-access-disabled--azure-storage-trusted-microsoft-services-access-22864f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-trusted-access-disabled",
       "kind": "template",

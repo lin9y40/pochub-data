@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-unrestricted-outbound-access-on-all-po--check-for-unrestricted-outbound-access-on-all-po-e6c911",
-  "content_hash": "e99c8ec5d0958605046e28a415802d544052cc0faa0d4facc514f30c69b67bfa",
+  "content_hash": "ced0e0e78e01e44a30d61fa965b17642469d87794857deb4951526d8b55643a0",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-unrestricted-outbound-access-on-all-po--check-for-unrestricted-outbound-access-on-all-po-e6c911"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-unrestricted-outbound-access",
       "kind": "template",

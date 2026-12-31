@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--publicly-shared-ami--publicly-shared-ami-488ae4",
-  "content_hash": "bef4500fbfa823c7f7d625c7d6c740a84048e7a8d28ae6ac3edc48b625e1ae9f",
+  "content_hash": "97f5fce2f043015fc5b6b8e41c0f1e0f33305686d19aca7ceee4109fa9035363",
   "ids": {
     "product": [
       "PRODUCT--misc--publicly-shared-ami--publicly-shared-ami-488ae4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:publicly-shared-ami",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-aks-rbac-not-enabled--azure-aks-rbac-not-enabled-692eda",
-  "content_hash": "c09ef9b50196c14941f59fb421f74423def3357f5ee1e513f10319e90a442ce4",
+  "content_hash": "2653baab992d5e80e1d20eb9020667ba886c65c7d256793b3ad79cd8405a0316",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-aks-rbac-not-enabled--azure-aks-rbac-not-enabled-692eda"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-aks-rbac-unconfigured",
       "kind": "template",

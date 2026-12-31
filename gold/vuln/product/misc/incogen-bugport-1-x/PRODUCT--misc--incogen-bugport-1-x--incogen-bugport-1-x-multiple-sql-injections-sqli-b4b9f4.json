@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--incogen-bugport-1-x--incogen-bugport-1-x-multiple-sql-injections-sqli-b4b9f4",
-  "content_hash": "e60a8d2ac5bcf2d0ed78cd5ffedc25964c4726a0ed1555a0c4b04ee88e8c299f",
+  "content_hash": "74fe47227b0ce9c277651db73f52db46cd00e9f6bc3e28a1b8cbaff640c0cdbc",
   "ids": {
     "product": [
       "PRODUCT--misc--incogen-bugport-1-x--incogen-bugport-1-x-multiple-sql-injections-sqli-b4b9f4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:27022",
       "kind": "edb-entry",

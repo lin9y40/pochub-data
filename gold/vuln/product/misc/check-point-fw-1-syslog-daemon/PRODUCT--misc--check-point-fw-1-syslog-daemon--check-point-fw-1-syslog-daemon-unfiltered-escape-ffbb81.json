@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-point-fw-1-syslog-daemon--check-point-fw-1-syslog-daemon-unfiltered-escape-ffbb81",
-  "content_hash": "655affe14fcaa5b4967f3ac5a97b33f0e6a023911cde2f1ddbde11dd3ca10fc9",
+  "content_hash": "6dbabecf731326cea311d4d55cab99121754dfd4302594136a32096ca7a317ef",
   "ids": {
     "product": [
       "PRODUCT--misc--check-point-fw-1-syslog-daemon--check-point-fw-1-syslog-daemon-unfiltered-escape-ffbb81"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:22394",
       "kind": "edb-entry",

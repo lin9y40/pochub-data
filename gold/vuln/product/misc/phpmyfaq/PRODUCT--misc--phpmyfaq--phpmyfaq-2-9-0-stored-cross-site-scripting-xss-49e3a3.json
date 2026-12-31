@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--phpmyfaq--phpmyfaq-2-9-0-stored-cross-site-scripting-xss-49e3a3",
-  "content_hash": "5c5c0b7acff2fc7e48cd21772b66e20cc7ff8ef600af6093dac11338eb2703e5",
+  "content_hash": "d77fb8bbfa1e0f1e04fdd3bcb7bc6af3f303d493d76b8acb6b83fed1b243169d",
   "ids": {
     "product": [
       "PRODUCT--misc--phpmyfaq--phpmyfaq-2-9-0-stored-cross-site-scripting-xss-49e3a3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39913",
       "kind": "edb-entry",

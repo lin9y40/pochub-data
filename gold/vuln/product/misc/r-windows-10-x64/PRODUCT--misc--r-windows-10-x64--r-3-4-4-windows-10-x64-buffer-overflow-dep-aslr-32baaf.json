@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--r-windows-10-x64--r-3-4-4-windows-10-x64-buffer-overflow-dep-aslr-32baaf",
-  "content_hash": "bfc84ab0a6d41ed7013a65ec74944f691a8d02afe897138b88c8dcd2a4971d3d",
+  "content_hash": "b03bfa0db4ebefcd3effe6f908df35417d51747d56b884d960da9c157c6d4415",
   "ids": {
     "product": [
       "PRODUCT--misc--r-windows-10-x64--r-3-4-4-windows-10-x64-buffer-overflow-dep-aslr-32baaf"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45738",
       "kind": "edb-entry",

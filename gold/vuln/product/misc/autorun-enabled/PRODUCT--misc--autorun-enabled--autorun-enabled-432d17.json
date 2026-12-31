@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--autorun-enabled--autorun-enabled-432d17",
-  "content_hash": "c2d3bdf2aa1650f7c4f875a5d2453c31329326fed8352ad2862be666b6ffce05",
+  "content_hash": "1b8157398b82e9967016ba618f2befbbebc2fde984e35be3316cff49b5bfd07e",
   "ids": {
     "product": [
       "PRODUCT--misc--autorun-enabled--autorun-enabled-432d17"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:windows-autorun-enabled",
       "kind": "template",

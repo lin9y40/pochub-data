@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--php-unix--php-7-0-7-4-unix-debug-backtrace-use-after-free-b0dc45",
-  "content_hash": "cb6fe82c0954bfc42fd7950de15d8166f26f538e85e133ff7a9f53900128563b",
+  "content_hash": "187f6f7466bed8dee0468faf431856488e920960af39e3c481b68c8c99a42e29",
   "ids": {
     "product": [
       "PRODUCT--misc--php-unix--php-7-0-7-4-unix-debug-backtrace-use-after-free-b0dc45"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:48072",
       "kind": "edb-entry",

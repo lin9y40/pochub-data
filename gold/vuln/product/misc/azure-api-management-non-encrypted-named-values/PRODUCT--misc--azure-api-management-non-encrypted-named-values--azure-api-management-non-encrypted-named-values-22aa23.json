@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-api-management-non-encrypted-named-values--azure-api-management-non-encrypted-named-values-22aa23",
-  "content_hash": "7a69e71aea237b2f22ed248c845d5066a6b41959e014e5b515112cc1c8562729",
+  "content_hash": "056029cf83215e22343d168c7e8f43e1004f032956cdf610b0cf2aeba969905f",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-api-management-non-encrypted-named-values--azure-api-management-non-encrypted-named-values-22aa23"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-apim-nv-plaintext-exposure",
       "kind": "template",

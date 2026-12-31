@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vm-boot-disk-not-encrypted--azure-vm-boot-disk-not-encrypted-672c33",
-  "content_hash": "4491744e56fabcc97cc5b2df187b1358e3fbd3bda53e4d0c703d7d928f0544d2",
+  "content_hash": "0f19efde899547ea587a251df4b76aa770de7742bc8efc8ca19cee8334da9176",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vm-boot-disk-not-encrypted--azure-vm-boot-disk-not-encrypted-672c33"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-boot-disk-unencrypted",
       "kind": "template",

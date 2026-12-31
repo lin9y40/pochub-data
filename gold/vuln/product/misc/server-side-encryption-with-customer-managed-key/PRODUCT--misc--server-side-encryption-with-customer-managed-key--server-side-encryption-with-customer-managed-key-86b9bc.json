@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--server-side-encryption-with-customer-managed-key--server-side-encryption-with-customer-managed-key-86b9bc",
-  "content_hash": "bd1446604eb1b306736d01ad9e06171b082d06e1b17b84a0b2bfaeeaa0153c9f",
+  "content_hash": "b3d347190bd82365474ad018fa35010fbb920d1a129203ff31d5c19125ae8aba",
   "ids": {
     "product": [
       "PRODUCT--misc--server-side-encryption-with-customer-managed-key--server-side-encryption-with-customer-managed-key-86b9bc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:sse-cmk-disabled",
       "kind": "template",

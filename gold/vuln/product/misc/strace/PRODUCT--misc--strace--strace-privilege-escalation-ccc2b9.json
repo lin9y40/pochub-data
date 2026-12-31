@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--strace--strace-privilege-escalation-ccc2b9",
-  "content_hash": "8617d9d2f360d38fbc107371a7001a438c65351d2dbf991565d055f0c6fa7534",
+  "content_hash": "8493321bc95781922c18e639427131b41fbdf1dd0678369a0530463ec320d272",
   "ids": {
     "product": [
       "PRODUCT--misc--strace--strace-privilege-escalation-ccc2b9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-strace",
       "kind": "template",

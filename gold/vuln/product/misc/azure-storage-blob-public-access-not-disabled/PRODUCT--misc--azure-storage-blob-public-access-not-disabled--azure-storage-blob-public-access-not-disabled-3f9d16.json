@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-blob-public-access-not-disabled--azure-storage-blob-public-access-not-disabled-3f9d16",
-  "content_hash": "581396a4ab55102993ab16c7e7568f6c4eb0e7d2462856f4742cd063ec67978e",
+  "content_hash": "017c03e8d6ac1c4a16b3144c519cfd0f2b6ecf56494b0e0d84f451165b38558f",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-blob-public-access-not-disabled--azure-storage-blob-public-access-not-disabled-3f9d16"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-blob-public-access",
       "kind": "template",

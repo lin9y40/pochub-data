@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--python--python-interpreter-heap-memory-corruption-crash-e2590d",
-  "content_hash": "3dafba75ed31dfb5010d7ef4d8b6abf259a7035359d5a62c9c97f8b84f273449",
+  "content_hash": "51c2247f08f5781cabce073774f468fd6bdfa06d6f1dc0c3f5ba123ff660ee5a",
   "ids": {
     "product": [
       "PRODUCT--misc--python--python-interpreter-heap-memory-corruption-crash-e2590d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:33251",
       "kind": "edb-entry",

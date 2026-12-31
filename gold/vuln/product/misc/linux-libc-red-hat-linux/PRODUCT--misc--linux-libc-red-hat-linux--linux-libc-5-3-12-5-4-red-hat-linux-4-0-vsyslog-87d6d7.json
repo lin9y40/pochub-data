@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-libc-red-hat-linux--linux-libc-5-3-12-5-4-red-hat-linux-4-0-vsyslog-87d6d7",
-  "content_hash": "9304b867cfcc02f504724ebde010cfa0acc0f54f5c2c18c12522e6de25c0359f",
+  "content_hash": "f08a672e9a07a61c28d363dd3e67ba870cce844f3602768062407d247a639806",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-libc-red-hat-linux--linux-libc-5-3-12-5-4-red-hat-linux-4-0-vsyslog-87d6d7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:19360",
       "kind": "edb-entry",

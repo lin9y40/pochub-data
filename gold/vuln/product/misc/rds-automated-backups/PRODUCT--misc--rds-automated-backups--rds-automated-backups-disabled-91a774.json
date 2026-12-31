@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-automated-backups--rds-automated-backups-disabled-91a774",
-  "content_hash": "8130eadea8f1a549eb642335209ea83e5f4e95abd54cad1c8f5b636033fa582e",
+  "content_hash": "98485788f93feb036fbf9f011896c62b508b38d80bd27b56a3e1ad038a6c712c",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-automated-backups--rds-automated-backups-disabled-91a774"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-automated-backup-disabled",
       "kind": "template",

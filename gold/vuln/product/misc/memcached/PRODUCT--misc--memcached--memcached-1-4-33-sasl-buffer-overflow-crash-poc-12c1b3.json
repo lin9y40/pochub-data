@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--memcached--memcached-1-4-33-sasl-buffer-overflow-crash-poc-12c1b3",
-  "content_hash": "f0ff1aad2b3fe2c2f63e3d00721aa467d95c09dd23c600f5d50fba26910b5b8f",
+  "content_hash": "aed5bb55407370be7ca79ccf6708930a0f5491d52f9db187f0e2c03d9b3c7ce4",
   "ids": {
     "product": [
       "PRODUCT--misc--memcached--memcached-1-4-33-sasl-buffer-overflow-crash-poc-12c1b3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40697",
       "kind": "edb-entry",

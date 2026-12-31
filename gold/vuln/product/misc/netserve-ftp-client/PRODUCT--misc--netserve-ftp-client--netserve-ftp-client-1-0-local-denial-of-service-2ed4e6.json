@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--netserve-ftp-client--netserve-ftp-client-1-0-local-denial-of-service-2ed4e6",
-  "content_hash": "6b1a1b7b14121830102415b8d4a99b4502921666d5f567e5c4f1bc8c39664aec",
+  "content_hash": "6bfbba19b61a739fac95bb40912acfab746c0823c06f1b4d1b32eb06a2b2dd10",
   "ids": {
     "product": [
       "PRODUCT--misc--netserve-ftp-client--netserve-ftp-client-1-0-local-denial-of-service-2ed4e6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:37763",
       "kind": "edb-entry",

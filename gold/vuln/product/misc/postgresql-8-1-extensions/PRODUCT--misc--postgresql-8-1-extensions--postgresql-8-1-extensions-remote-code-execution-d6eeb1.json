@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--postgresql-8-1-extensions--postgresql-8-1-extensions-remote-code-execution-d6eeb1",
-  "content_hash": "62ea9c675462dc753c5f6d9b2a0cebeb07c8c335c0807f02d43146e7faf3b707",
+  "content_hash": "6bc58d12c32db38f2a8a74fe6302318d49e41dc479f943968f999dbc6088e4a4",
   "ids": {
     "product": [
       "PRODUCT--misc--postgresql-8-1-extensions--postgresql-8-1-extensions-remote-code-execution-d6eeb1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:pgsql-extensions-rce",
       "kind": "template",

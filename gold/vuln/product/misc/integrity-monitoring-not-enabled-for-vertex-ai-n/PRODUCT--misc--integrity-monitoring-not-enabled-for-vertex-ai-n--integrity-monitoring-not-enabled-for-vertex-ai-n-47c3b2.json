@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--integrity-monitoring-not-enabled-for-vertex-ai-n--integrity-monitoring-not-enabled-for-vertex-ai-n-47c3b2",
-  "content_hash": "e039ccc8a6a5c36d52e34ead10a27972246d1257256d49e548486658a2e6ad6f",
+  "content_hash": "e0569a56899b842969112190828f86027123bd7742dddbadeab754d6526c6b2f",
   "ids": {
     "product": [
       "PRODUCT--misc--integrity-monitoring-not-enabled-for-vertex-ai-n--integrity-monitoring-not-enabled-for-vertex-ai-n-47c3b2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vertexai-integrity",
       "kind": "template",

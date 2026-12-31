@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--no-serverless-vpc-access-in-google-cloud-functio--no-serverless-vpc-access-in-google-cloud-functio-02b628",
-  "content_hash": "a8714326640c05608998384c817264b65c027321b5e59569b557c4df070588aa",
+  "content_hash": "c59cf496fc8ad5acecd8dedda49147d7983909f8bd3838fb47fe7b207c97d673",
   "ids": {
     "product": [
       "PRODUCT--misc--no-serverless-vpc-access-in-google-cloud-functio--no-serverless-vpc-access-in-google-cloud-functio-02b628"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-func-no-vpc-access",
       "kind": "template",

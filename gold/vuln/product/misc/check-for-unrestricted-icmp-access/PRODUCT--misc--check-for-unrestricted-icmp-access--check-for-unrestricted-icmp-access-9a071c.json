@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-unrestricted-icmp-access--check-for-unrestricted-icmp-access-9a071c",
-  "content_hash": "f64dfad7e11df883b907b69f2cf75b8095c64c26dae77290be662a5ee5352680",
+  "content_hash": "3e82e3ef41f3c16c73d595d8542a8deee251cd0a8e904b40a6f7147753e525d4",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-unrestricted-icmp-access--check-for-unrestricted-icmp-access-9a071c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-unrestricted-icmp-access",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--internet-explorer-use-after-free-uaf-crash--microsoft-internet-explorer-11-0-9600-18482-use-14875d",
-  "content_hash": "20845d3b1fa0a9e73ac50b9cbcd6d94ea87ab7d4aadf075249d8a8416a3eeefe",
+  "content_hash": "ebebb859d30dc67bf414329f6372096cb8b28eb6746d244287df57ed6ada677a",
   "ids": {
     "product": [
       "PRODUCT--microsoft--internet-explorer-use-after-free-uaf-crash--microsoft-internet-explorer-11-0-9600-18482-use-14875d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40374",
       "kind": "edb-entry",

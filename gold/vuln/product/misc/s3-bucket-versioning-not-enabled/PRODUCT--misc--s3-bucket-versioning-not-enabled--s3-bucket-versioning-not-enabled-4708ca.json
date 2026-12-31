@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--s3-bucket-versioning-not-enabled--s3-bucket-versioning-not-enabled-4708ca",
-  "content_hash": "7b7a7beb8a41cefc9590a51c3240a55dc7c54fe4535bcd25dc8751372c7c9572",
+  "content_hash": "87d85923d6838f9d0fa3f102337c87be49c040835dba70cb45196bfa077449f5",
   "ids": {
     "product": [
       "PRODUCT--misc--s3-bucket-versioning-not-enabled--s3-bucket-versioning-not-enabled-4708ca"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:s3-versioning",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-win32k-clientprinterthunk-kernel-stack-m--microsoft-windows-win32k-clientprinterthunk-kern-b6d27d",
-  "content_hash": "466854c69942e3e4cdfde75ddd9467b6fc1b1cb73144ead4acb4365e589a9482",
+  "content_hash": "adf275f80f045640e523f2d0db2bb8b4cdde528f0d916631baa06d1e8ce48ca5",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-win32k-clientprinterthunk-kernel-stack-m--microsoft-windows-win32k-clientprinterthunk-kern-b6d27d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:42227",
       "kind": "edb-entry",

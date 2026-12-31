@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--persistent-disks-attached-to-suspended-virtual-m--persistent-disks-attached-to-suspended-virtual-m-3c77b6",
-  "content_hash": "08005717995baafc024db8c2239bdcbafff05a4acf777bfafa24172267d8fce3",
+  "content_hash": "2374cd578893e00b1527fb193bf105bf3a50a04cbe89775255bd67ff1123d5f6",
   "ids": {
     "product": [
       "PRODUCT--misc--persistent-disks-attached-to-suspended-virtual-m--persistent-disks-attached-to-suspended-virtual-m-3c77b6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-persistent-disks-suspended-vms",
       "kind": "template",

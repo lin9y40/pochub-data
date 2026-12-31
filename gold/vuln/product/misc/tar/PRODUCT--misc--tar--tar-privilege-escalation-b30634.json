@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--tar--tar-privilege-escalation-b30634",
-  "content_hash": "2067a273c85236f29a944ff43896237c6b7592fe9b68f3054c2c4d7f96546edf",
+  "content_hash": "cff060d10306175954517e2b0b5e6475ec980d77c82795d20a86783c84b49284",
   "ids": {
     "product": [
       "PRODUCT--misc--tar--tar-privilege-escalation-b30634"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-tar",
       "kind": "template",

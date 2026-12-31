@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sagem-f-st-3304--sagem-f-st-3304-v2-telnet-memory-corruption-cras-278240",
-  "content_hash": "f2b38a52eb7a399e7a08bf5489aba0ed7dc3b65ceef250051141e6fa9d55d973",
+  "content_hash": "448b80d5ae6113a2f76e3e2121266075d699d25e44793adb52c712de595827f7",
   "ids": {
     "product": [
       "PRODUCT--misc--sagem-f-st-3304--sagem-f-st-3304-v2-telnet-memory-corruption-cras-278240"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:36309",
       "kind": "edb-entry",

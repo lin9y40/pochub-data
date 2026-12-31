@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--colloquy--colloquy-1-3-5-1-3-6-remote-denial-of-service-do-b8745d",
-  "content_hash": "739c6339d49c35af6ef0f1a1ef5b32497b6aa2e538f617bde793e08eab3d80e3",
+  "content_hash": "3846dfa140bef833a6a369f0b6655eacc552ea56804b7aee8117badd51f7a7ee",
   "ids": {
     "product": [
       "PRODUCT--misc--colloquy--colloquy-1-3-5-1-3-6-remote-denial-of-service-do-b8745d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:38208",
       "kind": "edb-entry",

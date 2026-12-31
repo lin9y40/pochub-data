@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--disk-images-publicly-shared--disk-images-publicly-shared-daf674",
-  "content_hash": "a7cb89a30255eac4e2075a2beead23debc5c2efa7215d97002e0604d7f6bb78c",
+  "content_hash": "caea3558a53f6ac8f8015439e36502fb3af09e1a9386bd0e5b274af7eeae1398",
   "ids": {
     "product": [
       "PRODUCT--misc--disk-images-publicly-shared--disk-images-publicly-shared-daf674"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-disk-image-public-access",
       "kind": "template",

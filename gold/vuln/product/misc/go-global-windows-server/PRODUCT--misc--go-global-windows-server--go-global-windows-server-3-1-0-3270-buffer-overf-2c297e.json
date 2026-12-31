@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--go-global-windows-server--go-global-windows-server-3-1-0-3270-buffer-overf-2c297e",
-  "content_hash": "c7561eb32cb75f09f7c7bf73b6d8ff5fa3451ec5339dfb9fec71872c336f2845",
+  "content_hash": "c404adc87b19ba69e5acba4b47e7a34d7dc5db57abd8635c69596888f9a17c6e",
   "ids": {
     "product": [
       "PRODUCT--misc--go-global-windows-server--go-global-windows-server-3-1-0-3270-buffer-overf-2c297e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:1287",
       "kind": "edb-entry",

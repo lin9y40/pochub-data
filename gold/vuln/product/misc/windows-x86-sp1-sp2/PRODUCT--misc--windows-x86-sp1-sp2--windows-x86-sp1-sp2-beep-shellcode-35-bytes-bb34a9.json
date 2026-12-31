@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--windows-x86-sp1-sp2--windows-x86-sp1-sp2-beep-shellcode-35-bytes-bb34a9",
-  "content_hash": "7f4104255b7356061d439548f5ae267a69985a0d4cccc951fd9aae42eebca6c2",
+  "content_hash": "11cec118c92bf1c0936d703a11dc5456f3b1ea7e3ab5a92df3d9f3f05dbad96c",
   "ids": {
     "product": [
       "PRODUCT--misc--windows-x86-sp1-sp2--windows-x86-sp1-sp2-beep-shellcode-35-bytes-bb34a9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13519",
       "kind": "edb-entry",

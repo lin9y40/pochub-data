@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--phpkit-1r2--phpkit-1-6-1r2-search-user-sql-injection-sqli-a50c6a",
-  "content_hash": "6c1cc45d523d525caa0b4bc9974f1502891e2e8aa4988c45faff6e22ea8f0d47",
+  "content_hash": "351c4d625e9b9cd64f7691d032c46ac96542fd092ab114cf75d015f5f4ac110c",
   "ids": {
     "product": [
       "PRODUCT--misc--phpkit-1r2--phpkit-1-6-1r2-search-user-sql-injection-sqli-a50c6a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:2714",
       "kind": "edb-entry",

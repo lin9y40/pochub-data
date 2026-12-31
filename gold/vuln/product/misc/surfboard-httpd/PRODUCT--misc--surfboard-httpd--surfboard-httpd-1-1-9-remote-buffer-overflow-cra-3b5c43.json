@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--surfboard-httpd--surfboard-httpd-1-1-9-remote-buffer-overflow-cra-3b5c43",
-  "content_hash": "9a768b91d5e5d5b6eb59c9c8cd78c3f59367ecf5ac482a2f069a8a183cb33175",
+  "content_hash": "f780c5f38699c90b1c455d4b26f1682f3e9fce07f25d1186b526433bd1853662",
   "ids": {
     "product": [
       "PRODUCT--misc--surfboard-httpd--surfboard-httpd-1-1-9-remote-buffer-overflow-cra-3b5c43"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23480",
       "kind": "edb-entry",

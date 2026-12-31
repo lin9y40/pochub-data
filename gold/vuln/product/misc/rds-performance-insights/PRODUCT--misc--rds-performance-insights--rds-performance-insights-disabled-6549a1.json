@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-performance-insights--rds-performance-insights-disabled-6549a1",
-  "content_hash": "f4b71fa8e8f3c028e07dff5bbb9226b7fc9ac13b0c5fe73ece53fdf5e4133acc",
+  "content_hash": "9f2bd6a99bcda8e8f0cbb3c14894ee8a5cfe64949ec371f1eb9da2bc9a438263",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-performance-insights--rds-performance-insights-disabled-6549a1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-insights-disabled",
       "kind": "template",

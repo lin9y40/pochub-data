@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unconfigured-cloud-cdn-origin-authentication--unconfigured-cloud-cdn-origin-authentication-bea25e",
-  "content_hash": "683ba19ba2240ae50d80671ad6ba10679de5859a1acc6aa3c7e2e8874fa6f698",
+  "content_hash": "5c9e8e2025da21ca17bcb84e641934e9a490113c57970813552b1e667dcc0199",
   "ids": {
     "product": [
       "PRODUCT--misc--unconfigured-cloud-cdn-origin-authentication--unconfigured-cloud-cdn-origin-authentication-bea25e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-cdn-origin-auth-unconfigured",
       "kind": "template",

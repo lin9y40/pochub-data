@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-etcd-cafile-argument-set--ensure-etcd-cafile-argument-set-9730e3",
-  "content_hash": "8a0fae8284332d914ca03d3f25a0483eb3b913b553389205684a0e9e45de12fc",
+  "content_hash": "c5b0210cf7667534ccc44a45437b0ddadaff217451f140bcbbb25323d36e4caf",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-etcd-cafile-argument-set--ensure-etcd-cafile-argument-set-9730e3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-etcd-cafile-set",
       "kind": "template",

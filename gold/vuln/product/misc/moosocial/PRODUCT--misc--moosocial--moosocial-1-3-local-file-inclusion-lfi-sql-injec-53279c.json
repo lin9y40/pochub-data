@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--moosocial--moosocial-1-3-local-file-inclusion-lfi-sql-injec-53279c",
-  "content_hash": "a75cb3e1b8f4f0de2bd8a9e216b373d6b49af414c99b50e2939f19ff238bdb0f",
+  "content_hash": "9926ec727a8e36d706424867494bf99628384057c8174154f6a3e27683b18d56",
   "ids": {
     "product": [
       "PRODUCT--misc--moosocial--moosocial-1-3-local-file-inclusion-lfi-sql-injec-53279c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:27871",
       "kind": "edb-entry",

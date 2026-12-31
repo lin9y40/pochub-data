@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--nfdump-nfcapd--nfdump-nfcapd-1-6-14-heap-buffer-overflow-crash-b5909c",
-  "content_hash": "5efcea6bc49d6c4bb668fa85d34c8b544c696c65fcdeaa0795094b93701b9d6f",
+  "content_hash": "6c47bc8c3208e1ad33329386c45eb55c9277deeb97357cafaea11b0813e6bb58",
   "ids": {
     "product": [
       "PRODUCT--misc--nfdump-nfcapd--nfdump-nfcapd-1-6-14-heap-buffer-overflow-crash-b5909c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39800",
       "kind": "edb-entry",

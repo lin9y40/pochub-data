@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-admin-port-access--unrestricted-admin-port-access-69a782",
-  "content_hash": "a957d28f2cb342db6121a786d0667cd29ad2d3715e70ca516f6884d5c15b25f6",
+  "content_hash": "e9088915237841bee118d1127bb3003c002c981002f20651caa699c5fb28e23f",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-admin-port-access--unrestricted-admin-port-access-69a782"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:unrestricted-admin-ports",
       "kind": "template",

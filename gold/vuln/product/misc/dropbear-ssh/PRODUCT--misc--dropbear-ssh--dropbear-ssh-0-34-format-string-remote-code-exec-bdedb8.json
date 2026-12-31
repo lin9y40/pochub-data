@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dropbear-ssh--dropbear-ssh-0-34-format-string-remote-code-exec-bdedb8",
-  "content_hash": "38f67076bc4461586a98cc235cf179237cfbf19cbaf32fbe86f059dc470fc50c",
+  "content_hash": "d2400faf5c653fa1dc99ba9048b39ac1f78c6d08a852e0acc0d08091b010b537",
   "ids": {
     "product": [
       "PRODUCT--misc--dropbear-ssh--dropbear-ssh-0-34-format-string-remote-code-exec-bdedb8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:387",
       "kind": "edb-entry",

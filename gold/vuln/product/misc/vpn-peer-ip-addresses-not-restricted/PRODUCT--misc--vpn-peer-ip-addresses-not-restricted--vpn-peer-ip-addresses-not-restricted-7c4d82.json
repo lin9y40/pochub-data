@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--vpn-peer-ip-addresses-not-restricted--vpn-peer-ip-addresses-not-restricted-7c4d82",
-  "content_hash": "c1ccc464f80bc32c8f71f079dc84eb67ba351d2214271c7ff6d469bc5eeff5fd",
+  "content_hash": "22bef99e705b4755294f1d86787d95ac454f57214d2e117a99b3dbf67cbf1de0",
   "ids": {
     "product": [
       "PRODUCT--misc--vpn-peer-ip-addresses-not-restricted--vpn-peer-ip-addresses-not-restricted-7c4d82"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-org-vpn-peer-ips",
       "kind": "template",

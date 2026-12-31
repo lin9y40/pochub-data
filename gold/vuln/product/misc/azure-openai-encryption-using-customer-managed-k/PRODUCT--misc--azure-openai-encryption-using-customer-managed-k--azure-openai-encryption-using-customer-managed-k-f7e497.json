@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-openai-encryption-using-customer-managed-k--azure-openai-encryption-using-customer-managed-k-f7e497",
-  "content_hash": "3837421cf0f6edd1134184000aac64a8913a0db78862929c6df7ac7ae62fa62f",
+  "content_hash": "5a69ffe9dbb73f9322a1dea5cf9e5fb5dbe25a5f22d8acf0417917903e707f30",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-openai-encryption-using-customer-managed-k--azure-openai-encryption-using-customer-managed-k-f7e497"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-openai-cmk-not-enabled",
       "kind": "template",

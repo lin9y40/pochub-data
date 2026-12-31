@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--jolix-media-player--jolix-media-player-1-1-0-m3u-buffer-overflow-cra-520b57",
-  "content_hash": "e14448b70ab2105e4e45189f96b2a9cb239f2b51958eabb51e62fd80f457f1b4",
+  "content_hash": "a9806d506070b2c46ef49d1a9a6cf31193dc83809b89ff1240cb0580c9e18c0c",
   "ids": {
     "product": [
       "PRODUCT--misc--jolix-media-player--jolix-media-player-1-1-0-m3u-buffer-overflow-cra-520b57"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:26733",
       "kind": "edb-entry",

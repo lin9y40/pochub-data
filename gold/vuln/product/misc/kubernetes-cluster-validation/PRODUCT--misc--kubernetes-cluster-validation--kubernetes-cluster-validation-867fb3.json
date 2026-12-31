@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--kubernetes-cluster-validation--kubernetes-cluster-validation-867fb3",
-  "content_hash": "0fbb5fddc7623361b5b6497db55ff49d39240b0193066febb8ff9fe39a5c35fd",
+  "content_hash": "bb5f819674f09232b093d86ceff9f11948901a8901d4b29da95c2049010ce0fe",
   "ids": {
     "product": [
       "PRODUCT--misc--kubernetes-cluster-validation--kubernetes-cluster-validation-867fb3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:kubernetes-code-env",
       "kind": "template",

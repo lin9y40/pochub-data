@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--moodle--moodle-3-11-5-authenticated-sql-injection-sqli-fdc86e",
-  "content_hash": "30d2cfbc87fdd2db57b1e73fdb45b868585e7c8ab96f4f0a22de5547558f0419",
+  "content_hash": "13955b1cb68204e1ce53be26bf015b878e3637f0720f217355697a93622b80f8",
   "ids": {
     "product": [
       "PRODUCT--misc--moodle--moodle-3-11-5-authenticated-sql-injection-sqli-fdc86e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:50825",
       "kind": "edb-entry",

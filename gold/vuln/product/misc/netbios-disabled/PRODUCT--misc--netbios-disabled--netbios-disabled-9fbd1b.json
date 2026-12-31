@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--netbios-disabled--netbios-disabled-9fbd1b",
-  "content_hash": "8b0201ee1f6b9d0633dea287ae21bc642db5f80658c38dd0a1591b1370cf82fe",
+  "content_hash": "3e50080d6ef212069f3f978d022b4bace87a06e3291d3fffa3165c0dd233dfe6",
   "ids": {
     "product": [
       "PRODUCT--misc--netbios-disabled--netbios-disabled-9fbd1b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:netbios-disabled",
       "kind": "template",

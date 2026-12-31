@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--eyelock-nano-nxt--eyelock-nano-nxt-3-5-remote-code-execution-rce-431031",
-  "content_hash": "ac9714e887c6a73a48e231b5f29c1d11770d95ae5b257bc961ee166c2533d9a5",
+  "content_hash": "6d6a06c85c479799b39e97d85c82acffedb582e0bbe553ba65c38706f67c2a04",
   "ids": {
     "product": [
       "PRODUCT--misc--eyelock-nano-nxt--eyelock-nano-nxt-3-5-remote-code-execution-rce-431031"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40228",
       "kind": "edb-entry",

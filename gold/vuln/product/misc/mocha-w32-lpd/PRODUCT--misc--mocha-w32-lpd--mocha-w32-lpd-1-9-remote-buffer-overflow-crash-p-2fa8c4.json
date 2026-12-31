@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mocha-w32-lpd--mocha-w32-lpd-1-9-remote-buffer-overflow-crash-p-2fa8c4",
-  "content_hash": "69a0928397f0310e6f99d69d2bbebe73c34e9e84bc5edddb5b4afab46452af1f",
+  "content_hash": "ff00c40e3fa8d905e1e7e9ff603d88336d1cb17ae923bfccf069a1ffe3018adb",
   "ids": {
     "product": [
       "PRODUCT--misc--mocha-w32-lpd--mocha-w32-lpd-1-9-remote-buffer-overflow-crash-p-2fa8c4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:33838",
       "kind": "edb-entry",

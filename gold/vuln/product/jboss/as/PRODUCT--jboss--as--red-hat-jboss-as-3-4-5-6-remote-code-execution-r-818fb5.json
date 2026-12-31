@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--jboss--as--red-hat-jboss-as-3-4-5-6-remote-code-execution-r-818fb5",
-  "content_hash": "46b35dbf423e532b7bcbc120eac32540af9759019a01e63c3ad15f51a9ea8c18",
+  "content_hash": "28681fb847db94eabef8f6d6c54608fd4328adbe7df4b91387c6e54c8fafb36f",
   "ids": {
     "product": [
       "PRODUCT--jboss--as--red-hat-jboss-as-3-4-5-6-remote-code-execution-r-818fb5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:36575",
       "kind": "edb-entry",

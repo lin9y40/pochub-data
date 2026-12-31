@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--wordpress--plugin-media-tags-stored-cross-site-scripting--wordpress-plugin-media-tags-3-2-0-2-stored-cross-5556b5",
-  "content_hash": "35ff0401af3dcced8b995dc9998c49982ab9846fd84a8d2c0d3de16ad41adedb",
+  "content_hash": "42239aefbdd5a697bfdb95f031050cae6a789b05fbce682f2e6ff929a967149c",
   "ids": {
     "product": [
       "PRODUCT--wordpress--plugin-media-tags-stored-cross-site-scripting--wordpress-plugin-media-tags-3-2-0-2-stored-cross-5556b5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:50454",
       "kind": "edb-entry",

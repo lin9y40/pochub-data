@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-setreuid-0-0-disable-aslr-security-nul-1c918b",
-  "content_hash": "d817a7f5306f1301e7a6cf50a9b2f839e6a04c9a7ae0a6ba75c9f7cbb447ca94",
+  "content_hash": "b778b21c46754207070eda2a4f52c68b1ff9617d0152d38a1a9f945c6012c024",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-setreuid-0-0-disable-aslr-security-nul-1c918b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:41969",
       "kind": "edb-entry",

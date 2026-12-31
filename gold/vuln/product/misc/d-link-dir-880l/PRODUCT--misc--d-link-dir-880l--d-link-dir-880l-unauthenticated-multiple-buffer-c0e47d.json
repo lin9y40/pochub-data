@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--d-link-dir-880l--d-link-dir-880l-unauthenticated-multiple-buffer-c0e47d",
-  "content_hash": "592c073846b4d1576995d5f7db0ecf0ecb3fd64d4f8eb7d7cc65480d9b0a1293",
+  "content_hash": "49095fcb8dfaa27e540cf2e6329cbc36514e0a84b7755c0cdfc12e9bb9ad7877",
   "ids": {
     "product": [
       "PRODUCT--misc--d-link-dir-880l--d-link-dir-880l-unauthenticated-multiple-buffer-c0e47d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:38725",
       "kind": "edb-entry",

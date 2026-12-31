@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-insecure-etc-exports-permissions--macos-insecure-etc-exports-permissions-d779ef",
-  "content_hash": "824503d6d3441f5d85c8899ed30d09ae1a04f7594829f8eebe6cf4d49ca971a9",
+  "content_hash": "2dda6873579c30bb89c5448b2073b25db35b66f96c1a2c6d47f06a0f56a4a821",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-insecure-etc-exports-permissions--macos-insecure-etc-exports-permissions-d779ef"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:insecure-etc-exports-permissions",
       "kind": "template",

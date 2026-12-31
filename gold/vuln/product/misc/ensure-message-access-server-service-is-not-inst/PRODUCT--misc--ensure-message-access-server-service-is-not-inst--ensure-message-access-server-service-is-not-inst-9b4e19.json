@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-message-access-server-service-is-not-inst--ensure-message-access-server-service-is-not-inst-9b4e19",
-  "content_hash": "6f1207ebaedd9f1d2e6d2451b3a5f70745e2b408de535ebbd2e63e26a677c063",
+  "content_hash": "281a9304b86532f5db83307460e8162c164604ec9b3a53abcf43d1d54bf65002",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-message-access-server-service-is-not-inst--ensure-message-access-server-service-is-not-inst-9b4e19"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:message-access-server",
       "kind": "template",

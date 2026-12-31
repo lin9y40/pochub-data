@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd--freebsd-8-1-7-3-vm-pmap-local-race-condition-den-677c70",
-  "content_hash": "fb77f3b3dc84120cda4b03e070c365fe725f9ce611b7d6c79415b9f367810da5",
+  "content_hash": "90ecd186ee9987f0b492982c39876294b481b02d2be04675326dd4c03551be46",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd--freebsd-8-1-7-3-vm-pmap-local-race-condition-den-677c70"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:14947",
       "kind": "edb-entry",

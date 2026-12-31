@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--snes9k-9z--snes9k-0-0-9z-socket-port-number-seh-buffer-over-97d066",
-  "content_hash": "1ce86a62ac34f792b32e7810938c747679d49c48e22e07f1d678f4aaa24102f0",
+  "content_hash": "19f7f7144296014bb874bc3f5df89cb21da855f02a15813665026f3d65f31e4f",
   "ids": {
     "product": [
       "PRODUCT--misc--snes9k-9z--snes9k-0-0-9z-socket-port-number-seh-buffer-over-97d066"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45504",
       "kind": "edb-entry",

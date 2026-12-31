@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-kube-scheduler-bind-address-is-set-to-loc--ensure-kube-scheduler-bind-address-is-set-to-loc-5930e7",
-  "content_hash": "79b6fce62532ff34fc412221e216c95b3d0dbcc928ce50e773e985420cff3325",
+  "content_hash": "ee7db24c39c1f01006a1d47e755fa974a653469dbe75575640cbc10ece42d194",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-kube-scheduler-bind-address-is-set-to-loc--ensure-kube-scheduler-bind-address-is-set-to-loc-5930e7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-scheduler-bind-address",
       "kind": "template",

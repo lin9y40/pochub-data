@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--log-connections-disabled-for-postgresql-database--log-connections-disabled-for-postgresql-database-f45d42",
-  "content_hash": "58856b4145f9d11c34c7535511efe1a7c95e125d5fc78edcbd2d59c9879fa24e",
+  "content_hash": "8bbc44bd811ff45cde783b68b658e855f803ffd9f885c64a2c50141c0e553ed6",
   "ids": {
     "product": [
       "PRODUCT--misc--log-connections-disabled-for-postgresql-database--log-connections-disabled-for-postgresql-database-f45d42"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-log-connections-disabled",
       "kind": "template",

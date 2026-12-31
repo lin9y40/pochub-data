@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--memory-requests-not-set-in-deployments--memory-requests-not-set-in-deployments-4f7a91",
-  "content_hash": "19112eb3c5d672d11b220dec2cc705fe30e4b649a6d9339367cdeccbebce88d9",
+  "content_hash": "0de7ab5e84d8ea2cd40c6ef520d50fd7ee55225e0b87a949926f1ad2470f9c8d",
   "ids": {
     "product": [
       "PRODUCT--misc--memory-requests-not-set-in-deployments--memory-requests-not-set-in-deployments-4f7a91"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-memory-requests-not-set",
       "kind": "template",

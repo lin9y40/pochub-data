@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--null-session-allowed--null-session-allowed-95725e",
-  "content_hash": "27e437153de3c826a8050e84192b7bc228b35b7360fb1bae687879a383116025",
+  "content_hash": "afb730f6c0df0c5bde35b0d020b143ace2e7e7bd232b5e0455f23350a9b16895",
   "ids": {
     "product": [
       "PRODUCT--misc--null-session-allowed--null-session-allowed-95725e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:null-session-allowed",
       "kind": "template",

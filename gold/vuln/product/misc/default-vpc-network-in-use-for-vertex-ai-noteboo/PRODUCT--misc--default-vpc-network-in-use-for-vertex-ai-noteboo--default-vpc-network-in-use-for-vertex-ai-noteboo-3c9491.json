@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--default-vpc-network-in-use-for-vertex-ai-noteboo--default-vpc-network-in-use-for-vertex-ai-noteboo-3c9491",
-  "content_hash": "f82fe948a6233de13ab2d2e3e430586f590456b6d89d77d6d4a1e4db0b2c42b9",
+  "content_hash": "fa5d5b59c0fa4d9d1c2d3e77df311fbc316481ca5b72ea906a91c7f01201d23c",
   "ids": {
     "product": [
       "PRODUCT--misc--default-vpc-network-in-use-for-vertex-ai-noteboo--default-vpc-network-in-use-for-vertex-ai-noteboo-3c9491"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vertexai-default-vpc",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mcafee-ciscan--mcafee-ciscan-1-00-hostname-ip-buffer-overflow-c-16b1ce",
-  "content_hash": "1d3f649cdd42d1817b624b1061e26859134b4bd3a7b85cdf56c768cf527b5d15",
+  "content_hash": "50ecc7e1f86d5a837783fb1682bbbf4ee6566c3864882b03e4c75c3af09682b2",
   "ids": {
     "product": [
       "PRODUCT--misc--mcafee-ciscan--mcafee-ciscan-1-00-hostname-ip-buffer-overflow-c-16b1ce"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39776",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gnome-epiphany-web-browser--gnome-epiphany-web-browser-3-28-1-memory-corrupt-81974c",
-  "content_hash": "ef3b2e846479b9dfb3fc0c92ecbf4a2f6bf5deb751a6ec983111c43949b5d29a",
+  "content_hash": "1ef6f0f40c655037263dba1e077104c0bdf1911ce5701fe6a205152820654dbc",
   "ids": {
     "product": [
       "PRODUCT--misc--gnome-epiphany-web-browser--gnome-epiphany-web-browser-3-28-1-memory-corrupt-81974c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45249",
       "kind": "edb-entry",

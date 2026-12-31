@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloud-sql-authorized-networks-not-restricted--cloud-sql-authorized-networks-not-restricted-b52789",
-  "content_hash": "b9b79377c761078b9ce123d432455f6f2a8df78cb361321cf0cd033bb658d9ad",
+  "content_hash": "5f18b84ad6b32b3b10cd1b7d9c7bdfe82f0a7cb6f4f81605e9296a35f1ee1700",
   "ids": {
     "product": [
       "PRODUCT--misc--cloud-sql-authorized-networks-not-restricted--cloud-sql-authorized-networks-not-restricted-b52789"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-org-sql-authorized-networks",
       "kind": "template",

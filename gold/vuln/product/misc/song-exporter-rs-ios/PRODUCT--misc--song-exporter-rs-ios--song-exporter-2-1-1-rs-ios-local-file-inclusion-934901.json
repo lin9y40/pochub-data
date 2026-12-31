@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--song-exporter-rs-ios--song-exporter-2-1-1-rs-ios-local-file-inclusion-934901",
-  "content_hash": "bc1140b7145689e0c547fce48a5f2f242b2ff30d72b14a1f4e2f88f751edc88b",
+  "content_hash": "3206132f40dded5642c938a9ffb4534b7d5cc8fed4b2777db460068499bde0f7",
   "ids": {
     "product": [
       "PRODUCT--misc--song-exporter-rs-ios--song-exporter-2-1-1-rs-ios-local-file-inclusion-934901"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:30476",
       "kind": "edb-entry",

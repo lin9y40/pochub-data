@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-telnet-client-is-not-installed--ensure-telnet-client-is-not-installed-044e70",
-  "content_hash": "cc34ea30971836caf143acf7c373d81a76d2aa5667f731b476adebdd694fd768",
+  "content_hash": "8fd43fb1c0ba57fe136f1ab919797c31070f2753e31ab9b19b5136a4d3cba706",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-telnet-client-is-not-installed--ensure-telnet-client-is-not-installed-044e70"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:telnet-client",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--postgresql-log-connections-parameter--postgresql-log-connections-parameter-disabled-6f1d35",
-  "content_hash": "3492687643c1e5b8061eb4134ffee8f27cc2a2ddc056e14043eddd31069bc748",
+  "content_hash": "68c918d6cdc321d79c7da09ee75d766ac233e265c24b4c111bc700fac9841296",
   "ids": {
     "product": [
       "PRODUCT--misc--postgresql-log-connections-parameter--postgresql-log-connections-parameter-disabled-6f1d35"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:log-connections-disabled",
       "kind": "template",

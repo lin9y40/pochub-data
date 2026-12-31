@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd-openssh-3-5p1--freebsd-openssh-3-5p1-unauthenticated-remote-cod-614422",
-  "content_hash": "9dbe30c5a2b00d706db8115e05bd8bfffb6e3a504d342042417e7788935d362d",
+  "content_hash": "978472ac81d3c4328ee0a30c8aeb6d22886c395d586b5be68771c3831dfdf1be",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd-openssh-3-5p1--freebsd-openssh-3-5p1-unauthenticated-remote-cod-614422"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:17462",
       "kind": "edb-entry",

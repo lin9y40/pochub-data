@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ftpshell-client--ftpshell-client-5-24-create-newfolder-local-buff-6c4d58",
-  "content_hash": "06d02f437f65c0d2fac916b0c4ec7cef3f91c9f36ceb3852f329eabe29f7d5c4",
+  "content_hash": "3f240266fe860b177592039106f0c1145e6c4802896a5f3a84beae8223a3ebf0",
   "ids": {
     "product": [
       "PRODUCT--misc--ftpshell-client--ftpshell-client-5-24-create-newfolder-local-buff-6c4d58"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39417",
       "kind": "edb-entry",

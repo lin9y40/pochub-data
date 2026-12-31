@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--phpmybackuppro--phpmybackuppro-2-2-lang-local-file-inclusion-lfi-32ba8a",
-  "content_hash": "d81d1b90261ca413411fe08e60d6360205ec75960c02c2352cede2a76bf69ffb",
+  "content_hash": "a4dec3c8737208a5fae808f0b0d0bc442165aa232afd5cdf561d0e7554db675c",
   "ids": {
     "product": [
       "PRODUCT--misc--phpmybackuppro--phpmybackuppro-2-2-lang-local-file-inclusion-lfi-32ba8a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:19550",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--managed-instance-group-not-using-load-balancer--managed-instance-group-not-using-load-balancer-17669d",
-  "content_hash": "a769cf7520e4c5eac9367404b6e1aabd6b159b3f073e57d72fefb3c9c0c2c029",
+  "content_hash": "613eab9d8b86eea2d40ed382602f804dc34415a200870f31e9995167c652fec7",
   "ids": {
     "product": [
       "PRODUCT--misc--managed-instance-group-not-using-load-balancer--managed-instance-group-not-using-load-balancer-17669d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-mig-no-load-balancer",
       "kind": "template",

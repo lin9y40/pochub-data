@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudfront-insecure-origin-ssl-protocols--cloudfront-insecure-origin-ssl-protocols-da5031",
-  "content_hash": "7e007aaae3d424994cb4312edf6b65c4a0e67aeceda618d511b8532dd051b468",
+  "content_hash": "673d9b9b035590b8c09077f8e7b32e450ed70a655bbee4923382c6d10013be1e",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudfront-insecure-origin-ssl-protocols--cloudfront-insecure-origin-ssl-protocols-da5031"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudfront-insecure-protocol",
       "kind": "template",

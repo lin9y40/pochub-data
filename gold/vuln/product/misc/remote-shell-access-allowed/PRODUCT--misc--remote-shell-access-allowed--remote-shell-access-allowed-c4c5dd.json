@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--remote-shell-access-allowed--remote-shell-access-allowed-c4c5dd",
-  "content_hash": "73f24fc746b439f80850dab386f3674fec5e8a7792ad42ed19b65e24ef1bc0ff",
+  "content_hash": "87d96fd883b845f840e636538d01355dcb78bafbe84a636f5885e3da3b82b323",
   "ids": {
     "product": [
       "PRODUCT--misc--remote-shell-access-allowed--remote-shell-access-allowed-c4c5dd"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:winrm-remote-shell-access-allowed",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--encryption-for-unattached-disks--encryption-for-unattached-disks-disabled-48a411",
-  "content_hash": "0f7b5a0ff775d24cd0e1c23d9f6754436963490c3a2e6235b8225ba5dff35fea",
+  "content_hash": "4c92942d9c6700e1797a0609eaf5685d1a9f71ffd62cb8512c5f685ea5280bef",
   "ids": {
     "product": [
       "PRODUCT--misc--encryption-for-unattached-disks--encryption-for-unattached-disks-disabled-48a411"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:unattached-disk-encryption-disabled",
       "kind": "template",

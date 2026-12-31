@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel-20--linux-kernel-2-6-18-2-6-18-20-local-privilege-es-0f053b",
-  "content_hash": "10697f5cc344c75a8e1d87f42213cc168f6afdca9343f97a493f8e2216b2d4f4",
+  "content_hash": "8524bc3fb56291a3306f81bbd14d7b112faf5dcff431615cf2831af3ecf9fedd",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel-20--linux-kernel-2-6-18-2-6-18-20-local-privilege-es-0f053b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:10613",
       "kind": "edb-entry",

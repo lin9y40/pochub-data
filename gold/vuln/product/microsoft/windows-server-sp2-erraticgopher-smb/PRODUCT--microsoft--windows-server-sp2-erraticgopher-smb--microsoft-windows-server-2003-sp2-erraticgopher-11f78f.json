@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-server-sp2-erraticgopher-smb--microsoft-windows-server-2003-sp2-erraticgopher-11f78f",
-  "content_hash": "35675bf777926415cad0c7616f75ddbe8c9e62ca7d795a093dbc7489053c77d8",
+  "content_hash": "e70cebfc9d6ac2a85901d3122dc98b26eb396d1fa4e1ba595095eb50573467cf",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-server-sp2-erraticgopher-smb--microsoft-windows-server-2003-sp2-erraticgopher-11f78f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:41929",
       "kind": "edb-entry",

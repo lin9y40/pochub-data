@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-postgresql-log-duration-not-enabled--azure-postgresql-log-duration-not-enabled-c8bff6",
-  "content_hash": "1d6148b9546483d9e7b1e2bfec85e1e3e744f433d4a2effbe48826d595fe3371",
+  "content_hash": "d55d113efae828aae35ccf81a6c5936e41aa4f198d93d7ec66cee403019d258c",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-postgresql-log-duration-not-enabled--azure-postgresql-log-duration-not-enabled-c8bff6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-postgres-log-duration-disabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudtrail-duplicate-log-avoidance--cloudtrail-duplicate-log-avoidance-3cea56",
-  "content_hash": "3c749310034dfaacde5a3ce4151ef3bd98b28389632f377353261920ff8b92ef",
+  "content_hash": "012ce0d6921eedac047270be295977b17906735690750f3b8278a04761426e6e",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudtrail-duplicate-log-avoidance--cloudtrail-duplicate-log-avoidance-3cea56"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudtrail-dup-logs",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unencrypted-file-sharing-enabled--unencrypted-file-sharing-enabled-dff92f",
-  "content_hash": "19cdb1a7d575199a613628446acb4623f7e5515a96ba2e69a5d05e401169ec3a",
+  "content_hash": "2d6d69597e137b4198d28511f1b155b86b635c55bacb20dd4d82ec01262de5c5",
   "ids": {
     "product": [
       "PRODUCT--misc--unencrypted-file-sharing-enabled--unencrypted-file-sharing-enabled-dff92f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:unencrypted-file-sharing-enabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-copy-tags-to-snapshots--rds-copy-tags-to-snapshots-disabled-020eed",
-  "content_hash": "cce79edc22442223acbf0202854a547d5346d877dae2fbc0a2acb4a2232a3e84",
+  "content_hash": "fc5811cf988de673f6ab12f4a4b188d131fd2bba1869607f469e9a6640c28433",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-copy-tags-to-snapshots--rds-copy-tags-to-snapshots-disabled-020eed"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-copy-snap",
       "kind": "template",

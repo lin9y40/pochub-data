@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--insecure-powershell-execution-policy--insecure-powershell-execution-policy-detect-64f2d1",
-  "content_hash": "de45253430987040ce8a17ddae75d6b006e95dde02c5529641318b728d65740a",
+  "content_hash": "793b41d40e6389cf09d4a6ab7e4b1fb2e5c2f0fbcb786fc848ed5245c1bce6d1",
   "ids": {
     "product": [
       "PRODUCT--misc--insecure-powershell-execution-policy--insecure-powershell-execution-policy-detect-64f2d1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:insecure-powershell-execution-policy",
       "kind": "template",

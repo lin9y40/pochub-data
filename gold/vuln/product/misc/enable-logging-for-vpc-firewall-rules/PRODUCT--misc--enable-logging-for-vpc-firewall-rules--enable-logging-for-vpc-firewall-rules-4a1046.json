@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--enable-logging-for-vpc-firewall-rules--enable-logging-for-vpc-firewall-rules-4a1046",
-  "content_hash": "290a6ee6542d378b6db9bcc4ab4ff27e504484a9c7d0eb93979c9acb947a0bce",
+  "content_hash": "b4b002e6b8870256f62fb74b352b56a5eeabf201210fa69290495ceb8074227b",
   "ids": {
     "product": [
       "PRODUCT--misc--enable-logging-for-vpc-firewall-rules--enable-logging-for-vpc-firewall-rules-4a1046"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-firewall-rule-logging-not-enabled",
       "kind": "template",

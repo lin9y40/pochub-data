@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel-x-x--linux-kernel-2-2-x-2-4-x-i-o-system-call-timing-d3cbfe",
-  "content_hash": "e5ed5772aa256af089889bba1dc4eafbe006a362d76ca4d864ae215e61b270c4",
+  "content_hash": "cb1ff6e6e0069cd29cfc656231f245d7ca140db4554a48d14fbe641353f8ad39",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel-x-x--linux-kernel-2-2-x-2-4-x-i-o-system-call-timing-d3cbfe"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:22458",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--trace-flag-3625-enabled-in-sql-server-database-i--trace-flag-3625-enabled-in-sql-server-database-i-c6de13",
-  "content_hash": "ab2605d590df1d5c847499c87beb4f519dfcf99584918f54f215c5db67156759",
+  "content_hash": "3e3bc77045a5296323af0385c4acdb1990e8d25f00b4c465ba86767af1f9bb93",
   "ids": {
     "product": [
       "PRODUCT--misc--trace-flag-3625-enabled-in-sql-server-database-i--trace-flag-3625-enabled-in-sql-server-database-i-c6de13"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-trace-3625-enabled",
       "kind": "template",

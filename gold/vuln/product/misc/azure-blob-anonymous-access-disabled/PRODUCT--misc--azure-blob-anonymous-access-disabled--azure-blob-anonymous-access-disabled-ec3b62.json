@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-blob-anonymous-access-disabled--azure-blob-anonymous-access-disabled-ec3b62",
-  "content_hash": "0291cc4e51ac83121890333b816bceb83678ccde4328a787f4d8bec6f4e17d58",
+  "content_hash": "1dc7dbe11806791c078cbaf3d0116d84221cd75a863b7e96bd65ac1ba9f741d5",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-blob-anonymous-access-disabled--azure-blob-anonymous-access-disabled-ec3b62"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-blob-anonymous-access-disabled",
       "kind": "template",

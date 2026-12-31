@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--f-secure-internet-gatekeeper--f-secure-internet-gatekeeper-5-40-heap-buffer-ov-4fd01c",
-  "content_hash": "d29538c39e53d37b3bb08e7fa8380e15cda144f888991d766f5f84ca9c7d1449",
+  "content_hash": "bdec583157b5156d8ba05b7c19c1ef0c880db54e0e74bb06fdba239203c0fae4",
   "ids": {
     "product": [
       "PRODUCT--misc--f-secure-internet-gatekeeper--f-secure-internet-gatekeeper-5-40-heap-buffer-ov-4fd01c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47996",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-insecure-etc-fstab-permissions--macos-insecure-etc-fstab-permissions-c7ccc5",
-  "content_hash": "bec659007ce8f0c549c85c5bdd42125acbc32626605585b2a0bf38eb424d9452",
+  "content_hash": "7eb6dd7e624bf1b00f12970a19cb38dbfae2475bc1414c015a385fa0a59dcb0b",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-insecure-etc-fstab-permissions--macos-insecure-etc-fstab-permissions-c7ccc5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:insecure-etc-fstab-permissions",
       "kind": "template",

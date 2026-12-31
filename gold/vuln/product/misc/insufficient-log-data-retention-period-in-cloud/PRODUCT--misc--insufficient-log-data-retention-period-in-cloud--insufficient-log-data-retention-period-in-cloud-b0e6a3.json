@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--insufficient-log-data-retention-period-in-cloud--insufficient-log-data-retention-period-in-cloud-b0e6a3",
-  "content_hash": "7a8ee9eef6e47de593298468af7714857a3b059103dd7d2b97c13157eb143ae7",
+  "content_hash": "1ef4871a4d84fc3c99ee6718ac7b91aaeb9483cd9770e11b418edc5040be3878",
   "ids": {
     "product": [
       "PRODUCT--misc--insufficient-log-data-retention-period-in-cloud--insufficient-log-data-retention-period-in-cloud-b0e6a3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-log-retention-period-insufficient",
       "kind": "template",

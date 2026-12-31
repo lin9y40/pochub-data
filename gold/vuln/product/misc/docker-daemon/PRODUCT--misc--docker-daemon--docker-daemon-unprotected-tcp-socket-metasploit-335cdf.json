@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--docker-daemon--docker-daemon-unprotected-tcp-socket-metasploit-335cdf",
-  "content_hash": "27b5237baf1299ff37b7aea1bc0fe95c4500e76e2b9297a508853e081fed1813",
+  "content_hash": "c7d663ebcc77fc1c28bfbb508d951f0f0334897f9556f03a815188f41b9f80e3",
   "ids": {
     "product": [
       "PRODUCT--misc--docker-daemon--docker-daemon-unprotected-tcp-socket-metasploit-335cdf"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:42650",
       "kind": "edb-entry",

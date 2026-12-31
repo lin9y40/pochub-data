@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--beehive-voice-servlet-prepareaudiotoplay--oracle-beehive-2-voice-servlet-prepareaudiotopla-348289",
-  "content_hash": "883bbb53acec45f1d7efb38a36dbc5af1e1aab3604153e382542a599fb1a4043",
+  "content_hash": "62872cf832b9068f3bac27556d7b771153dde90f174dcd9098bb127c55fa74be",
   "ids": {
     "product": [
       "PRODUCT--oracle--beehive-voice-servlet-prepareaudiotoplay--oracle-beehive-2-voice-servlet-prepareaudiotopla-348289"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/windows/http/oracle_beehive_prepareaudiotoplay",
       "kind": "module",

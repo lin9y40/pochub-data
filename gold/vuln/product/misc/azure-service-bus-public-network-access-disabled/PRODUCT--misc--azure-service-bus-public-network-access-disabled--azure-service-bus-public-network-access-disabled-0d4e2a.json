@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-service-bus-public-network-access-disabled--azure-service-bus-public-network-access-disabled-0d4e2a",
-  "content_hash": "6a77b2307473b8d6fd0c8a9d3389ee9ca375457372a992717e7c388f924f8673",
+  "content_hash": "55f58fcce3cab6f5a83b1fe7b0e5983cd34bb079bf427e6e96c0e34b43331fd4",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-service-bus-public-network-access-disabled--azure-service-bus-public-network-access-disabled-0d4e2a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-servicebus-public-access-disabled",
       "kind": "template",

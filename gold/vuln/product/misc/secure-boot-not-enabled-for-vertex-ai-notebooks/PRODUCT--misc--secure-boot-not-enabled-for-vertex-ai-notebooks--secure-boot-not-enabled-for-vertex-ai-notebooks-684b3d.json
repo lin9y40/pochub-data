@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--secure-boot-not-enabled-for-vertex-ai-notebooks--secure-boot-not-enabled-for-vertex-ai-notebooks-684b3d",
-  "content_hash": "7e11a0207ec2228fe6057cf602fefae7f4c36b2acf3dfc5fe7e47b80fb709439",
+  "content_hash": "4e2430d146f9d2d3f6bdb16416aead53e9c021b297a14cc54af1efd2140b644a",
   "ids": {
     "product": [
       "PRODUCT--misc--secure-boot-not-enabled-for-vertex-ai-notebooks--secure-boot-not-enabled-for-vertex-ai-notebooks-684b3d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vertexai-secure-boot",
       "kind": "template",

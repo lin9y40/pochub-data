@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-stager-reads-second-stage-from-stdin-n-735899",
-  "content_hash": "8b21c3d9dd9429b5e4f42fb9f04392e92df1ffa1cd43ddb899fa804f3c1be242",
+  "content_hash": "2d581ac8f248518c90adc65fd1b74fb5d2802529a908c098534b348c3e1d440c",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-stager-reads-second-stage-from-stdin-n-735899"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43719",
       "kind": "edb-entry",

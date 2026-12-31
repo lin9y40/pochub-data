@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--hashicorp-consul--hashicorp-consul-remote-command-execution-via-re-4b22c1",
-  "content_hash": "42dddf00c45378cd5800996f43c44a7fc04b76f088fd13c3cc7a70e5d29bbb72",
+  "content_hash": "1090933d2fb60ec5349591143073a912a4dbad7304bc3328950df49914cd5f3f",
   "ids": {
     "product": [
       "PRODUCT--misc--hashicorp-consul--hashicorp-consul-remote-command-execution-via-re-4b22c1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46073",
       "kind": "edb-entry",

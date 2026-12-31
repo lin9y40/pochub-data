@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-execute-at-shared-memory-key-0xdeadbee-f091ee",
-  "content_hash": "853af7e57dc315b0e344adeb4d0a1d5f7e089227db7d178c442b2454c268a736",
+  "content_hash": "9746de2f8412888879d029477db2e9b189e3cf359e3ddd4822aaf4409c581963",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-execute-at-shared-memory-key-0xdeadbee-f091ee"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13432",
       "kind": "edb-entry",

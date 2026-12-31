@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--wordpress--download-manager-download-manager-unauthenticate--wordpress-download-manager-download-manager-unau-25c4fb",
-  "content_hash": "1fceb5933389bbdc08e26e2f901633688d6b11c6b8fbc7006f8b8f465a51d9a6",
+  "content_hash": "42d24185eb915cdfd8c8c22b1b925d7e4dca97525658c060a4a972b46f999f36",
   "ids": {
     "product": [
       "PRODUCT--wordpress--download-manager-download-manager-unauthenticate--wordpress-download-manager-download-manager-unau-25c4fb"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/unix/webapp/wp_downloadmanager_upload",
       "kind": "module",

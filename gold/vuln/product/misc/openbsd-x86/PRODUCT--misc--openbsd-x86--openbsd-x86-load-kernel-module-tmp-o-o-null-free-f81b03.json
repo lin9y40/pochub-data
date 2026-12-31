@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--openbsd-x86--openbsd-x86-load-kernel-module-tmp-o-o-null-free-f81b03",
-  "content_hash": "022c432c7d6067814fd7e515ea9de467e5f46be97f2728dc2c2a5a4631e5ad57",
+  "content_hash": "aebe3410342d6ddcd9096b04f4b9701a81e2761daf306af54b4ad027b6cf0c80",
   "ids": {
     "product": [
       "PRODUCT--misc--openbsd-x86--openbsd-x86-load-kernel-module-tmp-o-o-null-free-f81b03"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43633",
       "kind": "edb-entry",

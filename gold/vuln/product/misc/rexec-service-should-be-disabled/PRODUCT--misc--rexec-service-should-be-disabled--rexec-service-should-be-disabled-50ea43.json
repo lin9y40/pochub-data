@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rexec-service-should-be-disabled--rexec-service-should-be-disabled-50ea43",
-  "content_hash": "7fc260033d5a5ed913483c52c83768a85093a7e7aa0bcea06e7408321ca9dfaf",
+  "content_hash": "0f925393c47e35ee7f796ee5049499f80227de96d50e8cfb6040a59465ce75d7",
   "ids": {
     "product": [
       "PRODUCT--misc--rexec-service-should-be-disabled--rexec-service-should-be-disabled-50ea43"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:linux-rexec-service",
       "kind": "template",

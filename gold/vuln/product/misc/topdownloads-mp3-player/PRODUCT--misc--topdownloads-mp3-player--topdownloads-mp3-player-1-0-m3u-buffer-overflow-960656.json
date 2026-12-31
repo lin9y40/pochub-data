@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--topdownloads-mp3-player--topdownloads-mp3-player-1-0-m3u-buffer-overflow-960656",
-  "content_hash": "50d28175f994e7e54b6864a740ba4ca00fa403c6c6a725e7ec566ca7b14394dd",
+  "content_hash": "1af3a7ac5d4a2c36ddbad379281b6d8048d2af85c76e5487a4561fa9d2829f0f",
   "ids": {
     "product": [
       "PRODUCT--misc--topdownloads-mp3-player--topdownloads-mp3-player-1-0-m3u-buffer-overflow-960656"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:11652",
       "kind": "edb-entry",

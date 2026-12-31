@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--radasm--radasm-2-2-1-6-rap-local-buffer-overflow-crash-p-a5b9d5",
-  "content_hash": "6ad7f2a28f6d2fcd3b91db4c3629f355b7142937f9fc9a7ebcce3a6f69c28eb9",
+  "content_hash": "1adfdc5ef6e60dd0bd4343659d51992ee2b3e2fa2d61a4ca3987887e2771882e",
   "ids": {
     "product": [
       "PRODUCT--misc--radasm--radasm-2-2-1-6-rap-local-buffer-overflow-crash-p-a5b9d5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:11392",
       "kind": "edb-entry",

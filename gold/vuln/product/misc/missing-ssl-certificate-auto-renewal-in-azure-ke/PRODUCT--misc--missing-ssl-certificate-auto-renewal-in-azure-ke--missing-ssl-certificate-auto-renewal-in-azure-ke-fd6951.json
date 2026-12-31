@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--missing-ssl-certificate-auto-renewal-in-azure-ke--missing-ssl-certificate-auto-renewal-in-azure-ke-fd6951",
-  "content_hash": "5cbc52b7abc933bd63964832fd31de71f099f2367f3d803aa3f44abee9163d05",
+  "content_hash": "0e253f5ad6035233365274d8070f9fea966c87c3f8f2aa2476399de23ec2dc02",
   "ids": {
     "product": [
       "PRODUCT--misc--missing-ssl-certificate-auto-renewal-in-azure-ke--missing-ssl-certificate-auto-renewal-in-azure-ke-fd6951"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-keyvault-ssl-autorenewal-missing",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-cosmos-db-default-network-access-unrestric--azure-cosmos-db-default-network-access-unrestric-1c9fb5",
-  "content_hash": "5a5e70e66298537cc272283b36d97a405022fbd282df4819df8421c06d41a621",
+  "content_hash": "1117bd7a6377b01bbb4702e1dbf7a9b7ed5657f0040e483b3c0ac33d1e4b8f35",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-cosmos-db-default-network-access-unrestric--azure-cosmos-db-default-network-access-unrestric-1c9fb5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-cosmosdb-default-network-access-unrestricted",
       "kind": "template",

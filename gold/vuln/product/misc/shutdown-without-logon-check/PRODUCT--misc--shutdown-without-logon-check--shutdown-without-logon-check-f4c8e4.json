@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--shutdown-without-logon-check--shutdown-without-logon-check-f4c8e4",
-  "content_hash": "25d62794773c64163ba0091df2e292924bf1f982144c3d5ee4abc7cb9fd385a5",
+  "content_hash": "8b7bc4cbb4d45535479a59b062304ebfe065fd153552b2aa38404ec40c66a67b",
   "ids": {
     "product": [
       "PRODUCT--misc--shutdown-without-logon-check--shutdown-without-logon-check-f4c8e4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -58,7 +58,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:shutdown-without-logon",
       "kind": "template",

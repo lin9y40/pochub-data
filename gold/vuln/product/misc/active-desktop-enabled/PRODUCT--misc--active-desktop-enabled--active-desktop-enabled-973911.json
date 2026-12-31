@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--active-desktop-enabled--active-desktop-enabled-973911",
-  "content_hash": "b3ff43e0dc11baddd186e3d55cd4061784adb7a0870dc5c7987f01f0052f08a1",
+  "content_hash": "3f604f0426ca723c65c57081e3fea80a9e1843ee6842e7fe04b4f6c0100f0675",
   "ids": {
     "product": [
       "PRODUCT--misc--active-desktop-enabled--active-desktop-enabled-973911"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:windows-active-desktop-enabled",
       "kind": "template",

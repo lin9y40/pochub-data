@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-edit-etc-sudoers-all-all-all-nopasswd-540313",
-  "content_hash": "9663c21f283e46a43e109aec7fe91339ac237d8d2a62ea63b72772a1a9395363",
+  "content_hash": "7b608f54df69eb0903ba675c7cc18bb2a2a3be2c30745cd0b4780972ca84b618",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-edit-etc-sudoers-all-all-all-nopasswd-540313"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13331",
       "kind": "edb-entry",

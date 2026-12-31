@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--expect-usr-bin-expect--expect-5-28-1-5-31-8-usr-bin-expect-local-buffer-3c7c22",
-  "content_hash": "738b30c44626069bf04a682c5d2cf3ea9adc4d53ad25d101f6902149c0482d81",
+  "content_hash": "756a679d5fa33215e00c26422c251de30dbee8f85a6162e49df700f1ba56a512",
   "ids": {
     "product": [
       "PRODUCT--misc--expect-usr-bin-expect--expect-5-28-1-5-31-8-usr-bin-expect-local-buffer-3c7c22"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:218",
       "kind": "edb-entry",

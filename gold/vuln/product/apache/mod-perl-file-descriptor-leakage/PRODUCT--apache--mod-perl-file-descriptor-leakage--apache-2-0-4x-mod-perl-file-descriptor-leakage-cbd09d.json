@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--mod-perl-file-descriptor-leakage--apache-2-0-4x-mod-perl-file-descriptor-leakage-cbd09d",
-  "content_hash": "0c10cda4e17f26f981da37ec748400d85a676df987bee91b41978c094163602a",
+  "content_hash": "3128d7500eddf809f4f5db712b8f43197c738db1d998c290170412e2c5f2386b",
   "ids": {
     "product": [
       "PRODUCT--apache--mod-perl-file-descriptor-leakage--apache-2-0-4x-mod-perl-file-descriptor-leakage-cbd09d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23581",
       "kind": "edb-entry",

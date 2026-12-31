@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-filevault-disabled--macos-filevault-disabled-5a736d",
-  "content_hash": "4e01b5938a0dad50e96554c3b1df56f8d5e0f22aef6536958c400896ff5e08bc",
+  "content_hash": "82101e8aab14d1ee4c941008f0563ee62eb655f28d563b179ccd9b26948acda7",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-filevault-disabled--macos-filevault-disabled-5a736d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:filevault-disabled",
       "kind": "template",

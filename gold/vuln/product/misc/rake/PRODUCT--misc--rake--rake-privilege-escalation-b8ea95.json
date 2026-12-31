@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rake--rake-privilege-escalation-b8ea95",
-  "content_hash": "139bc9f9d9d2ce6d0e1010610496fd15a4354bee2d3ec703ad42cc9d899a2e31",
+  "content_hash": "84e2eb7b93125ae5f5b7ba4c18305b4fdf6cf24c5b718cb43633a2896e4aee3d",
   "ids": {
     "product": [
       "PRODUCT--misc--rake--rake-privilege-escalation-b8ea95"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-rake",
       "kind": "template",

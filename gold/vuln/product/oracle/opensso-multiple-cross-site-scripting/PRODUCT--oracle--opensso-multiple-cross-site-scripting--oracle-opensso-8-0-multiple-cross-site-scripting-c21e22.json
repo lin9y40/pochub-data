@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--opensso-multiple-cross-site-scripting--oracle-opensso-8-0-multiple-cross-site-scripting-c21e22",
-  "content_hash": "ce3343d6d5303239d9dc172ed9771b2f6e578487c6c43077cba8df3b2ccc8005",
+  "content_hash": "d5251fa2209fd3bcf3a1f00f78e82750f8bac08372263dae5f6ea1a855a2ce03",
   "ids": {
     "product": [
       "PRODUCT--oracle--opensso-multiple-cross-site-scripting--oracle-opensso-8-0-multiple-cross-site-scripting-c21e22"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23004",
       "kind": "edb-entry",

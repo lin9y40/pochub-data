@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--redis-4-x-5-x--redis-4-x-5-x-unauthenticated-remote-code-execut-53f6b0",
-  "content_hash": "ad28143a9a194367cebc6adfd7460117f23b87dd41dc333153869e123314b3a1",
+  "content_hash": "c4554c52df39bc27ebe8c4a0965fc0cd731c05b10571e568786212eba3066c6b",
   "ids": {
     "product": [
       "PRODUCT--misc--redis-4-x-5-x--redis-4-x-5-x-unauthenticated-remote-code-execut-53f6b0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47195",
       "kind": "edb-entry",

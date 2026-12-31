@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--irix--irix-bind-tcp-shell-bin-sh-shellcode-360-bytes-4402fa",
-  "content_hash": "737325f0c11fc83f2d511e81dfd6124b0c912f7f6a93fa4d1840f663a6f45101",
+  "content_hash": "d14af79045c2b982358687da899153db3596f77113e76ff2262512b1ac404e1e",
   "ids": {
     "product": [
       "PRODUCT--misc--irix--irix-bind-tcp-shell-bin-sh-shellcode-360-bytes-4402fa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43510",
       "kind": "edb-entry",

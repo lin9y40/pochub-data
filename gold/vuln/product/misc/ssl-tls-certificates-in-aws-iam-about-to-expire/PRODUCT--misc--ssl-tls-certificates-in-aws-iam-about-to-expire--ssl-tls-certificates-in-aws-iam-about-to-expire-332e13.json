@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ssl-tls-certificates-in-aws-iam-about-to-expire--ssl-tls-certificates-in-aws-iam-about-to-expire-332e13",
-  "content_hash": "1e23828d78b8c1c232d8cd1eafd737c7f87f5868aead3feb9c984f0d9f154903",
+  "content_hash": "44211f5888eeac14cb2bbb26d69c27d3019d058124260bac926d763f71498a18",
   "ids": {
     "product": [
       "PRODUCT--misc--ssl-tls-certificates-in-aws-iam-about-to-expire--ssl-tls-certificates-in-aws-iam-about-to-expire-332e13"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ssl-cert-renewal",
       "kind": "template",

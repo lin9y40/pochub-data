@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--filecopa-ftp-server--filecopa-ftp-server-7-01-remote-buffer-overflow-4e4f8f",
-  "content_hash": "6cbdca7bbae6693be150185c3f1ffe6a3463e332dfe4d138a5a6e1b43a4adf7c",
+  "content_hash": "c32bf309560bbefc5ab8e224bfbd87413c3a8b7cfe7bf4d0a6b4900b0c9be06c",
   "ids": {
     "product": [
       "PRODUCT--misc--filecopa-ftp-server--filecopa-ftp-server-7-01-remote-buffer-overflow-4e4f8f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:38626",
       "kind": "edb-entry",

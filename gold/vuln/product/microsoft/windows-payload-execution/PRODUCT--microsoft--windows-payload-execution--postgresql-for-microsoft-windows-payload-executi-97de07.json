@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-payload-execution--postgresql-for-microsoft-windows-payload-executi-97de07",
-  "content_hash": "bd6026ca645c58aca90f68d3592c54e65d7590eb612d8dfefa4f352be7ce3a1d",
+  "content_hash": "f2e169cf7485d478a899bab47be9a77ec24cc75ea3204dce4d7f0dc2fbb31b77",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-payload-execution--postgresql-for-microsoft-windows-payload-executi-97de07"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/windows/postgres/postgres_payload",
       "kind": "module",

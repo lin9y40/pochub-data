@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--windows-update-service-disabled--windows-update-service-disabled-118b37",
-  "content_hash": "6451c1a02bbad5969cb5a679fb287b7aa5bae991e43711fd56b081b22524add9",
+  "content_hash": "941ebe30c27ea32d24b6dc9c0428038a0d6f3c3bf8fcbbc69a2ff4b5d8d515f9",
   "ids": {
     "product": [
       "PRODUCT--misc--windows-update-service-disabled--windows-update-service-disabled-118b37"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:windows-update-service-disabled",
       "kind": "template",

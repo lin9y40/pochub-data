@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--local-glibc-shared-library-so--local-glibc-shared-library-so-2-11-1-code-execut-0c8e59",
-  "content_hash": "11355fbe44c85e485a30e35e5875b74dd21b4c8d78ff3d00dc9b13b232164a75",
+  "content_hash": "4cd32a6f16e3c294d5896b670d9705d357628f9af424a17c067b935f05f5f8f1",
   "ids": {
     "product": [
       "PRODUCT--misc--local-glibc-shared-library-so--local-glibc-shared-library-so-2-11-1-code-execut-0c8e59"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:12103",
       "kind": "edb-entry",

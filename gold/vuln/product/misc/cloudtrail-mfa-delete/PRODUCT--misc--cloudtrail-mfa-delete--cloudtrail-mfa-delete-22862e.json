@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudtrail-mfa-delete--cloudtrail-mfa-delete-22862e",
-  "content_hash": "a812a1bfe81bfbd8152e51590792018ff66136a9b5a569b97a4c1089ca5250c2",
+  "content_hash": "cdb7560b13898e93908fcc5d11c23531a8eed2524c4416b82f53dd9e2bbec3f2",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudtrail-mfa-delete--cloudtrail-mfa-delete-22862e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudtrail-mfa-delete",
       "kind": "template",

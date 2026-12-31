@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-reverse-127-1-1-1-3879-tcp-shell-bin-s-f08b9e",
-  "content_hash": "e310c68c6521cfbbc78b5f5839880ee229469d8d6baa58fec9659a26629acfe3",
+  "content_hash": "f1e54287c253e77b3369ed698a59c22575863a5b7d3c51e2cf54ece408611114",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-reverse-127-1-1-1-3879-tcp-shell-bin-s-f08b9e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13436",
       "kind": "edb-entry",

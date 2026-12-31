@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--samba--samba-3-5-11-3-6-3-remote-code-execution-rce-63ce0f",
-  "content_hash": "6c55284e0335ecd5467eae95d98714f5ef8e13654d914d966768463f66215a96",
+  "content_hash": "1b5a41fad23d71862ad8d9c5a08fd21f4d2f7e2e8888b90fb53cb3f6115b2e53",
   "ids": {
     "product": [
       "PRODUCT--misc--samba--samba-3-5-11-3-6-3-remote-code-execution-rce-63ce0f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:37834",
       "kind": "edb-entry",

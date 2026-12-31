@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-budget-alerts-not-configured--azure-budget-alerts-not-configured-b06f28",
-  "content_hash": "802ff9b3185eb2ad491e2abe6c378f1101ab9253c3e575c47eee4d010a0a0cec",
+  "content_hash": "b032e8cfb97354d13d9f314ad415cfe6662fc816a33a9f0edf0b228bdc77b81f",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-budget-alerts-not-configured--azure-budget-alerts-not-configured-b06f28"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-budget-alerts-missing",
       "kind": "template",

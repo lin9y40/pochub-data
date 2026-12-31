@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cluster-support-for-network-policies--cluster-support-for-network-policies-missing-42ad0a",
-  "content_hash": "9464ac5e5e00bf270ce868f142484432d6e1f1937c6c5d220e6f0afa0dcb846b",
+  "content_hash": "6c2ef9d885d96e31c1b38dff3d8900e9402190e973ff06ef90c7a192c2d0f343",
   "ids": {
     "product": [
       "PRODUCT--misc--cluster-support-for-network-policies--cluster-support-for-network-policies-missing-42ad0a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ack-cluster-network-policies-missing",
       "kind": "template",

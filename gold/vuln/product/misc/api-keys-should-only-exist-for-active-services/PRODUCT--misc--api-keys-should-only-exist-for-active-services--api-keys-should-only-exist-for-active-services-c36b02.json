@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--api-keys-should-only-exist-for-active-services--api-keys-should-only-exist-for-active-services-c36b02",
-  "content_hash": "e625908491d022804e3ddf6a46deb4a6bfc7c529d5cc717d530822d55df73f07",
+  "content_hash": "b0204770f0fa8a68cfb8ab5f8a44e9d8895aeaede0ea495a180006b0fa7c8513",
   "ids": {
     "product": [
       "PRODUCT--misc--api-keys-should-only-exist-for-active-services--api-keys-should-only-exist-for-active-services-c36b02"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-api-keys-inactive-services",
       "kind": "template",

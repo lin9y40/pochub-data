@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-clusters-without-private-nodes-enabled--gke-clusters-without-private-nodes-enabled-f69e87",
-  "content_hash": "326bd46fd246ab028732d097cd755e7b4d4b9a3c68f0a916dea50960c3bb890f",
+  "content_hash": "e67623ad9412c5dea8fe453904ce99c806cd0c9a8cbc23527f33b58a74eb744f",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-clusters-without-private-nodes-enabled--gke-clusters-without-private-nodes-enabled-f69e87"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-private-nodes-disabled",
       "kind": "template",

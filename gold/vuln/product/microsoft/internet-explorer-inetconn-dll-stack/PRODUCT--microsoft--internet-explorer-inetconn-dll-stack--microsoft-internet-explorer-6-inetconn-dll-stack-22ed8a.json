@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--internet-explorer-inetconn-dll-stack--microsoft-internet-explorer-6-inetconn-dll-stack-22ed8a",
-  "content_hash": "afe25bc20dc436b6dc1a8e337751bf7f98cedb9dfa8c98d8e46d0e5040fdf99a",
+  "content_hash": "9e41ac7b22931ee8e30819e28ec9c4b32d737bf60def373df37c526cc6da268e",
   "ids": {
     "product": [
       "PRODUCT--microsoft--internet-explorer-inetconn-dll-stack--microsoft-internet-explorer-6-inetconn-dll-stack-22ed8a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:1856",
       "kind": "edb-entry",

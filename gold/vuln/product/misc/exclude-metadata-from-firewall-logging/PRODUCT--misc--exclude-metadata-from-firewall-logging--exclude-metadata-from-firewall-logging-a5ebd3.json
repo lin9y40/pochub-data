@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--exclude-metadata-from-firewall-logging--exclude-metadata-from-firewall-logging-a5ebd3",
-  "content_hash": "655b2d9a4ac8f886ab1cf2a737dd2d4c21a91184372fafda844d8470ad2eb400",
+  "content_hash": "57f98319b187be8ade3d76fe1247605429263a453c27139f85c4241659376124",
   "ids": {
     "product": [
       "PRODUCT--misc--exclude-metadata-from-firewall-logging--exclude-metadata-from-firewall-logging-a5ebd3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-exclude-metadata-from-firewall-logging",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-default-network-access-not-restric--azure-storage-default-network-access-not-restric-07e326",
-  "content_hash": "35a92d839a8d41aac0b6db6c1da8771f9509f6787ac6db375c620670c477b535",
+  "content_hash": "0cc2821360c4a9fdda15f5a5a03cf3c53d1e703cf5d119374a38fe46123581bc",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-default-network-access-not-restric--azure-storage-default-network-access-not-restric-07e326"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-network-unrestricted",
       "kind": "template",

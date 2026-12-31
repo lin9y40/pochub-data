@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--winagents-tftp-server--winagents-tftp-server-3-0-remote-buffer-overrun-5f3749",
-  "content_hash": "620af5d685c86568d177177b3bdfc355a8d3a8ba7d86ba25a52699d3b311605c",
+  "content_hash": "0971a8c326710c1b234a4d4a0aad2d74df78bb77d6deca2a8fef19650ee05374",
   "ids": {
     "product": [
       "PRODUCT--misc--winagents-tftp-server--winagents-tftp-server-3-0-remote-buffer-overrun-5f3749"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:24195",
       "kind": "edb-entry",

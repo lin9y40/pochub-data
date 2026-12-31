@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-clusters-not-using-container-optimized-os--gke-clusters-not-using-container-optimized-os-ca23ee",
-  "content_hash": "b8ca432cc64f50e69d1557bb10db642b5b055f2275bbe41241f4e36b68d79e14",
+  "content_hash": "772c328b4842886d9e3611aa7b3b8c36db1b894ec33a414dff924a57bddc51c2",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-clusters-not-using-container-optimized-os--gke-clusters-not-using-container-optimized-os-ca23ee"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-cos-containerd-disabled",
       "kind": "template",

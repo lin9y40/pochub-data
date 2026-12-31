@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--escputil-2--escputil-1-15-2-2-printer-name-local-buffer-over-bbcced",
-  "content_hash": "b9f2b4b83d9a52c3f381d1ec32ada1afa0d53be96ba8a9685b0f38ec59cb9989",
+  "content_hash": "5d2f4e2a54bbdad25bdd40af9364a1597eb97961d14a95c6e5daa7c36d5699c0",
   "ids": {
     "product": [
       "PRODUCT--misc--escputil-2--escputil-1-15-2-2-printer-name-local-buffer-over-bbcced"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:22190",
       "kind": "edb-entry",

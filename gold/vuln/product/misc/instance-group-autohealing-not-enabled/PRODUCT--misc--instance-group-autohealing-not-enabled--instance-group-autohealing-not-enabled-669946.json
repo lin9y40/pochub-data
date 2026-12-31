@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--instance-group-autohealing-not-enabled--instance-group-autohealing-not-enabled-669946",
-  "content_hash": "67fdb87d27d04a36053cd14b4efc236b5ba0c0fa5f152f5a1025fa5cca170eb0",
+  "content_hash": "bfa577187b578695c89c0d60484e5cbaed8f207a369067cf775aa6b25952ea62",
   "ids": {
     "product": [
       "PRODUCT--misc--instance-group-autohealing-not-enabled--instance-group-autohealing-not-enabled-669946"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-instance-group-autohealing-disabled",
       "kind": "template",

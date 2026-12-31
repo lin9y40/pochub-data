@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--filestore-instance-client-access-not-restricted--filestore-instance-client-access-not-restricted-77ce7e",
-  "content_hash": "b67caedd1ce981de8f7b3bf8b376b42bb59fc7bb9e78b5777bbc1e8ceb17c819",
+  "content_hash": "2052e89225ec4275bfa4bde4674510b3bc317efe31c510e009cddc3bcb6dcb28",
   "ids": {
     "product": [
       "PRODUCT--misc--filestore-instance-client-access-not-restricted--filestore-instance-client-access-not-restricted-77ce7e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-filestore-unrestricted-access",
       "kind": "template",

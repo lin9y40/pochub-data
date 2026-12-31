@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--download-of-unsigned-activex-controls-allowed--download-of-unsigned-activex-controls-allowed-7c1825",
-  "content_hash": "da1e89730bef1911cf3aee116e9a003663591c99ca5f9987a88c0f670d0d7e1c",
+  "content_hash": "49c980b21de721f5c37ba82826078baa822d8e6aceb6de2cb502eb78cda0636d",
   "ids": {
     "product": [
       "PRODUCT--misc--download-of-unsigned-activex-controls-allowed--download-of-unsigned-activex-controls-allowed-7c1825"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:download-unsigned-activex-allowed",
       "kind": "template",

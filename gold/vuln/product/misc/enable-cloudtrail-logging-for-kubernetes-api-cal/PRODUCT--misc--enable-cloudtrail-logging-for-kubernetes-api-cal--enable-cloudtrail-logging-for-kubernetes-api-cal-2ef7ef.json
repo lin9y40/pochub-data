@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--enable-cloudtrail-logging-for-kubernetes-api-cal--enable-cloudtrail-logging-for-kubernetes-api-cal-2ef7ef",
-  "content_hash": "70012e13f3cfd2d35a1001c88b050f682cd143c2d41a60650f32d8f2d7e43bed",
+  "content_hash": "c7a48be2c1ba8c6575f26f5abd7c6a8a4a371fbe9dd67708c63ca04c3758c033",
   "ids": {
     "product": [
       "PRODUCT--misc--enable-cloudtrail-logging-for-kubernetes-api-cal--enable-cloudtrail-logging-for-kubernetes-api-cal-2ef7ef"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:eks-logging-kubes-api-calls",
       "kind": "template",

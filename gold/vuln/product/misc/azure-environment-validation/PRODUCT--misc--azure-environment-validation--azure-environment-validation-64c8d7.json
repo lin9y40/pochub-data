@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-environment-validation--azure-environment-validation-64c8d7",
-  "content_hash": "b9317bf1b3a78173bcf0b12e1041d8c24ca48866f53de20b39e84b0f916a91bc",
+  "content_hash": "4039e5a5adbb981e65123a3c4b5708ebf4e380766f86e255284729260db56815",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-environment-validation--azure-environment-validation-64c8d7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-env",
       "kind": "template",

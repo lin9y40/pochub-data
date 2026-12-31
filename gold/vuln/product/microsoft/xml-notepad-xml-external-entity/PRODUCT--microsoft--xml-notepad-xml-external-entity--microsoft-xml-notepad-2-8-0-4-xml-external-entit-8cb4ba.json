@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--xml-notepad-xml-external-entity--microsoft-xml-notepad-2-8-0-4-xml-external-entit-8cb4ba",
-  "content_hash": "dec9d52dd6b331a588f84d87634e2f9b61debf6373dbe1e607f2403bd4db7d65",
+  "content_hash": "1189b19f5ab0509dc6c8d94b9ac273a7abc52777860479a90565087c60601fa6",
   "ids": {
     "product": [
       "PRODUCT--microsoft--xml-notepad-xml-external-entity--microsoft-xml-notepad-2-8-0-4-xml-external-entit-8cb4ba"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47606",
       "kind": "edb-entry",

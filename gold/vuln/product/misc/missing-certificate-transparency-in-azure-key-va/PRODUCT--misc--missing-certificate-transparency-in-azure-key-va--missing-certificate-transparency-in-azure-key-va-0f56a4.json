@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--missing-certificate-transparency-in-azure-key-va--missing-certificate-transparency-in-azure-key-va-0f56a4",
-  "content_hash": "caef29f1ddf6f97d1e34ed3c2d6fc279cf564fcd586c93b6f59a203130501b4f",
+  "content_hash": "726488b3831f89b568943e8516b8b71387c46aa93de4abbe9fdfd59c3332cadd",
   "ids": {
     "product": [
       "PRODUCT--misc--missing-certificate-transparency-in-azure-key-va--missing-certificate-transparency-in-azure-key-va-0f56a4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-keyvault-cert-transparency-missing",
       "kind": "template",

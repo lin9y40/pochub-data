@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-virtual-machine-scale-sets-empty-and-unatt--azure-virtual-machine-scale-sets-empty-and-unatt-1f554c",
-  "content_hash": "e626ca3625ce5e308d7ddd69fec3168f3c2ab7f60ea9783aef5b086f0c98daa7",
+  "content_hash": "f64c108b8980326ee64a1f12060e6781ccbc9e09a0b72cdde1ad7e4ae6086dcd",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-virtual-machine-scale-sets-empty-and-unatt--azure-virtual-machine-scale-sets-empty-and-unatt-1f554c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vmss-empty-unattached",
       "kind": "template",

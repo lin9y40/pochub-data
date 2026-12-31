@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-mysql-database-create-update-alert-not-con--azure-mysql-database-create-update-alert-not-con-b076a5",
-  "content_hash": "51dc75ad574b0a3b73b0b302405730a37c0f369c7df7a87b9e217026368b5ac4",
+  "content_hash": "5f32f8ed1e52788231c08ba9869382008abd7c57a51f00afa46fe1b04659cd38",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-mysql-database-create-update-alert-not-con--azure-mysql-database-create-update-alert-not-con-b076a5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-mysql-db-update-unalerted",
       "kind": "template",

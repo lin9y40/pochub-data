@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--user-account-control-disabled--user-account-control-disabled-17d70a",
-  "content_hash": "7fe9d25c687dc6acb9579f311d4a3f5df5ef66507dd79dd4d9fa66a663c8bdd4",
+  "content_hash": "4408e27fa6f31ccfe296c0e4b59a1521e95cc91ed343e2978e1c1cb480d68008",
   "ids": {
     "product": [
       "PRODUCT--misc--user-account-control-disabled--user-account-control-disabled-17d70a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:windows-uac-disabled",
       "kind": "template",

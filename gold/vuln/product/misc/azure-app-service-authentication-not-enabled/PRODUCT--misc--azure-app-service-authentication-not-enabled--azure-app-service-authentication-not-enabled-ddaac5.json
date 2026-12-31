@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-app-service-authentication-not-enabled--azure-app-service-authentication-not-enabled-ddaac5",
-  "content_hash": "3bfcd2869161a43615a5c6fdde13f3412247f4d6e16ea2fd32a52823f3bfb03d",
+  "content_hash": "3eb0b23516fd60aa777cbdb72829a3d240f97a5be2813ccfa99c52032be8f255",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-app-service-authentication-not-enabled--azure-app-service-authentication-not-enabled-ddaac5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-appservice-auth-disabled",
       "kind": "template",

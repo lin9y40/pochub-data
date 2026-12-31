@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-app-service-ftps-only-access-not-enabled--azure-app-service-ftps-only-access-not-enabled-18ac56",
-  "content_hash": "a0bba3e88e7468624f5a12d3288e41ce0149e6468e07eb45c2bd63481ec452cc",
+  "content_hash": "d76f25668c5ddd82c0d74fb1bd747f8e7cb8474c5a4edb5b759a1c15df5e57e8",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-app-service-ftps-only-access-not-enabled--azure-app-service-ftps-only-access-not-enabled-18ac56"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-appservice-ftps-only-not-enabled",
       "kind": "template",

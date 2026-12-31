@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--webcaf--webcaf-1-4-local-file-inclusion-lfi-remote-code-ae2c3c",
-  "content_hash": "878b3ec49b864dc31a8bd57bc3a4c9f8372e803731884801d6342005cc377663",
+  "content_hash": "4abad616d63bcb376347b9c034a789d4c086442919c4989e4e5ff0928cd76c96",
   "ids": {
     "product": [
       "PRODUCT--misc--webcaf--webcaf-1-4-local-file-inclusion-lfi-remote-code-ae2c3c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:7388",
       "kind": "edb-entry",

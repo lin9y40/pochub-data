@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unapproved-certificate-key-type-in-azure-key-vau--unapproved-certificate-key-type-in-azure-key-vau-8d596f",
-  "content_hash": "5fe17fadf646ad47f1891405251333c079a15f91d50cf5c09c68e981c19b315a",
+  "content_hash": "5fb370b32f81afb83db6b1078ed8e6574848ff7c05f03469ed3c3d148fe07840",
   "ids": {
     "product": [
       "PRODUCT--misc--unapproved-certificate-key-type-in-azure-key-vau--unapproved-certificate-key-type-in-azure-key-vau-8d596f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-keyvault-cert-keytype-unapproved",
       "kind": "template",

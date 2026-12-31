@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-gatekeeper-disabled--macos-gatekeeper-disabled-5b697b",
-  "content_hash": "289faebc3d9896492039ad7d8c9782b0390fbb9ebbba08e08b5c6a36266b435a",
+  "content_hash": "2c1eb3c6b005905728a676aa40e96de90aa8245ffe35f82b24088b4cb90ed69e",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-gatekeeper-disabled--macos-gatekeeper-disabled-5b697b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gatekeeper-disabled",
       "kind": "template",

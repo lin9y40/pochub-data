@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd--freebsd-7-2-vfs-devfs-race-condition-null-pointe-9a076d",
-  "content_hash": "5d69394464f8a325806111729d0f1701564ed2c8d794295d034c4936d66a127d",
+  "content_hash": "3161e13c9857542d1f280e98165985d720396e3da539f867a3bee905923e1698",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd--freebsd-7-2-vfs-devfs-race-condition-null-pointe-9a076d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:9860",
       "kind": "edb-entry",

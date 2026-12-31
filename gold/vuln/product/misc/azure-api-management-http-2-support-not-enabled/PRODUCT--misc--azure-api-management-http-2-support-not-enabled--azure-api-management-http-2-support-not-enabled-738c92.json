@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-api-management-http-2-support-not-enabled--azure-api-management-http-2-support-not-enabled-738c92",
-  "content_hash": "51d0707a2a32f44c3b54901ac320f2dfb3cd4d5debd04f811d363759c5fe9d93",
+  "content_hash": "2fbe30a57686d584d6d2c4ce6156c0a229ab548f7d2ed29b1ada19ba2b40d64b",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-api-management-http-2-support-not-enabled--azure-api-management-http-2-support-not-enabled-738c92"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-apim-http2-not-enabled",
       "kind": "template",

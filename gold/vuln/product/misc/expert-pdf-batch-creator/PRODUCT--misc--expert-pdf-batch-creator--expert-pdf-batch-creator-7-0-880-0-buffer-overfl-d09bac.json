@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--expert-pdf-batch-creator--expert-pdf-batch-creator-7-0-880-0-buffer-overfl-d09bac",
-  "content_hash": "c5a1eeabd590160fe4839bda57aa64a12ba9b49a962a9eb4e004f6f9cc1b9c63",
+  "content_hash": "0ae7b8a6ca871da47c71fdedda3a6ac914f466dfb0fcbfc1fbe11131364e28de",
   "ids": {
     "product": [
       "PRODUCT--misc--expert-pdf-batch-creator--expert-pdf-batch-creator-7-0-880-0-buffer-overfl-d09bac"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:35502",
       "kind": "edb-entry",

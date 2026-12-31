@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--sqlserver-database-instances-sql-auditing-disabl--microsoft-sqlserver-database-instances-sql-audit-7dc5fc",
-  "content_hash": "e62b050ce8f00237f1a1711f55619a44f1965981aac8432216fa0cb6802edbb6",
+  "content_hash": "73ce26b2f80cdc0b5663fbfcdf34e73d6e3d49828abab77e8fac6dee01fca65f",
   "ids": {
     "product": [
       "PRODUCT--microsoft--sqlserver-database-instances-sql-auditing-disabl--microsoft-sqlserver-database-instances-sql-audit-7dc5fc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:mssql-audit-disabled",
       "kind": "template",

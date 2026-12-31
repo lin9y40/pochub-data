@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-application-firewall-disabled--macos-application-firewall-disabled-a6f81f",
-  "content_hash": "d2ff9f7a362d884f1f444a05a941c214831142a834b8a11a0476f40488b092ce",
+  "content_hash": "c214d1cc8e33b596bb959c8022dafaa4755e3b645dd9adfad4ee62ef83230d40",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-application-firewall-disabled--macos-application-firewall-disabled-a6f81f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:firewall-disabled",
       "kind": "template",

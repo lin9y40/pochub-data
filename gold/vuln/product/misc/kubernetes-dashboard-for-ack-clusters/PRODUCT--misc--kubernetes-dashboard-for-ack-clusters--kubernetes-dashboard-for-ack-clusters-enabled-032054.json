@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--kubernetes-dashboard-for-ack-clusters--kubernetes-dashboard-for-ack-clusters-enabled-032054",
-  "content_hash": "d6252348d8c7085fa06ec91014a7d362cc66bf20a4036dcbc616fb6c7bed3952",
+  "content_hash": "311a70e04ce26b7d34059fb61d729cb338bd5b5986fe747ddda0f2a5b0b40e8b",
   "ids": {
     "product": [
       "PRODUCT--misc--kubernetes-dashboard-for-ack-clusters--kubernetes-dashboard-for-ack-clusters-enabled-032054"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:kubernetes-dashboard-enabled",
       "kind": "template",

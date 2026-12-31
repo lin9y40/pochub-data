@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sudo-8p-openbsd--sudo-1-3-1-1-6-8p-openbsd-pathname-race-conditio-701912",
-  "content_hash": "b232003911836573329d91af3a0000641ef7780dcdc3cf5cee92649669c3074e",
+  "content_hash": "39995e0bfc8a2e33a5cade444d692c7dd4e4867ae5c369210a9acc58472efdc3",
   "ids": {
     "product": [
       "PRODUCT--misc--sudo-8p-openbsd--sudo-1-3-1-1-6-8p-openbsd-pathname-race-conditio-701912"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:1087",
       "kind": "edb-entry",

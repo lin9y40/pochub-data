@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dataproc-cluster-publicly-accessible--dataproc-cluster-publicly-accessible-7841b1",
-  "content_hash": "89cc8fdd988eafbdc0b2275c7b2ee7aaed186c2327d192b9a570b4b19579c117",
+  "content_hash": "57b11f7f8f30052b195b9974e7760718a6ec3b1467eea8a390f57dbc67a6c238",
   "ids": {
     "product": [
       "PRODUCT--misc--dataproc-cluster-publicly-accessible--dataproc-cluster-publicly-accessible-7841b1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-dataproc-public-access",
       "kind": "template",

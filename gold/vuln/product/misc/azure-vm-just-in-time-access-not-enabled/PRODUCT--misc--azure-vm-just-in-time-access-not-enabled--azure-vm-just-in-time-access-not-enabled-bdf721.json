@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vm-just-in-time-access-not-enabled--azure-vm-just-in-time-access-not-enabled-bdf721",
-  "content_hash": "5a88ceac3b4cb6f42b26fdace96a2189c2861b8134c8856dacb4cad3d327f449",
+  "content_hash": "26720870a1bc1f3414176aa7452036f8fa9fa4e4c08280b7171d361a067c3552",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vm-just-in-time-access-not-enabled--azure-vm-just-in-time-access-not-enabled-bdf721"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-jit-access-not-enabled",
       "kind": "template",

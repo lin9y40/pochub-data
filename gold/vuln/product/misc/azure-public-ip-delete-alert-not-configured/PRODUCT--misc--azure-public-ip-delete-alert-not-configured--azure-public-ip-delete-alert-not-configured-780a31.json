@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-public-ip-delete-alert-not-configured--azure-public-ip-delete-alert-not-configured-780a31",
-  "content_hash": "5bdee5e8e052dce0aff7c9430bffa9d31cea67709f0c7506ee81709c63cdf422",
+  "content_hash": "cb7aafd1ed542a6c3df3433aa11fa9d4f88a83734b537c5bf8c691fc0df77f32",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-public-ip-delete-alert-not-configured--azure-public-ip-delete-alert-not-configured-780a31"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-public-ip-delete-unalerted",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--flink-jar-upload-java-code-execution--apache-flink-jar-upload-java-code-execution-d5e6b0",
-  "content_hash": "e23f3eb01e7de588ae9b5b4cc5052fed7a6262642bed5667b15fbda06393c0a8",
+  "content_hash": "35a78eac8f606f95168b325c1fac69c288041f038d81380188c53553366dbf5d",
   "ids": {
     "product": [
       "PRODUCT--apache--flink-jar-upload-java-code-execution--apache-flink-jar-upload-java-code-execution-d5e6b0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/multi/http/apache_flink_jar_upload_exec",
       "kind": "module",

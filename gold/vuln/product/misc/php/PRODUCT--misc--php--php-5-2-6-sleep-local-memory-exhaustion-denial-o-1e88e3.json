@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--php--php-5-2-6-sleep-local-memory-exhaustion-denial-o-1e88e3",
-  "content_hash": "90a2e695a6941d370bcad289a54601593b29c57e3e03996b13856639ae66fde0",
+  "content_hash": "32ea738dcd31a02e6660b3c2ce23bca626557742629ac683b83f15b688b2a535",
   "ids": {
     "product": [
       "PRODUCT--misc--php--php-5-2-6-sleep-local-memory-exhaustion-denial-o-1e88e3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:5679",
       "kind": "edb-entry",

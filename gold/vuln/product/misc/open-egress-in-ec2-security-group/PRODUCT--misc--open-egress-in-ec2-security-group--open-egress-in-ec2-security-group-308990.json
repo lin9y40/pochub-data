@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--open-egress-in-ec2-security-group--open-egress-in-ec2-security-group-308990",
-  "content_hash": "284fb347a7ea616a69a987c07fddfd4b9e7d0a075b44f5b5af1bed91c75bc665",
+  "content_hash": "0cf37d488390e0d2e8386411f8319c2a08abe338d64dfb8c0811d2b42e6ca727",
   "ids": {
     "product": [
       "PRODUCT--misc--open-egress-in-ec2-security-group--open-egress-in-ec2-security-group-308990"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ec2-sg-egress-open",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--enforce-read-only-filesystem-for-containers--enforce-read-only-filesystem-for-containers-6090a4",
-  "content_hash": "960e13f7e7cc4646bf3525d4c7cc29d76888d675484b80ac05eae9c10c6c684a",
+  "content_hash": "15dc70286992a80408e6a7699cb8718619fe10c1eb59123f473aae38a28858f5",
   "ids": {
     "product": [
       "PRODUCT--misc--enforce-read-only-filesystem-for-containers--enforce-read-only-filesystem-for-containers-6090a4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-readonly-fs",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unnecessary-accounts--unnecessary-accounts-detection-27777d",
-  "content_hash": "275e293f99c5a0c67a986c4603d0d8a165fd402adfb5f5c957641eb6e8abdf84",
+  "content_hash": "ff9509a10e5b4160cce9d94fd3a503fb03f9ab6a485b5078b3f569cb44fd502a",
   "ids": {
     "product": [
       "PRODUCT--misc--unnecessary-accounts--unnecessary-accounts-detection-27777d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:unnecessary-accounts-check",
       "kind": "template",

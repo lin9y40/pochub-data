@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-ftp-client-is-not-installed--ensure-ftp-client-is-not-installed-cd313e",
-  "content_hash": "a4fdf04916627da29aa4bf0f1c405906fc365f5c8296b6d4e23ce12b194edeba",
+  "content_hash": "c1b984779ea0e2d318fb0d8eb99ef291395756e441140585e365356f7ae5c2ff",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-ftp-client-is-not-installed--ensure-ftp-client-is-not-installed-cd313e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ftp-client",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--external-scripts-enabled-in-sql-server-database--external-scripts-enabled-in-sql-server-database-2a57d6",
-  "content_hash": "72bc376f09a4ca00e79c0c5ecc3cb015721fe2f080d7c18cabc86527c7a7e3b6",
+  "content_hash": "ba9baa09c3730a449ba39a9485fe26ccab4e4b5efe5d4436fe78ea94fd39b1e1",
   "ids": {
     "product": [
       "PRODUCT--misc--external-scripts-enabled-in-sql-server-database--external-scripts-enabled-in-sql-server-database-2a57d6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-external-scripts-enabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--pdfium--pdfium-opj-j2k-read-mcc-libopenjpeg-heap-out-of-d73cf1",
-  "content_hash": "4d3a57be5233d497aed1fb8effa77b5949d7836f40fcbc4863cfee011cea336e",
+  "content_hash": "b4bc90439101ad2c18cd8bacbdf00cc6998502ef31507afd5688fa0f7c303e29",
   "ids": {
     "product": [
       "PRODUCT--misc--pdfium--pdfium-opj-j2k-read-mcc-libopenjpeg-heap-out-of-d73cf1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39322",
       "kind": "edb-entry",

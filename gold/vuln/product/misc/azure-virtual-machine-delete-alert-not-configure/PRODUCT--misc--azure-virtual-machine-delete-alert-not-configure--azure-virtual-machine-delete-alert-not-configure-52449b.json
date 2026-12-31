@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-virtual-machine-delete-alert-not-configure--azure-virtual-machine-delete-alert-not-configure-52449b",
-  "content_hash": "1afbb72e64dbd79ca62507e783a4f835e9966f1ea9c87408f5f2d826729e19e4",
+  "content_hash": "b3e5dd7030264609d41e67679cb503196a4d2120b8907a16d4725881ed0099c8",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-virtual-machine-delete-alert-not-configure--azure-virtual-machine-delete-alert-not-configure-52449b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-delete-unalerted",
       "kind": "template",

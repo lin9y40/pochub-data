@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--asus-axsp--asus-axsp-1-02-00-ascomsvc-unquoted-service-path-5bacab",
-  "content_hash": "76790ce9c9d790e6ebc7a8dbc9e6407a0c40dd9296076bda642b45c0b8172b31",
+  "content_hash": "e1f5e4755c0423be53298e6989d4df4900aed7c46add50dce34717b3e9eebe09",
   "ids": {
     "product": [
       "PRODUCT--misc--asus-axsp--asus-axsp-1-02-00-ascomsvc-unquoted-service-path-5bacab"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:48193",
       "kind": "edb-entry",

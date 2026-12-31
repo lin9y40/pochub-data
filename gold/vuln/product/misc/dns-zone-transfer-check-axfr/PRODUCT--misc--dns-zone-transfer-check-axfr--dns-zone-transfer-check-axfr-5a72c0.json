@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dns-zone-transfer-check-axfr--dns-zone-transfer-check-axfr-5a72c0",
-  "content_hash": "51b7930e217b064e27e669cace6a2bb9967915a75739a660f28bfca78adc2e2c",
+  "content_hash": "c19700016e70c91943e0644a2ddd3f879e4d34a964ca4f624257d14741c58bdf",
   "ids": {
     "product": [
       "PRODUCT--misc--dns-zone-transfer-check-axfr--dns-zone-transfer-check-axfr-5a72c0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:dns-axfr-enabled",
       "kind": "template",

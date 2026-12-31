@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--weaver--hostcontrol--sap-netweaver-hostcontrol-command-injection-9fcbec",
-  "content_hash": "f7c7cb0cc4d825eff6e1936bc712d68b13b3b8f0643b73f1fd32b1d24a5298c6",
+  "content_hash": "c76c5cdb795fa2594540ef1b726b8e5f15291838da5e123d25979d922133b7bf",
   "ids": {
     "product": [
       "PRODUCT--weaver--hostcontrol--sap-netweaver-hostcontrol-command-injection-9fcbec"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/windows/http/sap_host_control_cmd_exec",
       "kind": "module",

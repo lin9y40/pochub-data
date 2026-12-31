@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x64--linux-x64-bind-4444-tcp-shell-bin-sh-null-free-s-ed8f21",
-  "content_hash": "26bf43041d73b067b7792ee217eeaad19137c1ddf2c6ad8a3e1c0ece5f28ec62",
+  "content_hash": "68d1476a0455f3fa34b0f0196cee3779027e884253d302574183e6c60e751d86",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x64--linux-x64-bind-4444-tcp-shell-bin-sh-null-free-s-ed8f21"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46975",
       "kind": "edb-entry",

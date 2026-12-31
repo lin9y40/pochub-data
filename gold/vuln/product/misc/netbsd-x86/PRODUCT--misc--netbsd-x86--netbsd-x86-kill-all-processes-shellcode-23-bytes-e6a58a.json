@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--netbsd-x86--netbsd-x86-kill-all-processes-shellcode-23-bytes-e6a58a",
-  "content_hash": "8ee011b6383f6d4fa91ebd7b7d74c299be72eba523a8311dd6b798ad659cbaec",
+  "content_hash": "4bff54a39f39806b7dbe281b55a698118897d24bd3571e8d76b687992d0f7a34",
   "ids": {
     "product": [
       "PRODUCT--misc--netbsd-x86--netbsd-x86-kill-all-processes-shellcode-23-bytes-e6a58a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13470",
       "kind": "edb-entry",

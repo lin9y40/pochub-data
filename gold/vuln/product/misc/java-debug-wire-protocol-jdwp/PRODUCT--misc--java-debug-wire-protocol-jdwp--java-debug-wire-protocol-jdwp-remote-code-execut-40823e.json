@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--java-debug-wire-protocol-jdwp--java-debug-wire-protocol-jdwp-remote-code-execut-40823e",
-  "content_hash": "e198841852df5795dd9b5ad8a15a15c4c9597632ef08befcaebb6950a057f3d0",
+  "content_hash": "e831bf34e353369e6dc6ca7b6c5128505d2a9480553d4d039f3c4dd66f7605e1",
   "ids": {
     "product": [
       "PRODUCT--misc--java-debug-wire-protocol-jdwp--java-debug-wire-protocol-jdwp-remote-code-execut-40823e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46501",
       "kind": "edb-entry",

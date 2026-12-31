@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-missing-network-policies-in-kubernetes--check-for-missing-network-policies-in-kubernetes-832aa1",
-  "content_hash": "39cf3c06315af8202286b10a2a08de10df663be93bbe9b6c2578aa7b3f82303f",
+  "content_hash": "b86fe3f0572669d033ffbe0e6872e20929ed0a1d54f897c889540230cb761b5b",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-missing-network-policies-in-kubernetes--check-for-missing-network-policies-in-kubernetes-832aa1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-missing-network-policies",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-namespaces-are-utilized--ensure-namespaces-are-utilized-a44599",
-  "content_hash": "81439f694eca4b96ef7359e526980d93b8af42b9e5941c7b799d6f0d2d51cedd",
+  "content_hash": "ddda3a562d9d852fbab39b4f752b93c05b0d0ba143358342e30a5824bc2eb726",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-namespaces-are-utilized--ensure-namespaces-are-utilized-a44599"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-ns-usage-check",
       "kind": "template",

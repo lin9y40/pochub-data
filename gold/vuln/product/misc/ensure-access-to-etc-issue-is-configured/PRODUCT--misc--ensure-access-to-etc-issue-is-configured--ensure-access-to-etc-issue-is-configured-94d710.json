@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-access-to-etc-issue-is-configured--ensure-access-to-etc-issue-is-configured-94d710",
-  "content_hash": "a11c0ed7c65f8ec911bcc8bcb74317c700332d5a56017f774d1c1f9ec9b24643",
+  "content_hash": "135ce07933287ade1cd6be8ca0ee7ccda506015ee82d68fd410dfedd82ca4a60",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-access-to-etc-issue-is-configured--ensure-access-to-etc-issue-is-configured-94d710"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:issue-file-permissions-check",
       "kind": "template",

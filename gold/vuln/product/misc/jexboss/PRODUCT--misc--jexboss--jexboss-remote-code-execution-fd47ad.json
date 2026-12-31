@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--jexboss--jexboss-remote-code-execution-fd47ad",
-  "content_hash": "4c53a931c9d183a6d5cd634450e77deb9a139004f4b5cae623968033a0737cb6",
+  "content_hash": "2395d060d9ff35125f701b8e3342df51c9c49aecfe308d642256f0c0b01399d5",
   "ids": {
     "product": [
       "PRODUCT--misc--jexboss--jexboss-remote-code-execution-fd47ad"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:jexboss-backdoor",
       "kind": "template",

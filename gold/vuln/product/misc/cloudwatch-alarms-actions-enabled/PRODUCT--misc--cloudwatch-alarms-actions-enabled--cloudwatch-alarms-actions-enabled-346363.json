@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudwatch-alarms-actions-enabled--cloudwatch-alarms-actions-enabled-346363",
-  "content_hash": "12e87df2c4080776ae60fcda03135904284a2061eb4c44b5e5758e8c615eceee",
+  "content_hash": "a1042574f4db820d4ed0e45e7ba739e3784e2febfbdc240be0da6177f4b6731d",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudwatch-alarms-actions-enabled--cloudwatch-alarms-actions-enabled-346363"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cw-alarms-actions",
       "kind": "template",

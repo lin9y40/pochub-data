@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-rsh-client-is-not-installed--ensure-rsh-client-is-not-installed-6ce46f",
-  "content_hash": "83aa203a7e679e60e160e5ab29b660fb3e32261c7a12cf697fa8fcc2935198cc",
+  "content_hash": "c5cc334e062f5cdfeae1a859613804714c0547627ecca13114b9e24410676749",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-rsh-client-is-not-installed--ensure-rsh-client-is-not-installed-6ce46f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rsh-client",
       "kind": "template",

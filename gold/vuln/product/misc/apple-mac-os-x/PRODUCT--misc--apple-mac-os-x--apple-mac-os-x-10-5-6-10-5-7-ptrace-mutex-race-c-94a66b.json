@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--apple-mac-os-x--apple-mac-os-x-10-5-6-10-5-7-ptrace-mutex-race-c-94a66b",
-  "content_hash": "b66320e40fb06190a850db97894d4e707785d015e6f75807585720f63b01824e",
+  "content_hash": "543d46019f989d2f7ad5569cdaa951617a16e4b1fb081a0363e1a60012688f7b",
   "ids": {
     "product": [
       "PRODUCT--misc--apple-mac-os-x--apple-mac-os-x-10-5-6-10-5-7-ptrace-mutex-race-c-94a66b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:9845",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-openai-service-instance-managed-identity-n--azure-openai-service-instance-managed-identity-n-a197aa",
-  "content_hash": "3caaf94a2eb6f7f3fe331a515090979319874874f0f125c60a0a1074ee45f426",
+  "content_hash": "f200b9a487f05617d1e1826e4bdbdce67fb4dc7a1ecc74d82b3b931a80cdd0fc",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-openai-service-instance-managed-identity-n--azure-openai-service-instance-managed-identity-n-a197aa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-openai-managed-identity-not-used",
       "kind": "template",

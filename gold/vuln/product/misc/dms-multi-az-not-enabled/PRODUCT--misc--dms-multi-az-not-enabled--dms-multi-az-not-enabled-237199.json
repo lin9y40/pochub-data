@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dms-multi-az-not-enabled--dms-multi-az-not-enabled-237199",
-  "content_hash": "94a989cfca60a96c9bf095c5186f458cf57f567553ae2f73e9497ea821ab8b9e",
+  "content_hash": "99bd4265324359de995946220469f1e4af07ff6b1110c66d16a0f26c4450ed8c",
   "ids": {
     "product": [
       "PRODUCT--misc--dms-multi-az-not-enabled--dms-multi-az-not-enabled-237199"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:dms-multi-az",
       "kind": "template",

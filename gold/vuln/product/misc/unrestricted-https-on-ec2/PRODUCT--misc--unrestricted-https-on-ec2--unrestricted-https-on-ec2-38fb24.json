@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-https-on-ec2--unrestricted-https-on-ec2-38fb24",
-  "content_hash": "65dc41e5e0853c360c00d14204781bb4cc8834c131b84935603759994c4ea30e",
+  "content_hash": "2c857ca2cc7deba65cd6bcd91af820609463ef659d7156379a74b5345fb07571",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-https-on-ec2--unrestricted-https-on-ec2-38fb24"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ec2-unrestricted-https",
       "kind": "template",

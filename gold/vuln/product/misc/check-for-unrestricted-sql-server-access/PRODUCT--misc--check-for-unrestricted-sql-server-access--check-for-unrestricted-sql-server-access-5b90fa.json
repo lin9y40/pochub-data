@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-unrestricted-sql-server-access--check-for-unrestricted-sql-server-access-5b90fa",
-  "content_hash": "b06ce0cf057fcb0e7eb717dadf67d31597076c1fbf16af17ac006a337dcdbfd1",
+  "content_hash": "304b0fcb906d98a0612da4a3a47e5acb7e45bcc8c74e5722ef4afa2aa999a8df",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-unrestricted-sql-server-access--check-for-unrestricted-sql-server-access-5b90fa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-unrestricted-sqlserver-access",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ruby-kernel-open-uri-open-rce--ruby-kernel-open-uri-open-rce-b2fd81",
-  "content_hash": "d9ff9760c2af3175fd43e22373eb9f84d9afc57cc03be5bb5d3cfc5e0664c206",
+  "content_hash": "52182228ddcf2c657c9e9832514b16ce06f2babdf5a6b37a1e9eb41f5b5b29c5",
   "ids": {
     "product": [
       "PRODUCT--misc--ruby-kernel-open-uri-open-rce--ruby-kernel-open-uri-open-rce-b2fd81"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cmdi-ruby-open-rce",
       "kind": "template",

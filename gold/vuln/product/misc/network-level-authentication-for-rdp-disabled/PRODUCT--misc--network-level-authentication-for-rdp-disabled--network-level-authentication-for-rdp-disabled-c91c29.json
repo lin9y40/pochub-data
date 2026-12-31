@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--network-level-authentication-for-rdp-disabled--network-level-authentication-for-rdp-disabled-c91c29",
-  "content_hash": "152e25e25b692a3c76e46dfe547a447326124a34e53b23492f97bb4b650f3fdf",
+  "content_hash": "ba70939d9eaa313e318e931b1022b8117af808b19e93a96d6f784c0accd90ef8",
   "ids": {
     "product": [
       "PRODUCT--misc--network-level-authentication-for-rdp-disabled--network-level-authentication-for-rdp-disabled-c91c29"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rdp-nla-disabled",
       "kind": "template",

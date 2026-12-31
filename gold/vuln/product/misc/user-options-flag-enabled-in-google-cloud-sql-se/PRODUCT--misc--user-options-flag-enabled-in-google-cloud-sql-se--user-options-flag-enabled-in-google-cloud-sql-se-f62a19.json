@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--user-options-flag-enabled-in-google-cloud-sql-se--user-options-flag-enabled-in-google-cloud-sql-se-f62a19",
-  "content_hash": "64fa5c506b49df8d75ba4a363e394176e2c3c233e3db870cbbf131311b12a584",
+  "content_hash": "627bddd0b9eac3ae789f40adf76fcb6d54d87bc43aeff5ba1acf7da964769c05",
   "ids": {
     "product": [
       "PRODUCT--misc--user-options-flag-enabled-in-google-cloud-sql-se--user-options-flag-enabled-in-google-cloud-sql-se-f62a19"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-user-options",
       "kind": "template",

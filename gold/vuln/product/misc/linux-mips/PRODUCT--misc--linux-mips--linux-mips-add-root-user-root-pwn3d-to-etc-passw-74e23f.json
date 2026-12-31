@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-mips--linux-mips-add-root-user-root-pwn3d-to-etc-passw-74e23f",
-  "content_hash": "20430f8ce3fe837481098e4d6041a604dd5a979f18adc6e2913bd6bbe9f6e65a",
+  "content_hash": "f7fc600039d43ddc694087691ae150045e30a23d57ac54124db5ff1a49b24f3f",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-mips--linux-mips-add-root-user-root-pwn3d-to-etc-passw-74e23f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:18163",
       "kind": "edb-entry",

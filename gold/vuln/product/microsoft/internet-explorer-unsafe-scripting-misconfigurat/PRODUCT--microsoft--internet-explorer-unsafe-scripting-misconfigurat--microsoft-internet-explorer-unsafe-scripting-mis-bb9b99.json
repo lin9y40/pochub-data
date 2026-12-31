@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--internet-explorer-unsafe-scripting-misconfigurat--microsoft-internet-explorer-unsafe-scripting-mis-bb9b99",
-  "content_hash": "53332da33c8cdd26ac5793cbc8555c44e4b37986934308a677f9119e1a876043",
+  "content_hash": "b99e8eda8bf0eb6efab02b570cbd2be766f3f66ddd1e0ff755ee37b2f1040549",
   "ids": {
     "product": [
       "PRODUCT--microsoft--internet-explorer-unsafe-scripting-misconfigurat--microsoft-internet-explorer-unsafe-scripting-mis-bb9b99"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/windows/browser/ie_unsafe_scripting",
       "kind": "module",

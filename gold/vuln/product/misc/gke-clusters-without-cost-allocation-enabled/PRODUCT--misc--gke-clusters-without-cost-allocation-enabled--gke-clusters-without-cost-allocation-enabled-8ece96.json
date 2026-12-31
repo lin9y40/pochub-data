@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-clusters-without-cost-allocation-enabled--gke-clusters-without-cost-allocation-enabled-8ece96",
-  "content_hash": "db426c897860c74dba117d3600b9dfb50b048d56221a5637a0c348962c691e55",
+  "content_hash": "85527665de506c3cc3392db8077da4acee4d4baaa207fea898d2931f385a9340",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-clusters-without-cost-allocation-enabled--gke-clusters-without-cost-allocation-enabled-8ece96"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-cost-allocation-disabled",
       "kind": "template",

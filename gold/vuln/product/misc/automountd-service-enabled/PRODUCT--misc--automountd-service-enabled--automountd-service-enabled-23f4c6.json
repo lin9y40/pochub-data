@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--automountd-service-enabled--automountd-service-enabled-23f4c6",
-  "content_hash": "76287f796a2029c32d4eb819d6be923b30f7b50257bfbcfd0ad94121ac6bd194",
+  "content_hash": "ef3de84d311e7e3cd918da1a732bf3dd1080c6c2657fbc0f4a74051361130668",
   "ids": {
     "product": [
       "PRODUCT--misc--automountd-service-enabled--automountd-service-enabled-23f4c6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:linux-automountd-enabled",
       "kind": "template",

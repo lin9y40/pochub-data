@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--proftpd-opensuse--proftpd-1-3-0-opensuse-mod-ctrls-local-stack-buf-a1115f",
-  "content_hash": "98d57d061fcd31cc292fb0c094ec238e3e8a0124d77f62a1751a3fd006657208",
+  "content_hash": "b802483d77366c3160a759904f6171363ac6284ba207cf6f356e3a8edffa3e07",
   "ids": {
     "product": [
       "PRODUCT--misc--proftpd-opensuse--proftpd-1-3-0-opensuse-mod-ctrls-local-stack-buf-a1115f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:10044",
       "kind": "edb-entry",

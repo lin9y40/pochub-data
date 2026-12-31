@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-cosmos-db-automatic-failover-not-enabled--azure-cosmos-db-automatic-failover-not-enabled-1afec2",
-  "content_hash": "4f68497a6901fff3bcee69804b97647f12ded70ade1d15eabbd1997be6051094",
+  "content_hash": "40b8aa010155c442a8a1d17815741a608096b33bc8548544f215202f72f738fb",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-cosmos-db-automatic-failover-not-enabled--azure-cosmos-db-automatic-failover-not-enabled-1afec2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-cosmosdb-auto-failover-missing",
       "kind": "template",

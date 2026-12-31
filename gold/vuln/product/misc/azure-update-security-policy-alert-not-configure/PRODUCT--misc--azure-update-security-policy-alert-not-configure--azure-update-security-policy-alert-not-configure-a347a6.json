@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-update-security-policy-alert-not-configure--azure-update-security-policy-alert-not-configure-a347a6",
-  "content_hash": "52f70837818f7d7fe4ee0efcddaa6be24fa2ec23481368c13e48213020d17cf9",
+  "content_hash": "09ecd7bc3b257f566babe291cd699697d9c41bd98118db1733911fbb3f048871",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-update-security-policy-alert-not-configure--azure-update-security-policy-alert-not-configure-a347a6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-security-policy-update-unalerted",
       "kind": "template",

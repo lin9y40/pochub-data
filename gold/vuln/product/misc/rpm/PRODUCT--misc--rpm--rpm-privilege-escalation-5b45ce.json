@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rpm--rpm-privilege-escalation-5b45ce",
-  "content_hash": "e2b430e779a235c9444c7857aaf29b1a539e6e06f3895260a1fdf5f356da9ee3",
+  "content_hash": "e48e58e00dcba566f4df896ab21515a9242178e0d01fd5cc8d4ec289b9eeede4",
   "ids": {
     "product": [
       "PRODUCT--misc--rpm--rpm-privilege-escalation-5b45ce"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-rpm",
       "kind": "template",

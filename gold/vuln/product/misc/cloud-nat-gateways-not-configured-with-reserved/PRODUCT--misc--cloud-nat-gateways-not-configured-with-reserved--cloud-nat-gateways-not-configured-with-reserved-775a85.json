@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloud-nat-gateways-not-configured-with-reserved--cloud-nat-gateways-not-configured-with-reserved-775a85",
-  "content_hash": "44d47d2be846c8a1a6b464fc3b586b6d4fd0ef20d1910c40f84f145289c3d6b4",
+  "content_hash": "64168b21ee88d4be65dc80070a6777f0fa52607828fc78207aefa4dbcfe4d696",
   "ids": {
     "product": [
       "PRODUCT--misc--cloud-nat-gateways-not-configured-with-reserved--cloud-nat-gateways-not-configured-with-reserved-775a85"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-nat-static-ip-unconfigured",
       "kind": "template",

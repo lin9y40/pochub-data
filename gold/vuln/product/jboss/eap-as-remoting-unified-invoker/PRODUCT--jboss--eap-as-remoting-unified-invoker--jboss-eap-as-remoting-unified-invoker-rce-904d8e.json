@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--jboss--eap-as-remoting-unified-invoker--jboss-eap-as-remoting-unified-invoker-rce-904d8e",
-  "content_hash": "f1a6617200c7e3597e18b971050be4836d1c9f2cb747d855aaacc6c32550207b",
+  "content_hash": "3e9779da2bba0a16d52bbd08eb8591000433c10ae16fc8c762f748ed410c55e0",
   "ids": {
     "product": [
       "PRODUCT--jboss--eap-as-remoting-unified-invoker--jboss-eap-as-remoting-unified-invoker-rce-904d8e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/multi/misc/jboss_remoting_unified_invoker_rce",
       "kind": "module",

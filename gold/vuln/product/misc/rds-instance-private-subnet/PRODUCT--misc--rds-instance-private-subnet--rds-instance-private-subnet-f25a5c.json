@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-instance-private-subnet--rds-instance-private-subnet-f25a5c",
-  "content_hash": "4b4f37b3c4c952b82b8995c3b494fb3fe4cd793a095c32de1b6c7a3b494d1f90",
+  "content_hash": "2ca77db654138e0ea1593a3c8d2cf2311a459d3ce487eee66660d80def6d5087",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-instance-private-subnet--rds-instance-private-subnet-f25a5c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-public-subnet",
       "kind": "template",

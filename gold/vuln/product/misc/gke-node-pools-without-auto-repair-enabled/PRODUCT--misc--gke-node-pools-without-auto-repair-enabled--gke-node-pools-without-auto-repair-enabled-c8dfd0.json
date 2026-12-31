@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-node-pools-without-auto-repair-enabled--gke-node-pools-without-auto-repair-enabled-c8dfd0",
-  "content_hash": "c08a92c5520e7a0348333baef8afb7ee1e1255cb336cb1c9bcfd3c640a21e414",
+  "content_hash": "128c1dc165f419fe9a4e7b68cb1395293b33a38790189b247b7d99cb1868cba7",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-node-pools-without-auto-repair-enabled--gke-node-pools-without-auto-repair-enabled-c8dfd0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-auto-repair-disabled",
       "kind": "template",

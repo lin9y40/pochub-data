@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-api-management-public-network-access-disab--azure-api-management-public-network-access-disab-fc202b",
-  "content_hash": "7dcada8e1c426224c8303d9366cfbcb346ee46d4cd3b76cfa3007793e2d09dc5",
+  "content_hash": "98f38be8597551b9f4c0a446758eb24e67a9dcc8755850f5283ee11e499706c8",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-api-management-public-network-access-disab--azure-api-management-public-network-access-disab-fc202b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-apim-public-access-disabled",
       "kind": "template",

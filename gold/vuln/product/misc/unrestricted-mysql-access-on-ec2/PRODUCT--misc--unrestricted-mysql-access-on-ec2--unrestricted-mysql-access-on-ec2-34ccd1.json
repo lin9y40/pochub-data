@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-mysql-access-on-ec2--unrestricted-mysql-access-on-ec2-34ccd1",
-  "content_hash": "3219c8d752f21add1746fc0ed5f9bf466300bdfe806f4774655c2701912411d8",
+  "content_hash": "82e3fff8d920ec48b03a56a062198465d3f4d8d97df75220ff88791edc7cee71",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-mysql-access-on-ec2--unrestricted-mysql-access-on-ec2-34ccd1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ec2-unrestricted-mysql",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unapproved-external-load-balancers-in-google-clo--unapproved-external-load-balancers-in-google-clo-469220",
-  "content_hash": "5724b181d629d53826bbc6e9823d4df892dc1b229170c5efdfa98162db615d34",
+  "content_hash": "ade9b77d1c0a143a9a9400b5cc6e89f7f7f3c7fdfb1f6a3e800b09820ef0f766",
   "ids": {
     "product": [
       "PRODUCT--misc--unapproved-external-load-balancers-in-google-clo--unapproved-external-load-balancers-in-google-clo-469220"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-approved-external-lb",
       "kind": "template",

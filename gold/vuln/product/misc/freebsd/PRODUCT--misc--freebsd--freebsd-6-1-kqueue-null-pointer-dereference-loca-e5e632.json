@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd--freebsd-6-1-kqueue-null-pointer-dereference-loca-e5e632",
-  "content_hash": "60eec05b2310c608a44758ef696b8bd01f36db93464387d32e6d8cd28291132f",
+  "content_hash": "e0e1e4812bb1a278320bef28e11687db8da43e1fab6ec278641987e710cea55a",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd--freebsd-6-1-kqueue-null-pointer-dereference-loca-e5e632"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:9488",
       "kind": "edb-entry",

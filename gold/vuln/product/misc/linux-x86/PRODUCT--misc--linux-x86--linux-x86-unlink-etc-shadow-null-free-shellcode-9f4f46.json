@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-unlink-etc-shadow-null-free-shellcode-9f4f46",
-  "content_hash": "78ac333e63099e2a0b5de439a5707535f5d49c3f8c1b768aa4418c93a2cfa603",
+  "content_hash": "c10b92c0513e4f5c100bfa3c50e6c9cb072ec1c9e2c43581c9bfa9ec7c3c299d",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-unlink-etc-shadow-null-free-shellcode-9f4f46"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13730",
       "kind": "edb-entry",

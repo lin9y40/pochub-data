@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-clusters-without-cloud-logging-enabled--gke-clusters-without-cloud-logging-enabled-19da1d",
-  "content_hash": "66e450066ea17c04bedbaf9cedacd15bee54f19912adc04d0391b5907d448969",
+  "content_hash": "2e71bbbf0dcb55c8093226c89030d4b895d91ac1886b74907c47937f8d114b79",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-clusters-without-cloud-logging-enabled--gke-clusters-without-cloud-logging-enabled-19da1d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-logging-disabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--mysql-udf-payload-execution--oracle-mysql-udf-payload-execution-233cd0",
-  "content_hash": "c879d940ec28e6f55580f077152785ad853b846d1990933a2460316fcf61f32f",
+  "content_hash": "b7105a0757f70ed6aee96e386ab5208b5f21944cb9d12c6543b30b3446dc15b5",
   "ids": {
     "product": [
       "PRODUCT--oracle--mysql-udf-payload-execution--oracle-mysql-udf-payload-execution-233cd0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/multi/mysql/mysql_udf_payload",
       "kind": "module",

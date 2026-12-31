@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-unlink-etc-passwd-exit-null-free-shell-ac3203",
-  "content_hash": "9c11af6a6a93ba3ee7121037d8be17ff146cc2ae11541713337608350a285e11",
+  "content_hash": "f9fb4271835ac1f499ddfd7c8a9474b39398e5fbac421180a9f58f02a338a649",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-unlink-etc-passwd-exit-null-free-shell-ac3203"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13572",
       "kind": "edb-entry",

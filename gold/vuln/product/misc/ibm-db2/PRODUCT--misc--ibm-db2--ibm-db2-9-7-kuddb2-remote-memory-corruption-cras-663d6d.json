@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ibm-db2--ibm-db2-9-7-kuddb2-remote-memory-corruption-cras-663d6d",
-  "content_hash": "c891c7677a5ff4dad197f5b9b1d56cb3b4eab2db5a71bb898bffc147715ac223",
+  "content_hash": "a4abf991ea125a5c62ce2da7758fc230c6e26453bff82fd96c25209d81bf0280",
   "ids": {
     "product": [
       "PRODUCT--misc--ibm-db2--ibm-db2-9-7-kuddb2-remote-memory-corruption-cras-663d6d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:33584",
       "kind": "edb-entry",

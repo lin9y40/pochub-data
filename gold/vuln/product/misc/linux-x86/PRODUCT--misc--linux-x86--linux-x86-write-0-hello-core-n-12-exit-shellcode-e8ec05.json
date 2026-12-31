@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-write-0-hello-core-n-12-exit-shellcode-e8ec05",
-  "content_hash": "1670f284f22058c164768cd8c1d021901275877d5392ba4a58262151f6f6be83",
+  "content_hash": "841e7c15558eaddf19cb8f8606e9bfb505b23c25243c436e884daf6c18bb6d0f",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-write-0-hello-core-n-12-exit-shellcode-e8ec05"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13407",
       "kind": "edb-entry",

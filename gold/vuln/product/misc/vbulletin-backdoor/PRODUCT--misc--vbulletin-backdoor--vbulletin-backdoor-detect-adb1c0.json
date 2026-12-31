@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--vbulletin-backdoor--vbulletin-backdoor-detect-adb1c0",
-  "content_hash": "951a9572c5d6bd449e8891d0c10caf086000a83f13d1d9204864c32e1c499d84",
+  "content_hash": "c8c8885baa7d1a234d60f41b409f5ddd99fd2916fc74de9afe6673aeea2284cf",
   "ids": {
     "product": [
       "PRODUCT--misc--vbulletin-backdoor--vbulletin-backdoor-detect-adb1c0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:vbulletin-backdoor",
       "kind": "template",

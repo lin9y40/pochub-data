@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--review-network-interfaces-with-ip-forwarding-ena--review-network-interfaces-with-ip-forwarding-ena-e9ee9a",
-  "content_hash": "f9a32d41f886f640f7a9275b640f1303f66c3855c88a8a44f5d3214f1888f200",
+  "content_hash": "4221cc16edab3ead3ac0b6105fe64b04080ed9644e3e1794b1e99baadbb34023",
   "ids": {
     "product": [
       "PRODUCT--misc--review-network-interfaces-with-ip-forwarding-ena--review-network-interfaces-with-ip-forwarding-ena-e9ee9a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nic-ip-forwarding-check",
       "kind": "template",

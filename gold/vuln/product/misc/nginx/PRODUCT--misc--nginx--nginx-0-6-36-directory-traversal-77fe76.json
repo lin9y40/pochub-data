@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--nginx--nginx-0-6-36-directory-traversal-77fe76",
-  "content_hash": "4b1a3f278b960462f32fc73afd6436e5896c0a03ed45b426c3b7d26e6c2ffebc",
+  "content_hash": "9a980a3964b7445bd7165402301173ece4c5e2d6d1c83630b2d8edfda150fa28",
   "ids": {
     "product": [
       "PRODUCT--misc--nginx--nginx-0-6-36-directory-traversal-77fe76"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:12804",
       "kind": "edb-entry",

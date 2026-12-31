@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--comodo-antivirus--comodo-antivirus-lzx-decompression-heap-buffer-o-862351",
-  "content_hash": "cdfa2e8dd9bd6a1de6f21818e7fb271d0b7926aa2b6d60bb39c1c8c0c7e9c250",
+  "content_hash": "eed559aec51f9621df5230c1614c425dcb4a22e99c4a7232dc69c87f31dc1fe2",
   "ids": {
     "product": [
       "PRODUCT--misc--comodo-antivirus--comodo-antivirus-lzx-decompression-heap-buffer-o-862351"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39606",
       "kind": "edb-entry",

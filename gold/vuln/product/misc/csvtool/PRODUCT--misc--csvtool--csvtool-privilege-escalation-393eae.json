@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--csvtool--csvtool-privilege-escalation-393eae",
-  "content_hash": "e356e596b9495dec21dab009d12e8c5ea40545cc9e06006c8a20c080426a6514",
+  "content_hash": "b986b6e3419ac62a7e759e085e0450a56f90bbf64f35fa96135f99418d3240d8",
   "ids": {
     "product": [
       "PRODUCT--misc--csvtool--csvtool-privilege-escalation-393eae"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-csvtool",
       "kind": "template",

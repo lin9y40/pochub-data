@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--arrowchat--arrowchat-1-5-61-local-file-inclusion-lfi-reflec-63be6a",
-  "content_hash": "102c8c40d9dc19e80317cf1855cb5925506e164b84b6ef18998f387f8f96f3c0",
+  "content_hash": "ef8bf1168db01eca5de062a732d861ef934e77f712e98f36bd77f9fd405c416a",
   "ids": {
     "product": [
       "PRODUCT--misc--arrowchat--arrowchat-1-5-61-local-file-inclusion-lfi-reflec-63be6a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:24451",
       "kind": "edb-entry",

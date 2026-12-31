@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-postgresql-flexible-server-log-checkpoints--azure-postgresql-flexible-server-log-checkpoints-1da234",
-  "content_hash": "72e9cbbf84179b67a0621d5b54aa21727382dda22456f534f8913a6fccd50dda",
+  "content_hash": "ea5cdb9ded4db12595a515a8fd42160b5bc26c3d4597cec1892a980de866c277",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-postgresql-flexible-server-log-checkpoints--azure-postgresql-flexible-server-log-checkpoints-1da234"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-postgres-log-checkpoints-disabled",
       "kind": "template",

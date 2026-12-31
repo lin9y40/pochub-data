@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-account-not-using-cmk--azure-storage-account-not-using-cmk-89c2ad",
-  "content_hash": "4e69a27a6be4d9c7ab6503d410b81334632798088681f2c5ef173d4598526a31",
+  "content_hash": "8a83bfea89a9665902c6b3331e31bd59122ce5caace573f386ba9b47cd75f009",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-account-not-using-cmk--azure-storage-account-not-using-cmk-89c2ad"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-cmk-not-used",
       "kind": "template",

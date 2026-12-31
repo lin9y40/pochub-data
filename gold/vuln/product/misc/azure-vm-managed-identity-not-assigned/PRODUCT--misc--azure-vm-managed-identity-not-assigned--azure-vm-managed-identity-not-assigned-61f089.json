@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vm-managed-identity-not-assigned--azure-vm-managed-identity-not-assigned-61f089",
-  "content_hash": "c0564a5451fc8798fb1ba1d40de6a24f43f3119847f95cebe66e87133f09d08b",
+  "content_hash": "e39d625e1781da53008f98f943f66f40fe33eb2e3c7cfa619b1c14e43a3f18ee",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vm-managed-identity-not-assigned--azure-vm-managed-identity-not-assigned-61f089"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-managed-identity-unassigned",
       "kind": "template",

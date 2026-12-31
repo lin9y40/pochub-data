@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--diagnostic-settings-categories-on-azure-resource--diagnostic-settings-categories-on-azure-resource-ef8160",
-  "content_hash": "c5723d6284076348cf845572fbc36df687ae51f95d74c8f15295a3c97f865c3b",
+  "content_hash": "f781ee0aaf659c08325b4167125eb73e0482685f6e359e86947f1de9b1c63c5d",
   "ids": {
     "product": [
       "PRODUCT--misc--diagnostic-settings-categories-on-azure-resource--diagnostic-settings-categories-on-azure-resource-ef8160"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-diagnostic-categories-misconfigured",
       "kind": "template",

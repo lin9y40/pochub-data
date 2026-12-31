@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--etc-services-permission-check--etc-services-permission-check-d9b592",
-  "content_hash": "54400db4dcecf26494b52f1cde8f81376f5425ac0b7318fb2329c3caa5c57405",
+  "content_hash": "bf5f627a584c7e38ddb8fbf128583daf9a65a37354536a1bd524788c79016770",
   "ids": {
     "product": [
       "PRODUCT--misc--etc-services-permission-check--etc-services-permission-check-d9b592"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:etc-services-permission-check",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-app-service-https-only-not-enforced--azure-app-service-https-only-not-enforced-80bcbd",
-  "content_hash": "157990a04391820ab50be14ef14bb7c5cb140775beca9528db9edef8eb86918a",
+  "content_hash": "eb3217d037f4b8aea98bbe9a428ba842c0f6c744ea009f1f21609260740a372f",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-app-service-https-only-not-enforced--azure-app-service-https-only-not-enforced-80bcbd"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-appservice-https-only-not-enforced",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--apache--apache-2-4-17-denial-of-service-dos-d6873e",
-  "content_hash": "1ed266840b83d1804dee647ba5d656fff6729bdd5ff13e64f1762e70f578091b",
+  "content_hash": "01bac2b60757e7f6b5abfe692657ff14d3a010a548eadb1451f4d1203d7ba4cc",
   "ids": {
     "product": [
       "PRODUCT--apache--apache--apache-2-4-17-denial-of-service-dos-d6873e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39037",
       "kind": "edb-entry",

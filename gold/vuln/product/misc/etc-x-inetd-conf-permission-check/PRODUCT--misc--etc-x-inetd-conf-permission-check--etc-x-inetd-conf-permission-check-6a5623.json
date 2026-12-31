@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--etc-x-inetd-conf-permission-check--etc-x-inetd-conf-permission-check-6a5623",
-  "content_hash": "2c0b7f76c7eeba52afcc5b0d16841675accbb147f0358eec95bce11191524e24",
+  "content_hash": "fc0dbb90be97083f2e99ecb5865f87665924c12c5836b6e7212ea2796fd2fa64",
   "ids": {
     "product": [
       "PRODUCT--misc--etc-x-inetd-conf-permission-check--etc-x-inetd-conf-permission-check-6a5623"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:writable-xinetdconf",
       "kind": "template",

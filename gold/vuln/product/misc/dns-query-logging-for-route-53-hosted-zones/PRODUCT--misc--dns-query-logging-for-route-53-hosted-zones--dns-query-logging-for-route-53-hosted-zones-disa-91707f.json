@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dns-query-logging-for-route-53-hosted-zones--dns-query-logging-for-route-53-hosted-zones-disa-91707f",
-  "content_hash": "a415d40b3cd0dd2a5720ab26202ce7f70af68a29492edb5c57187578fb6f77e0",
+  "content_hash": "0b35f1a23688bf06bf765cef1e42b7178da1118e4e16ebf9878e659f4e338520",
   "ids": {
     "product": [
       "PRODUCT--misc--dns-query-logging-for-route-53-hosted-zones--dns-query-logging-for-route-53-hosted-zones-disa-91707f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:route53-dns-query-disabled",
       "kind": "template",

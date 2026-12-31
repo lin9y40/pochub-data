@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--wordpress--plugin-global-content-blocks-cross-site-request--wordpress-plugin-global-content-blocks-2-1-5-cro-68f148",
-  "content_hash": "d76f410f4ded1f2f289e0383df11beb3dedfdbb4c38796c9b9970fd48bb82c0e",
+  "content_hash": "65a7971422fae6d1bcac0ac373125a95d2dc84d1853c263dd11ff5e7ab969983",
   "ids": {
     "product": [
       "PRODUCT--wordpress--plugin-global-content-blocks-cross-site-request--wordpress-plugin-global-content-blocks-2-1-5-cro-68f148"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:41487",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-infrastructure-encryption-not-enab--azure-storage-infrastructure-encryption-not-enab-9f2bdc",
-  "content_hash": "7bf5bdfe0e2bf407c6b5b7a4ccda5b9cbec0ab73ed67bd9aa0712a3d5320730b",
+  "content_hash": "efc290810731beb692599ebb7b39b615f745f9b5dcd3eca541c43ecabab69027",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-infrastructure-encryption-not-enab--azure-storage-infrastructure-encryption-not-enab-9f2bdc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-encryption-missing",
       "kind": "template",

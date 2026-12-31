@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--autologon-function-control-check--autologon-function-control-check-6cb8bc",
-  "content_hash": "f329661b8e5f19dbbb808bdebb9a5aedc5895a61676253b7d48802dd7061d24f",
+  "content_hash": "3b74b6f37addcdaad69c18a0ca014e16e7e2eb533031cb2cc6cc84805c05c02b",
   "ids": {
     "product": [
       "PRODUCT--misc--autologon-function-control-check--autologon-function-control-check-6cb8bc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:autologon-control",
       "kind": "template",

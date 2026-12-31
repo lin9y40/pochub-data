@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--netkit-ftp-client-ubuntu--netkit-ftp-client-ubuntu-14-04-buffer-overflow-c-2c9c9f",
-  "content_hash": "ea02c3e6e4b04bc86fdc8b607fe8abfcc0b2d9e8333cfc186d0553dde6854b73",
+  "content_hash": "3fb4f04c5f9184ac2d722451e037eaae416811c805d16fc1a20baed9764d9f9c",
   "ids": {
     "product": [
       "PRODUCT--misc--netkit-ftp-client-ubuntu--netkit-ftp-client-ubuntu-14-04-buffer-overflow-c-2c9c9f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:37777",
       "kind": "edb-entry",

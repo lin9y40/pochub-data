@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-subscription-administrator-custom-role-unr--azure-subscription-administrator-custom-role-unr-add3ce",
-  "content_hash": "770ac749e6948ec2c9d9c14ad494b36a05153ff01c3f201dc4e8620ce965953c",
+  "content_hash": "39b0aee49d5712a38bf9a27ec2f9aa5d9912b662536e4aed192e4dc0c630be18",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-subscription-administrator-custom-role-unr--azure-subscription-administrator-custom-role-unr-add3ce"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-custom-admin-role-unrestricted",
       "kind": "template",

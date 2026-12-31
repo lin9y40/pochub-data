@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--secure-boot-not-enabled--secure-boot-not-enabled-6bd88e",
-  "content_hash": "926c6903063f9f902a6f7f5e69baa09c99ce9eb99bc80b64d9aa9c455172eb70",
+  "content_hash": "64500ffd0d5648aeceedd83bd8ed8225c808ccb1c319a5d29d5823ddf92fc484",
   "ids": {
     "product": [
       "PRODUCT--misc--secure-boot-not-enabled--secure-boot-not-enabled-6bd88e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:secure-boot-disabled",
       "kind": "template",

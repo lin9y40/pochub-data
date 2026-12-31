@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel-rc1-x86-64--linux-kernel-2-6-32-rc1-x86-64-register-leak-01f2c6",
-  "content_hash": "78b3f4575c5270b0b7785fd361743d19f60b038afa2befef0f8cc8f3875122b0",
+  "content_hash": "6b7833af8f5c78ab825d5065ad447b3ee124991928c6931f6efee45fe34f9cd8",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel-rc1-x86-64--linux-kernel-2-6-32-rc1-x86-64-register-leak-01f2c6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40811",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--tcsh--tcsh-privilege-escalation-822667",
-  "content_hash": "d49bf461bde97912d183a03d3b72c11647ca0d7224ac3d91d28ef421830c6037",
+  "content_hash": "28be17080524fc350859ff11b133da2a0fd15086542b91a0c4555198bc98d923",
   "ids": {
     "product": [
       "PRODUCT--misc--tcsh--tcsh-privilege-escalation-822667"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-tcsh",
       "kind": "template",

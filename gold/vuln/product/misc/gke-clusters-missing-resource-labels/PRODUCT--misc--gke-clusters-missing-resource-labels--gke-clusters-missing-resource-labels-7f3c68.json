@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-clusters-missing-resource-labels--gke-clusters-missing-resource-labels-7f3c68",
-  "content_hash": "d203e175863e44e58c3e82beeae68caae7589a728b482ec9c53f8891179d98d6",
+  "content_hash": "eda70e327c50337f7e622c34bb66a7e7f185ff335691684b21424a2dba20d304",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-clusters-missing-resource-labels--gke-clusters-missing-resource-labels-7f3c68"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-labels-missing",
       "kind": "template",

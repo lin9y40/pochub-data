@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-chmod-0777-etc-shadow-null-free-shellc-0d6a2f",
-  "content_hash": "84a5e5f26b3fe7b107c7331b9489b4770b32e02f1d15a8759347831565e99204",
+  "content_hash": "ced7d577db2536068924af52b27e8ca8aaab6ad4542ed5ee008cd745b7fb675f",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-chmod-0777-etc-shadow-null-free-shellc-0d6a2f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13677",
       "kind": "edb-entry",

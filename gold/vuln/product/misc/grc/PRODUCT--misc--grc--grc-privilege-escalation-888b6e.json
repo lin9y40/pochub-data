@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--grc--grc-privilege-escalation-888b6e",
-  "content_hash": "37ae6b7cc59dc1a79752432403315c0180b786cdf0b32440075cc42a7f5cfe8e",
+  "content_hash": "1ed3164993b0166be2135823997f020b3bceb6ca14949b798ddb41beee98ddee",
   "ids": {
     "product": [
       "PRODUCT--misc--grc--grc-privilege-escalation-888b6e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-grc",
       "kind": "template",

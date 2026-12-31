@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--slackware-linux--slackware-linux-7-0-7-1-8-0-manual-page-cache-fi-e43f1f",
-  "content_hash": "21e33d5afafdb6106777929e32e51aef31a97e65e85700a0e4d944d68aa1c736",
+  "content_hash": "ed855b10acbad06e38631f245f71b68ccef11e2dec831cbcff79b2cf8ed96cff",
   "ids": {
     "product": [
       "PRODUCT--misc--slackware-linux--slackware-linux-7-0-7-1-8-0-manual-page-cache-fi-e43f1f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:21014",
       "kind": "edb-entry",

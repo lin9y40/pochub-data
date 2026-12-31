@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-cluster-not-using-sandbox-with-gvisor--gke-cluster-not-using-sandbox-with-gvisor-191e9a",
-  "content_hash": "94e7190d2d47a7e88b83817d62f497c79f335fffd8d52571b76ec29e474d1c45",
+  "content_hash": "455514c5c8b370e650a143c91e21997ab2fa7d477882b78d4e19e448bf131f96",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-cluster-not-using-sandbox-with-gvisor--gke-cluster-not-using-sandbox-with-gvisor-191e9a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-sandbox-disabled",
       "kind": "template",

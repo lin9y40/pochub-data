@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--elasticache-redis-in-transit-and-at-rest-encrypt--elasticache-redis-in-transit-and-at-rest-encrypt-4043f9",
-  "content_hash": "cc3003f590e3b5f4157e6c3018fce542f0662e27890ba2da34b4e23b250e2e1f",
+  "content_hash": "9a6f04e6a78221515e289a8167a2d1b829cd2e9954dc5beda7523413bb606eef",
   "ids": {
     "product": [
       "PRODUCT--misc--elasticache-redis-in-transit-and-at-rest-encrypt--elasticache-redis-in-transit-and-at-rest-encrypt-4043f9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cache-redis-encryption-disabled",
       "kind": "template",

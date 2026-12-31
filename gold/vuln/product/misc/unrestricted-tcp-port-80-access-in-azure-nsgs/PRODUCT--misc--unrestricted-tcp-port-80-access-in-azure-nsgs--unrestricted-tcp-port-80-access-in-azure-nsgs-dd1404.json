@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-tcp-port-80-access-in-azure-nsgs--unrestricted-tcp-port-80-access-in-azure-nsgs-dd1404",
-  "content_hash": "3c33a0f670f117a90faa62d81d1494581709e5b6e08e790a37141d24205ed7f9",
+  "content_hash": "0403b0f39f63635a5fbad4503c2c480df66afed9572754a36ee55335e4a5d570",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-tcp-port-80-access-in-azure-nsgs--unrestricted-tcp-port-80-access-in-azure-nsgs-dd1404"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-http-unrestricted",
       "kind": "template",

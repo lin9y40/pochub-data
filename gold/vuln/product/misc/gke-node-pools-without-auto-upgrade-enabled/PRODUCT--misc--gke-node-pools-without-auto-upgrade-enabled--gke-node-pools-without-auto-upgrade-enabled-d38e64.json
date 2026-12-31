@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-node-pools-without-auto-upgrade-enabled--gke-node-pools-without-auto-upgrade-enabled-d38e64",
-  "content_hash": "bdd7061235973291535698265c861e12c8684a164dc3831da2af62b81230415e",
+  "content_hash": "8c0b6d04a944411f6fc2367a94b23ced4c59218a1f40dbb7ef6b3635064b6563",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-node-pools-without-auto-upgrade-enabled--gke-node-pools-without-auto-upgrade-enabled-d38e64"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-auto-upgrade-disabled",
       "kind": "template",

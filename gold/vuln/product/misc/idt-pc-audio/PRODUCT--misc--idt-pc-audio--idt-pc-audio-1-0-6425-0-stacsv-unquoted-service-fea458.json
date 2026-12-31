@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--idt-pc-audio--idt-pc-audio-1-0-6425-0-stacsv-unquoted-service-fea458",
-  "content_hash": "2cb44beed281cb8fd5d95c69163f09b4c60ec9ca0f23860fbb6a2be49a4d80ee",
+  "content_hash": "0fbb2ada8db06775626668022ff6317731e4a4026791996dadb03d1260d1b7ca",
   "ids": {
     "product": [
       "PRODUCT--misc--idt-pc-audio--idt-pc-audio-1-0-6425-0-stacsv-unquoted-service-fea458"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:49043",
       "kind": "edb-entry",

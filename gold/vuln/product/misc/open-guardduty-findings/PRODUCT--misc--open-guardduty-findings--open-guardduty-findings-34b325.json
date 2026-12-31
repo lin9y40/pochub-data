@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--open-guardduty-findings--open-guardduty-findings-34b325",
-  "content_hash": "4d9091af6e1faa991ba841468671c28f6fa2835c1ac8528d20b9399a2f57f2ad",
+  "content_hash": "5d7d12948e00fb448e81e2d4ecf6e9a08a071ae7e7e522c785acfdd4eebe0c95",
   "ids": {
     "product": [
       "PRODUCT--misc--open-guardduty-findings--open-guardduty-findings-34b325"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:guardduty-findings",
       "kind": "template",

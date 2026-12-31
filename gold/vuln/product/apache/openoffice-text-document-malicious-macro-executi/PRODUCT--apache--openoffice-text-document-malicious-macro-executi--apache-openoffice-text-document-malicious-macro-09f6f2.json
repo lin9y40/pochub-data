@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--openoffice-text-document-malicious-macro-executi--apache-openoffice-text-document-malicious-macro-09f6f2",
-  "content_hash": "f6a744b5113e4c76ecfde1e7356be13627416e67a8b3757372f85068eaa83868",
+  "content_hash": "07b60d2c635a3404fa7dc27e2aa47ef9f7914f9df7f6670cfb9f6e31ca764ad1",
   "ids": {
     "product": [
       "PRODUCT--apache--openoffice-text-document-malicious-macro-executi--apache-openoffice-text-document-malicious-macro-09f6f2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/multi/misc/openoffice_document_macro",
       "kind": "module",

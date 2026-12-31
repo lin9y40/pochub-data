@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--icehrm-0s--icehrm-31-0-0-0s-cross-site-request-forgery-csrf-fb89d7",
-  "content_hash": "b3246de9f94ddbe4f6abe1f59285335da6be51d9151d0fc718d3fb8a788c4b70",
+  "content_hash": "b58042cebd22d26ece865e6153235666b5adba4fec3acf2211a632a12307b46d",
   "ids": {
     "product": [
       "PRODUCT--misc--icehrm-0s--icehrm-31-0-0-0s-cross-site-request-forgery-csrf-fb89d7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:50831",
       "kind": "edb-entry",

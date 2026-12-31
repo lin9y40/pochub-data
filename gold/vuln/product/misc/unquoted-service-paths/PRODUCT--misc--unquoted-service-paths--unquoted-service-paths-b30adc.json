@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unquoted-service-paths--unquoted-service-paths-b30adc",
-  "content_hash": "a8cd6ca0994451bf7307daec05d6f098ce2ffc4c308d57ae420fb461e5fea09c",
+  "content_hash": "843e83310025a11cad58b76b26f0c87e1e248204e07c3a6fb0c6d36b87b4cfac",
   "ids": {
     "product": [
       "PRODUCT--misc--unquoted-service-paths--unquoted-service-paths-b30adc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:unquoted-service-paths",
       "kind": "template",

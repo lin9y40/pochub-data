@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--openbsd-x86--openbsd-x86-reboot-null-free-shellcode-15-bytes-f5e128",
-  "content_hash": "a5fce4328df92b9375ca19b3d48d4e822c27c52d8f5fc655a18b8e3c96ebbbdc",
+  "content_hash": "454e33074d2dd81bfe9f6044d6b259e8de41c1ff78e18755d39e51ed9c2a6cd7",
   "ids": {
     "product": [
       "PRODUCT--misc--openbsd-x86--openbsd-x86-reboot-null-free-shellcode-15-bytes-f5e128"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43608",
       "kind": "edb-entry",

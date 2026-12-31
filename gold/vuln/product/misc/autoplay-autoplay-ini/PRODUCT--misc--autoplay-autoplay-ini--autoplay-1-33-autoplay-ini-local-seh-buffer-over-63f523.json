@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--autoplay-autoplay-ini--autoplay-1-33-autoplay-ini-local-seh-buffer-over-63f523",
-  "content_hash": "e9bcb7c2f8896bb6acf71adc7faadd8c89e71c4e9a8b43dd20c393497d3f8adb",
+  "content_hash": "f2c33220359f3d7e20063a5c90e860dcaba3dd9e4c70b4db7cb77baed3094164",
   "ids": {
     "product": [
       "PRODUCT--misc--autoplay-autoplay-ini--autoplay-1-33-autoplay-ini-local-seh-buffer-over-63f523"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:16173",
       "kind": "edb-entry",

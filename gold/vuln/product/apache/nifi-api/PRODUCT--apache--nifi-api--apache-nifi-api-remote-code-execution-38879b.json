@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--nifi-api--apache-nifi-api-remote-code-execution-38879b",
-  "content_hash": "7e137b6d2939c9d95aac043b6fe6e61c207940208ab753e51afb6e3b676c8934",
+  "content_hash": "0a687b89470598a33ce309fd9d57a12e59eec8bd050ad303d397e7928295fac1",
   "ids": {
     "product": [
       "PRODUCT--apache--nifi-api--apache-nifi-api-remote-code-execution-38879b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/multi/http/apache_nifi_processor_rce",
       "kind": "module",

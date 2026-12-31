@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--insecure-cipher-suites-enabled--insecure-cipher-suites-enabled-7b8d50",
-  "content_hash": "aa33b43e93e32fd330a9805240854f2b89c5bca6fff280701c9a285ed9d1c13b",
+  "content_hash": "95a1c3220065c365463035f80ef4094edbbe3a7dc17a76f38538464f9d817e4a",
   "ids": {
     "product": [
       "PRODUCT--misc--insecure-cipher-suites-enabled--insecure-cipher-suites-enabled-7b8d50"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:insecure-cipher-suites-enabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-read-swap-write-to-tmp-swr-null-free-s-5dbacf",
-  "content_hash": "b5a867a6a32a89b1c82247aa3c7eb7f5dbd1b51ed854c0a1203864ac95210a1d",
+  "content_hash": "b1779d282beca5132a9f2a06013d8eb547ca4cf6533912507cb21016b74434ae",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-read-swap-write-to-tmp-swr-null-free-s-5dbacf"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13371",
       "kind": "edb-entry",

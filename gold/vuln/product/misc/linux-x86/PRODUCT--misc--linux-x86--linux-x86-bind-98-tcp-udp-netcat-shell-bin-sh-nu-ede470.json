@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-bind-98-tcp-udp-netcat-shell-bin-sh-nu-ede470",
-  "content_hash": "33b30bca9d321db7e09614abde0495c83930eefd1cafc58fef94017eea7fa231",
+  "content_hash": "b9476e74cf4cd08bf65ee3e4ae8de90ba9f7bbe8da9914a6b45ac4801545ac1d",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-bind-98-tcp-udp-netcat-shell-bin-sh-nu-ede470"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40179",
       "kind": "edb-entry",

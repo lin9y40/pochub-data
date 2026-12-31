@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--apparmor-securityfs--apparmor-securityfs-4-8-aa-fs-seq-hash-show-refe-eba5d9",
-  "content_hash": "0355d4cc10dd9f7ce15ee9862484d650fb5d35651e8275706cc28eaa7cfe63c1",
+  "content_hash": "e7d10e25f4cca50e90e5e779df30aae3e3d8537f87aa751bbfc3efcefc16e2f7",
   "ids": {
     "product": [
       "PRODUCT--misc--apparmor-securityfs--apparmor-securityfs-4-8-aa-fs-seq-hash-show-refe-eba5d9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40181",
       "kind": "edb-entry",

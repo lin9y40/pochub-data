@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--automatic-windows-updates-disabled--automatic-windows-updates-disabled-f53d2f",
-  "content_hash": "1cf137530c4e0a3f59dddd9214c5ef39611d66c55dc6d44667a2953650091192",
+  "content_hash": "bcdb6f7eba1237ef04c487790d509b9014cc4740dedd5ef8f72c8f7a6aa74895",
   "ids": {
     "product": [
       "PRODUCT--misc--automatic-windows-updates-disabled--automatic-windows-updates-disabled-f53d2f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:automatic-windows-updates-disabled",
       "kind": "template",

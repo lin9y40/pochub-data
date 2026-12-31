@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--vphoto-album-ios--vphoto-album-4-2-ios-local-file-inclusion-lfi-294b5f",
-  "content_hash": "34fb833abd9c23a5c9bac1de78e58cd193543d4107e82f3d41fdbbdf80e201c4",
+  "content_hash": "a0566a1bf1133c84e62220e5ec72ca6696cd10e1f61b25c3d225e7031e4b2921",
   "ids": {
     "product": [
       "PRODUCT--misc--vphoto-album-ios--vphoto-album-4-2-ios-local-file-inclusion-lfi-294b5f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:36922",
       "kind": "edb-entry",

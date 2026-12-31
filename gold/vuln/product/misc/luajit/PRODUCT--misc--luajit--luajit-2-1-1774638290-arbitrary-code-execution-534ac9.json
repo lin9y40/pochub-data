@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--luajit--luajit-2-1-1774638290-arbitrary-code-execution-534ac9",
-  "content_hash": "22e0ece0a826e798967d89b6423aedf0177d04a348fbae2ba3754173ba5e4445",
+  "content_hash": "1cb66987316778d1287ed9eb022cd15e65e3d9211f91e6dc30ded233967692fd",
   "ids": {
     "product": [
       "PRODUCT--misc--luajit--luajit-2-1-1774638290-arbitrary-code-execution-534ac9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:52554",
       "kind": "edb-entry",

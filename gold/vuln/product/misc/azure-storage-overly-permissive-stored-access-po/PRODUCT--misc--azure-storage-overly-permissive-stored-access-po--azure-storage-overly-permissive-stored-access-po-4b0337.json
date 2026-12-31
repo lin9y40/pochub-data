@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-overly-permissive-stored-access-po--azure-storage-overly-permissive-stored-access-po-4b0337",
-  "content_hash": "45967ed4cd552d42b268b43513ec13a446b1b78611b1a3597dc6eed0415ba49c",
+  "content_hash": "63698b5dc2c9838bff29e42c87675979069288089ca8e41acfbe91b38b5c534a",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-overly-permissive-stored-access-po--azure-storage-overly-permissive-stored-access-po-4b0337"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-overly-permissive-sap",
       "kind": "template",

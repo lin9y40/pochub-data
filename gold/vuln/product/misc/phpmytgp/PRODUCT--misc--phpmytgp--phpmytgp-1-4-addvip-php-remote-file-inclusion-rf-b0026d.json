@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--phpmytgp--phpmytgp-1-4-addvip-php-remote-file-inclusion-rf-b0026d",
-  "content_hash": "8a3e5e6b517e312221ebcda8043e6a9372b9ac8ab1b0ae637695dd92acb14d5f",
+  "content_hash": "ddb6b8119f3b32a868db6bb6e2b805308489ab56dae0f2669bc169af0e10697f",
   "ids": {
     "product": [
       "PRODUCT--misc--phpmytgp--phpmytgp-1-4-addvip-php-remote-file-inclusion-rf-b0026d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:29902",
       "kind": "edb-entry",

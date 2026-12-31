@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--elasticache-event-notifications--elasticache-event-notifications-disabled-3e88cc",
-  "content_hash": "98c44c548aeddd67e99f8fd811d8b801c221018efceae7fc3bec58d534c184b6",
+  "content_hash": "3b9cb1817bf15c203559b552d6890b27784fc511b97431518001b74f95693a05",
   "ids": {
     "product": [
       "PRODUCT--misc--elasticache-event-notifications--elasticache-event-notifications-disabled-3e88cc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cache-event-notification-disabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--wordpress--plugin-whizz-cross-site-request-forgery--wordpress-plugin-whizz-1-1-1-cross-site-request-a4dde2",
-  "content_hash": "d9b17ff2b6d7551e9b5eff1621af280c9c380005663adb6882895b47fab41fb2",
+  "content_hash": "63fd06432df92ae86201e5a55dccdcf4b65711c0a2d092ca133d07eb53df2d45",
   "ids": {
     "product": [
       "PRODUCT--wordpress--plugin-whizz-cross-site-request-forgery--wordpress-plugin-whizz-1-1-1-cross-site-request-a4dde2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:41845",
       "kind": "edb-entry",

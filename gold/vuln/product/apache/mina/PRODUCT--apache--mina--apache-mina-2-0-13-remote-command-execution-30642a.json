@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--mina--apache-mina-2-0-13-remote-command-execution-30642a",
-  "content_hash": "be7502d53cdb22c94d7965fde3220f354d92f296044acb544bcd7e0ab3a07fa0",
+  "content_hash": "6f8b7ee6f6ceca4fb31728a8b451f2aaa8281e20ee91243bf4f6ccd69f5eb47c",
   "ids": {
     "product": [
       "PRODUCT--apache--mina--apache-mina-2-0-13-remote-command-execution-30642a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40382",
       "kind": "edb-entry",

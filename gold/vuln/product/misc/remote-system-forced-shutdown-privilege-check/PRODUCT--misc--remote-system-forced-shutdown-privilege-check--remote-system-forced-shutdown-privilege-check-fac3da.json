@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--remote-system-forced-shutdown-privilege-check--remote-system-forced-shutdown-privilege-check-fac3da",
-  "content_hash": "98c795fda347cd794055739ee02f80fb1fb889c4951f1b5c6e012cea88e722e1",
+  "content_hash": "baeb72899c7689b2921482223e54e9cf707420282f18cede0b2d499c73136896",
   "ids": {
     "product": [
       "PRODUCT--misc--remote-system-forced-shutdown-privilege-check--remote-system-forced-shutdown-privilege-check-fac3da"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -58,7 +58,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:remote-system-shutdown",
       "kind": "template",

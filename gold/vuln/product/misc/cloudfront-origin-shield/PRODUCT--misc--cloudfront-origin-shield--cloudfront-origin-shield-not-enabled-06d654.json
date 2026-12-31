@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudfront-origin-shield--cloudfront-origin-shield-not-enabled-06d654",
-  "content_hash": "497e46f9d1f5e6baeeb48c3406e8f5f120c74b53e8c3bccfa317b4fd1a6c9764",
+  "content_hash": "41c56bec42daf9e1c3408ce523a4076916aea312def97266d62d6456bb10285b",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudfront-origin-shield--cloudfront-origin-shield-not-enabled-06d654"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudfront-origin-shield",
       "kind": "template",

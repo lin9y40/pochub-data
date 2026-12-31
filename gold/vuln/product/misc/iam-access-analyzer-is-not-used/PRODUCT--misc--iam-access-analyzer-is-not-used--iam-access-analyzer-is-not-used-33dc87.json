@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--iam-access-analyzer-is-not-used--iam-access-analyzer-is-not-used-33dc87",
-  "content_hash": "0d99467f405eac692cbd10923905a47f2599eee06a31a40e3c68f753bda12f38",
+  "content_hash": "a09c515d46a97d018b097df31b27a942f5978924c53479882f0681519e3791e4",
   "ids": {
     "product": [
       "PRODUCT--misc--iam-access-analyzer-is-not-used--iam-access-analyzer-is-not-used-33dc87"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:iam-access-analyzer",
       "kind": "template",

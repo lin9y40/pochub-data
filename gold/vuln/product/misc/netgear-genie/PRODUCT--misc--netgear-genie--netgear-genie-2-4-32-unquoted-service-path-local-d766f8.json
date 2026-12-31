@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--netgear-genie--netgear-genie-2-4-32-unquoted-service-path-local-d766f8",
-  "content_hash": "98486141ac35284a435d6a202b8524077067c3af71c6e0d964e1300032e12c09",
+  "content_hash": "b7adc9761f4c87c255f653422331e1e3248f7e0a3c32eca4c70fbfea62c35aa2",
   "ids": {
     "product": [
       "PRODUCT--misc--netgear-genie--netgear-genie-2-4-32-unquoted-service-path-local-d766f8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40442",
       "kind": "edb-entry",

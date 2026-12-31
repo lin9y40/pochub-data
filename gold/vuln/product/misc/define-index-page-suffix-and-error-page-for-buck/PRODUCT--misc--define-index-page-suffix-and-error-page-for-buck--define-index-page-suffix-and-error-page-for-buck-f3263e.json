@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--define-index-page-suffix-and-error-page-for-buck--define-index-page-suffix-and-error-page-for-buck-f3263e",
-  "content_hash": "b7ceb0fdca0406c2c1ae13af402b8dfa9dfb54a44fb3dd1f2749ff9b98751564",
+  "content_hash": "7640a6b80fb860fe59589d94eb41875588af088faf8f78d09c3b9cc2cb9e2e81",
   "ids": {
     "product": [
       "PRODUCT--misc--define-index-page-suffix-and-error-page-for-buck--define-index-page-suffix-and-error-page-for-buck-f3263e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-bucket-website-config-not-defined",
       "kind": "template",

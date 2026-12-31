@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sql-buddy--sql-buddy-1-3-3-remote-code-execution-rce-009a18",
-  "content_hash": "43d54df16aad30e2729a4830e0e1e31c5a25d127b50c7f6490734e97b49c4da3",
+  "content_hash": "521298da4b4db2765ef124744357e8536894630fcafc0b1a67f8493972ea1585",
   "ids": {
     "product": [
       "PRODUCT--misc--sql-buddy--sql-buddy-1-3-3-remote-code-execution-rce-009a18"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:35428",
       "kind": "edb-entry",

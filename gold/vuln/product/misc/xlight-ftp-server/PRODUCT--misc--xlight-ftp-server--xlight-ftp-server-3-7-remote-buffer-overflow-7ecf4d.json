@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--xlight-ftp-server--xlight-ftp-server-3-7-remote-buffer-overflow-7ecf4d",
-  "content_hash": "d748d2a07606696b28a98a1eb867b8cf46c06dd9ee3ec71682dcc055a5b4e198",
+  "content_hash": "b58c09177e6a10a49e56b3eda151c5080a9fd29b8e7ca36446fd54f3e9f682e6",
   "ids": {
     "product": [
       "PRODUCT--misc--xlight-ftp-server--xlight-ftp-server-3-7-remote-buffer-overflow-7ecf4d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:36071",
       "kind": "edb-entry",

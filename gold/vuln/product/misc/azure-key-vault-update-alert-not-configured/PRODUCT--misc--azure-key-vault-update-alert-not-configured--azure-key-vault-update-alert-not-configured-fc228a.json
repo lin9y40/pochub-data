@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-key-vault-update-alert-not-configured--azure-key-vault-update-alert-not-configured-fc228a",
-  "content_hash": "05c79ed5240b04941358c9eb57e08d5f6c82cc68dd470d5af6bb97e89b4b4afd",
+  "content_hash": "f74b715076e54a69109c8518005d550d736489a0a0af04eae1eb5dc396d5c53a",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-key-vault-update-alert-not-configured--azure-key-vault-update-alert-not-configured-fc228a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-keyvault-update-unalerted",
       "kind": "template",

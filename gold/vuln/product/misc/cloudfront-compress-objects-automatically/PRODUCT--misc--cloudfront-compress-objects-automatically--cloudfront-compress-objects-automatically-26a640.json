@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudfront-compress-objects-automatically--cloudfront-compress-objects-automatically-26a640",
-  "content_hash": "107d2480d9415f05cf2793f60fef6a6def8a1c0c1112933cb6873b640da223fe",
+  "content_hash": "53b6137ac132a560a8fab431a034a6244f410295eb6418ec6a69b3afed2b0b8c",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudfront-compress-objects-automatically--cloudfront-compress-objects-automatically-26a640"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudfront-compress-object",
       "kind": "template",

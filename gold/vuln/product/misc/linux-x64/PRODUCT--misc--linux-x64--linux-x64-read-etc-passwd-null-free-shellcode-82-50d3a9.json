@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x64--linux-x64-read-etc-passwd-null-free-shellcode-82-50d3a9",
-  "content_hash": "e40fbc7ab9417b3d9a2183e13833d10147bf5d3e9de3dda243f5e0cb16a64a03",
+  "content_hash": "a8808c586c08c96e358d28f78f6844bd827e7c6a51d181d00e4d5d5467c60240",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x64--linux-x64-read-etc-passwd-null-free-shellcode-82-50d3a9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43565",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--exim--exim-sender-address-command-injection-62f666",
-  "content_hash": "3b08cd401a47d4d0faac3e39b5a8079bf1faf944de40744547d9f1a84696898f",
+  "content_hash": "1ea668d40aa79f812616cef654aee125c46ea5158a02f451b45b2cb72ab57568",
   "ids": {
     "product": [
       "PRODUCT--misc--exim--exim-sender-address-command-injection-62f666"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:25970",
       "kind": "edb-entry",

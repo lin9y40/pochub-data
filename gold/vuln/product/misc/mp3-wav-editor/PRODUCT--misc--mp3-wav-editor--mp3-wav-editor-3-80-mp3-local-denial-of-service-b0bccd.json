@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mp3-wav-editor--mp3-wav-editor-3-80-mp3-local-denial-of-service-b0bccd",
-  "content_hash": "8ca1513f743c2713235a0c85cf1176c6292eb89ee6f9158aa04783b633e1be2b",
+  "content_hash": "6c6e4483eef3a4de24dc8e05b6af03e2b9bdd898d2c67d79c89bb756c8f679c4",
   "ids": {
     "product": [
       "PRODUCT--misc--mp3-wav-editor--mp3-wav-editor-3-80-mp3-local-denial-of-service-b0bccd"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:12073",
       "kind": "edb-entry",

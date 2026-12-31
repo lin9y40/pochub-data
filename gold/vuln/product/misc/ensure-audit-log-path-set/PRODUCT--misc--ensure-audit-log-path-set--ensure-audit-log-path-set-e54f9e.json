@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-audit-log-path-set--ensure-audit-log-path-set-e54f9e",
-  "content_hash": "0659a101a2bef05e3d7b7bcbfa7d06aff1463f979523e736252184610d71086f",
+  "content_hash": "f300f6e53fa743b3d1fed9575097888352d171eb169d821f76eb3319787e1997",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-audit-log-path-set--ensure-audit-log-path-set-e54f9e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:audit-log-path-set",
       "kind": "template",

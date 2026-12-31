@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--private-shell-ssh-client--private-shell-ssh-client-3-3-memory-corruption-c-dbf72f",
-  "content_hash": "53e6181b58d576f06baa0957b90a9cc53b2de816c123aba6c342c80e815186f9",
+  "content_hash": "bb35bbc943560d22099f285357ea9366a142795f51c7842b37a6970e269906ad",
   "ids": {
     "product": [
       "PRODUCT--misc--private-shell-ssh-client--private-shell-ssh-client-3-3-memory-corruption-c-dbf72f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:37149",
       "kind": "edb-entry",

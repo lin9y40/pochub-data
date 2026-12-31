@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-ri-payment-failure--rds-ri-payment-failure-60a0c6",
-  "content_hash": "0a5b7888e8c71b439f6d5bc51364835a6f94c66e16c76d609c39582e66083d89",
+  "content_hash": "4d8c621994dba1e5469f11f93fd92245f2453544476178a94d55b262c60cb1b3",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-ri-payment-failure--rds-ri-payment-failure-60a0c6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-ri-payment-fail",
       "kind": "template",

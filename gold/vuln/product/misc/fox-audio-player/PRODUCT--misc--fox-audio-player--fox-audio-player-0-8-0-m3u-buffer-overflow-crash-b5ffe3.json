@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--fox-audio-player--fox-audio-player-0-8-0-m3u-buffer-overflow-crash-b5ffe3",
-  "content_hash": "8ffb1835939c4a5fe1d523c46df6f8eaeea62e1c21ec3bf07375d64a8a373f04",
+  "content_hash": "05f47e381f412a9e1c04d95c5c6b2290cc9d40ae11efc852830c851042c04f22",
   "ids": {
     "product": [
       "PRODUCT--misc--fox-audio-player--fox-audio-player-0-8-0-m3u-buffer-overflow-crash-b5ffe3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:15131",
       "kind": "edb-entry",

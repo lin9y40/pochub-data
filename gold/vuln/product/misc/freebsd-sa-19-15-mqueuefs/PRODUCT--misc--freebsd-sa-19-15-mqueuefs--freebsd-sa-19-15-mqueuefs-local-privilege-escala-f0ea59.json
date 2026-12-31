@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd-sa-19-15-mqueuefs--freebsd-sa-19-15-mqueuefs-local-privilege-escala-f0ea59",
-  "content_hash": "338e6fc394a2422df82716258adb94662fe823a0f0d76d7eb60b54a4b101b970",
+  "content_hash": "5265972cadadc54f8f941159daa89e46c89bb430d399081008cf5bf8253d210b",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd-sa-19-15-mqueuefs--freebsd-sa-19-15-mqueuefs-local-privilege-escala-f0ea59"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47830",
       "kind": "edb-entry",

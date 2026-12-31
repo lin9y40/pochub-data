@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudfront-viewer-protocol-policy--cloudfront-viewer-protocol-policy-8b8011",
-  "content_hash": "c6d806d08d907a09244ce0d4ae5106868aa0338adfd2dc262f4ea2bb34adf88d",
+  "content_hash": "e8ed56ff66cf1345b24c5be691e8c8937a2afd47de07a8d6fe9c63396189ffe9",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudfront-viewer-protocol-policy--cloudfront-viewer-protocol-policy-8b8011"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudfront-viewer-policy",
       "kind": "template",

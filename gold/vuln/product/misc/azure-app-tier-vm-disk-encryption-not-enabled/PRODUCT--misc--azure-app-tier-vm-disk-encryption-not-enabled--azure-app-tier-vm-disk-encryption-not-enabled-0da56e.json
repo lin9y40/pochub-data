@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-app-tier-vm-disk-encryption-not-enabled--azure-app-tier-vm-disk-encryption-not-enabled-0da56e",
-  "content_hash": "394d4e103063d114e8be1960c3dd365a2935bbbbac166f89751139149e0f59ae",
+  "content_hash": "2c7d5a65e9c6875dd900ab387cb8a544dec402a05279a4e4060909c2e43cf061",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-app-tier-vm-disk-encryption-not-enabled--azure-app-tier-vm-disk-encryption-not-enabled-0da56e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-app-tier-vm-disk-unencrypted",
       "kind": "template",

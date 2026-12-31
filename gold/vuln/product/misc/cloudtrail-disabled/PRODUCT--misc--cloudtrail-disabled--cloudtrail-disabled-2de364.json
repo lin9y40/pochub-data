@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudtrail-disabled--cloudtrail-disabled-2de364",
-  "content_hash": "42af711610bafbb83f5634a01c52853c219d8794c9f7cf66aea48abb1bd68db5",
+  "content_hash": "88bf445d05f6984ef51ba5a7a3715b8dd8b8723845156c52c318bbe75b935784",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudtrail-disabled--cloudtrail-disabled-2de364"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudtrail-disabled",
       "kind": "template",

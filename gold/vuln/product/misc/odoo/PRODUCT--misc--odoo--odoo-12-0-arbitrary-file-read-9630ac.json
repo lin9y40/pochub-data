@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--odoo--odoo-12-0-arbitrary-file-read-9630ac",
-  "content_hash": "a3c261002270f633861dd6c178d620edf7279e6ea92f01d0c4f7b318af7ae6fd",
+  "content_hash": "a3ea920ad3ccb43ebc71b0de63a7e00f544d619af8d40a7eea9cf0b6707373db",
   "ids": {
     "product": [
       "PRODUCT--misc--odoo--odoo-12-0-arbitrary-file-read-9630ac"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:48609",
       "kind": "edb-entry",

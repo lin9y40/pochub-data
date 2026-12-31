@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-clusters-without-intranode-visibility-enable--gke-clusters-without-intranode-visibility-enable-73133b",
-  "content_hash": "87adf4ec5da8ff3868f8c7e8f8bfda12d288345f17bde036337d453e8da4b8d6",
+  "content_hash": "33f5eb42357fee70d1198d5f8eef0769e47e1e6ba7c552461fae1a653f4c4280",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-clusters-without-intranode-visibility-enable--gke-clusters-without-intranode-visibility-enable-73133b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-intranode-visibility-disabled",
       "kind": "template",

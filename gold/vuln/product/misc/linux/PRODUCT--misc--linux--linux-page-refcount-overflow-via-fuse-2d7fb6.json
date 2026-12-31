@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux--linux-page-refcount-overflow-via-fuse-2d7fb6",
-  "content_hash": "382b25cf32469dcf46c334050ef05dbc54ca49a4ac08405235cfb85a05807957",
+  "content_hash": "835d9fdb38e2f1c5447a204ec85639331fc74023f25cc24eb17235a14c7a3cbf",
   "ids": {
     "product": [
       "PRODUCT--misc--linux--linux-page-refcount-overflow-via-fuse-2d7fb6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46745",
       "kind": "edb-entry",

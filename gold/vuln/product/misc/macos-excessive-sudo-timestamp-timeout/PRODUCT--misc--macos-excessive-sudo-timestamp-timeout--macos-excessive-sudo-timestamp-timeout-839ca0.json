@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-excessive-sudo-timestamp-timeout--macos-excessive-sudo-timestamp-timeout-839ca0",
-  "content_hash": "79c0c70a5c50b3b213036fd5869ab38c3fb7eb67783e318283b44948f573ed10",
+  "content_hash": "faf65d845e3e61afa008f8b81947d9196a7813ea40323eb6624c5d57b4900ad1",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-excessive-sudo-timestamp-timeout--macos-excessive-sudo-timestamp-timeout-839ca0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:insecure-sudo-timestamp",
       "kind": "template",

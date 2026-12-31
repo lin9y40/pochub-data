@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--bacnet-opc-client--bacnet-opc-client-1-0-24-local-buffer-overflow-m-410d7e",
-  "content_hash": "a5a4eeadd22cf61b889f6a62ed4aee329c1e326306a206a2d2025911835d73b4",
+  "content_hash": "75cee171f30c4ba5b08faa19b8743ec4ee658da5f8a38c6df9509a1411e120ed",
   "ids": {
     "product": [
       "PRODUCT--misc--bacnet-opc-client--bacnet-opc-client-1-0-24-local-buffer-overflow-m-410d7e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:16668",
       "kind": "edb-entry",

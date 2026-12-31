@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-overwrite-mbr-on-dev-sda-with-lol-shel-ae722e",
-  "content_hash": "c3e3790d442c55098f421263abe03bf98b0e400deb250aee308c244a76db0eca",
+  "content_hash": "cbfed612eb6de6fbcaae5276084a692f0ee7cc4aabcf1a8e9de863b2f7b10fa1",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-overwrite-mbr-on-dev-sda-with-lol-shel-ae722e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13563",
       "kind": "edb-entry",

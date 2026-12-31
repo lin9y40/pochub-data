@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--memcached--memcached-1-5-5-memcrashed-insufficient-control-b549ea",
-  "content_hash": "ac9389945a08c64e7165bd5adc01bef9b3bf4a959832174e8c28051cbbc79ff1",
+  "content_hash": "23c727210392f27692766d8f8a0f9ba28d28550c58e964a1cef3364396fa6c8e",
   "ids": {
     "product": [
       "PRODUCT--misc--memcached--memcached-1-5-5-memcrashed-insufficient-control-b549ea"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:44254",
       "kind": "edb-entry",

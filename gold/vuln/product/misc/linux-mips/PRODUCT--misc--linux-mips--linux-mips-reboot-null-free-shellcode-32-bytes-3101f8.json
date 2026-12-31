@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-mips--linux-mips-reboot-null-free-shellcode-32-bytes-3101f8",
-  "content_hash": "fecc4c8dc4aa6c101c5184210b2e3913100a6faa4e4cb2458bbc65ba120c33c8",
+  "content_hash": "afd0f8fb705adb20d087b74b7b6c1e6d083b9b5312300be1f28bb8d906512396",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-mips--linux-mips-reboot-null-free-shellcode-32-bytes-3101f8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:18227",
       "kind": "edb-entry",

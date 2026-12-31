@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--kubernetes-exposing-host-s-docker-socket--kubernetes-exposing-host-s-docker-socket-2b7514",
-  "content_hash": "8806946236cb16dd4eb0595e9797f2c420f1e3df96c95235c046ec84e0ced3d9",
+  "content_hash": "17512b72ecb82e6ac598d6064dedf41b1b28169a269850c9efe6842c9bbcc40d",
   "ids": {
     "product": [
       "PRODUCT--misc--kubernetes-exposing-host-s-docker-socket--kubernetes-exposing-host-s-docker-socket-2b7514"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:kubernetes-exposing-docker-socket-hostpath",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudtrail-s3-logging--cloudtrail-s3-logging-7f7a71",
-  "content_hash": "b8b69785689611bce5a7da5422a1524a0eed6bb613fe12ac3eee38d1177ccbb7",
+  "content_hash": "51684c2e097e8bb16010f947928868026e63e92a48ae1c068e2ffeac3a845a7d",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudtrail-s3-logging--cloudtrail-s3-logging-7f7a71"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudtrail-s3-bucket-logging",
       "kind": "template",

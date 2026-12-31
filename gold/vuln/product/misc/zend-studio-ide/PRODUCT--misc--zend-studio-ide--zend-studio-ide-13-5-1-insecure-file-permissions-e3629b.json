@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--zend-studio-ide--zend-studio-ide-13-5-1-insecure-file-permissions-e3629b",
-  "content_hash": "b847d7b4a0b1039d8770af7d1a359f06b75c5d5724331200950d2a84026e48fd",
+  "content_hash": "51b475b07054504d125b5f3b7f1328bc2fc70505b6e65c40eb9cb71a645374af",
   "ids": {
     "product": [
       "PRODUCT--misc--zend-studio-ide--zend-studio-ide-13-5-1-insecure-file-permissions-e3629b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40490",
       "kind": "edb-entry",

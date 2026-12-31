@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-blob-immutable-storage-not-enabled--azure-blob-immutable-storage-not-enabled-8b5dc1",
-  "content_hash": "29147500a75b72c32ee5daaf0da349b2f56830979229a67490fc8f7595488c1e",
+  "content_hash": "aba9b5c8bc999775749ba1890ecc4f00c315fa1062835d327651b562669b8234",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-blob-immutable-storage-not-enabled--azure-blob-immutable-storage-not-enabled-8b5dc1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-blob-immutable-not-enabled",
       "kind": "template",

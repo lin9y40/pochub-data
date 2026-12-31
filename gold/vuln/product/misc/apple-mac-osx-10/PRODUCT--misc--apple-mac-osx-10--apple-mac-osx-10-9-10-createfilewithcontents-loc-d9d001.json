@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--apple-mac-osx-10--apple-mac-osx-10-9-10-createfilewithcontents-loc-d9d001",
-  "content_hash": "8062df51a79cee0eed73e79a7a3b8f12a22e0e04ca48168afcc951cdfbd52087",
+  "content_hash": "120ec3912d752e9e5fdf588928498abe6a77c61bc1c0f1607d37dbaa0df32b79",
   "ids": {
     "product": [
       "PRODUCT--misc--apple-mac-osx-10--apple-mac-osx-10-9-10-createfilewithcontents-loc-d9d001"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:36739",
       "kind": "edb-entry",

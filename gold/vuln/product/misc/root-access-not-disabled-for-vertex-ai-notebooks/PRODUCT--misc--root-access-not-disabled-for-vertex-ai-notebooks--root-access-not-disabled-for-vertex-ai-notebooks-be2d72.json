@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--root-access-not-disabled-for-vertex-ai-notebooks--root-access-not-disabled-for-vertex-ai-notebooks-be2d72",
-  "content_hash": "49aaabfd59d9e9b54b9e4de080abc8ec155d25bdd50f185b5ae39bb5e02381f0",
+  "content_hash": "2d86a35ed7633831c3721a0d1056b2c59976301675a72f69f5d1ea4344d4d902",
   "ids": {
     "product": [
       "PRODUCT--misc--root-access-not-disabled-for-vertex-ai-notebooks--root-access-not-disabled-for-vertex-ai-notebooks-be2d72"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vertexai-root-access",
       "kind": "template",

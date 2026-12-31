@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x64--linux-x64-add-root-user-t0r-winner-to-etc-passwd-ecc7ec",
-  "content_hash": "e9d370489f87bd94e890aaad7a3dcc2908d1fb3ef19a96c761225c200705af7a",
+  "content_hash": "dabd6028b3d6c9c067fdf3509ba501b04b250f5339650482d55aff07697416d6",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x64--linux-x64-add-root-user-t0r-winner-to-etc-passwd-ecc7ec"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:18585",
       "kind": "edb-entry",

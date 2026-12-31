@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloud-sql-database-instances-with-public-ips--cloud-sql-database-instances-with-public-ips-74f4ce",
-  "content_hash": "3a26f16266a365f08466db544cc3cf10e5121f997f655ba14f6b0eac10783661",
+  "content_hash": "97fdafd4725beddfcda14ae28f6d0a0bc39d8b3d5afda06f430108e4e04f4918",
   "ids": {
     "product": [
       "PRODUCT--misc--cloud-sql-database-instances-with-public-ips--cloud-sql-database-instances-with-public-ips-74f4ce"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-database-public-ip-configured",
       "kind": "template",

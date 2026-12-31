@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--filebound--filebound-6-2-local-privilege-escalation-lpe-8f6dae",
-  "content_hash": "bf2ba599ad772da41889e8d0837545b37b5e9e39880085e4a4313c346bb6736d",
+  "content_hash": "2cc59c6b061bf31d268844df369f446a52d314f4b5c7919835e7af4768b3e863",
   "ids": {
     "product": [
       "PRODUCT--misc--filebound--filebound-6-2-local-privilege-escalation-lpe-8f6dae"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:21892",
       "kind": "edb-entry",

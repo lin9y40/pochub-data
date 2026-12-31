@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--load-balancer-creation-not-restricted-by-type--load-balancer-creation-not-restricted-by-type-0cd277",
-  "content_hash": "28224ad88d19ab8fe68cd038c898a11b9ac22ebc4cd292da76d613e3f27405d9",
+  "content_hash": "674c811f46048a7749ea24c7c9bf8f2f6044b93647288cc11f6e45666583bfbd",
   "ids": {
     "product": [
       "PRODUCT--misc--load-balancer-creation-not-restricted-by-type--load-balancer-creation-not-restricted-by-type-0cd277"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-org-load-balancer-types",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unsecured-backend-services-in-google-cloud-load--unsecured-backend-services-in-google-cloud-load-f0d6e9",
-  "content_hash": "6a9b2fc2d6a0482715818e5a68b00d4416ac45dddf7736ea98c99b218c3e7c95",
+  "content_hash": "e9830a14ad5b9d485fa32e3c4ba09a5bbbb1e43f77949cb2261a3fc1bf007f4a",
   "ids": {
     "product": [
       "PRODUCT--misc--unsecured-backend-services-in-google-cloud-load--unsecured-backend-services-in-google-cloud-load-f0d6e9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-lb-backend-unsecured",
       "kind": "template",

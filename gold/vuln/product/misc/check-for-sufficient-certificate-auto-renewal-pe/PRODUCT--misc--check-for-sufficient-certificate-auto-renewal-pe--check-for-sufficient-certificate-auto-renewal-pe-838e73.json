@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-sufficient-certificate-auto-renewal-pe--check-for-sufficient-certificate-auto-renewal-pe-838e73",
-  "content_hash": "2265ef0259025705f6d2479fe18bb92f97e5644ba29223183589d2af82c71cfc",
+  "content_hash": "1bc84ecac13dab95d80ac9807b2bd6e34bf0edb15e9b84f993a7e8936cbc2262",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-sufficient-certificate-auto-renewal-pe--check-for-sufficient-certificate-auto-renewal-pe-838e73"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-keyvault-certificate-insufficient-autorenew",
       "kind": "template",

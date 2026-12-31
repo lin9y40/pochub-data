@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-app-service-tls-latest-version-not-configu--azure-app-service-tls-latest-version-not-configu-e7b431",
-  "content_hash": "1bbb9d48912e8f103296b2398714a656d2cb8ed4ac8dd3314923a5753f4c71f2",
+  "content_hash": "af965528a8417cdb16e7d8b8d240da9647ca5f2c6d1012dc5e712e5c76a5aa3a",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-app-service-tls-latest-version-not-configu--azure-app-service-tls-latest-version-not-configu-e7b431"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-appservice-tls-latest-version-missing",
       "kind": "template",

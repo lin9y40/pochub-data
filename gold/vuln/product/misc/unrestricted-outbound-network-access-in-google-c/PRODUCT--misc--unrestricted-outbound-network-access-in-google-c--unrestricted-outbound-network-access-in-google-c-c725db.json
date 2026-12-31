@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-outbound-network-access-in-google-c--unrestricted-outbound-network-access-in-google-c-c725db",
-  "content_hash": "24ab1307ba77e85d37bc7147131496fe161d1560f76f1c08641fedb47332fadf",
+  "content_hash": "6c678e485df81f2a8bfa307503af478217e62e51429fa3708594eed1b8ad5a9b",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-outbound-network-access-in-google-c--unrestricted-outbound-network-access-in-google-c-c725db"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-func-unrestricted-outbound",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--palringo--palringo-2-8-1-local-stack-buffer-overflow-08e780",
-  "content_hash": "96622bafcde4270afeaf2a03e9071ca85abe6c9c66717ca90d7ac9524db285a4",
+  "content_hash": "56ebbb7b77d1bb88b8df9929bd6b17840533118cfe83fcc2e5a2707f09fd1f41",
   "ids": {
     "product": [
       "PRODUCT--misc--palringo--palringo-2-8-1-local-stack-buffer-overflow-08e780"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:35741",
       "kind": "edb-entry",

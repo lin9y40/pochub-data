@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x64--linux-x64-add-user-pwned-pass-using-open-write-c-50ca31",
-  "content_hash": "035e2456bd8299f7ea842e1d93447268c5aafc1f998cc089c53b8267d2172e75",
+  "content_hash": "e13c2356775971cce9f1bc1b088f653c71794afe7ab12b771140b1374b54153c",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x64--linux-x64-add-user-pwned-pass-using-open-write-c-50ca31"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43563",
       "kind": "edb-entry",

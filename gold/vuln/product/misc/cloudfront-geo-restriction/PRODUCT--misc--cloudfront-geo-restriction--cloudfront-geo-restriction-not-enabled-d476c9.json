@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudfront-geo-restriction--cloudfront-geo-restriction-not-enabled-d476c9",
-  "content_hash": "facedb2879aa4df53f7489ede82d7e35a174d8da6da2576e31acda25271d155b",
+  "content_hash": "93a842b89640cb3d37203b4690a5098e329cf246333b5765efbf75c311bf5600",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudfront-geo-restriction--cloudfront-geo-restriction-not-enabled-d476c9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudfront-geo-restriction",
       "kind": "template",

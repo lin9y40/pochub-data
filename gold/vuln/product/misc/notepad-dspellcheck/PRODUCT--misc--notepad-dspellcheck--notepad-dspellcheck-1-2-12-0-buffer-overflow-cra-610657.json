@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--notepad-dspellcheck--notepad-dspellcheck-1-2-12-0-buffer-overflow-cra-610657",
-  "content_hash": "4c436f8cc215ab5744fbd7bf81135516bd29097d48469164f2b3bab53bbbd6a6",
+  "content_hash": "dfa0e60b9da707bf4ba7b19db9d99a43894abe780daa5aabc3be2a93631bd3de",
   "ids": {
     "product": [
       "PRODUCT--misc--notepad-dspellcheck--notepad-dspellcheck-1-2-12-0-buffer-overflow-cra-610657"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:32706",
       "kind": "edb-entry",

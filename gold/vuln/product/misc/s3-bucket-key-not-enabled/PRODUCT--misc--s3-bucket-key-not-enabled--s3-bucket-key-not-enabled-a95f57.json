@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--s3-bucket-key-not-enabled--s3-bucket-key-not-enabled-a95f57",
-  "content_hash": "624a45bcdc1fee6b707d4b6df5aebdda487e65e0d438ff6112bfaf40cb55c15c",
+  "content_hash": "b49698b0467ec6172fbab6ac322db5cd2b0d349417b61154aa2c0cd4844c1ee2",
   "ids": {
     "product": [
       "PRODUCT--misc--s3-bucket-key-not-enabled--s3-bucket-key-not-enabled-a95f57"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:s3-bucket-key",
       "kind": "template",

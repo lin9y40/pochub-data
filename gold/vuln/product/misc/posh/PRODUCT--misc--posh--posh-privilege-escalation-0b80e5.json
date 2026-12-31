@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--posh--posh-privilege-escalation-0b80e5",
-  "content_hash": "265ad3c85d50209b19f1a14ad8a215606aacb0225aa795ba00b8f909ba7c8acb",
+  "content_hash": "d04d6b2e06cddb2c4f0a10fa82a53776e54b0f11348a98a266cb8146d02f7f92",
   "ids": {
     "product": [
       "PRODUCT--misc--posh--posh-privilege-escalation-0b80e5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-posh",
       "kind": "template",

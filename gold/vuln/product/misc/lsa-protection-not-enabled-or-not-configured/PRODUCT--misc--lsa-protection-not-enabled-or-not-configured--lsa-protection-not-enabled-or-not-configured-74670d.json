@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--lsa-protection-not-enabled-or-not-configured--lsa-protection-not-enabled-or-not-configured-74670d",
-  "content_hash": "8dbf0302634dd9f23400d7074c4cb2936b01db9f2438f15355d1fffcdde37481",
+  "content_hash": "04cbd630e21a9202eb14c9be2faae8949fe7d941505ba84f233b11a70a2d49f1",
   "ids": {
     "product": [
       "PRODUCT--misc--lsa-protection-not-enabled-or-not-configured--lsa-protection-not-enabled-or-not-configured-74670d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:windows-lsa-protection-not-enabled",
       "kind": "template",

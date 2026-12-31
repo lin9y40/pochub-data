@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--env--env-privilege-escalation-a7f8cf",
-  "content_hash": "6d8c4a1b226203af7727c9a5156a73421aadcacecfbead5c75093bdae194b10b",
+  "content_hash": "a9c8c56799314cce785b64bcad26adc8475e38e9b223d4b51ee3e4f38a39b3ba",
   "ids": {
     "product": [
       "PRODUCT--misc--env--env-privilege-escalation-a7f8cf"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-env",
       "kind": "template",

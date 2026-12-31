@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--bsd--bsd-telnetd-remote-code-execution-rce-2fa87b",
-  "content_hash": "cefc07b9c139114cc77548fa7372a40d4e840dc4d348b0d55811be31b70d4003",
+  "content_hash": "2eaeb045055ee1e464e5f9c82992b64db4cb2c0a95d2b37f1f981b24b4a61cab",
   "ids": {
     "product": [
       "PRODUCT--misc--bsd--bsd-telnetd-remote-code-execution-rce-2fa87b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:19520",
       "kind": "edb-entry",

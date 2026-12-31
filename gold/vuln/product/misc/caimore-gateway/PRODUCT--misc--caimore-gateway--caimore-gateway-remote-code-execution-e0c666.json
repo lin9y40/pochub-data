@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--caimore-gateway--caimore-gateway-remote-code-execution-e0c666",
-  "content_hash": "63a0dca7ba3d36cd86347e85dd1d903eac86f28d8ebae5d1927d9a8246383183",
+  "content_hash": "5c448666a0c4fa9b3e13607e501e16473440a57fb1c37ee6c045f10da7e0f5e2",
   "ids": {
     "product": [
       "PRODUCT--misc--caimore-gateway--caimore-gateway-remote-code-execution-e0c666"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:caimore-gateway-rce",
       "kind": "template",

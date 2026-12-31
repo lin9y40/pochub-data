@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--wordpress--core-request-uri-cross-site-scripting--wordpress-core-2-2-request-uri-cross-site-script-6bd2d2",
-  "content_hash": "e9aba73d01da08cdea786bdc46365f48b1fc00e4b11194d19c49444372f21961",
+  "content_hash": "ebf909edf8e9c16b4fdeedb07a22727ee922599829c19dcc1a62b8ba1edac5d0",
   "ids": {
     "product": [
       "PRODUCT--wordpress--core-request-uri-cross-site-scripting--wordpress-core-2-2-request-uri-cross-site-script-6bd2d2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:30166",
       "kind": "edb-entry",

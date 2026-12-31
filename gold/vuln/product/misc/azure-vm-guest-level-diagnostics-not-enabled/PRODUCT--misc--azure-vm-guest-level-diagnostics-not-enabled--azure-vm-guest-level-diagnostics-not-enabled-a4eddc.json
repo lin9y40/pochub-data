@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vm-guest-level-diagnostics-not-enabled--azure-vm-guest-level-diagnostics-not-enabled-a4eddc",
-  "content_hash": "b5ad753b2b21c605084cde14bf577972549a5ece6b5fbc5aab8a8dee67732880",
+  "content_hash": "c40608f7c00ebd97205dd81207ce029827ce9b22f4de0465dcff0e3af9da6f54",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vm-guest-level-diagnostics-not-enabled--azure-vm-guest-level-diagnostics-not-enabled-a4eddc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-guest-diagnostics-unenabled",
       "kind": "template",

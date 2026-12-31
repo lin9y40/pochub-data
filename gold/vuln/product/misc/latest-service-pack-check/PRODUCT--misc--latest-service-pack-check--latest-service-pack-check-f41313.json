@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--latest-service-pack-check--latest-service-pack-check-f41313",
-  "content_hash": "0ecdc15c3c0ca7e572694e9c0ab69437ad716bac344dc9f513d39c0303800697",
+  "content_hash": "7b1a5cf30190c71a43e42cc17eb30667b3c37c0bfe5d48a5f53beaae69fa2436",
   "ids": {
     "product": [
       "PRODUCT--misc--latest-service-pack-check--latest-service-pack-check-f41313"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:service-pack-check",
       "kind": "template",

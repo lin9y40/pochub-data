@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--james-server-smtp--apache-james-server-2-2-smtp-denial-of-service-d-011b1f",
-  "content_hash": "66684cf3abc462b1c9aa8ec24c82f8f20e2a1e0ca15b940e7dfd24bbea2cb316",
+  "content_hash": "7efded09bd945099cc5e25be7dc9b68f5c637787974e15dbb35b98b177d75756",
   "ids": {
     "product": [
       "PRODUCT--apache--james-server-smtp--apache-james-server-2-2-smtp-denial-of-service-d-011b1f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:27915",
       "kind": "edb-entry",

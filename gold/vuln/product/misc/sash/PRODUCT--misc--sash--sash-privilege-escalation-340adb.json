@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sash--sash-privilege-escalation-340adb",
-  "content_hash": "d5f2e687fbe306d59083e6428f0815d82ed5784d71b89df23931bfc3957ab0c0",
+  "content_hash": "93fe9ab3506e28464ecb56e7e4e7991798b7cade0ba25ad586584692e3d988a5",
   "ids": {
     "product": [
       "PRODUCT--misc--sash--sash-privilege-escalation-340adb"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-sash",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--awk-to-perl-5--awk-to-perl-1-007-5-buffer-overflow-crash-poc-93e2c4",
-  "content_hash": "6c681a1054fc25271d78b7b8dad36906a909c731d53b64e8d67d274acc7a7197",
+  "content_hash": "c830bf8f61d9bd13b141d6d38f1c621ad01e2e1fd5e688e863a3affc1b82cf23",
   "ids": {
     "product": [
       "PRODUCT--misc--awk-to-perl-5--awk-to-perl-1-007-5-buffer-overflow-crash-poc-93e2c4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45009",
       "kind": "edb-entry",

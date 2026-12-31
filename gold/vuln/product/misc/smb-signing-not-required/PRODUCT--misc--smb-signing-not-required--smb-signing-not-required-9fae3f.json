@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--smb-signing-not-required--smb-signing-not-required-9fae3f",
-  "content_hash": "090f64aa912bfbb96189445afd5e312a3abad3b02b8c3939090c93b51ffe6afc",
+  "content_hash": "1c91937dcf4149d457b195af4fd6ba5f75763c28cff02ba92b2822437905ea8d",
   "ids": {
     "product": [
       "PRODUCT--misc--smb-signing-not-required--smb-signing-not-required-9fae3f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:smb-signing-not-required",
       "kind": "template",

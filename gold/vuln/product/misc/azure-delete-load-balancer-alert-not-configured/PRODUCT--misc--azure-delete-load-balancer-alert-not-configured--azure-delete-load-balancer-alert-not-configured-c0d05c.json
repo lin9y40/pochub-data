@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-delete-load-balancer-alert-not-configured--azure-delete-load-balancer-alert-not-configured-c0d05c",
-  "content_hash": "aa61bfbbe729974a1218aef7f3bd79f079eccfe72d0114d53ee1cadeca8934d0",
+  "content_hash": "17b37a0afa289b6dd4579052c368b6867aae3b709768b066190c176ecf9d3eaa",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-delete-load-balancer-alert-not-configured--azure-delete-load-balancer-alert-not-configured-c0d05c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-delete-lb-alert-unconfigured",
       "kind": "template",

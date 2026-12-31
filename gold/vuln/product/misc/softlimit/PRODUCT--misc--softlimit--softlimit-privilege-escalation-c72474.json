@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--softlimit--softlimit-privilege-escalation-c72474",
-  "content_hash": "bea58e0c3f87b66f23379315d000268e763fa79b694a0bbd1ff56b28160c1fc7",
+  "content_hash": "227f9d955597ec1535a32541d52fee95b1a766534ce77b24305a8ffc4618fc9a",
   "ids": {
     "product": [
       "PRODUCT--misc--softlimit--softlimit-privilege-escalation-c72474"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-softlimit",
       "kind": "template",

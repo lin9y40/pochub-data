@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-dns-access-in-ec2--unrestricted-dns-access-in-ec2-a25fbc",
-  "content_hash": "8081db5993bce0afe2e1f0a9be7cb2510599fea59aec6ea2c77ae61eb4ed70f9",
+  "content_hash": "d65554c86ee0438a84a7ac76eafc64b32e0028f99cffc18d6f0d1e3f74946dad",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-dns-access-in-ec2--unrestricted-dns-access-in-ec2-a25fbc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ec2-unrestricted-dns",
       "kind": "template",

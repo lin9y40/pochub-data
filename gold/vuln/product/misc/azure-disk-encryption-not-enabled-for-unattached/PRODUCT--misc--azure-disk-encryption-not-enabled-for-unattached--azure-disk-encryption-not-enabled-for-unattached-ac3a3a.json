@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-disk-encryption-not-enabled-for-unattached--azure-disk-encryption-not-enabled-for-unattached-ac3a3a",
-  "content_hash": "fb8db27ee1b5caa4ce44fec73db28000d69abd44d71e7425705e3811c656f0e8",
+  "content_hash": "7d349d6c2400b84af6fffbb6d100263429e045618ceaeef59a31f21a40d679ad",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-disk-encryption-not-enabled-for-unattached--azure-disk-encryption-not-enabled-for-unattached-ac3a3a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-disk-encryption-unattached-volumes",
       "kind": "template",

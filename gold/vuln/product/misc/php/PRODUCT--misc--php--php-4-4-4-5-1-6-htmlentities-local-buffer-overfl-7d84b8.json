@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--php--php-4-4-4-5-1-6-htmlentities-local-buffer-overfl-7d84b8",
-  "content_hash": "128c665f54c321c307b4f23b943cc2d319363a66d73120930743b3ad9bdd27cb",
+  "content_hash": "d58b753407af7014693ba42812ad7917892c3aa0d89f7016a09d78d8adeec85a",
   "ids": {
     "product": [
       "PRODUCT--misc--php--php-4-4-4-5-1-6-htmlentities-local-buffer-overfl-7d84b8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:2857",
       "kind": "edb-entry",

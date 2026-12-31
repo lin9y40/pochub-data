@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--nulllogic-null-httpd--nulllogic-null-httpd-0-5-content-length-remote-d-1750e5",
-  "content_hash": "8d49ae8c0ed02319da60e3d78049edda866590a9be1876025ab0c816fcefb1b4",
+  "content_hash": "6c0b0b9027d4b0f1a991bf2ad8fc0a7c595b5e425d57604f63255304101c48a8",
   "ids": {
     "product": [
       "PRODUCT--misc--nulllogic-null-httpd--nulllogic-null-httpd-0-5-content-length-remote-d-1750e5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23181",
       "kind": "edb-entry",

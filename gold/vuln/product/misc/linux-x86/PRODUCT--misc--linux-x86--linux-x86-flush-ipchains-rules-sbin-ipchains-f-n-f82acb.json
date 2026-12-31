@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-flush-ipchains-rules-sbin-ipchains-f-n-f82acb",
-  "content_hash": "f122c542e5be211ac5f9a783dcc58e6e5007001d5b4577037a2fddc76095e2cb",
+  "content_hash": "0065c6ea96c591cbf94690aae617f848d2d2e2af44a2caaf159bf217ac64c0b1",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-flush-ipchains-rules-sbin-ipchains-f-n-f82acb"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43639",
       "kind": "edb-entry",

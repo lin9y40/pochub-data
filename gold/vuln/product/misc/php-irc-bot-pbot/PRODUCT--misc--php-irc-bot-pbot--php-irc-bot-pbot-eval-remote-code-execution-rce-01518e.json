@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--php-irc-bot-pbot--php-irc-bot-pbot-eval-remote-code-execution-rce-01518e",
-  "content_hash": "cc8a36f19f28ee3e567ee91978be70bceb205a44d072a7a62d6ad1ff26ffc79c",
+  "content_hash": "3c8f2938adb92a476a66bfa6f86fd394697c71ff053cef4229b4265adb144d3c",
   "ids": {
     "product": [
       "PRODUCT--misc--php-irc-bot-pbot--php-irc-bot-pbot-eval-remote-code-execution-rce-01518e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:20354",
       "kind": "edb-entry",

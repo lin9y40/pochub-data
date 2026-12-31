@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--llmnr-disabled--llmnr-disabled-c2f51c",
-  "content_hash": "f8f6fe3fb59638d902c70661a505eb87ae42b6b2a817c6e0ca4c9a1f0e7eb090",
+  "content_hash": "7c4ea730d06d9a9fa905d8918a6a8ad5bdd673cbc914f669e42fb3153b325df0",
   "ids": {
     "product": [
       "PRODUCT--misc--llmnr-disabled--llmnr-disabled-c2f51c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:llmnr-disabled",
       "kind": "template",

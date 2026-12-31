@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--copy-to-webdav-ios--copy-to-webdav-1-1-ios-local-file-inclusion-lfi-d2257a",
-  "content_hash": "a1d325633013925a9e8ee532e7ee897b87fa4aa6dd17a04d6c01e9abdab6bc89",
+  "content_hash": "45c1f1904a15cc8ab4f3b165c82a1df7736bbc9e6f0067c974d5b598db64a6f6",
   "ids": {
     "product": [
       "PRODUCT--misc--copy-to-webdav-ios--copy-to-webdav-1-1-ios-local-file-inclusion-lfi-d2257a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:27655",
       "kind": "edb-entry",

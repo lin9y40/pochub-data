@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--php--php-7-0-object-cloning-local-denial-of-service-d-1c2bb2",
-  "content_hash": "3748871b1b98e4927b6e063d9c2524f7653081515d21b34f6ed8bcd83c08279e",
+  "content_hash": "ba0fbf8ae1c44c771c6eecdee56cf340a8b6972d34307d76f5009261df481568",
   "ids": {
     "product": [
       "PRODUCT--misc--php--php-7-0-object-cloning-local-denial-of-service-d-1c2bb2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40302",
       "kind": "edb-entry",

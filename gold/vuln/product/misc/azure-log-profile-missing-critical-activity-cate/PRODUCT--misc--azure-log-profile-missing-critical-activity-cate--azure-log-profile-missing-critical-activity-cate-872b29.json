@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-log-profile-missing-critical-activity-cate--azure-log-profile-missing-critical-activity-cate-872b29",
-  "content_hash": "ce9a22cf84d0a831f798da968930ac39261e4b63bf3fdc9678dc20d84dbb3e87",
+  "content_hash": "034b2052fa2abfaedde662340afe42fafd786b9457cb0c10e598a39554bb9bc9",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-log-profile-missing-critical-activity-cate--azure-log-profile-missing-critical-activity-cate-872b29"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-log-profile-all-activities",
       "kind": "template",

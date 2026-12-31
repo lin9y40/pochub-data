@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--enforce-public-access-prevention-for-cloud-stora--enforce-public-access-prevention-for-cloud-stora-697e33",
-  "content_hash": "b8760405c3b4fd3ed81c8d975712d88e7b2a7d8a949cafb4bb95749b1b6416bc",
+  "content_hash": "6f6770ffa4e8573accf8a4d11b97f0afa42832c32e86a98c0c0d1c850a4c689f",
   "ids": {
     "product": [
       "PRODUCT--misc--enforce-public-access-prevention-for-cloud-stora--enforce-public-access-prevention-for-cloud-stora-697e33"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-public-access-prevention-not-enabled",
       "kind": "template",

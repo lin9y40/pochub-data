@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--autorun-scripts-in-startup-folder--autorun-scripts-in-startup-folder-a5a152",
-  "content_hash": "918dc2601b01922a72cd36909ee033854c3c92428a5e8e542b70239b1ae9ad96",
+  "content_hash": "8db21d8c97fedf9bd8bac78bc19f798088a70c086bdcb35ad9aabd78aaa5fef5",
   "ids": {
     "product": [
       "PRODUCT--misc--autorun-scripts-in-startup-folder--autorun-scripts-in-startup-folder-a5a152"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:autorun-scripts-startup-folder",
       "kind": "template",

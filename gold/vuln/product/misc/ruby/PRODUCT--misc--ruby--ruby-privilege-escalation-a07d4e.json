@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ruby--ruby-privilege-escalation-a07d4e",
-  "content_hash": "a83739d0dfbc37fec3c322f783d36f9db1d5fa625fb51c1f62e696ddccf5c423",
+  "content_hash": "caeb455695ea37ed8e2a01fcb11cfb2e7fb923d0c516d07573ecc6fd4b98909b",
   "ids": {
     "product": [
       "PRODUCT--misc--ruby--ruby-privilege-escalation-a07d4e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-ruby",
       "kind": "template",

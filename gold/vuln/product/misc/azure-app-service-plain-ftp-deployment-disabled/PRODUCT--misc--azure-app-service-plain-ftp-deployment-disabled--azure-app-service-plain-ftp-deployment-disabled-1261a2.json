@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-app-service-plain-ftp-deployment-disabled--azure-app-service-plain-ftp-deployment-disabled-1261a2",
-  "content_hash": "6a4d8a290e31def430d598df1b8cae1c3170e2d2bed60a225e263d2fb39d2811",
+  "content_hash": "653c957fa520f3fa41829eb69cbf04a1949689fc2bcbd37fa6f178f33442bd4c",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-app-service-plain-ftp-deployment-disabled--azure-app-service-plain-ftp-deployment-disabled-1261a2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-appservice-ftp-deployment-disabled",
       "kind": "template",

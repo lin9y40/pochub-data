@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--php--php-6-0-openssl-verify-local-buffer-overflow-cra-da730b",
-  "content_hash": "4939f7776382b61aaaa88d5e55d2de9d98f4bb2943611d726662d0dedf00c64c",
+  "content_hash": "7692c64240affdbd14668b3ba31b6d8d4cc2cf23ac96a0e6de2741c8755657b2",
   "ids": {
     "product": [
       "PRODUCT--misc--php--php-6-0-openssl-verify-local-buffer-overflow-cra-da730b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:19963",
       "kind": "edb-entry",

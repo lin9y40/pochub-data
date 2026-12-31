@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--awk--awk-privilege-escalation-ce224b",
-  "content_hash": "99bb498c6df8cfb5005ee18a6ebee805c8771fcd6f8a257498e26d1948a10ec2",
+  "content_hash": "5e55dc750a1ab90260ecfd66f37a782651149f4b7dc6d2c01140ccd60fa6e574",
   "ids": {
     "product": [
       "PRODUCT--misc--awk--awk-privilege-escalation-ce224b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-awk",
       "kind": "template",

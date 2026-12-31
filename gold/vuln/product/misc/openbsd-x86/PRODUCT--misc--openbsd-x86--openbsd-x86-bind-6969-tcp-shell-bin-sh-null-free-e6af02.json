@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--openbsd-x86--openbsd-x86-bind-6969-tcp-shell-bin-sh-null-free-e6af02",
-  "content_hash": "b9338a608359ff6c2b7afafa1199145724f589f95698bcea37a991936cdb741a",
+  "content_hash": "32e76a127c9ddd2c5801ed6301dd1894c01d6618a961d0a9a938714d1482640b",
   "ids": {
     "product": [
       "PRODUCT--misc--openbsd-x86--openbsd-x86-bind-6969-tcp-shell-bin-sh-null-free-e6af02"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13476",
       "kind": "edb-entry",

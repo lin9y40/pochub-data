@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-node-pools-without-integrity-monitoring--gke-node-pools-without-integrity-monitoring-a3e67b",
-  "content_hash": "59820b75dcd9f1f0114f8f9be1a668af67af3ee53dd6c0cb800699be7ef1a1dd",
+  "content_hash": "756bce82c8e0fdba70fcc96052de4e72f1a52beaf26e04c360607b1dad8b7057",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-node-pools-without-integrity-monitoring--gke-node-pools-without-integrity-monitoring-a3e67b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-integrity-monitoring-disabled",
       "kind": "template",

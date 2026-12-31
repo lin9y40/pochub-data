@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dos-vulnerable-service-enabled--dos-vulnerable-service-enabled-caf37f",
-  "content_hash": "0247489340ac7c6766ec41213beabde8cddf720875b34b777e643a764cf290b6",
+  "content_hash": "d60d57f81569e2a987bc4eb43a216c3996684ad041dd6da9f5e639952d1e9a6f",
   "ids": {
     "product": [
       "PRODUCT--misc--dos-vulnerable-service-enabled--dos-vulnerable-service-enabled-caf37f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:linux-legacy-services-enabled",
       "kind": "template",

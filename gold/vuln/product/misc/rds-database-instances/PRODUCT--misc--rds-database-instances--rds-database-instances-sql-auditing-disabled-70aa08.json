@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-database-instances--rds-database-instances-sql-auditing-disabled-70aa08",
-  "content_hash": "3f91c5e22aedefaee6c8ba8781bd677d3368d43ff2b0f999a9579b0e869bf3f0",
+  "content_hash": "47b2644c2f8d3867a2f5efa71e4bd4950a71c08232b34ce9bccb6730afb3e693",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-database-instances--rds-database-instances-sql-auditing-disabled-70aa08"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-audit-disabled",
       "kind": "template",

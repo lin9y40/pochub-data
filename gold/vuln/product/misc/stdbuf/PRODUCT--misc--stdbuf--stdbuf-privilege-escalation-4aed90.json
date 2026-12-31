@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--stdbuf--stdbuf-privilege-escalation-4aed90",
-  "content_hash": "22a71dc7ce3852ed7baad7eba300ad573d9a2d3aa274cfe86ec2cb4c6cac365b",
+  "content_hash": "fdbdcf45f81e098772b0543eccf32db60816d5f3ebb7189435c6ef028de13efd",
   "ids": {
     "product": [
       "PRODUCT--misc--stdbuf--stdbuf-privilege-escalation-4aed90"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-stdbuf",
       "kind": "template",

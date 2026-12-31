@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rc--rc-privilege-escalation-fdc77f",
-  "content_hash": "e99e065bc9fea070b85443ab9231c943f4168cc4fdf10f1c43f0446353f80cf4",
+  "content_hash": "3e5149740cecbed08c8bbcf76a25f8722f0de24177ec4d2960d4b4841c8ed075",
   "ids": {
     "product": [
       "PRODUCT--misc--rc--rc-privilege-escalation-fdc77f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-rc",
       "kind": "template",

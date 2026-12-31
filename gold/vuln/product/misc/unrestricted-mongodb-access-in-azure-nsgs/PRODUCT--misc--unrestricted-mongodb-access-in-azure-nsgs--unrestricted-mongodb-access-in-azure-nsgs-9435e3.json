@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-mongodb-access-in-azure-nsgs--unrestricted-mongodb-access-in-azure-nsgs-9435e3",
-  "content_hash": "e2c6d573dfad644e34050df8cc6dc9cae79273e819643fcfcc4bf4cb097c7481",
+  "content_hash": "508f9d2095f399f95667f05fbf701002fe8052bc60cb496698554e29ae6a7f50",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-mongodb-access-in-azure-nsgs--unrestricted-mongodb-access-in-azure-nsgs-9435e3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-mongodb-unrestricted",
       "kind": "template",

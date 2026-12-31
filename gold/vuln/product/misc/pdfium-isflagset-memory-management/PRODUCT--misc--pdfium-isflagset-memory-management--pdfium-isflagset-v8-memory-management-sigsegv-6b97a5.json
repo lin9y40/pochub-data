@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--pdfium-isflagset-memory-management--pdfium-isflagset-v8-memory-management-sigsegv-6b97a5",
-  "content_hash": "0eac307c61c69fa39a8f8ca3bd3efd02eec49d46dbfd79cb9879ff7eb8bdd303",
+  "content_hash": "6255c6f9358f6d1e1842f22f3b296d1416585e6ff03f007311ce8a442060ff54",
   "ids": {
     "product": [
       "PRODUCT--misc--pdfium-isflagset-memory-management--pdfium-isflagset-v8-memory-management-sigsegv-6b97a5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39164",
       "kind": "edb-entry",

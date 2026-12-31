@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-gdm-automatic-mounting-of-removable-media--ensure-gdm-automatic-mounting-of-removable-media-68a8da",
-  "content_hash": "6a4ea175428acb8f94c574999b2ab31346a76d589c4aae8116bb1310bd0d0b46",
+  "content_hash": "dc733ee7ec5b599aaa2fffa1576b85c9a377b48db080c6a3fc6f43c178ecbcab",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-gdm-automatic-mounting-of-removable-media--ensure-gdm-automatic-mounting-of-removable-media-68a8da"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gdm-automount-removable-media-disabled-check",
       "kind": "template",

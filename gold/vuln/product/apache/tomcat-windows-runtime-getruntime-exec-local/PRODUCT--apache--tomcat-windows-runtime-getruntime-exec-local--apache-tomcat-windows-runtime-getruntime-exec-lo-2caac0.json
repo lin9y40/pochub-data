@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--tomcat-windows-runtime-getruntime-exec-local--apache-tomcat-windows-runtime-getruntime-exec-lo-2caac0",
-  "content_hash": "92b14d49d3e84e218673f6d3e596e641b50031a01ae1c3ddce35992a197c5bf4",
+  "content_hash": "a9b7a569277f9927d4c6b183dd570b3d809519ebe888bc89225797b349b202e1",
   "ids": {
     "product": [
       "PRODUCT--apache--tomcat-windows-runtime-getruntime-exec-local--apache-tomcat-windows-runtime-getruntime-exec-lo-2caac0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:7264",
       "kind": "edb-entry",

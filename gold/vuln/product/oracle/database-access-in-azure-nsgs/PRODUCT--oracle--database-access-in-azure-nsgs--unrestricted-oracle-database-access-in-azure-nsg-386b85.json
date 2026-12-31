@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--database-access-in-azure-nsgs--unrestricted-oracle-database-access-in-azure-nsg-386b85",
-  "content_hash": "38ce49d6aa7ded08c1149c490e8855a4beee9bb697cc81958759fd8677cd4495",
+  "content_hash": "86121ed7e652cf79dd723ece9f182f4e5fb7481a3a0d3f5c98815bb5b215753a",
   "ids": {
     "product": [
       "PRODUCT--oracle--database-access-in-azure-nsgs--unrestricted-oracle-database-access-in-azure-nsg-386b85"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-oracle-db-unrestricted",
       "kind": "template",

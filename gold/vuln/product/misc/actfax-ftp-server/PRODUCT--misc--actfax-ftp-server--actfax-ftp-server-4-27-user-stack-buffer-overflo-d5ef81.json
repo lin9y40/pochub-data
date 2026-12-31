@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--actfax-ftp-server--actfax-ftp-server-4-27-user-stack-buffer-overflo-d5ef81",
-  "content_hash": "f81df1eb3a9c676037059ea43f76f1a4a2de04b57e0d23cc09bd8d8905da5d89",
+  "content_hash": "a74a243fc90a687cc29c2de2357c5513c68403dba9bf0858f81f686432d68916",
   "ids": {
     "product": [
       "PRODUCT--misc--actfax-ftp-server--actfax-ftp-server-4-27-user-stack-buffer-overflo-d5ef81"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:17588",
       "kind": "edb-entry",

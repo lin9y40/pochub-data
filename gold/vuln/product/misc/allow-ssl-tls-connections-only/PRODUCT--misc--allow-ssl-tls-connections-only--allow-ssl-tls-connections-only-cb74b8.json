@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--allow-ssl-tls-connections-only--allow-ssl-tls-connections-only-cb74b8",
-  "content_hash": "de07746e9c7ebb4b3a0c0bd900f4ad39111393801deb5d438fe82998ac12a089",
+  "content_hash": "85400507f5c2b9092c3b3cf9fa86fa9fce34a64ea40da88ecc92b8f324e00f9d",
   "ids": {
     "product": [
       "PRODUCT--misc--allow-ssl-tls-connections-only--allow-ssl-tls-connections-only-cb74b8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-ssl-tls-connections-not-enforced",
       "kind": "template",

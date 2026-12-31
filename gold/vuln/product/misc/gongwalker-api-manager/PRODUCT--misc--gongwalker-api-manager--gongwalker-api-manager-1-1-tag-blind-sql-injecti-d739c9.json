@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gongwalker-api-manager--gongwalker-api-manager-1-1-tag-blind-sql-injecti-d739c9",
-  "content_hash": "f91b9f5095d9908c713c8935a59ec04c8d7e95caf5c3662878825322f05a71a4",
+  "content_hash": "b92919b330899345d22d8db1d24acd684413143a1344baa736f60f7e3147ebdb",
   "ids": {
     "product": [
       "PRODUCT--misc--gongwalker-api-manager--gongwalker-api-manager-1-1-tag-blind-sql-injecti-d739c9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39320",
       "kind": "edb-entry",

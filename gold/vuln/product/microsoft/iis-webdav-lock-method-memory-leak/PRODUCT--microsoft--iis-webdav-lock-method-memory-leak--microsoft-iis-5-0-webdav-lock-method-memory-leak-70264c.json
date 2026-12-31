@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--iis-webdav-lock-method-memory-leak--microsoft-iis-5-0-webdav-lock-method-memory-leak-70264c",
-  "content_hash": "1bfa9e76f4d722903e194e34a85b06a74ea565567802498b570d46d8a35327be",
+  "content_hash": "078add1c8eee0c4f71d468619b1af12316093e0de2f70292f394cf2107b76b6c",
   "ids": {
     "product": [
       "PRODUCT--microsoft--iis-webdav-lock-method-memory-leak--microsoft-iis-5-0-webdav-lock-method-memory-leak-70264c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:20854",
       "kind": "edb-entry",

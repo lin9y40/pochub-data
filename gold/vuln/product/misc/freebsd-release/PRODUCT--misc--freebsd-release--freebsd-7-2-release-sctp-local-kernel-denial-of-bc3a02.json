@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd-release--freebsd-7-2-release-sctp-local-kernel-denial-of-bc3a02",
-  "content_hash": "f88d926b24cf7072809bd30daf92dee3de71d1a5b1dc6559a74fd30c77ce1cc3",
+  "content_hash": "d4e00358f086fc1b96bf134cc204bff3d7cedf14116e6224f501b24ba5bbb78e",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd-release--freebsd-7-2-release-sctp-local-kernel-denial-of-bc3a02"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:9373",
       "kind": "edb-entry",

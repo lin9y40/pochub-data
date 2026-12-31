@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-setreuid-0-0-exec-bin-dash-null-free-s-9eb498",
-  "content_hash": "d7b6430848391693239e386dbbead539a2fde7309c7d7bb8a2dfc123361e2881",
+  "content_hash": "fc5f5bbb00db5acb8a213933baee371ac1bb2d04fa96a6d6aab9d917a36d8cac",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-setreuid-0-0-exec-bin-dash-null-free-s-9eb498"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:37393",
       "kind": "edb-entry",

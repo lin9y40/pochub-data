@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--amazon-s3-account-public-access-block--amazon-s3-account-public-access-block-disabled-687aec",
-  "content_hash": "1dada7800bba82eb7c746e0a7f3661ef4b58eeb2a07bd9749dcc9e4a2cf0358a",
+  "content_hash": "df8a111f0fdd1556026f298b0a11972954dfe5bb6db32d7d87f45da09ec34653",
   "ids": {
     "product": [
       "PRODUCT--misc--amazon-s3-account-public-access-block--amazon-s3-account-public-access-block-disabled-687aec"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:s3-account-public-access-block-disabled",
       "kind": "template",

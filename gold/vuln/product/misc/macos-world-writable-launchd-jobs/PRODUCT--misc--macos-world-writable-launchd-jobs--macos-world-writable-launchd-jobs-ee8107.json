@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-world-writable-launchd-jobs--macos-world-writable-launchd-jobs-ee8107",
-  "content_hash": "df76af5df288ffdd628218027e3b4bd1b668a739b38ae3c5fab26134259d2073",
+  "content_hash": "742a110770b29188519aaef0b93f0f5903749c4be98684f28f7344482f77613f",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-world-writable-launchd-jobs--macos-world-writable-launchd-jobs-ee8107"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:insecure-launchd-jobs",
       "kind": "template",

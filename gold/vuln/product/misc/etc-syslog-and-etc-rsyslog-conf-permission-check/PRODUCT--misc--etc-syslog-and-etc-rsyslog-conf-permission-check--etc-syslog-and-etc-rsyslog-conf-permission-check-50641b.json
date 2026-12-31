@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--etc-syslog-and-etc-rsyslog-conf-permission-check--etc-syslog-and-etc-rsyslog-conf-permission-check-50641b",
-  "content_hash": "c85df8446b4a203983ce42b9edb738ce9b29ff1579599421e8da85a4490ec483",
+  "content_hash": "9e1fc477d6969244e79f60914e17feb0d85170062fbaef0e8242bb7fbf18b0a7",
   "ids": {
     "product": [
       "PRODUCT--misc--etc-syslog-and-etc-rsyslog-conf-permission-check--etc-syslog-and-etc-rsyslog-conf-permission-check-50641b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:syslog-rsyslog-permission",
       "kind": "template",

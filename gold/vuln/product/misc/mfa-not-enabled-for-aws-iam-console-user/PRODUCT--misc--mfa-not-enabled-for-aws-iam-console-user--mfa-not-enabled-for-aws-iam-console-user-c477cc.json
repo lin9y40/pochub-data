@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mfa-not-enabled-for-aws-iam-console-user--mfa-not-enabled-for-aws-iam-console-user-c477cc",
-  "content_hash": "702c59460bc85469ef538aee1b28152fec566484c2cbcb2be407d9f7a11118fd",
+  "content_hash": "a60930aa332bd7d941495b2680fe13dfe5eae7f03f83d98eecc15d08ad637653",
   "ids": {
     "product": [
       "PRODUCT--misc--mfa-not-enabled-for-aws-iam-console-user--mfa-not-enabled-for-aws-iam-console-user-c477cc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:iam-mfa-enable",
       "kind": "template",

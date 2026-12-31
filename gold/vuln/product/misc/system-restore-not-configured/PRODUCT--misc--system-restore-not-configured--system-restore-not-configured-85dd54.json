@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--system-restore-not-configured--system-restore-not-configured-85dd54",
-  "content_hash": "14ec065120337eb84c5f2f6fc844a517c6472267ccb7a080d374e836c3a4c4c4",
+  "content_hash": "b9d62862c47c625843f972ed29aa08b6e49bbd4ead2500094c5724dc9205b96a",
   "ids": {
     "product": [
       "PRODUCT--misc--system-restore-not-configured--system-restore-not-configured-85dd54"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:windows-system-restore-not-configured",
       "kind": "template",

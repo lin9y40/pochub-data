@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd-x86--freebsd-x86-chown-0-0-chmod-6755-tmp-sh-null-fre-ad8e23",
-  "content_hash": "0479d0ba16824603648374fb2bf76b5f3086deea465cbade2cb2e812b5eec6f5",
+  "content_hash": "a53b0487e3016ee3508a20fd828efe0dc2cd925a4ff28fd8e8b416df7ceba095",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd-x86--freebsd-x86-chown-0-0-chmod-6755-tmp-sh-null-fre-ad8e23"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13276",
       "kind": "edb-entry",

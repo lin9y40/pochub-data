@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86-x64--linux-x86-x64-read-file-etc-passwd-null-free-she-d5179a",
-  "content_hash": "5914da69c8cbde33ec9cbc1eb6a315345523ff9bca76e122e944965172677e2d",
+  "content_hash": "58f844d218acc80ec73cb6435500651c9609770a34bbf7d016f865361ca8e499",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86-x64--linux-x86-x64-read-file-etc-passwd-null-free-she-d5179a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39338",
       "kind": "edb-entry",

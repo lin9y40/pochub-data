@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--lua--lua-privilege-escalation-9c3eed",
-  "content_hash": "981e2fef2c8451d3ffdd1179be9ec1700826529bc6ac85caa5ff14bebc94b768",
+  "content_hash": "ea2e2da45d899da78f9dc339d7ecabc9dbe7d511ab6c82681b14708cd3f5b9ff",
   "ids": {
     "product": [
       "PRODUCT--misc--lua--lua-privilege-escalation-9c3eed"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-lua",
       "kind": "template",

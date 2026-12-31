@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-setuid-0-load-kernel-module-tmp-o-o-nu-f81c97",
-  "content_hash": "399f4d6da052486787abd1e6417b4c1e9110cd266ec00e40f7ae0721cac88ff6",
+  "content_hash": "add1e14c94457289a7cee58766ed85d89a2ec9523f5a38fa492d4dadca24e0ec",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-setuid-0-load-kernel-module-tmp-o-o-nu-f81c97"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43630",
       "kind": "edb-entry",

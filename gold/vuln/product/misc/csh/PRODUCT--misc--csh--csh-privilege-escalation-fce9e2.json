@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--csh--csh-privilege-escalation-fce9e2",
-  "content_hash": "bdc0f8681539d2b049977464097713357782890d6806fbe618699f9ad75c7af3",
+  "content_hash": "98c744a10127cd681e8f2d3cd7e38e2834825b5292c01fd2f6989ac438d376d0",
   "ids": {
     "product": [
       "PRODUCT--misc--csh--csh-privilege-escalation-fce9e2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-csh",
       "kind": "template",

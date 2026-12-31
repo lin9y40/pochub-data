@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-custom-owner-role-available--azure-custom-owner-role-available-52bd90",
-  "content_hash": "4613d59fb5c52094b8d32652b07a5d5f095434d5e1ee5a1966a5a8cbfc41bf6c",
+  "content_hash": "fc5f65421933cef1ff327e2541c1a23122279b657f3bffe6e412cf7ac2a7a7b2",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-custom-owner-role-available--azure-custom-owner-role-available-52bd90"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-custom-owner-role-unrestricted",
       "kind": "template",

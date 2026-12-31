@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd--freebsd-7-2-pecoff-local-memory-corruption-crash-421c27",
-  "content_hash": "64705a4180a139c677f77ede75996fa16518f2d70147a22e872d1ac74764ce95",
+  "content_hash": "40aab4ccec3a32e88d7480adc3dd13221fc44e253eeef949271878ed0e48ae3f",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd--freebsd-7-2-pecoff-local-memory-corruption-crash-421c27"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:9206",
       "kind": "edb-entry",

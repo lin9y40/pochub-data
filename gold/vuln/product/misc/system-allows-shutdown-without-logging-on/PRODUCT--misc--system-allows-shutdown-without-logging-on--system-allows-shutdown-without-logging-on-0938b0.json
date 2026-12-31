@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--system-allows-shutdown-without-logging-on--system-allows-shutdown-without-logging-on-0938b0",
-  "content_hash": "26bddaf4ce0c0e91915e49c65d8c8d1af22e639845f43099f0d629846ce0aa9b",
+  "content_hash": "db05e2f4dc7c72cdbc700c6cfa7943203bfc46e5d1f981401f20f2eee65128e3",
   "ids": {
     "product": [
       "PRODUCT--misc--system-allows-shutdown-without-logging-on--system-allows-shutdown-without-logging-on-0938b0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -58,7 +58,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:shutdown-without-logon-allowed",
       "kind": "template",

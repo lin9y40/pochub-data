@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--google-cloud-functions-using-default-service-acc--google-cloud-functions-using-default-service-acc-4a57e0",
-  "content_hash": "3f4021360803e4c7370d96c21c6d2fc2ee752492298178161e85407e8615e8f4",
+  "content_hash": "707e1c4c306b9ad80e21ec7ffc572e2a2fb130f0054d8317d437936de49d7b19",
   "ids": {
     "product": [
       "PRODUCT--misc--google-cloud-functions-using-default-service-acc--google-cloud-functions-using-default-service-acc-4a57e0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcp-func-default-svc-acc",
       "kind": "template",

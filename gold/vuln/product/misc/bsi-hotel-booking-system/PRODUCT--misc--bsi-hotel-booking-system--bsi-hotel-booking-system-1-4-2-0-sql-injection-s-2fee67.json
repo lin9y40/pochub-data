@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--bsi-hotel-booking-system--bsi-hotel-booking-system-1-4-2-0-sql-injection-s-2fee67",
-  "content_hash": "47e88bd04a5b0103a96fda31e78570a2a54ac5b89d7aaccfc68f3866f1c18f10",
+  "content_hash": "e6356f2d66ac759ad255dc2415dd9c6ec8c07eef31cf92abfeedbc5cd7547c94",
   "ids": {
     "product": [
       "PRODUCT--misc--bsi-hotel-booking-system--bsi-hotel-booking-system-1-4-2-0-sql-injection-s-2fee67"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:15082",
       "kind": "edb-entry",

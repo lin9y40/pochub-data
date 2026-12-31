@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--missing-api-key-api-restrictions--missing-api-key-api-restrictions-f5f89c",
-  "content_hash": "3f809de9fd872524ebfda379cff8f13ed82cfa129a4193080e9bbfe574f36d8d",
+  "content_hash": "9ebc0ccaa22b46c86352c9b434cd40056a325571518cf534a5b3abbcf4d5dd0b",
   "ids": {
     "product": [
       "PRODUCT--misc--missing-api-key-api-restrictions--missing-api-key-api-restrictions-f5f89c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-api-key-restrictions-missing",
       "kind": "template",

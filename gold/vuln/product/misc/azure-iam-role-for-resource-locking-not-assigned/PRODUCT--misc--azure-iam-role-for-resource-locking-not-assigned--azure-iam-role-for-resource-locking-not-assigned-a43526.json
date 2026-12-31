@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-iam-role-for-resource-locking-not-assigned--azure-iam-role-for-resource-locking-not-assigned-a43526",
-  "content_hash": "05bea4606a38ac55124715bbd65957730f4a756905ee06c15c9a828d377e6124",
+  "content_hash": "f1eb56deadf7bc689b61ab53f78fc91fcf9b8207c4145591f019f768e046fe1b",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-iam-role-for-resource-locking-not-assigned--azure-iam-role-for-resource-locking-not-assigned-a43526"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-iam-role-resource-lock-unassigned",
       "kind": "template",

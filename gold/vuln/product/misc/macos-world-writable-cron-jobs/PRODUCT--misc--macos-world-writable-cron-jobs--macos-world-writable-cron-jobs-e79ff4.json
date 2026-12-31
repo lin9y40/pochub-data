@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-world-writable-cron-jobs--macos-world-writable-cron-jobs-e79ff4",
-  "content_hash": "16229f5ebacfe3a6a85662b507f4c2e95488d4525e42ffb0bc5c60250d1c50dd",
+  "content_hash": "a29adac710cc5a41cad45da12233ba023a40764c3f0002e2f68d373eae7ae4b7",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-world-writable-cron-jobs--macos-world-writable-cron-jobs-e79ff4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:insecure-cron-jobs",
       "kind": "template",

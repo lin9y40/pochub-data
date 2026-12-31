@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--guardduty-not-enabled--guardduty-not-enabled-8c251d",
-  "content_hash": "f0c69dd393070bce777b1e90eb749a8d398cbbdc113aa9e6abfafce1794944e2",
+  "content_hash": "5ce2c22f1a8ec5edeeb1d0cc9f8b7c577bc247ccb36aa82bc6b1992c60e07c35",
   "ids": {
     "product": [
       "PRODUCT--misc--guardduty-not-enabled--guardduty-not-enabled-8c251d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:guardduty-not-enabled",
       "kind": "template",

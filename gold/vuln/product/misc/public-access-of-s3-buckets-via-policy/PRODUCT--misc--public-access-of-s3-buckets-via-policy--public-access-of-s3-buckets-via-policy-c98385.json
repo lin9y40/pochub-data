@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--public-access-of-s3-buckets-via-policy--public-access-of-s3-buckets-via-policy-c98385",
-  "content_hash": "0a5e484f7b1587a8380cade8bcee0f5fe61d6c32054f0cae8f06902c1c0e382a",
+  "content_hash": "d3de04d70a016624c38dac1d70591d40b45b160002663d60011e82bee2189ac5",
   "ids": {
     "product": [
       "PRODUCT--misc--public-access-of-s3-buckets-via-policy--public-access-of-s3-buckets-via-policy-c98385"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:s3-bucket-policy-public-access",
       "kind": "template",

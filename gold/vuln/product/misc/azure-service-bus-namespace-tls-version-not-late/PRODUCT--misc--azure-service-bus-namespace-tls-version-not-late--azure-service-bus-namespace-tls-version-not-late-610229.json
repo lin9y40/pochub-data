@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-service-bus-namespace-tls-version-not-late--azure-service-bus-namespace-tls-version-not-late-610229",
-  "content_hash": "e1a664901c53a98aa722bf928880a8029354a52c6ac903a5d7c71e45dac74bb5",
+  "content_hash": "fef52514d4c404518c46b4669b735abde9d81afbbdb5eef0d5f48f113da2ee42",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-service-bus-namespace-tls-version-not-late--azure-service-bus-namespace-tls-version-not-late-610229"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-servicebus-tls-version-outdated",
       "kind": "template",

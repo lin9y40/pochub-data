@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--bsd-x86--bsd-x86-symlink-bin-sh-null-free-shellcode-32-by-f08ec6",
-  "content_hash": "913af80417a88aa9b6a657333fa5f35467d353d99735825aa2193a926fc2da3d",
+  "content_hash": "bf2e4b524104bc99c5cf58d69e705a75e7f4e42e7c7e8ae5138b4c5d043bf50f",
   "ids": {
     "product": [
       "PRODUCT--misc--bsd-x86--bsd-x86-symlink-bin-sh-null-free-shellcode-32-by-f08ec6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13430",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--filestore-instance-not-using-on-demand-backup--filestore-instance-not-using-on-demand-backup-88949e",
-  "content_hash": "069f9922ea73a781f1a3a8f0066fb169d63ab42234ea00286fddd1faa97f2393",
+  "content_hash": "207e947ea422d27ff0bbadff4beaea0659765c725d869a5493c93e515da86e91",
   "ids": {
     "product": [
       "PRODUCT--misc--filestore-instance-not-using-on-demand-backup--filestore-instance-not-using-on-demand-backup-88949e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-filestore-no-backups",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mplayer-1-0rc2--mplayer-1-0rc2-twinvq-stack-buffer-overflow-cras-e6cf72",
-  "content_hash": "f580ccd591fd4c0996f4bf4656834cd8ca4a15c7687e6100c024cca847d5a534",
+  "content_hash": "4a365461ae392185c7f90c43997bf11e134373b9da51759ee49a088a07c8b159",
   "ids": {
     "product": [
       "PRODUCT--misc--mplayer-1-0rc2--mplayer-1-0rc2-twinvq-stack-buffer-overflow-cras-e6cf72"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:7812",
       "kind": "edb-entry",

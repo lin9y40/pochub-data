@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--audit-logging-disabled--audit-logging-disabled-170926",
-  "content_hash": "c4e817799b6cda0a57fddb11c2674f090175e5921f523edfb570a50b4bf712c2",
+  "content_hash": "d37e01c4455717764a7edbfa687a8cb10f823aa4e7a32b1a0c9db4c89ba77437",
   "ids": {
     "product": [
       "PRODUCT--misc--audit-logging-disabled--audit-logging-disabled-170926"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:audit-logging-disabled",
       "kind": "template",

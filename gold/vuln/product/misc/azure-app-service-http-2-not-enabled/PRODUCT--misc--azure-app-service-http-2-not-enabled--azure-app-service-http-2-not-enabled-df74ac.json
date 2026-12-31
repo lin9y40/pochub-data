@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-app-service-http-2-not-enabled--azure-app-service-http-2-not-enabled-df74ac",
-  "content_hash": "4e261f5b9c2262546947b6bd818c126509481d8961d9fb5d1df152a78110bd3f",
+  "content_hash": "dc286bd173f5df586844b6e07e9a0cc1b58733b21d859891c1901f5119538acd",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-app-service-http-2-not-enabled--azure-app-service-http-2-not-enabled-df74ac"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-appservice-http2-not-enabled",
       "kind": "template",

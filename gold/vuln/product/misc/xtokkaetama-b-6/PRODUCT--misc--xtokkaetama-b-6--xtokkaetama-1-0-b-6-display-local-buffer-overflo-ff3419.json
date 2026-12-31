@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--xtokkaetama-b-6--xtokkaetama-1-0-b-6-display-local-buffer-overflo-ff3419",
-  "content_hash": "36ac49923a7d44913d286a363e6b8b7c6935439755b76c17c5796f53a9ec6703",
+  "content_hash": "c867de4ec993bed03224b33667ecca146a572fe08001c1aa6312a0f958fd6329",
   "ids": {
     "product": [
       "PRODUCT--misc--xtokkaetama-b-6--xtokkaetama-1-0-b-6-display-local-buffer-overflo-ff3419"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:22985",
       "kind": "edb-entry",

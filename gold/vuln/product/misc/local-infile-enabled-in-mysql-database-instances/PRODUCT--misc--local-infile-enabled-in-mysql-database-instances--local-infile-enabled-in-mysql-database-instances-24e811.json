@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--local-infile-enabled-in-mysql-database-instances--local-infile-enabled-in-mysql-database-instances-24e811",
-  "content_hash": "1ab094d67ae1c2caa5a8f302210a03f233f196efa8a906745674ff452ed0bdf4",
+  "content_hash": "52c39e60b95a2334a5c2ac4f01994822e22f4524bb17a240eaed900b2cdf0c09",
   "ids": {
     "product": [
       "PRODUCT--misc--local-infile-enabled-in-mysql-database-instances--local-infile-enabled-in-mysql-database-instances-24e811"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-mysql-local-infile-enabled",
       "kind": "template",

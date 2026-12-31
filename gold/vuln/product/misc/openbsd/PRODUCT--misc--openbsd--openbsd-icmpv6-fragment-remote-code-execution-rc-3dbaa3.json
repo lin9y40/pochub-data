@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--openbsd--openbsd-icmpv6-fragment-remote-code-execution-rc-3dbaa3",
-  "content_hash": "b0777028313d9bfdbbca52c9e2a7da940b0bdcb1292f7c6e2add96128679280f",
+  "content_hash": "8c98d96f6629621f0cdedf675ccee56befde73dc879d44706861605d4717e8c3",
   "ids": {
     "product": [
       "PRODUCT--misc--openbsd--openbsd-icmpv6-fragment-remote-code-execution-rc-3dbaa3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:3491",
       "kind": "edb-entry",

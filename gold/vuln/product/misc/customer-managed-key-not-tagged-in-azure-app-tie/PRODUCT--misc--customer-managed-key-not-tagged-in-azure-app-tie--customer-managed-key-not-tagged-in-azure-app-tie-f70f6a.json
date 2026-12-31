@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--customer-managed-key-not-tagged-in-azure-app-tie--customer-managed-key-not-tagged-in-azure-app-tie-f70f6a",
-  "content_hash": "287a4696d62b62d7f57738724d340f4eb076b72ab89c1afae557d13838785458",
+  "content_hash": "411178645ed70cfe377c10f3507da31f17aa56820c3afb2a13223867ceec5c41",
   "ids": {
     "product": [
       "PRODUCT--misc--customer-managed-key-not-tagged-in-azure-app-tie--customer-managed-key-not-tagged-in-azure-app-tie-f70f6a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-app-tier-cmk-untagged",
       "kind": "template",

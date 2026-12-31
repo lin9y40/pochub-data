@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-app-service-backup-retention-not-configure--azure-app-service-backup-retention-not-configure-f49fad",
-  "content_hash": "7a8f32ac90568ca34d6973f8d96fb704e8fc7b817ce9da6c6045b50eff76fe76",
+  "content_hash": "8ca8d69fd850b8136b021fda76aff301decfb9e1e6a88891dbf22e549fe0d972",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-app-service-backup-retention-not-configure--azure-app-service-backup-retention-not-configure-f49fad"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-appservice-backup-retention-missing",
       "kind": "template",

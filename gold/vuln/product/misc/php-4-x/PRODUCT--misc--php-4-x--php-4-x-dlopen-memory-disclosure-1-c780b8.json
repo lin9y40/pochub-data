@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--php-4-x--php-4-x-dlopen-memory-disclosure-1-c780b8",
-  "content_hash": "eaecf8c4e1bc21346ba2fb839e9fc0a2ee4e8655dcd849e929a9ecb219cb3712",
+  "content_hash": "0e2344ea4360c1db534c73e9235520b23141dc95ba890461c15f374a20dc53c9",
   "ids": {
     "product": [
       "PRODUCT--misc--php-4-x--php-4-x-dlopen-memory-disclosure-1-c780b8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23022",
       "kind": "edb-entry",

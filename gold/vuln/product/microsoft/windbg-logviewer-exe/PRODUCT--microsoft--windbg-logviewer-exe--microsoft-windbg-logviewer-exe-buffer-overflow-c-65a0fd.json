@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windbg-logviewer-exe--microsoft-windbg-logviewer-exe-buffer-overflow-c-65a0fd",
-  "content_hash": "4d0308848288733d8b875abeeafbe007fa5d667407a7a209c75a07d4da3edf1a",
+  "content_hash": "322b394d65a135c9c56bf2b5cebf5c7710f91afc918efbcdc57d10f3f6989328",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windbg-logviewer-exe--microsoft-windbg-logviewer-exe-buffer-overflow-c-65a0fd"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40074",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--filezilla-sftp-module--filezilla-3-11-0-2-sftp-module-memory-corruption-09a10a",
-  "content_hash": "0cfdbf8c0ce0d11c6df7460db71ee6b02bdff59de5a7ad983a367d608c8a6c19",
+  "content_hash": "9b22a8aef428566de142d9762d0f23810e0b39eab012fb5600584b8360e2d295",
   "ids": {
     "product": [
       "PRODUCT--misc--filezilla-sftp-module--filezilla-3-11-0-2-sftp-module-memory-corruption-09a10a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:37286",
       "kind": "edb-entry",

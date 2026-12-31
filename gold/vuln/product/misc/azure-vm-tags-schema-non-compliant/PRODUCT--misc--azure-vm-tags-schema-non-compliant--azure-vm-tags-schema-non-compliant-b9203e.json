@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vm-tags-schema-non-compliant--azure-vm-tags-schema-non-compliant-b9203e",
-  "content_hash": "a97f464704ff9612a7bd6cdb0f425dc126b3998ccb95b8888bba9c8c470af372",
+  "content_hash": "e6358b1a14f87eb8c9787863dd674bb6549d25839ff842bbf518711430e10e1f",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vm-tags-schema-non-compliant--azure-vm-tags-schema-non-compliant-b9203e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-tags-schema-noncompliant",
       "kind": "template",

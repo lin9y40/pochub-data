@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-system-integrity-protection-sip-disabled--macos-system-integrity-protection-sip-disabled-a16936",
-  "content_hash": "e398189afbb802eb410c0ea92f764fe8f392387525b2e2cd331c59aefbe18c4c",
+  "content_hash": "9238853f61540174d932c7ba2bb823afc83a1f2d6b0a4ebe9e76af8200e6ea23",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-system-integrity-protection-sip-disabled--macos-system-integrity-protection-sip-disabled-a16936"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:sip-disabled",
       "kind": "template",

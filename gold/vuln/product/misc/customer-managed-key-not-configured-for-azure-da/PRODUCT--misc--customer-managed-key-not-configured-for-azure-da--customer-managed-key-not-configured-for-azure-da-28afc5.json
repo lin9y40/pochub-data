@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--customer-managed-key-not-configured-for-azure-da--customer-managed-key-not-configured-for-azure-da-28afc5",
-  "content_hash": "d4fde96b1e90b1db3de5c86211fd5e162f797d007f977d6a5ec17adf2f59eade",
+  "content_hash": "aba4606828ff93517d9d7472db94770d7591bee92a7e65219d57d52a18a5e0b5",
   "ids": {
     "product": [
       "PRODUCT--misc--customer-managed-key-not-configured-for-azure-da--customer-managed-key-not-configured-for-azure-da-28afc5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-database-tier-cmk-absent",
       "kind": "template",

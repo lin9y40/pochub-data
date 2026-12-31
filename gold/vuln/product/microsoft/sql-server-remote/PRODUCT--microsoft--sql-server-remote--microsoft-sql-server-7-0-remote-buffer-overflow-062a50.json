@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--sql-server-remote--microsoft-sql-server-7-0-remote-buffer-overflow-062a50",
-  "content_hash": "7daa5fda57d4d73f7e535554fd82fa78c945c49195f26b57ab54dcf3dc17d724",
+  "content_hash": "96c10c2e556d6019c899c5deb330d32a1565cbaa15ed65ab1b2f038da9433aeb",
   "ids": {
     "product": [
       "PRODUCT--microsoft--sql-server-remote--microsoft-sql-server-7-0-remote-buffer-overflow-062a50"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:24639",
       "kind": "edb-entry",

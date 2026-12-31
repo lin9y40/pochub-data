@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--tcpbx--tcpbx-tcpbx-lang-local-file-inclusion-lfi-4f293c",
-  "content_hash": "6d8c92a3600195f430c730d1f44822b05b019948726194bebd990779b1f2a6a7",
+  "content_hash": "d799be3eb92c9a701ae5b725c27a0e80278602d6aa8f57d782101bbea481f42d",
   "ids": {
     "product": [
       "PRODUCT--misc--tcpbx--tcpbx-tcpbx-lang-local-file-inclusion-lfi-4f293c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40278",
       "kind": "edb-entry",

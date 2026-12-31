@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--orakill-exe--oracle-orakill-exe-11-2-0-buffer-overflow-crash-56a946",
-  "content_hash": "ebca693f53efff58a49395eea7a801e42300fb263efcc7374b6795605dc420ca",
+  "content_hash": "7c50821ad6d57e8bbade2e048f84ed4dab9704cd56d0626369120365acb3bf7f",
   "ids": {
     "product": [
       "PRODUCT--oracle--orakill-exe--oracle-orakill-exe-11-2-0-buffer-overflow-crash-56a946"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39947",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-aks-api-server-access-unrestricted--azure-aks-api-server-access-unrestricted-c3d43d",
-  "content_hash": "01dcaea8d84e52cf331722a2f6d14f6efb3552a8e0b52dea98128fd8917ce416",
+  "content_hash": "636f60c659c1a6ed5a68e3cd35832e700cbcc777a7e96d6b1fdafa9c5a247b22",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-aks-api-server-access-unrestricted--azure-aks-api-server-access-unrestricted-c3d43d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-aks-api-unrestricted",
       "kind": "template",

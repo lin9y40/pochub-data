@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cima-docuclass-ecm--cima-docuclass-ecm-sql-injection-sqli-access-con-6064db",
-  "content_hash": "7c6b4aa3d4dcbd3105785f2fac81b1d9c3fd3327e5fb7ff065bf5a6028e489e9",
+  "content_hash": "c6ffbb68e90157459839b228bdae493e35f70d14636a2a8a2c4111f631d63110",
   "ids": {
     "product": [
       "PRODUCT--misc--cima-docuclass-ecm--cima-docuclass-ecm-sql-injection-sqli-access-con-6064db"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40059",
       "kind": "edb-entry",

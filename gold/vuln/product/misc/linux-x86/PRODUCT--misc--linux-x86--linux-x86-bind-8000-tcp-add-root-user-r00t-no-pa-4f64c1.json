@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-bind-8000-tcp-add-root-user-r00t-no-pa-4f64c1",
-  "content_hash": "e4c60ed1896203b9f29f244855ccc6e5d481b0151027522d9517d796e758a0bc",
+  "content_hash": "38ce297091975cfcdab5f4bfd3b5e933a2a166b569ee16abf526d95e27f94c22",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-bind-8000-tcp-add-root-user-r00t-no-pa-4f64c1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13318",
       "kind": "edb-entry",

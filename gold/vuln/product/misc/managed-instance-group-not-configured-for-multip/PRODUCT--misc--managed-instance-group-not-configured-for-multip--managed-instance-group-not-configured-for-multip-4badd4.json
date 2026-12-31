@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--managed-instance-group-not-configured-for-multip--managed-instance-group-not-configured-for-multip-4badd4",
-  "content_hash": "0b962347e97da062daaa8c1171d9c8822a580be3cb2f05e869debb064762e066",
+  "content_hash": "c673b74a1e1377c0dd25f2105b47cfe988e141ea8f40dd31b06a5204e7a4fce5",
   "ids": {
     "product": [
       "PRODUCT--misc--managed-instance-group-not-configured-for-multip--managed-instance-group-not-configured-for-multip-4badd4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-mig-single-zone",
       "kind": "template",

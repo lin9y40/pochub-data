@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--jcow--jcow-4-2-1-p-local-file-inclusion-lfi-baff85",
-  "content_hash": "6abcc2460e8d406913db7acece2cbc343f090476cec00a25982029346fed7ba5",
+  "content_hash": "e7fc207364eb5f166e5c1e777059fa59f1785cf6cb53a1a9d9d775c9d0d69ce4",
   "ids": {
     "product": [
       "PRODUCT--misc--jcow--jcow-4-2-1-p-local-file-inclusion-lfi-baff85"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:17297",
       "kind": "edb-entry",

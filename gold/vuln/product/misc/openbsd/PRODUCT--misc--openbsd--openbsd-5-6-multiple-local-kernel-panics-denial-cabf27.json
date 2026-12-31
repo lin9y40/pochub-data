@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--openbsd--openbsd-5-6-multiple-local-kernel-panics-denial-cabf27",
-  "content_hash": "987651a754140e0423a55a9b77c4d7840ec191795633c5af745acdec9c892031",
+  "content_hash": "ea7a5c8fd2eb0fc14c078c9d937ace94b925fe1c4148bbcad254d7726cb4e094",
   "ids": {
     "product": [
       "PRODUCT--misc--openbsd--openbsd-5-6-multiple-local-kernel-panics-denial-cabf27"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:36799",
       "kind": "edb-entry",

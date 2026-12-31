@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--diagnostic-logs-not-enabled-for-azure-resources--diagnostic-logs-not-enabled-for-azure-resources-14591f",
-  "content_hash": "378edae9509818a3aa7dea43df42adef08d642afd98b40b499c1642bd942c575",
+  "content_hash": "264a7f47f490f0a952d361b27830d8b98b20ad968a1dfed23414e390c616eb90",
   "ids": {
     "product": [
       "PRODUCT--misc--diagnostic-logs-not-enabled-for-azure-resources--diagnostic-logs-not-enabled-for-azure-resources-14591f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-diag-logs-not-enabled",
       "kind": "template",

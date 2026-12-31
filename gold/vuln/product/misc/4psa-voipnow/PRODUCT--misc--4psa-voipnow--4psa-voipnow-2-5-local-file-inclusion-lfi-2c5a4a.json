@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--4psa-voipnow--4psa-voipnow-2-5-local-file-inclusion-lfi-2c5a4a",
-  "content_hash": "a1232bb4d8e78ff568834d42368aff7c61b84db98ec5e2324185469b0153bafa",
+  "content_hash": "5dcd13fa2feffc2d2f76ea2373829a8105ff5f79c7a5072c41ddcc5ea5480f34",
   "ids": {
     "product": [
       "PRODUCT--misc--4psa-voipnow--4psa-voipnow-2-5-local-file-inclusion-lfi-2c5a4a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:24973",
       "kind": "edb-entry",

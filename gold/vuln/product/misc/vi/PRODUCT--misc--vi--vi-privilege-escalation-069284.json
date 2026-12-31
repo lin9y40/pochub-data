@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--vi--vi-privilege-escalation-069284",
-  "content_hash": "1cdec320969d8130816a566be11f3614a1203c0fd18d087870c4f601091b4fc0",
+  "content_hash": "4755fe17a3b32d0a0493ad4d7c1541c960c723ba2292e71dd2989d33375a00e1",
   "ids": {
     "product": [
       "PRODUCT--misc--vi--vi-privilege-escalation-069284"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-vi",
       "kind": "template",

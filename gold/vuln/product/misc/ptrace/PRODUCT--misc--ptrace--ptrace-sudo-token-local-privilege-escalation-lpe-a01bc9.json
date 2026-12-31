@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ptrace--ptrace-sudo-token-local-privilege-escalation-lpe-a01bc9",
-  "content_hash": "08d253757e6e889ad9ed8e383438ab4f07a47c78b58901af9890478461fcedbf",
+  "content_hash": "9103f1a6565bd852582b7d72612716c5050ea362834f130eef6f20f940ae44ca",
   "ids": {
     "product": [
       "PRODUCT--misc--ptrace--ptrace-sudo-token-local-privilege-escalation-lpe-a01bc9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47345",
       "kind": "edb-entry",

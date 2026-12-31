@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--aws-vpn-tunnel-down--aws-vpn-tunnel-down-8906b8",
-  "content_hash": "0f8adad39bf792b444cc87e3f766df66fc95db73bc31d36f1f5bb69bf622edc7",
+  "content_hash": "0dcf5df33258430310d6d39bc26fe2dca2e0040d77c788b89fc81b48a13550b3",
   "ids": {
     "product": [
       "PRODUCT--misc--aws-vpn-tunnel-down--aws-vpn-tunnel-down-8906b8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:vpn-tunnel-down",
       "kind": "template",

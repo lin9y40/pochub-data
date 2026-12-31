@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloud-monitoring-not-enabled-for-vertex-ai-noteb--cloud-monitoring-not-enabled-for-vertex-ai-noteb-a9b4e8",
-  "content_hash": "e5ec837a291349e9b09239bb5d2ba38cdeea6e861d2f54add491ae20b9e31b0d",
+  "content_hash": "dfbb51181dff1f1da0fab5de6dde3f8cb9739b4e79be1cedcfece3b0c27b151e",
   "ids": {
     "product": [
       "PRODUCT--misc--cloud-monitoring-not-enabled-for-vertex-ai-noteb--cloud-monitoring-not-enabled-for-vertex-ai-noteb-a9b4e8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vertexai-monitoring",
       "kind": "template",

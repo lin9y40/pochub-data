@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--aws-cloud-environment-validation--aws-cloud-environment-validation-882721",
-  "content_hash": "296e0a63e374874e74a41fa56394a2a06ff7c9c6ef8544007c38d318fa30c5d9",
+  "content_hash": "b77d33468890a68d896992a71340f32e9f02b5edad86b62359ecb86302650134",
   "ids": {
     "product": [
       "PRODUCT--misc--aws-cloud-environment-validation--aws-cloud-environment-validation-882721"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:aws-code-env",
       "kind": "template",

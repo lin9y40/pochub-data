@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-unrestricted-smtp-access--check-for-unrestricted-smtp-access-32cfc7",
-  "content_hash": "e9d492692642d6b37c5a01e6d731df4299ff0790270b75399d6f03d9cc31e126",
+  "content_hash": "e91498765a49e56b984120509cfd708911cdd13861386a9802145b6cf6fb0e5e",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-unrestricted-smtp-access--check-for-unrestricted-smtp-access-32cfc7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-unrestricted-smtp-access",
       "kind": "template",

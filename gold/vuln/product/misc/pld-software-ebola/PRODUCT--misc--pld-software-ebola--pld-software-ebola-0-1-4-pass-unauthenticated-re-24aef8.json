@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--pld-software-ebola--pld-software-ebola-0-1-4-pass-unauthenticated-re-24aef8",
-  "content_hash": "4a476c6d64e27ca25dd6cd7dd319bd4be286aadb265984b71f2b9fa56f4a99c5",
+  "content_hash": "91335decb4a5d178535648041e4a5552b777edc3a689fca23501341253c6e1be",
   "ids": {
     "product": [
       "PRODUCT--misc--pld-software-ebola--pld-software-ebola-0-1-4-pass-unauthenticated-re-24aef8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23413",
       "kind": "edb-entry",

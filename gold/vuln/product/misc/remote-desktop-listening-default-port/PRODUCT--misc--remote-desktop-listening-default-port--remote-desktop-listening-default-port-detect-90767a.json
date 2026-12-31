@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--remote-desktop-listening-default-port--remote-desktop-listening-default-port-detect-90767a",
-  "content_hash": "5d3d68b48b724c985b557ccea20112ff62a1bb674447033e19cc1c29c05382b6",
+  "content_hash": "d63783a2fd66cf5c949d972dc542f4a8e4d3179a9b674ee8e9a82f777f71dd24",
   "ids": {
     "product": [
       "PRODUCT--misc--remote-desktop-listening-default-port--remote-desktop-listening-default-port-detect-90767a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:remote-desktop-default-port",
       "kind": "template",

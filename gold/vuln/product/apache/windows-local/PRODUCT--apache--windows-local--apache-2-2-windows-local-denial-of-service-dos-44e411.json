@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--windows-local--apache-2-2-windows-local-denial-of-service-dos-44e411",
-  "content_hash": "a36cd87bfbbd8e7a7ad29d6d04c5d5e942b5f77a2442f8e77dbb312c9d24da33",
+  "content_hash": "cee6cdefa6d247677e4e64af2c0f932a91d8695835684f21021079f6e6c1a1e9",
   "ids": {
     "product": [
       "PRODUCT--apache--windows-local--apache-2-2-windows-local-denial-of-service-dos-44e411"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:15319",
       "kind": "edb-entry",

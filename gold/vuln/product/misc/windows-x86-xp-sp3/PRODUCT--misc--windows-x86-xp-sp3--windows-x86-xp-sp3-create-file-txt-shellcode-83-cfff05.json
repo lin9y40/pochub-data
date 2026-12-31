@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--windows-x86-xp-sp3--windows-x86-xp-sp3-create-file-txt-shellcode-83-cfff05",
-  "content_hash": "a100e2a347a8c70c177e959bbc0cb62e70f979b30feb17eda1ac1b313c80dd24",
+  "content_hash": "c6419813fc120a6fc49450e7f902d741b5069d28f0c3a281f61415abb4406507",
   "ids": {
     "product": [
       "PRODUCT--misc--windows-x86-xp-sp3--windows-x86-xp-sp3-create-file-txt-shellcode-83-cfff05"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:36779",
       "kind": "edb-entry",

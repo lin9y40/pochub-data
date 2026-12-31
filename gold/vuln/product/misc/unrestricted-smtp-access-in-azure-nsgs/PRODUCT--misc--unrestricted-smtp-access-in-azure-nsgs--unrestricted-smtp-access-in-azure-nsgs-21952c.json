@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-smtp-access-in-azure-nsgs--unrestricted-smtp-access-in-azure-nsgs-21952c",
-  "content_hash": "c0735e74239468101e3299de2a7eb928472ece19de04ef29c035029029de4fe7",
+  "content_hash": "c1f36954d7c767a2b7ed47c9c19ee1981e2166c8357ae9177b0d617b1447d599",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-smtp-access-in-azure-nsgs--unrestricted-smtp-access-in-azure-nsgs-21952c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-smtp-unrestricted",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-world-writable-homebrew-files--macos-world-writable-homebrew-files-af88d3",
-  "content_hash": "06c2d5d8fe3f8bdd3a3ef10dbe4059dc1282d1912b03b83b48533e04e56e6235",
+  "content_hash": "8f78d942f91d7a48f37c0dc038b742dc4b1e46d4000e70875dd47c3f7e74b9e4",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-world-writable-homebrew-files--macos-world-writable-homebrew-files-af88d3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:insecure-homebrew-permissions",
       "kind": "template",

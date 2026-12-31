@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-aks-network-contributor-role-unassigned--azure-aks-network-contributor-role-unassigned-c2f389",
-  "content_hash": "c38fbb85fcbf4f33bb4bf383790ed86750ea27fa0e6929065b025f2d07560a1e",
+  "content_hash": "07a0d6549c7f656422849e21dfd6bf38b3dc9f17779ee8cf47bd432fd4ea27ba",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-aks-network-contributor-role-unassigned--azure-aks-network-contributor-role-unassigned-c2f389"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-aks-network-contrib-unassigned",
       "kind": "template",

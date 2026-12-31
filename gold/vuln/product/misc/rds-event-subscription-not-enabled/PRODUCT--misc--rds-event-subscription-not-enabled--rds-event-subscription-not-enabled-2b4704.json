@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-event-subscription-not-enabled--rds-event-subscription-not-enabled-2b4704",
-  "content_hash": "15f9a2e5b29976fc09337d78d1e04083d54cae7838b80c4b5a3a5fe92b4ae68b",
+  "content_hash": "9003225dc8390de8532aae9fbb5dd45d51af09b939b75affa24872036f8b017c",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-event-subscription-not-enabled--rds-event-subscription-not-enabled-2b4704"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-event-sub-enable",
       "kind": "template",

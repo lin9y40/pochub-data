@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--zsh--zsh-5-9-local-code-execution-5ab192",
-  "content_hash": "42501906e7b4c8a0c109cb8c7a1fda760babcf26dcb830ec247c6a0d28b4db74",
+  "content_hash": "b389b54753c7fe6a851c873be51c8fe46e43566cf3e6a1a2e54684d923756e4c",
   "ids": {
     "product": [
       "PRODUCT--misc--zsh--zsh-5-9-local-code-execution-5ab192"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:52503",
       "kind": "edb-entry",

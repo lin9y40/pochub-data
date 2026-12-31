@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--etc-hosts-file-read-write-check--etc-hosts-file-read-write-check-240454",
-  "content_hash": "ea1bc183ab8806d0560da945c7296073afd1d4eb1a4541569864211ec66a846c",
+  "content_hash": "532647327e28d668ee697dc895b7243c1a5b25aa29237ad21a90267a2b554bbc",
   "ids": {
     "product": [
       "PRODUCT--misc--etc-hosts-file-read-write-check--etc-hosts-file-read-write-check-240454"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rw-hosts-file",
       "kind": "template",

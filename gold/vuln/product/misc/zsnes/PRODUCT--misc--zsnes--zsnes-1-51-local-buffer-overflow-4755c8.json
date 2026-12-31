@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--zsnes--zsnes-1-51-local-buffer-overflow-4755c8",
-  "content_hash": "9d5f0721b17fcc1aaebe82702d4adff2ff6a2ad2b89e3bb822dffc2e031468ef",
+  "content_hash": "a7716d84a460d9272c781f8e1185522e02349d437c867ea528a611a14b94c117",
   "ids": {
     "product": [
       "PRODUCT--misc--zsnes--zsnes-1-51-local-buffer-overflow-4755c8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:37975",
       "kind": "edb-entry",

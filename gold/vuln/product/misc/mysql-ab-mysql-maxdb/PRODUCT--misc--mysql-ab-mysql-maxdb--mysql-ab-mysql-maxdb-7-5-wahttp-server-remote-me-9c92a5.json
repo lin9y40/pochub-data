@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mysql-ab-mysql-maxdb--mysql-ab-mysql-maxdb-7-5-wahttp-server-remote-me-9c92a5",
-  "content_hash": "66d404d6d38c9f1b4957bc22f6b034a999749ce2fa148eae753d8f9f44132f46",
+  "content_hash": "2634d26855cdaf411d5a05325a16ab0a3e3813ac35321269b1288a7e4eabf404",
   "ids": {
     "product": [
       "PRODUCT--misc--mysql-ab-mysql-maxdb--mysql-ab-mysql-maxdb-7-5-wahttp-server-remote-me-9c92a5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:24805",
       "kind": "edb-entry",

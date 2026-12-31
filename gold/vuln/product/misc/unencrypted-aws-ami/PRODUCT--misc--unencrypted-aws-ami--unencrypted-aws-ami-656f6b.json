@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unencrypted-aws-ami--unencrypted-aws-ami-656f6b",
-  "content_hash": "fea80fc1124c125a90ed212c32244ceacb44fdaf0cfc84ffdbb30ab30d552c85",
+  "content_hash": "d234a716ab82c10f118e638e682ff7fb168192034ae2b39f63b7d364d8965128",
   "ids": {
     "product": [
       "PRODUCT--misc--unencrypted-aws-ami--unencrypted-aws-ami-656f6b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:unencrypted-aws-ami",
       "kind": "template",

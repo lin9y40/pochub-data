@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--alibaba-cloud-environment-validation--alibaba-cloud-environment-validation-455a3d",
-  "content_hash": "6cd31adcada6fadce94dec0cb6e1c5e2e12eb6076d5d24f8229110fb262b17aa",
+  "content_hash": "ca2c9e4a74cdc3b21f32c9bad9fdaa75e5655c08394213d0c1bc5ae4d595b784",
   "ids": {
     "product": [
       "PRODUCT--misc--alibaba-cloud-environment-validation--alibaba-cloud-environment-validation-455a3d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:alibaba-cloud-code-env",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--osx-ppc--osx-ppc-add-inetd-etc-inetd-conf-backdoor-bind-6-d58249",
-  "content_hash": "69bed810456a605d9ff18a3c7f34225400f131ca4d4f3b1c40c325bc47e353ad",
+  "content_hash": "88a4334a40db8d7393b89a744ce7e237543cb16058c083fe4654c6c7d66dcbdd",
   "ids": {
     "product": [
       "PRODUCT--misc--osx-ppc--osx-ppc-add-inetd-etc-inetd-conf-backdoor-bind-6-d58249"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13482",
       "kind": "edb-entry",

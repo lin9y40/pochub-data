@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--vim--vim-privilege-escalation-576b83",
-  "content_hash": "b4c84661a2a418cf2d6b3ff42f96d7d9ac413683c6ee1cdc5ebc8b4b7124863a",
+  "content_hash": "6d493b113ae9d076fb8df2eaabe1e5b61b01b61a447b941eec26f626917dc316",
   "ids": {
     "product": [
       "PRODUCT--misc--vim--vim-privilege-escalation-576b83"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-vim",
       "kind": "template",

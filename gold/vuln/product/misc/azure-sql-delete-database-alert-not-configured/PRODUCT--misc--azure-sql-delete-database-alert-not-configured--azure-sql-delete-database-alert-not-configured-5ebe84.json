@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-sql-delete-database-alert-not-configured--azure-sql-delete-database-alert-not-configured-5ebe84",
-  "content_hash": "0a072451d805ee3d1ee88359294c1a58f1b7df244e6a0a201589a7a5bc124593",
+  "content_hash": "75662ed42cec156a9236969deb041de8ebbab9e5db95e747660fb1b68e650842",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-sql-delete-database-alert-not-configured--azure-sql-delete-database-alert-not-configured-5ebe84"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-sql-delete-db-unalerted",
       "kind": "template",

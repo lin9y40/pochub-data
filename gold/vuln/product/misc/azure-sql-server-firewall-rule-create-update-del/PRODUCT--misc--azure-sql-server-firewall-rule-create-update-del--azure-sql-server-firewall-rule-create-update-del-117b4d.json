@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-sql-server-firewall-rule-create-update-del--azure-sql-server-firewall-rule-create-update-del-117b4d",
-  "content_hash": "949689d07605dbf1b2832a064ac6369166965a0ca853a0a0c75f279a91254ecd",
+  "content_hash": "7ba0efb40e7e10511068327fc5b34a6b2d439a5384a8cbf95c8ac390d6e9e31c",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-sql-server-firewall-rule-create-update-del--azure-sql-server-firewall-rule-create-update-del-117b4d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-sql-fw-rule-unalerted",
       "kind": "template",

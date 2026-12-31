@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--eks-node-group-remote-access--eks-node-group-remote-access-configuration-0b6ce3",
-  "content_hash": "ef454e201fe212b98779270941bb04f78e07e45f7105d92486ee54407e047ae5",
+  "content_hash": "7d577f15467bd3c2e3f4615a78243c6ef9e0f57815cd52f1e2865b42419d7e04",
   "ids": {
     "product": [
       "PRODUCT--misc--eks-node-group-remote-access--eks-node-group-remote-access-configuration-0b6ce3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:eks-node-group-remote-access",
       "kind": "template",

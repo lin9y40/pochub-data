@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-access-to-sql-on-ec2--unrestricted-access-to-sql-on-ec2-f1dc9b",
-  "content_hash": "b273604574e55ed1118351cd718585b0cedc51b4725d93bbb30178d0d84c8d57",
+  "content_hash": "396807b07a0379cc50d512bd8ef12d6a6ba73322a118d7a74b012432731d175b",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-access-to-sql-on-ec2--unrestricted-access-to-sql-on-ec2-f1dc9b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ec2-unrestricted-mssql",
       "kind": "template",

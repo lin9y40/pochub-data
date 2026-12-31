@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudfront-traffic-to-origin-unencrypted--cloudfront-traffic-to-origin-unencrypted-fb2ba5",
-  "content_hash": "aac927055b2303f563b3a7eae35f6c52777e808e9299dec5fd7c4eebc96efc50",
+  "content_hash": "0590fd3e8f5a481230cd9049690d1f274f201273a3f18cfd30d3ea3b4c195b1c",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudfront-traffic-to-origin-unencrypted--cloudfront-traffic-to-origin-unencrypted-fb2ba5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudfront-traffic-unencrypted",
       "kind": "template",

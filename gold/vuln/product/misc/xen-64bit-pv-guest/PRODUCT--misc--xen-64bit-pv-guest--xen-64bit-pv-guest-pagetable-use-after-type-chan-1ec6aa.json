@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--xen-64bit-pv-guest--xen-64bit-pv-guest-pagetable-use-after-type-chan-1ec6aa",
-  "content_hash": "74cb1cae15bacc94c3ee93999d65d076890eb05a22e309056b20492d468796c0",
+  "content_hash": "abf9ac0752c400976d7c7204a1a79fc62fe1282ca97140c9417ccbb63aa955be",
   "ids": {
     "product": [
       "PRODUCT--misc--xen-64bit-pv-guest--xen-64bit-pv-guest-pagetable-use-after-type-chan-1ec6aa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:41973",
       "kind": "edb-entry",

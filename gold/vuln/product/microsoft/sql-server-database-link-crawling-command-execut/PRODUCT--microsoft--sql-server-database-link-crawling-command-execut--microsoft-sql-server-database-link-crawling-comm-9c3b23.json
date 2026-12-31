@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--sql-server-database-link-crawling-command-execut--microsoft-sql-server-database-link-crawling-comm-9c3b23",
-  "content_hash": "ce9634c0df505a161e2ac625d17eb77fc7db1d2367c96b9bb1809783a342ab56",
+  "content_hash": "a952d8a84653dcae5898c782e76cc880b137c11e95bc80902ab960dd6a769035",
   "ids": {
     "product": [
       "PRODUCT--microsoft--sql-server-database-link-crawling-command-execut--microsoft-sql-server-database-link-crawling-comm-9c3b23"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/windows/mssql/mssql_linkcrawler",
       "kind": "module",

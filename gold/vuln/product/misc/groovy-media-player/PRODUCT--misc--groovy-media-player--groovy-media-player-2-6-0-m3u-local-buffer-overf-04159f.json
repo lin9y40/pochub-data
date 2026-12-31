@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--groovy-media-player--groovy-media-player-2-6-0-m3u-local-buffer-overf-04159f",
-  "content_hash": "1cb401ef19e5cfc9e2df09c3cba675f4e107b02d5a8284a4edd2fff9ef33b348",
+  "content_hash": "62bf6ab56aae4fdd92c13d2fadda8770ca16ebf9d887d029cc32f94190930efb",
   "ids": {
     "product": [
       "PRODUCT--misc--groovy-media-player--groovy-media-player-2-6-0-m3u-local-buffer-overf-04159f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:17718",
       "kind": "edb-entry",

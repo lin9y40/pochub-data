@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--wordpress--plugin-polls-question-id--wordpress-plugin-polls-1-2-4-question-id-sql-inj-b799dd",
-  "content_hash": "b6ad3b178d5d7dea010a32eeb97ed5914ee56d176dce4a9ee3e383bdbf7eb13a",
+  "content_hash": "3207d55b10a5c2265ae18f7e7f993a80fafb4233df0cc3296ddbf9aee7d19cf1",
   "ids": {
     "product": [
       "PRODUCT--wordpress--plugin-polls-question-id--wordpress-plugin-polls-1-2-4-question-id-sql-inj-b799dd"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:44229",
       "kind": "edb-entry",

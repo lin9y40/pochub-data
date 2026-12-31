@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--apple-mac-osx--apple-mac-osx-10-9-5-iokit-intelaccelerator-null-60bdf5",
-  "content_hash": "0b33bb53b6f00ed005165cf1a5c6d5deb829caeb1c36581d287cf9f1671e0417",
+  "content_hash": "2d55aa829b555ec5bc17cc27e974ca46aad6986dc0786e05503b6ea38dc77bc6",
   "ids": {
     "product": [
       "PRODUCT--misc--apple-mac-osx--apple-mac-osx-10-9-5-iokit-intelaccelerator-null-60bdf5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:35848",
       "kind": "edb-entry",

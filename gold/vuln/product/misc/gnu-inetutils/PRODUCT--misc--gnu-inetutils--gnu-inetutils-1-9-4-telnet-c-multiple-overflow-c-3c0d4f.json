@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gnu-inetutils--gnu-inetutils-1-9-4-telnet-c-multiple-overflow-c-3c0d4f",
-  "content_hash": "8c7a81bd7494c511220152704a063888c04a3bed48380ef07c123f5d8b309c5c",
+  "content_hash": "ddbc9f916da0d51cae5ad4ee8b4b5a7493027a346aa6248457e8aba511876886",
   "ids": {
     "product": [
       "PRODUCT--misc--gnu-inetutils--gnu-inetutils-1-9-4-telnet-c-multiple-overflow-c-3c0d4f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45982",
       "kind": "edb-entry",

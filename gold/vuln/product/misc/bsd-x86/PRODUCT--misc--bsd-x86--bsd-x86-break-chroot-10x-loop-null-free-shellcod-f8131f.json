@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--bsd-x86--bsd-x86-break-chroot-10x-loop-null-free-shellcod-f8131f",
-  "content_hash": "7b43aff0775a88d3753778eed8bf8529b1c579af2fd101c30fa7aef4c8ac8271",
+  "content_hash": "e0a1b921f3e5fb8c23aa5936548437b3754d060c69c8f76d15d4e8e04ccdf7b1",
   "ids": {
     "product": [
       "PRODUCT--misc--bsd-x86--bsd-x86-break-chroot-10x-loop-null-free-shellcod-f8131f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43636",
       "kind": "edb-entry",

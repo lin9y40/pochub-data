@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-powershell-event-log-bypass-single-quote--microsoft-windows-powershell-event-log-bypass-si-a336fc",
-  "content_hash": "3b97972260aba0bce977450e76badd46ee9febad87f71234a214b692e34f040a",
+  "content_hash": "ff2865a93159c7b9aff43e71bc0d769fbfe808a85c34655edff8230da4ce7939",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-powershell-event-log-bypass-single-quote--microsoft-windows-powershell-event-log-bypass-si-a336fc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:51843",
       "kind": "edb-entry",

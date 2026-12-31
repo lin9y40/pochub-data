@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-gdm-is-removed--ensure-gdm-is-removed-dd30bb",
-  "content_hash": "c00e5a46d90a71858c5f2be1896455d08cf88d182ce373cebc554cd48354bb05",
+  "content_hash": "0dbf6797e2b16d46665d5176da8247b283d5f8704aab55df9b067d8a1518aae4",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-gdm-is-removed--ensure-gdm-is-removed-dd30bb"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gdm-removed-check",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--internet-explorer-null-pointer-dereference--microsoft-internet-explorer-6-0-7-0-null-pointer-2201c4",
-  "content_hash": "44bb939a1ecd6eca814dc5ffe4e54af1e1007321545a5a173ea7363e34db3401",
+  "content_hash": "44c620753bb640c2185c2640cae140ce8f3e23ac58517d9e1f483ca0a72bab4c",
   "ids": {
     "product": [
       "PRODUCT--microsoft--internet-explorer-null-pointer-dereference--microsoft-internet-explorer-6-0-7-0-null-pointer-2201c4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:11276",
       "kind": "edb-entry",

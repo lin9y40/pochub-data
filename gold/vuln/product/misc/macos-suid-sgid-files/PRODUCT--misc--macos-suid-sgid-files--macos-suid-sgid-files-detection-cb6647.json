@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-suid-sgid-files--macos-suid-sgid-files-detection-cb6647",
-  "content_hash": "dd9b290c2fdd165c4821f9164187c2e2285646f6aa306107be38dc2f71e0632d",
+  "content_hash": "91bd2e333f8bdbafcc9c1342d4bac1da470369b03fb441e55098920029ae4dd4",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-suid-sgid-files--macos-suid-sgid-files-detection-cb6647"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:suid-sgid-files",
       "kind": "template",

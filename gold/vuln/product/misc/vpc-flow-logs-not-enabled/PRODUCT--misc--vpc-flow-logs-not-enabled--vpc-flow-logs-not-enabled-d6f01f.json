@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--vpc-flow-logs-not-enabled--vpc-flow-logs-not-enabled-d6f01f",
-  "content_hash": "e85b48f5d668b6cf8bda5513b890ffd4ce806567ab45344b88c42ababf1b46e3",
+  "content_hash": "9e4c344fec00f8905d056a948cf8a6cfd9c1c234d24efa09af87e54817aac661",
   "ids": {
     "product": [
       "PRODUCT--misc--vpc-flow-logs-not-enabled--vpc-flow-logs-not-enabled-d6f01f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:vpc-flowlogs-not-enabled",
       "kind": "template",

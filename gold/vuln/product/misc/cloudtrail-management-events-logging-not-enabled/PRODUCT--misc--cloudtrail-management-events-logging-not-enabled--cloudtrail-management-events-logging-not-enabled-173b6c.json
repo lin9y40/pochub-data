@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudtrail-management-events-logging-not-enabled--cloudtrail-management-events-logging-not-enabled-173b6c",
-  "content_hash": "ad37a304b6f8d2ec64827458d861d5481725be1c4254bb9dfb45e9b83dbebc1c",
+  "content_hash": "7f524060aba08e5180b6198cc0f87783f30d62b2aa87b1466d5a2e283e650819",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudtrail-management-events-logging-not-enabled--cloudtrail-management-events-logging-not-enabled-173b6c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudtrail-mgmt-events",
       "kind": "template",

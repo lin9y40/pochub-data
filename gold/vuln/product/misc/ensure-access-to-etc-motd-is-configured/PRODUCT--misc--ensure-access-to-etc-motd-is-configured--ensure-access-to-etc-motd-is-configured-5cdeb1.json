@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-access-to-etc-motd-is-configured--ensure-access-to-etc-motd-is-configured-5cdeb1",
-  "content_hash": "1ef8e54f9b8187a3ad04b71fa5f998759e109f654df4fe3f2528948315581b2d",
+  "content_hash": "3ca92a22eb9a56a34793ea0a38f0b2cc411aef9b3e2ad35388196422d766d938",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-access-to-etc-motd-is-configured--ensure-access-to-etc-motd-is-configured-5cdeb1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:motd-file-permissions-check",
       "kind": "template",

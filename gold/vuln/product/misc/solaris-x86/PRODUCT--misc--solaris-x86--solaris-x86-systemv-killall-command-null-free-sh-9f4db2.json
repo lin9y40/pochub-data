@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--solaris-x86--solaris-x86-systemv-killall-command-null-free-sh-9f4db2",
-  "content_hash": "b4f4d20b3a930e773663a331ebe328751a06d322e14edef7ce413b9537eb260d",
+  "content_hash": "4dfec1a8618b9c8fd7035af7275a5e94366722bd29e4dde96f94bf2c4be911b6",
   "ids": {
     "product": [
       "PRODUCT--misc--solaris-x86--solaris-x86-systemv-killall-command-null-free-sh-9f4db2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13733",
       "kind": "edb-entry",

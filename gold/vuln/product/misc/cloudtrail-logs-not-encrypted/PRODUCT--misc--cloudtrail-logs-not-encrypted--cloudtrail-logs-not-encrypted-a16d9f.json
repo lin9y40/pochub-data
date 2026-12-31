@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudtrail-logs-not-encrypted--cloudtrail-logs-not-encrypted-a16d9f",
-  "content_hash": "f69d5052bfc086ebf20a4a291a4fb78f769185e8867c77ec5b18882797fbae49",
+  "content_hash": "6f7dfa614091b367b6d60c42aa3546eb23494b7f3ce8b5f170330d6ceee7f3ef",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudtrail-logs-not-encrypted--cloudtrail-logs-not-encrypted-a16d9f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudtrail-logs-not-encrypted",
       "kind": "template",

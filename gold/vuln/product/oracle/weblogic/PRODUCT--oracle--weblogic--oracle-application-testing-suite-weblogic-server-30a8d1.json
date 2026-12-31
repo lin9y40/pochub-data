@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--weblogic--oracle-application-testing-suite-weblogic-server-30a8d1",
-  "content_hash": "acea5f7e763c357562a042e2d022fabf057a67a63ae1dfc5f983c77fdd3a5227",
+  "content_hash": "60c548e6ec81477baef9c14ff63fcfbde5ae1845a9df968a3d93df47750cb8c3",
   "ids": {
     "product": [
       "PRODUCT--oracle--weblogic--oracle-application-testing-suite-weblogic-server-30a8d1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/windows/http/oats_weblogic_console",
       "kind": "module",

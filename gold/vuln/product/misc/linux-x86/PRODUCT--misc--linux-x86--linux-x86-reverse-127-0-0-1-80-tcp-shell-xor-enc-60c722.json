@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-reverse-127-0-0-1-80-tcp-shell-xor-enc-60c722",
-  "content_hash": "7649f9be4d4f06a8d1bf8ba7e3e60e180d87dd8d9e0ac4d95efd99c67a9b5b5b",
+  "content_hash": "a922f482e8e08d9350ba75c97cf8d410512a5d3f9f80c8a67256ff945dc87643",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-reverse-127-0-0-1-80-tcp-shell-xor-enc-60c722"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13366",
       "kind": "edb-entry",

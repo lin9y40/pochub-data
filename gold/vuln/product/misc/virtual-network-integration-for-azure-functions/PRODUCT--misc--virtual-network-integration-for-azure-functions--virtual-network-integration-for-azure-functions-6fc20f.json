@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--virtual-network-integration-for-azure-functions--virtual-network-integration-for-azure-functions-6fc20f",
-  "content_hash": "f95eb854767afe293adf5620b58caf4e68611c8a28f93a3b689209a018a2221d",
+  "content_hash": "166f6bb45125589e0cf8ac8c2a4980a3301258dd5c6003243b3ca7444617b339",
   "ids": {
     "product": [
       "PRODUCT--misc--virtual-network-integration-for-azure-functions--virtual-network-integration-for-azure-functions-6fc20f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-functionapp-vnet-integration-missing",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dnssec-rsasha1-algorithm-deprecated-usage--dnssec-rsasha1-algorithm-deprecated-usage-b298e4",
-  "content_hash": "408f1c25a8d56e631095e1d0e4bfdb383a3a1152eeae82c48308f3f856ab391c",
+  "content_hash": "84bd3dafdba775692f9d54da9fe940f2476c518f15c870499072cafe9b4c92b5",
   "ids": {
     "product": [
       "PRODUCT--misc--dnssec-rsasha1-algorithm-deprecated-usage--dnssec-rsasha1-algorithm-deprecated-usage-b298e4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-dnssec-keysigning-rsasha1",
       "kind": "template",

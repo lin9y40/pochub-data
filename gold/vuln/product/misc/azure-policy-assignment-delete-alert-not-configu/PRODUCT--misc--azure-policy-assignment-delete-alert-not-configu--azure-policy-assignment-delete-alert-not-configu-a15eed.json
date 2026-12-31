@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-policy-assignment-delete-alert-not-configu--azure-policy-assignment-delete-alert-not-configu-a15eed",
-  "content_hash": "be504dafcbadea3f1100d0d13be42f6ccd0ebb6bcea8dfb1a32f9f53372def77",
+  "content_hash": "c919869283ba032d3c70bfcc3bd066c77885fc17f384642eefbbb6093c0caf04",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-policy-assignment-delete-alert-not-configu--azure-policy-assignment-delete-alert-not-configu-a15eed"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-policy-assignment-delete-unalerted",
       "kind": "template",

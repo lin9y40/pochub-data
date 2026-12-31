@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-selinux--linux-selinux-w-x-protection-bypass-via-aio-cfccaf",
-  "content_hash": "52dbff93d82632d4dd8fc70aa27ab1d166003f4e0bed5cf4b88f679b65ce4464",
+  "content_hash": "ff696e91c883e983422d1042f2d3e15e6f728fb67aa4add0b3c276e5110118a9",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-selinux--linux-selinux-w-x-protection-bypass-via-aio-cfccaf"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40419",
       "kind": "edb-entry",

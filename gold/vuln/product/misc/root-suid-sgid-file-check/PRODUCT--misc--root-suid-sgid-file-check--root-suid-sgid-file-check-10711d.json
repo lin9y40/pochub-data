@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--root-suid-sgid-file-check--root-suid-sgid-file-check-10711d",
-  "content_hash": "769a4fd215a347326bab17108d5c98fa318c35b206a983eee50df2a01e5e335f",
+  "content_hash": "89ecdfb51c517e62848a7190acfb3b3e5a4625736877ad29d74893f052f839e6",
   "ids": {
     "product": [
       "PRODUCT--misc--root-suid-sgid-file-check--root-suid-sgid-file-check-10711d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:suid-sgid",
       "kind": "template",

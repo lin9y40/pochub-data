@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--deprecated-1st-generation-google-cloud-functions--deprecated-1st-generation-google-cloud-functions-d0e2b6",
-  "content_hash": "90a598e272168df04f698bdd48db47caddcad6225deae2e4ef7fc5e3ac0edef8",
+  "content_hash": "9c3d73b568c362e7cd5b709e7853140a06642a1bcdae562059dcd523a407e9c2",
   "ids": {
     "product": [
       "PRODUCT--misc--deprecated-1st-generation-google-cloud-functions--deprecated-1st-generation-google-cloud-functions-d0e2b6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcp-cloud-func-gen1-deprecated",
       "kind": "template",

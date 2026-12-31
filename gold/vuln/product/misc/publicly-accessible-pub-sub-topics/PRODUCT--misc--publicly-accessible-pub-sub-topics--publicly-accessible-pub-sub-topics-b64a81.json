@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--publicly-accessible-pub-sub-topics--publicly-accessible-pub-sub-topics-b64a81",
-  "content_hash": "a7c4734cea7b57bc3be7a698a2b09b52213a81d1e7179f14b9cc73902faa3e1a",
+  "content_hash": "d61217ae70131ee9adba1ec19c7c7b3f6058e5a48c65e2f013abe212d4c9b5f7",
   "ids": {
     "product": [
       "PRODUCT--misc--publicly-accessible-pub-sub-topics--publicly-accessible-pub-sub-topics-b64a81"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-pubsub-publicly-accessible",
       "kind": "template",

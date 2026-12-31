@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-publicly-accessible-web-containers--azure-storage-publicly-accessible-web-containers-703f74",
-  "content_hash": "14b8035983a6ed6978b82014a960e523a8bd58da94a33642091d9dd460e0df4c",
+  "content_hash": "fffe266416056ae2e0e49d8f2cfb68759afd006a315c7f18c0cd5a12c047c5f7",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-publicly-accessible-web-containers--azure-storage-publicly-accessible-web-containers-703f74"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-public-access",
       "kind": "template",

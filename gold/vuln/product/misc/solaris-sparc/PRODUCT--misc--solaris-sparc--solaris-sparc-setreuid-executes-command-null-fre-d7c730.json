@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--solaris-sparc--solaris-sparc-setreuid-executes-command-null-fre-d7c730",
-  "content_hash": "a3dc8d7b6010c8cded48da363cd3a8a7492372d424a397353c6cde1c1a2e611f",
+  "content_hash": "18643c6c43db29ad2b96e37edf46dbf9dc8f24fdbe459a362f5664346f8249a6",
   "ids": {
     "product": [
       "PRODUCT--misc--solaris-sparc--solaris-sparc-setreuid-executes-command-null-fre-d7c730"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13490",
       "kind": "edb-entry",

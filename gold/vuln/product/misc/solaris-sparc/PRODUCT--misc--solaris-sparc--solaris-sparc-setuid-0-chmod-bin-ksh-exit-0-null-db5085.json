@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--solaris-sparc--solaris-sparc-setuid-0-chmod-bin-ksh-exit-0-null-db5085",
-  "content_hash": "7fd0ae94cf512d71138d3ec4451e612effa050e569ad70115177851d21e87dae",
+  "content_hash": "a030399de38cb4556706821530945bc62cb0cd83a1b62eb7c7d9ccc2331372b6",
   "ids": {
     "product": [
       "PRODUCT--misc--solaris-sparc--solaris-sparc-setuid-0-chmod-bin-ksh-exit-0-null-db5085"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:50748",
       "kind": "edb-entry",

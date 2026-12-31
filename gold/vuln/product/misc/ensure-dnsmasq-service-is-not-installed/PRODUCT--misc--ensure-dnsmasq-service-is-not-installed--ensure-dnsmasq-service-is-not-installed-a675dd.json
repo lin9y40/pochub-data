@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-dnsmasq-service-is-not-installed--ensure-dnsmasq-service-is-not-installed-a675dd",
-  "content_hash": "7c37a234f9991174e0b7b77381754f2525e5591d16aed3ce4a70422e061094e9",
+  "content_hash": "8cecb9b274fc95e4c0168c60f79b576361d34a55b500ae25bb5f4d74e427db68",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-dnsmasq-service-is-not-installed--ensure-dnsmasq-service-is-not-installed-a675dd"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:dnsmasq-service",
       "kind": "template",

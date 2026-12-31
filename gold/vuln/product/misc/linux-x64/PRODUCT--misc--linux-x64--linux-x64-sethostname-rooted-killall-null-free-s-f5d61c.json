@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x64--linux-x64-sethostname-rooted-killall-null-free-s-f5d61c",
-  "content_hash": "9b2e738d100ba43fa09487f1599697eb088abb1045577e3f9e7a3115b6c6f2fe",
+  "content_hash": "ad9f5b2799b7d7520df05f6f1388c567ccf33194e00e1a08bef73d70247fcda9",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x64--linux-x64-sethostname-rooted-killall-null-free-s-f5d61c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43607",
       "kind": "edb-entry",

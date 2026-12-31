@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-xnu--macos-xnu-copy-on-write-behavior-bypass-via-moun-eb631d",
-  "content_hash": "0c25cc86efc00bddbd049f359ca47ec280efedc01ae4482aa1915f03f0a4c0dc",
+  "content_hash": "ebb962d34b2df52bc0629fb4cac67cae33e83a83a0d9b24c5edd4446d24e83b4",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-xnu--macos-xnu-copy-on-write-behavior-bypass-via-moun-eb631d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46478",
       "kind": "edb-entry",

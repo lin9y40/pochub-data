@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-stdin-re-open-bin-sh-exec-null-free-sh-592789",
-  "content_hash": "0ce7fa2fe70f469151395dd1da787d17bf974ad0cc15d22432a1e7f982802cfc",
+  "content_hash": "810bf3a04659ee3f331e72272d10045c0525bd8420e6aff0f45a04dbf0c66e73",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-stdin-re-open-bin-sh-exec-null-free-sh-592789"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13357",
       "kind": "edb-entry",

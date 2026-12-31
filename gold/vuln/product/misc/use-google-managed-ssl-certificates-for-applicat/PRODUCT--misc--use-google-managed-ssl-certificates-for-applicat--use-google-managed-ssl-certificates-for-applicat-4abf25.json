@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--use-google-managed-ssl-certificates-for-applicat--use-google-managed-ssl-certificates-for-applicat-4abf25",
-  "content_hash": "6ee483152cb62ea503c7c7446751bc9d526b2e6d4090c36991de275cbf2970b4",
+  "content_hash": "c730756956530066b62e6df5ec939af0520e0c6e9e82424eb883479313ac1fa9",
   "ids": {
     "product": [
       "PRODUCT--misc--use-google-managed-ssl-certificates-for-applicat--use-google-managed-ssl-certificates-for-applicat-4abf25"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-alb-ssl-google-managed",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--os-login-not-enabled-for-gcp-projects--os-login-not-enabled-for-gcp-projects-1a8342",
-  "content_hash": "a180281bebd717023daa03578508f566f8ca742bc536e6dded93dfa03a5e3122",
+  "content_hash": "42f0c190068aa6818e7d83768333b18db0ebc27dcda04f374b7bb7bd16f9f131",
   "ids": {
     "product": [
       "PRODUCT--misc--os-login-not-enabled-for-gcp-projects--os-login-not-enabled-for-gcp-projects-1a8342"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-oslogin-disabled",
       "kind": "template",

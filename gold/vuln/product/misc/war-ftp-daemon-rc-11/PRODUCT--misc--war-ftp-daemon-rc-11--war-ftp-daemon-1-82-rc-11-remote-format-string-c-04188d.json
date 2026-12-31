@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--war-ftp-daemon-rc-11--war-ftp-daemon-1-82-rc-11-remote-format-string-c-04188d",
-  "content_hash": "3b28db367caff26538d49671994dca82d1c924c4fbd0d7340143de0f51c66e73",
+  "content_hash": "5b2eb95cfd2e9feb47a9a5ae3953521bc950c057a916f53259954e8e409358e3",
   "ids": {
     "product": [
       "PRODUCT--misc--war-ftp-daemon-rc-11--war-ftp-daemon-1-82-rc-11-remote-format-string-c-04188d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:20957",
       "kind": "edb-entry",

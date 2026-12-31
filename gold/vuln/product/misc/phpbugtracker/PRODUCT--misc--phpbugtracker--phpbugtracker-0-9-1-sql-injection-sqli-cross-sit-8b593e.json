@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--phpbugtracker--phpbugtracker-0-9-1-sql-injection-sqli-cross-sit-8b593e",
-  "content_hash": "1022ddddc6ebb65fcce9e0a6600b8a4342dfbd19e1a21a8d5cb5f8ae788f9480",
+  "content_hash": "b4a37d077afe069a8bad4713fcaeccf9f74a06750064ffd53273a68456b3bc84",
   "ids": {
     "product": [
       "PRODUCT--misc--phpbugtracker--phpbugtracker-0-9-1-sql-injection-sqli-cross-sit-8b593e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43810",
       "kind": "edb-entry",

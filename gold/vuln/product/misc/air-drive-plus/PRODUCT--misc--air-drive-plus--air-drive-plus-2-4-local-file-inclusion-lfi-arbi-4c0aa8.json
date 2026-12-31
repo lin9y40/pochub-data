@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--air-drive-plus--air-drive-plus-2-4-local-file-inclusion-lfi-arbi-4c0aa8",
-  "content_hash": "3b23862ace9e61e520c3b8bf8670c35892dceee7f070fca2b19e48b8b2f6b2b2",
+  "content_hash": "96e82e9c5a9ab7640208e62c4ace67a03e49e3ae7e617046befd3467890dc916",
   "ids": {
     "product": [
       "PRODUCT--misc--air-drive-plus--air-drive-plus-2-4-local-file-inclusion-lfi-arbi-4c0aa8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:38634",
       "kind": "edb-entry",

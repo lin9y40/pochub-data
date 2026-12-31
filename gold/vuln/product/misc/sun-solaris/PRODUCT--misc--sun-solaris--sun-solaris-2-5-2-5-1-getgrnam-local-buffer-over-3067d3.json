@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sun-solaris--sun-solaris-2-5-2-5-1-getgrnam-local-buffer-over-3067d3",
-  "content_hash": "2d5fbe0b7e373822cba96f931dbc0a03ebff13ec34d50c16a290e47b92d1dc9f",
+  "content_hash": "410903e5202e3923ac42410efd3cf773e63636a168478fd5ea1e31bf059e9eab",
   "ids": {
     "product": [
       "PRODUCT--misc--sun-solaris--sun-solaris-2-5-2-5-1-getgrnam-local-buffer-over-3067d3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:247",
       "kind": "edb-entry",

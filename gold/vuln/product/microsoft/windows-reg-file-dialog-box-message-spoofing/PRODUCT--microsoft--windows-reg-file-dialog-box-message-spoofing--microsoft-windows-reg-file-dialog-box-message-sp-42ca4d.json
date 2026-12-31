@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-reg-file-dialog-box-message-spoofing--microsoft-windows-reg-file-dialog-box-message-sp-42ca4d",
-  "content_hash": "89451b5cca4fcc2375837a6432748e226f61b9ef73e34fe5cc62fe08ff902ed0",
+  "content_hash": "6f23969645fecba8a673e7dd19708e4cbe5eba5e971e4777ac53c6134b6275dd",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-reg-file-dialog-box-message-spoofing--microsoft-windows-reg-file-dialog-box-message-sp-42ca4d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46533",
       "kind": "edb-entry",

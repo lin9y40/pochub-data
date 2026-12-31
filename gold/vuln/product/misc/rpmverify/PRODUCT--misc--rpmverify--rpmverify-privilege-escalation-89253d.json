@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rpmverify--rpmverify-privilege-escalation-89253d",
-  "content_hash": "d9879c6fcba0fbd7220046906350ecffe615d36f0e21d33015fc8e991e269b77",
+  "content_hash": "6b3b5a354b82a98640f5eed696bb156115888272b9447d627f6cf905820f7d72",
   "ids": {
     "product": [
       "PRODUCT--misc--rpmverify--rpmverify-privilege-escalation-89253d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-rpmverify",
       "kind": "template",

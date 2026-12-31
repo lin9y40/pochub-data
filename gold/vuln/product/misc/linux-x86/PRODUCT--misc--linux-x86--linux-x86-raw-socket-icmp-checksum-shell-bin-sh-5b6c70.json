@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-raw-socket-icmp-checksum-shell-bin-sh-5b6c70",
-  "content_hash": "ef1eae8e944d9c36b4ada4de10c848aaa32850d2e32c85d93a9cf3cd2ddb5e7c",
+  "content_hash": "b0d5494ab8c48f0846cfae395469a576b0f7e5678e78637ac355a9e901d53b9f",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-raw-socket-icmp-checksum-shell-bin-sh-5b6c70"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13343",
       "kind": "edb-entry",

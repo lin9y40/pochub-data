@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--critical-service-apis-not-enabled--critical-service-apis-not-enabled-681670",
-  "content_hash": "8fb7938a181d3b1d5d400f5d24bc00a9490829d6fd02dc19fdd003988834a21f",
+  "content_hash": "ed1967162df05671fbb848e096cbf5aad44cbda2e73f2b426ab1f84e36d3fd99",
   "ids": {
     "product": [
       "PRODUCT--misc--critical-service-apis-not-enabled--critical-service-apis-not-enabled-681670"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-critical-service-apis-disabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--security-center-notifications--security-center-notifications-disabled-0d42a9",
-  "content_hash": "ecf6013c27777c67719a43e54af8a239ed9e9f316ca20a6e71d4cd9234258acb",
+  "content_hash": "b5e5f590cdb19773a357836b31c33fa183764f07cd3779f731c5572b6e2efe76",
   "ids": {
     "product": [
       "PRODUCT--misc--security-center-notifications--security-center-notifications-disabled-0d42a9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:security-notification-disabled",
       "kind": "template",

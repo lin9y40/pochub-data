@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--php-dev--php-6-0-dev-str-transliterate-nx-aslr-bypass-loc-2025d9",
-  "content_hash": "7963e4ca0c69a909a5c2d1dd8c0431e997c207f34243f90c30e0fe7825ea5098",
+  "content_hash": "73ca05dd54a9f7eaa81eba58ab20f8e390c1cc9c2711e5d3b6d539d8c33eb3bb",
   "ids": {
     "product": [
       "PRODUCT--misc--php-dev--php-6-0-dev-str-transliterate-nx-aslr-bypass-loc-2025d9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:12189",
       "kind": "edb-entry",

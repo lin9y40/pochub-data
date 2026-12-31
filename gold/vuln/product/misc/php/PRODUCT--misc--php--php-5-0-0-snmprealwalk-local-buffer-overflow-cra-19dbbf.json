@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--php--php-5-0-0-snmprealwalk-local-buffer-overflow-cra-19dbbf",
-  "content_hash": "8fd4056dfb713aa283274783bf329cf3cdad3fef7212955f535ba8e8ce91c039",
+  "content_hash": "6df55c7abb083f30b1df7fe373f637612e2afdaaad024e1d1e41c7e40d120a09",
   "ids": {
     "product": [
       "PRODUCT--misc--php--php-5-0-0-snmprealwalk-local-buffer-overflow-cra-19dbbf"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40319",
       "kind": "edb-entry",

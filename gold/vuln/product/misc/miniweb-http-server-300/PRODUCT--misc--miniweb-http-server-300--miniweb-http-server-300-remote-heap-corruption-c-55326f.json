@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--miniweb-http-server-300--miniweb-http-server-300-remote-heap-corruption-c-55326f",
-  "content_hash": "fb5e64805c5062e9603a8cb04468021bb319a453acd1af0bf495d214e46d17fd",
+  "content_hash": "9cd893f1d0d1098246ec3f662ae5c0ad725d09cfe763f3ec2b608b5d265f603e",
   "ids": {
     "product": [
       "PRODUCT--misc--miniweb-http-server-300--miniweb-http-server-300-remote-heap-corruption-c-55326f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:25418",
       "kind": "edb-entry",

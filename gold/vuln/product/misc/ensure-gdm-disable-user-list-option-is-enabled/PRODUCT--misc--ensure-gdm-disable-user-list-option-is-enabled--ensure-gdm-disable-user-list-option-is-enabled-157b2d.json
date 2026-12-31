@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-gdm-disable-user-list-option-is-enabled--ensure-gdm-disable-user-list-option-is-enabled-157b2d",
-  "content_hash": "82cb5c86f2d1889d43560d20070a40432ba4e191639a42862de81566320d6d2a",
+  "content_hash": "73d2d5bd7a53b0df48c63ec9c115a68049313d8f1d77fd337bd1cf245b88f551",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-gdm-disable-user-list-option-is-enabled--ensure-gdm-disable-user-list-option-is-enabled-157b2d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gdm-disable-user-list-enabled-check",
       "kind": "template",

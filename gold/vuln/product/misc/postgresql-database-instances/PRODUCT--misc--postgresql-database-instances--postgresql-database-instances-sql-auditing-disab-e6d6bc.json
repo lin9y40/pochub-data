@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--postgresql-database-instances--postgresql-database-instances-sql-auditing-disab-e6d6bc",
-  "content_hash": "0d79b5622c05c9c19b0912ae7e64e2f2e92a3c34265328f2d1843122ec77e1e5",
+  "content_hash": "bc1b5b8088b0720c2a10d375b9f1e0bc05dbe1bc6497545db88ae00fa662bca4",
   "ids": {
     "product": [
       "PRODUCT--misc--postgresql-database-instances--postgresql-database-instances-sql-auditing-disab-e6d6bc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:postgresql-audit-disabled",
       "kind": "template",

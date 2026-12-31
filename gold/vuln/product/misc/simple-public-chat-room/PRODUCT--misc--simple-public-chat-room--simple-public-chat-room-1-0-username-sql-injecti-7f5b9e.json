@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--simple-public-chat-room--simple-public-chat-room-1-0-username-sql-injecti-7f5b9e",
-  "content_hash": "7c3951a36d1e70c57e0a37affb47bdf4a0d5e7a6ef7df09cbcc5060ab447f854",
+  "content_hash": "5d52fb0e09dfe30d398c487e9c683cddf3e0ec88ca856088196ba45a744de15d",
   "ids": {
     "product": [
       "PRODUCT--misc--simple-public-chat-room--simple-public-chat-room-1-0-username-sql-injecti-7f5b9e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:49497",
       "kind": "edb-entry",

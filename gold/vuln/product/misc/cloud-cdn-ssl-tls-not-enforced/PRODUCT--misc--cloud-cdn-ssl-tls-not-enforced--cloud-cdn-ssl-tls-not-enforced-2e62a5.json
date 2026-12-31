@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloud-cdn-ssl-tls-not-enforced--cloud-cdn-ssl-tls-not-enforced-2e62a5",
-  "content_hash": "b076cb4dbf3efc13bb3353f157d87327f847ee3e7e66d4f28f6e65065474afab",
+  "content_hash": "6a2efdd48069d1ab6082e49785115cbbfae4487f441aefdd9e67e0906e0abc29",
   "ids": {
     "product": [
       "PRODUCT--misc--cloud-cdn-ssl-tls-not-enforced--cloud-cdn-ssl-tls-not-enforced-2e62a5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-cdn-ssl-enforcement",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--root-path-contains-current-directory--root-path-contains-current-directory-cd78c1",
-  "content_hash": "3b3e4d90dc9d497d7ed40cd027487b3c570f62736ac41100dce6bd05035e2761",
+  "content_hash": "2eb06ebd2b79ca5c2dd9cac0fa1cbd60ab3563d33fd77f4b4bd2eb790811f38f",
   "ids": {
     "product": [
       "PRODUCT--misc--root-path-contains-current-directory--root-path-contains-current-directory-cd78c1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:root-path-dot",
       "kind": "template",

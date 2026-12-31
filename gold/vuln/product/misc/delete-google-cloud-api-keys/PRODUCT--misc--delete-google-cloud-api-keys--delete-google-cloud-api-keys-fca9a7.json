@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--delete-google-cloud-api-keys--delete-google-cloud-api-keys-fca9a7",
-  "content_hash": "1831f56de662775688a1ea1f4c7d8615875f1b40728c6d72ae43dc48fc9b4182",
+  "content_hash": "d57d3a1fa6781162f9877a6c2cb507a0b196ee4f56a35a6749dff82275a29f55",
   "ids": {
     "product": [
       "PRODUCT--misc--delete-google-cloud-api-keys--delete-google-cloud-api-keys-fca9a7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-api-keys-present",
       "kind": "template",

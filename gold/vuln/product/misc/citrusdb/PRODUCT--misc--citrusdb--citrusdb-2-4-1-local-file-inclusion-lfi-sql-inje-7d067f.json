@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--citrusdb--citrusdb-2-4-1-local-file-inclusion-lfi-sql-inje-7d067f",
-  "content_hash": "ebb0061049ceac6dba5eb4ade97177901b1f043bd56a97c6e18940a22e75fca7",
+  "content_hash": "c0282a0138f70f4222e5bd918311c7fa02979be01162a1b35c3125da23f0f6a7",
   "ids": {
     "product": [
       "PRODUCT--misc--citrusdb--citrusdb-2-4-1-local-file-inclusion-lfi-sql-inje-7d067f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:37071",
       "kind": "edb-entry",

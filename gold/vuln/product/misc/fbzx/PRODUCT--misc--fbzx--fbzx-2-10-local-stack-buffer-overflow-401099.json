@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--fbzx--fbzx-2-10-local-stack-buffer-overflow-401099",
-  "content_hash": "c7983c8efb1a10711848d83fe0d35681befce6ec2c1d171269e0dee98366faf5",
+  "content_hash": "99b27a11d7a4ff2bd6673ff5a5bee5305549c6edbb5ec0fb78b1273a35de86e7",
   "ids": {
     "product": [
       "PRODUCT--misc--fbzx--fbzx-2-10-local-stack-buffer-overflow-401099"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:38681",
       "kind": "edb-entry",

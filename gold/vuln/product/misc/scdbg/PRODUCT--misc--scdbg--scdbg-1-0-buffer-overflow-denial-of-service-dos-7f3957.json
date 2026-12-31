@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--scdbg--scdbg-1-0-buffer-overflow-denial-of-service-dos-7f3957",
-  "content_hash": "735e6892c55ea6084fba6eecdd2c1d7a903ca004566e25f1bd2a116ad562612a",
+  "content_hash": "a6e756df4d32591e262a422c75a5f287bd681b15c4cfb0332b59a0fc7fe75e80",
   "ids": {
     "product": [
       "PRODUCT--misc--scdbg--scdbg-1-0-buffer-overflow-denial-of-service-dos-7f3957"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:51081",
       "kind": "edb-entry",

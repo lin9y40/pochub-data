@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--vpc-flow-log--vpc-flow-log-disabled-5f3195",
-  "content_hash": "0d3481eff7ffd9c0834a18a5ff9238b6a18b68bb85b9ed8ab38e3e97c0fb47ee",
+  "content_hash": "1db4ad8c5cc39e01fa7df31f1c75a224b948cc10a6500d5210619aee64f43aa0",
   "ids": {
     "product": [
       "PRODUCT--misc--vpc-flow-log--vpc-flow-log-disabled-5f3195"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:vpc-flow-disabled",
       "kind": "template",

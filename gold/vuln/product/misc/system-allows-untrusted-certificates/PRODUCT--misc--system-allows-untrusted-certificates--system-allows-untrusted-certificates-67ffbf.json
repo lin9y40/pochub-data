@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--system-allows-untrusted-certificates--system-allows-untrusted-certificates-67ffbf",
-  "content_hash": "96e4d038ced1856c3acab28a2bc712115696fa2b3c4e1de3e665164eb9cb08e9",
+  "content_hash": "f31f197709ae133c36cf9ae6be3101ec1065784fa9b9c46f9790f94450bdb6bd",
   "ids": {
     "product": [
       "PRODUCT--misc--system-allows-untrusted-certificates--system-allows-untrusted-certificates-67ffbf"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:allow-untrusted-certificates",
       "kind": "template",

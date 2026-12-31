@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudfront-integrated-with-waf--cloudfront-integrated-with-waf-eec125",
-  "content_hash": "6dfbf1122a57ad10b318d51c2288ee9a617f743ff95dd21bb6ce92bc1da8dfc7",
+  "content_hash": "eb365142ca1416c672c5c703b484b1bf2aaef18ba7a6510edd101765fb7b5916",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudfront-integrated-with-waf--cloudfront-integrated-with-waf-eec125"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudfront-integrated-waf",
       "kind": "template",

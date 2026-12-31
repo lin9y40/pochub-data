@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ftp-service-running--ftp-service-running-d86f31",
-  "content_hash": "d3bc80333c570900016ebb2a59850ed22781d93e15066164cbafb785f59ce864",
+  "content_hash": "103138e8680b93250d32742fc6c686cd041ff99289149e0a557f317e3c6134a3",
   "ids": {
     "product": [
       "PRODUCT--misc--ftp-service-running--ftp-service-running-d86f31"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ftp-service-running",
       "kind": "template",

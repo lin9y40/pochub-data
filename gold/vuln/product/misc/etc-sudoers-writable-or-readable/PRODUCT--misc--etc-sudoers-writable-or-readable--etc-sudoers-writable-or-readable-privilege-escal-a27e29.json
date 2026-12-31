@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--etc-sudoers-writable-or-readable--etc-sudoers-writable-or-readable-privilege-escal-a27e29",
-  "content_hash": "465afebfbec3c5c4969b0885b2977bc48d3f102e204ade46b74e01b09c3296f2",
+  "content_hash": "b18fd14c20d92256a63d48ba715e31ea177a5eaf57fbb563d8b2e2c0f8dd3a04",
   "ids": {
     "product": [
       "PRODUCT--misc--etc-sudoers-writable-or-readable--etc-sudoers-writable-or-readable-privilege-escal-a27e29"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rw-sudoers",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--use-aws-managed-policy-to-access-amazon-ecr-repo--use-aws-managed-policy-to-access-amazon-ecr-repo-2fc5a8",
-  "content_hash": "b6cd7cb1c0af927ca879a2620ba1c1f2fdcd13f57a1d7388558e58d2e8de2d0a",
+  "content_hash": "8592baf114108343681bd5f09739d406bfac3626696815b1c94dc5df88ffb5ba",
   "ids": {
     "product": [
       "PRODUCT--misc--use-aws-managed-policy-to-access-amazon-ecr-repo--use-aws-managed-policy-to-access-amazon-ecr-repo-2fc5a8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:eks-managed-policy-ecr-access",
       "kind": "template",

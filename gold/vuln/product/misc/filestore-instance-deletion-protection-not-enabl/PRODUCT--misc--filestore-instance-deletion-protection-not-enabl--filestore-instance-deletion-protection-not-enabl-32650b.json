@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--filestore-instance-deletion-protection-not-enabl--filestore-instance-deletion-protection-not-enabl-32650b",
-  "content_hash": "041229930243e28180c0ce63d3567a179849993157cf5e275b137a80e595a31b",
+  "content_hash": "e531fe401a4f44abceb6d698571ee3fcbda69849c364b395599277759d1e8c59",
   "ids": {
     "product": [
       "PRODUCT--misc--filestore-instance-deletion-protection-not-enabl--filestore-instance-deletion-protection-not-enabl-32650b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-filestore-deletion-protection-disabled",
       "kind": "template",

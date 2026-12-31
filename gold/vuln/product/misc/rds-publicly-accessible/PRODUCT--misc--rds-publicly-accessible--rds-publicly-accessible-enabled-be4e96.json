@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-publicly-accessible--rds-publicly-accessible-enabled-be4e96",
-  "content_hash": "763a446e58887871608bbe075c2b9581c0c1d3c201306a5b7cd840a960abb35c",
+  "content_hash": "94d5db9675fdd88f2b0902f8dafd2cf622e56a6273b58b4350757d2b18b79f50",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-publicly-accessible--rds-publicly-accessible-enabled-be4e96"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-public-access",
       "kind": "template",

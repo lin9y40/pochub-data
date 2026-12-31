@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--winmod--winmod-1-4-lst-file-local-ret-seh-stack-buffer-o-2c6a5c",
-  "content_hash": "8a4845f6a08c0baaaf0b0e9891f8ca122aa984ecf7da8a581967d40d5d002a4f",
+  "content_hash": "9ec97e8d4437b07cb56dd0225f4852ff95bc076e2ecfdb3261f0dc42ba4479f8",
   "ids": {
     "product": [
       "PRODUCT--misc--winmod--winmod-1-4-lst-file-local-ret-seh-stack-buffer-o-2c6a5c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:9299",
       "kind": "edb-entry",

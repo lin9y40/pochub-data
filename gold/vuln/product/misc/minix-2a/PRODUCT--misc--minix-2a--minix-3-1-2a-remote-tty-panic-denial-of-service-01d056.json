@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--minix-2a--minix-3-1-2a-remote-tty-panic-denial-of-service-01d056",
-  "content_hash": "f2c0861370be027f3b461d4cd7d444ae9108a7bdb67da3bbec7def4d5db02ddd",
+  "content_hash": "4aa029f5d1c0da2333f15790fe013a8fd5f1f4316dae76624fcdc88cf8c04b62",
   "ids": {
     "product": [
       "PRODUCT--misc--minix-2a--minix-3-1-2a-remote-tty-panic-denial-of-service-01d056"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:6129",
       "kind": "edb-entry",

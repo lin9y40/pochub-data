@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--proftpd-rc2--proftpd-1-2-9-rc2-xlate-ascii-write-authenticate-dbb6ac",
-  "content_hash": "f9d1421ec15b3d89dda87a91554b6189bf0ce5f87032fcb179d2b6517687d9cc",
+  "content_hash": "2051b6c674b0ea1400dcee38827b5a77a70a938e12654ed9e57266ef7e184145",
   "ids": {
     "product": [
       "PRODUCT--misc--proftpd-rc2--proftpd-1-2-9-rc2-xlate-ascii-write-authenticate-dbb6ac"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:3021",
       "kind": "edb-entry",

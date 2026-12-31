@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--irix-mips--irix-mips-stdin-read-null-free-shellcode-40-byte-43ffd2",
-  "content_hash": "ec3b4737f8af2040f781ef16333ccfdf9a90d3e0b873c31da62b6474623a865c",
+  "content_hash": "ef7a7c5256201743697c3392fa67881f760373fd4ca593bbfdfd16997ac15a2e",
   "ids": {
     "product": [
       "PRODUCT--misc--irix-mips--irix-mips-stdin-read-null-free-shellcode-40-byte-43ffd2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43512",
       "kind": "edb-entry",

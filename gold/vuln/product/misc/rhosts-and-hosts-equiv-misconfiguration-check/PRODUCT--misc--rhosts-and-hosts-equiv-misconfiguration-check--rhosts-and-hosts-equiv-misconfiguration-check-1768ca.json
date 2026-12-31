@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rhosts-and-hosts-equiv-misconfiguration-check--rhosts-and-hosts-equiv-misconfiguration-check-1768ca",
-  "content_hash": "fcd06937741dc9176904d519e38ca9e75d3b1fb4e682a16594276d4ad12624c8",
+  "content_hash": "4f43f73ffad2ca0d9bd156cd204489057d26eaa6d71bc945b122aa3b76ea168c",
   "ids": {
     "product": [
       "PRODUCT--misc--rhosts-and-hosts-equiv-misconfiguration-check--rhosts-and-hosts-equiv-misconfiguration-check-1768ca"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:linux-rhosts-hostsequiv-misconfig",
       "kind": "template",

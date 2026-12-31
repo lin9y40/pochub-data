@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--system-assigned-managed-identities-for-azure-fun--system-assigned-managed-identities-for-azure-fun-09a788",
-  "content_hash": "d835b3e0e73d8fb0bb04823c691b636e3b97f52cfa88d294cccc4ac080b4bb07",
+  "content_hash": "6fb73568a958122745eb237c92223ddf01b87f6581e71e1061ea22956bdf6b09",
   "ids": {
     "product": [
       "PRODUCT--misc--system-assigned-managed-identities-for-azure-fun--system-assigned-managed-identities-for-azure-fun-09a788"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-functionapp-system-assigned-missing",
       "kind": "template",

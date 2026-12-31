@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ollama--ollama-0-6-4-server-side-request-forgery-ssrf-a884f4",
-  "content_hash": "de44b722223e68eaf81df8bff8463a836440c9139b34d5beb07d87ca6901fd80",
+  "content_hash": "313e078dc61dace42d229608d5e605466b1b85d87698582c94d487e91983de69",
   "ids": {
     "product": [
       "PRODUCT--misc--ollama--ollama-0-6-4-server-side-request-forgery-ssrf-a884f4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:52116",
       "kind": "edb-entry",

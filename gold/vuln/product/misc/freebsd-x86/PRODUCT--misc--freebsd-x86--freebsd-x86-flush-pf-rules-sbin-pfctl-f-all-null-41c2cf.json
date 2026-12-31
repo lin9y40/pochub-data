@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd-x86--freebsd-x86-flush-pf-rules-sbin-pfctl-f-all-null-41c2cf",
-  "content_hash": "49c7b3e9fc4a20468e4367314005b96449efdf992ea28fea6494a21dd5704662",
+  "content_hash": "c4a5b5ca6d6dca2419d0398533affc91d0cbd373e9050b5b8f061d62ea4de0fa",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd-x86--freebsd-x86-flush-pf-rules-sbin-pfctl-f-all-null-41c2cf"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43505",
       "kind": "edb-entry",

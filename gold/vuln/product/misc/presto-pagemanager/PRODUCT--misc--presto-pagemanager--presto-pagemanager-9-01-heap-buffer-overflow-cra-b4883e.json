@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--presto-pagemanager--presto-pagemanager-9-01-heap-buffer-overflow-cra-b4883e",
-  "content_hash": "7059a9f9eb7399fe5cda3225e488ae19183bc8ccf5e27dd313b581ae0fe26ef3",
+  "content_hash": "650fe9c5d7cdc4dcc01cd819a4d3c3b906867d92572b8712d0eb37a2a06a320a",
   "ids": {
     "product": [
       "PRODUCT--misc--presto-pagemanager--presto-pagemanager-9-01-heap-buffer-overflow-cra-b4883e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:18600",
       "kind": "edb-entry",

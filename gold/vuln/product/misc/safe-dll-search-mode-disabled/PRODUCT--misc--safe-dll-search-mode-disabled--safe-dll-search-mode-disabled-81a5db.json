@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--safe-dll-search-mode-disabled--safe-dll-search-mode-disabled-81a5db",
-  "content_hash": "4d9d820d355ebbd57bde3cea6f45c50ed70fe941311fad4b5852de872982b0c6",
+  "content_hash": "2fce74ed394746a92c263d9255c414d5587255b67a7240c0041cc9535b7d7b55",
   "ids": {
     "product": [
       "PRODUCT--misc--safe-dll-search-mode-disabled--safe-dll-search-mode-disabled-81a5db"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:safe-dll-search-mode-disabled",
       "kind": "template",

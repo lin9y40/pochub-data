@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sgi-irix--sgi-irix-6-4-rmail-local-privilege-escalation-lp-8d21c1",
-  "content_hash": "169ba8cbbc6d73a2efa556debee9ba33d4a284efb97fecc3ce15823ffdbe4172",
+  "content_hash": "0c5708b1ddc88be59edc5adccce51a48846fdd98092e889113aab2fb4af7ac4a",
   "ids": {
     "product": [
       "PRODUCT--misc--sgi-irix--sgi-irix-6-4-rmail-local-privilege-escalation-lp-8d21c1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:19349",
       "kind": "edb-entry",

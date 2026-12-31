@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-talk-client-is-not-installed--ensure-talk-client-is-not-installed-dd29e4",
-  "content_hash": "2b669051e4a0f5dbd9495cb286769602f4a5c1545c6229ecf36220521a6b2ad2",
+  "content_hash": "3209a4e98eb1bd07752393bbcb8046841fe00c30d78881e53120230d2565c3fd",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-talk-client-is-not-installed--ensure-talk-client-is-not-installed-dd29e4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:talk-client",
       "kind": "template",

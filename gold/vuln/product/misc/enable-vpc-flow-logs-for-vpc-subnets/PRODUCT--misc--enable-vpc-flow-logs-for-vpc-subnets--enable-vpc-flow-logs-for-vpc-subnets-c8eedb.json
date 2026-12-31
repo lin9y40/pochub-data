@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--enable-vpc-flow-logs-for-vpc-subnets--enable-vpc-flow-logs-for-vpc-subnets-c8eedb",
-  "content_hash": "c39fba48002a961bc966aa0352122c7b5ea7aaff855da90bc5b42b29314f5443",
+  "content_hash": "effdeb64a5e1b592fcf1f1274921a69c7daaf2aa59986ad801f8aeb019f92b59",
   "ids": {
     "product": [
       "PRODUCT--misc--enable-vpc-flow-logs-for-vpc-subnets--enable-vpc-flow-logs-for-vpc-subnets-c8eedb"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-enable-vpc-flow-logs",
       "kind": "template",

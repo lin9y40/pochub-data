@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--eks-cluster-endpoint-public-access--eks-cluster-endpoint-public-access-491090",
-  "content_hash": "23f64701339adc6e5786764121f942884ca2d2a4aafe13f3e68b75872f767d40",
+  "content_hash": "3dbf2d31cff829ed8378cec4df4c0037892a83b8d24ce3cd9ec7ada1e5a17ab4",
   "ids": {
     "product": [
       "PRODUCT--misc--eks-cluster-endpoint-public-access--eks-cluster-endpoint-public-access-491090"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:eks-endpoint-access",
       "kind": "template",

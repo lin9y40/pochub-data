@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--chamilo-lms--chamilo-lms-1-9-8-id-authenticated-blind-sql-inj-866fe6",
-  "content_hash": "5b8f5cd72488b0ce41f0446cff3ad1d70308c5106aeb882e32550a78ad204ea4",
+  "content_hash": "dfeeb71a0bf4694ae456112b5b5258211cc23e6c948d541b3e481244b6b5a2c9",
   "ids": {
     "product": [
       "PRODUCT--misc--chamilo-lms--chamilo-lms-1-9-8-id-authenticated-blind-sql-inj-866fe6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:36040",
       "kind": "edb-entry",

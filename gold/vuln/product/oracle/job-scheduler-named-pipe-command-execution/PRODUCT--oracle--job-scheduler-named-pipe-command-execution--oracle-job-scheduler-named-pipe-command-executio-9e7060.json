@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--job-scheduler-named-pipe-command-execution--oracle-job-scheduler-named-pipe-command-executio-9e7060",
-  "content_hash": "684a23a40015299a41e19910b94d411432f835d54bc2cdda4388008ed38ccc24",
+  "content_hash": "f0a110a41e7e099bf462bf29a6e9b9ec83773a91f273f09e4bb9a91a1b38af47",
   "ids": {
     "product": [
       "PRODUCT--oracle--job-scheduler-named-pipe-command-execution--oracle-job-scheduler-named-pipe-command-executio-9e7060"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/windows/oracle/extjob",
       "kind": "module",

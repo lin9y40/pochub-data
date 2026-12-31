@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-ms-sql-server-access-in-azure-nsgs--unrestricted-ms-sql-server-access-in-azure-nsgs-d4a8ba",
-  "content_hash": "2f39f0788f2aec17f3199dffff56801e76da5adf3de026967b0b4ad246857210",
+  "content_hash": "fae4aaf075f2881c0028ddb0b289a489e0f3324d1cb8f7218fcfff209433ceac",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-ms-sql-server-access-in-azure-nsgs--unrestricted-ms-sql-server-access-in-azure-nsgs-d4a8ba"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-mssql-unrestricted",
       "kind": "template",

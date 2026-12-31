@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--windows-defender-real-time-protection-disabled--windows-defender-real-time-protection-disabled-7fef2b",
-  "content_hash": "1bb0f5a3112cc5d61ad147a73c80773349f0533770a0da3c6475d90a2652e863",
+  "content_hash": "bbd3d14ec6724e9b33df1703c257d04799ed92210e6de2115e31cec15b08ff3b",
   "ids": {
     "product": [
       "PRODUCT--misc--windows-defender-real-time-protection-disabled--windows-defender-real-time-protection-disabled-7fef2b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:windows-defender-realtime-protection-disabled",
       "kind": "template",

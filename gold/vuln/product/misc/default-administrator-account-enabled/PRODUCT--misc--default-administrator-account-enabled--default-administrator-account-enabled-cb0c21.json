@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--default-administrator-account-enabled--default-administrator-account-enabled-cb0c21",
-  "content_hash": "89510d07f425afcdc6956dce70e5b45d94366130f8bfc54a37d9814d182fdc58",
+  "content_hash": "da333792787ebe4f39bce5bbd3bc5f7f37a8f7c3b2d78bea40cf321c45f9f6d2",
   "ids": {
     "product": [
       "PRODUCT--misc--default-administrator-account-enabled--default-administrator-account-enabled-cb0c21"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:default-admin-account-enabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-build-changepk-exe-uac-bypass-local--microsoft-windows-10-build-1809-changepk-exe-uac-6372a8",
-  "content_hash": "35e5e0652189524e500da51a63edd8977164d95907676966a8696825cdf69042",
+  "content_hash": "2c25cd586ae83e8fc959b516a47fc5a922ebd19703f0ed01dc21f4b887a2339c",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-build-changepk-exe-uac-bypass-local--microsoft-windows-10-build-1809-changepk-exe-uac-6372a8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47915",
       "kind": "edb-entry",

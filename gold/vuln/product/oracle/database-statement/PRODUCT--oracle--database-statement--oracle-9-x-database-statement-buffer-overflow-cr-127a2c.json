@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--database-statement--oracle-9-x-database-statement-buffer-overflow-cr-127a2c",
-  "content_hash": "65a0c6bbfbfad99188b12cbf92f33b9681410525bedabbf24d6b8c65bfd7a6a1",
+  "content_hash": "d9470b40fde1ebfc311c49d1cef281ea1b94b9bb0914740ec5e0f0084172398f",
   "ids": {
     "product": [
       "PRODUCT--oracle--database-statement--oracle-9-x-database-statement-buffer-overflow-cr-127a2c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23656",
       "kind": "edb-entry",

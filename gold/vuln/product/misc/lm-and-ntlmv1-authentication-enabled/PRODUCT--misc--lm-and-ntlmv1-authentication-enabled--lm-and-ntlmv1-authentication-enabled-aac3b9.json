@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--lm-and-ntlmv1-authentication-enabled--lm-and-ntlmv1-authentication-enabled-aac3b9",
-  "content_hash": "6ba6cfa2d45373b71bf8a9d0a9dc5507d4158a87d0cdd2224216149dd44273b5",
+  "content_hash": "cc2726c54509e0aac0263e4414cc5d6b15075715eb05cffe7c6c73603b4c5fbd",
   "ids": {
     "product": [
       "PRODUCT--misc--lm-and-ntlmv1-authentication-enabled--lm-and-ntlmv1-authentication-enabled-aac3b9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:lm-ntlmv1-authentication-enabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--symfony-fragment--symfony-fragment-default-key-rce-19307c",
-  "content_hash": "c0a1ae6e9e964ce56a3827ed5a0581b920b8df7e150d883f90de9a0e054c881a",
+  "content_hash": "7bcbf6614c377d1d6a24961a0c2f5b0bb6edcf487040a8eb9287618fd2a419ae",
   "ids": {
     "product": [
       "PRODUCT--misc--symfony-fragment--symfony-fragment-default-key-rce-19307c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:symfony-rce",
       "kind": "template",

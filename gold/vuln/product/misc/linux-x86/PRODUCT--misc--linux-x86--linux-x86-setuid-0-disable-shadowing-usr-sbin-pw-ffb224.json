@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-setuid-0-disable-shadowing-usr-sbin-pw-ffb224",
-  "content_hash": "d87acdbe1705655a5f5ca04217829af4cfed03d13d65fda19c95e059161cf17e",
+  "content_hash": "8d2344334cfabe725f6e9f80ff9a9ee1fa097b6d8889937b00138c147b93355b",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-setuid-0-disable-shadowing-usr-sbin-pw-ffb224"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43648",
       "kind": "edb-entry",

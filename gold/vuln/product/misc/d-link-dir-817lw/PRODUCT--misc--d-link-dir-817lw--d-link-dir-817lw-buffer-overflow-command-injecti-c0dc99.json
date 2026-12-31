@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--d-link-dir-817lw--d-link-dir-817lw-buffer-overflow-command-injecti-c0dc99",
-  "content_hash": "f1d31f95c193126bee48e0f25f7ea7076ef67cc04362a463aad3a2d5ac4375f8",
+  "content_hash": "21cfbd4c2387c7bfa99318c9b955ce76451e3a6d0e75f1f1e293de5380f5a156",
   "ids": {
     "product": [
       "PRODUCT--misc--d-link-dir-817lw--d-link-dir-817lw-buffer-overflow-command-injecti-c0dc99"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:38720",
       "kind": "edb-entry",

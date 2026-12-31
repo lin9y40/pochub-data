@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--x-chat--x-chat-2-0-6-dcc-send-remote-buffer-overflow-cra-2a0ffa",
-  "content_hash": "b9fcff8c13c1687b8f5081a5dd802fc9e66e74f37eea3a765ddab6a0050a470d",
+  "content_hash": "5913a66c9043fb6bec30feabf10bc7ed1e3672b66fb5d6aafb3ad8028dfb1e6b",
   "ids": {
     "product": [
       "PRODUCT--misc--x-chat--x-chat-2-0-6-dcc-send-remote-buffer-overflow-cra-2a0ffa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23438",
       "kind": "edb-entry",

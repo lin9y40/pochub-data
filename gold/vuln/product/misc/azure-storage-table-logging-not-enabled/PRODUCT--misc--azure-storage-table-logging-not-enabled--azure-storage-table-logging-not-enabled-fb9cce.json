@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-table-logging-not-enabled--azure-storage-table-logging-not-enabled-fb9cce",
-  "content_hash": "21ae09508957fab6f1864398fcf570eb117036b26acdad615cfbc12a5cbe3c08",
+  "content_hash": "3d9fbabe51f7330daceced0138a1e9006f0c070418f6827bb6961768dd4e1fc5",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-table-logging-not-enabled--azure-storage-table-logging-not-enabled-fb9cce"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-table-logging-disabled",
       "kind": "template",

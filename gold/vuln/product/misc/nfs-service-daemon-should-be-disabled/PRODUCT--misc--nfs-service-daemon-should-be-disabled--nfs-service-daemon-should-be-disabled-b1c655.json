@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--nfs-service-daemon-should-be-disabled--nfs-service-daemon-should-be-disabled-b1c655",
-  "content_hash": "d2b04e835e1b935d1646856610e61c50fea7bb1ad01c97ff7901d0084891dd98",
+  "content_hash": "f1e83a7cde3275ef7d06f85780990b94dcfec85ecbe661500530c571c859f04a",
   "ids": {
     "product": [
       "PRODUCT--misc--nfs-service-daemon-should-be-disabled--nfs-service-daemon-should-be-disabled-b1c655"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:nfs-daemon-service",
       "kind": "template",

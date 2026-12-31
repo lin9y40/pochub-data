@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--security-center-plan--security-center-plan-disabled-699651",
-  "content_hash": "16f395fb4d174ce12131afe2f624940852b3a3c19662f771c7fc13802f1494dd",
+  "content_hash": "cc25e93226dbb046e6096d7133054a0cc5d2e3d0aba45b176d7d029c81c318b1",
   "ids": {
     "product": [
       "PRODUCT--misc--security-center-plan--security-center-plan-disabled-699651"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:security-plan-disabled",
       "kind": "template",

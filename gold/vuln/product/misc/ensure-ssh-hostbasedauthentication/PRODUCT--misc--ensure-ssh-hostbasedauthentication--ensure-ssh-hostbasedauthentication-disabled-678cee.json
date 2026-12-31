@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-ssh-hostbasedauthentication--ensure-ssh-hostbasedauthentication-disabled-678cee",
-  "content_hash": "c57e600f9e0829d61694e813f6a7961f982fd0c22e4def753ab5d6c01d65de8a",
+  "content_hash": "2261d903ef8a19a2ca718975618e43f53eecdd46ba7a18c2e154fcfd16ffa64b",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-ssh-hostbasedauthentication--ensure-ssh-hostbasedauthentication-disabled-678cee"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ssh-hostbasedauth-disabled",
       "kind": "template",

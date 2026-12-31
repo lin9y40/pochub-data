@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--solaris-x86--solaris-x86-bind-tcp-shell-bin-sh-shellcode-gene-d7ba90",
-  "content_hash": "c8cf844b16f6dd58ebbf57a0982bfebb1c0303b18979836a0fe3914c8c8e73f7",
+  "content_hash": "9025dc099d4710cc08515fd93748022b727f3e24d971e3f51f4b8ce1928f17d8",
   "ids": {
     "product": [
       "PRODUCT--misc--solaris-x86--solaris-x86-bind-tcp-shell-bin-sh-shellcode-gene-d7ba90"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13498",
       "kind": "edb-entry",

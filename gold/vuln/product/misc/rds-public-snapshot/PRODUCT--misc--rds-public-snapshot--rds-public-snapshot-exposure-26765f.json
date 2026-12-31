@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-public-snapshot--rds-public-snapshot-exposure-26765f",
-  "content_hash": "61d22dc92ec1ec4e90c31fcc36690ed75d0c17a276d28e2678c1f7e96c5a3dbd",
+  "content_hash": "4bceb687c16b30dff1fe64ed979b146ade3bb795992bb45c4be147fc84fd266b",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-public-snapshot--rds-public-snapshot-exposure-26765f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-public-snapshot",
       "kind": "template",

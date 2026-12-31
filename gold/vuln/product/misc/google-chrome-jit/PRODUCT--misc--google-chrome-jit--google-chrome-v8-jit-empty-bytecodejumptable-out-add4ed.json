@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--google-chrome-jit--google-chrome-v8-jit-empty-bytecodejumptable-out-add4ed",
-  "content_hash": "d304c5d7434eb48ceceb7f7b655b1d7f66f4fc41cea39c9952b089abf7d30daf",
+  "content_hash": "37ac0f6d17c3abbf89d0a63922e6c60d754e0504faefd8ee8a0bdb1cadf98253",
   "ids": {
     "product": [
       "PRODUCT--misc--google-chrome-jit--google-chrome-v8-jit-empty-bytecodejumptable-out-add4ed"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:44260",
       "kind": "edb-entry",

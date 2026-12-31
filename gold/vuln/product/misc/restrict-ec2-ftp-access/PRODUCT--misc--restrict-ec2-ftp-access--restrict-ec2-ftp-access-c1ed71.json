@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--restrict-ec2-ftp-access--restrict-ec2-ftp-access-c1ed71",
-  "content_hash": "1b12dd15c50c1160abad8157e82932a4eef8c9e1e433e71f631e346aafe008cc",
+  "content_hash": "c9cf4af9150cefc7f529f2c40d11469068cea4bce3769a14b6b23e5ca59052b4",
   "ids": {
     "product": [
       "PRODUCT--misc--restrict-ec2-ftp-access--restrict-ec2-ftp-access-c1ed71"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ec2-unrestricted-ftp",
       "kind": "template",

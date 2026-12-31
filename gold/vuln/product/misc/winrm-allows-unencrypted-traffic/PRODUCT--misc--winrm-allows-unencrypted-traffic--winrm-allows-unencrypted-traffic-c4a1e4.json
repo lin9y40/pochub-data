@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--winrm-allows-unencrypted-traffic--winrm-allows-unencrypted-traffic-c4a1e4",
-  "content_hash": "47e3642cf8018d3a1251c882e7eaf247eb8d62e014fcfa11f1499397ef42afe6",
+  "content_hash": "eb48881cd6912fb76754a256349c66db7d66966959ad9c957619ff51effd8fea",
   "ids": {
     "product": [
       "PRODUCT--misc--winrm-allows-unencrypted-traffic--winrm-allows-unencrypted-traffic-c4a1e4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:winrm-allows-unencrypted-traffic",
       "kind": "template",

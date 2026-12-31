@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--smallftpd--smallftpd-1-0-3-mkd-authenticated-buffer-overflo-f9fbb0",
-  "content_hash": "1e9f435acc25660cfcffa7ecee01f4ac2079976c5863eb139f92664e89d81852",
+  "content_hash": "3b85c69c8d69fa1668c9045a38ac073903b3b2b2faae4aba1c0dce811f70223c",
   "ids": {
     "product": [
       "PRODUCT--misc--smallftpd--smallftpd-1-0-3-mkd-authenticated-buffer-overflo-f9fbb0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40632",
       "kind": "edb-entry",

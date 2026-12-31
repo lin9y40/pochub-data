@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--process-kill-utility-kill-exe-seh--microsoft-process-kill-utility-kill-exe-6-3-9600-659c41",
-  "content_hash": "6db9f8d7927cffcfdd72a990b3ed4563b73747292a42f9f687b59dd946487439",
+  "content_hash": "c940d2841e1db3c8f65a7a814d235b4ead4677246be2458e10df6e1f85886113",
   "ids": {
     "product": [
       "PRODUCT--microsoft--process-kill-utility-kill-exe-seh--microsoft-process-kill-utility-kill-exe-6-3-9600-659c41"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40073",
       "kind": "edb-entry",

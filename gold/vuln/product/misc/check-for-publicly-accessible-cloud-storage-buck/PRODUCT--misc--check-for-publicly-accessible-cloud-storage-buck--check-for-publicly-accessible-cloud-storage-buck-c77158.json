@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-publicly-accessible-cloud-storage-buck--check-for-publicly-accessible-cloud-storage-buck-c77158",
-  "content_hash": "f0a93851e99f2f132edf8d3481460e8d955648496477f2ec7b5e54da79438653",
+  "content_hash": "5a058a705c6876cb4e9d97132fcd8ebaa81e63a47a7a60e091d2801354cdb17b",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-publicly-accessible-cloud-storage-buck--check-for-publicly-accessible-cloud-storage-buck-c77158"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-publicly-accessible-storage-buckets",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--enable-data-access-audit-logs-for-cloud-storage--enable-data-access-audit-logs-for-cloud-storage-8e8a31",
-  "content_hash": "c82157b3a1af471281167c54f03c1e4ce69c9ebe0ee26f569209fcb92cde2a0f",
+  "content_hash": "1d22e2dafa16e90cb3ecf9376d742911050d416249a2860b9294b4c5d57d1f11",
   "ids": {
     "product": [
       "PRODUCT--misc--enable-data-access-audit-logs-for-cloud-storage--enable-data-access-audit-logs-for-cloud-storage-8e8a31"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-data-access-audit-logs-not-enabled",
       "kind": "template",

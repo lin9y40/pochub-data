@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--iam-access-key-rotation--iam-access-key-rotation-90-day-policy-0c9ae7",
-  "content_hash": "96d8350bfe1042415bab0a0ae8370ec116f901264a5517a541666f6cb7b57c78",
+  "content_hash": "b0cf24242dfc400a613ddcf83a5f4819ef7b3f098604ec45a8732019d2d3630e",
   "ids": {
     "product": [
       "PRODUCT--misc--iam-access-key-rotation--iam-access-key-rotation-90-day-policy-0c9ae7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:iam-key-rotation-90days",
       "kind": "template",

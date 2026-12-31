@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--bsdi-tcpmux-inetd--bsdi-4-0-tcpmux-inetd-remote-denial-of-service-d-37fa0b",
-  "content_hash": "8fa8589df9fb4603c11d3854cae1f5b92774f29063ab360f9d43aa04ea74f011",
+  "content_hash": "aebb1f7ff9f947ea673b9d427e1f77632f6208acbf763b14c02018e4a97cb0de",
   "ids": {
     "product": [
       "PRODUCT--misc--bsdi-tcpmux-inetd--bsdi-4-0-tcpmux-inetd-remote-denial-of-service-d-37fa0b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:19049",
       "kind": "edb-entry",

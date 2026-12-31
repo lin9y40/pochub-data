@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--insecure-ssl-cipher-suites-in-gcp-load-balancers--insecure-ssl-cipher-suites-in-gcp-load-balancers-1e4a42",
-  "content_hash": "3786abefa97820f6b315b8309b6dfc312390a328b384502cbf3d9bd5b91d2371",
+  "content_hash": "4f18bf8b57684eee4271d5ddf15820a4c9a93c3fec61219fab3646d03b1e20c4",
   "ids": {
     "product": [
       "PRODUCT--misc--insecure-ssl-cipher-suites-in-gcp-load-balancers--insecure-ssl-cipher-suites-in-gcp-load-balancers-1e4a42"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-ssl-policy-insecure-ciphers",
       "kind": "template",

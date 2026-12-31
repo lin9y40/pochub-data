@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--angora-guestbook--angora-guestbook-1-5-l-local-file-inclusion-lfi-8d4abd",
-  "content_hash": "c60d8cf8b1cd601adf207c1c9de534d9688c5bce7f8d90723831e05590d6347c",
+  "content_hash": "dd291a1a056d9973b975801684f9cdae5ecdeb29b99a23f3f22125f403317daf",
   "ids": {
     "product": [
       "PRODUCT--misc--angora-guestbook--angora-guestbook-1-5-l-local-file-inclusion-lfi-8d4abd"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:17380",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mbdrivehd-ios--mbdrivehd-1-0-7-ios-local-file-inclusion-lfi-com-61fe94",
-  "content_hash": "cbd8e2c76c517649b65f11f6dd6692f7e1ff2d4b941e99e80b023b9d347a64cb",
+  "content_hash": "bad7c69472a6ec101aaee21c170a260778655b5bc4c9c4117b6deb62b4e4c752",
   "ids": {
     "product": [
       "PRODUCT--misc--mbdrivehd-ios--mbdrivehd-1-0-7-ios-local-file-inclusion-lfi-com-61fe94"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:31692",
       "kind": "edb-entry",

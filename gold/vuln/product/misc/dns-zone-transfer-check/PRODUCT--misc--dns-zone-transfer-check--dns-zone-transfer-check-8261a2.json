@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dns-zone-transfer-check--dns-zone-transfer-check-8261a2",
-  "content_hash": "7687d326c14162c8187396bce1eea876be6f26a5c2edf272ebbdd445a4d6e9d3",
+  "content_hash": "4e02bbc5e2c7259b701321257c693abd696f276f388cb6b00a6afefaba087d59",
   "ids": {
     "product": [
       "PRODUCT--misc--dns-zone-transfer-check--dns-zone-transfer-check-8261a2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:dns-zone-transfer-check",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-smtp-access-in-ec2--unrestricted-smtp-access-in-ec2-130efd",
-  "content_hash": "72ec39f0583e42e1156256c0ded514591bc6b31cfb118da99e4f98ca512ddf7d",
+  "content_hash": "e804039f50212ba749a91286bb0f6b2f47e32a95d6e8de3ecf46fac3a5020ac8",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-smtp-access-in-ec2--unrestricted-smtp-access-in-ec2-130efd"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ec2-unrestricted-smtp",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-nsg-rule-delete-alert-not-configured--azure-nsg-rule-delete-alert-not-configured-8ec676",
-  "content_hash": "f6be1254de8f3fd80aae240cb38e7b8c6115ad07d7165de343bb1d23853e2e73",
+  "content_hash": "021ef4eae9b4325fac6f9fef82f62f0f50df96e19b7b4044366d4944aa6154a1",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-nsg-rule-delete-alert-not-configured--azure-nsg-rule-delete-alert-not-configured-8ec676"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-rule-delete-unalerted",
       "kind": "template",

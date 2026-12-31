@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dolibarr-erp-crm--dolibarr-erp-crm-3-0-0-local-file-inclusion-lfi-cc4d62",
-  "content_hash": "00de306f103d1825c3f17f7602c3e189fd46921cd1df295caa237083fc6a39b0",
+  "content_hash": "13f5cd2a99c04590955849859683f9eddbd0b8a90d7883fc2ea83db0a892e69e",
   "ids": {
     "product": [
       "PRODUCT--misc--dolibarr-erp-crm--dolibarr-erp-crm-3-0-0-local-file-inclusion-lfi-cc4d62"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:17202",
       "kind": "edb-entry",

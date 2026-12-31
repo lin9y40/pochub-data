@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--automated-backups-not-enabled-for-cloud-sql-inst--automated-backups-not-enabled-for-cloud-sql-inst-543961",
-  "content_hash": "68e25fe0d0814170d24e57774d5723e1dd86da0e067a267fb6cba1d189ffdb2d",
+  "content_hash": "3cd856ad3c3579b06f3d7524e52b5b712f6c590b79dc8535886a28ca220913cd",
   "ids": {
     "product": [
       "PRODUCT--misc--automated-backups-not-enabled-for-cloud-sql-inst--automated-backups-not-enabled-for-cloud-sql-inst-543961"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-backups-disabled",
       "kind": "template",

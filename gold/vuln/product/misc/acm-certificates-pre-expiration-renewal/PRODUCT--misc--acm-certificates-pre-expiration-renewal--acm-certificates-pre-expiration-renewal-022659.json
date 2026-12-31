@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--acm-certificates-pre-expiration-renewal--acm-certificates-pre-expiration-renewal-022659",
-  "content_hash": "b30a260a460819af48881205884983d9b14dbfbbf71d551453f7b3c7830c244c",
+  "content_hash": "ac7b47784dee99ac0e369637ff1f94b333c659a4fed0452969fe1373e5375bb3",
   "ids": {
     "product": [
       "PRODUCT--misc--acm-certificates-pre-expiration-renewal--acm-certificates-pre-expiration-renewal-022659"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:acm-cert-renewal-45days",
       "kind": "template",

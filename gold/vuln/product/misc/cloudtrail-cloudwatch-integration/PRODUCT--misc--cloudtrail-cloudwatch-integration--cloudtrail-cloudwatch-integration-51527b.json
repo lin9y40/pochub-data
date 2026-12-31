@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudtrail-cloudwatch-integration--cloudtrail-cloudwatch-integration-51527b",
-  "content_hash": "eabc7c91efba1b99ad12c7e499a3bf033f2ad9a9fb9656fa0b3631443bc09c7f",
+  "content_hash": "95a94ff1269d9b627f6323961ad6334cf402912ac374c904d3bdc1375e833764",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudtrail-cloudwatch-integration--cloudtrail-cloudwatch-integration-51527b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudtrail-integrated-cloudwatch",
       "kind": "template",

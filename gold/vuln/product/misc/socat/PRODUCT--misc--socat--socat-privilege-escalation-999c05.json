@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--socat--socat-privilege-escalation-999c05",
-  "content_hash": "338ab87f85cbd13026c923055e69bdbb0315afe8738d37568b7010aefd925ad2",
+  "content_hash": "63bbf95ec7cdf6712997b320b8e214aeed3ea2a9ce6dc29447f42d9755cc695e",
   "ids": {
     "product": [
       "PRODUCT--misc--socat--socat-privilege-escalation-999c05"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-socat",
       "kind": "template",

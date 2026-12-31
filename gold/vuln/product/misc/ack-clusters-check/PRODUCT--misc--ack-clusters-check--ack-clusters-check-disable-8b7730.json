@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ack-clusters-check--ack-clusters-check-disable-8b7730",
-  "content_hash": "3df857ba0f7625f6c48824cd4195a415ad21686933701d4e30f15550cb313025",
+  "content_hash": "66c5084b89080a5d4b34299b3729440f2efb905cfe45bc235348b45aa2f98ef6",
   "ids": {
     "product": [
       "PRODUCT--misc--ack-clusters-check--ack-clusters-check-disable-8b7730"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ack-cluster-health-disable",
       "kind": "template",

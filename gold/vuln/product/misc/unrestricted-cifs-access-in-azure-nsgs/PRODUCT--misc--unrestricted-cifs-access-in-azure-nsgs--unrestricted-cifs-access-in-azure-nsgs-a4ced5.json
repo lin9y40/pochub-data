@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-cifs-access-in-azure-nsgs--unrestricted-cifs-access-in-azure-nsgs-a4ced5",
-  "content_hash": "652f92db792cc993b84442aa494ec5e0e27ebc3a64e9bd3360848214c6488913",
+  "content_hash": "960956b4ec04817c5b59105de672822f86f0d47b51725d413e57ce478b4cb41e",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-cifs-access-in-azure-nsgs--unrestricted-cifs-access-in-azure-nsgs-a4ced5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-cifs-unrestricted",
       "kind": "template",

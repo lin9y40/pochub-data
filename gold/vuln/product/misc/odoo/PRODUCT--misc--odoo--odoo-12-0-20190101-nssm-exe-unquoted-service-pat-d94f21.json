@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--odoo--odoo-12-0-20190101-nssm-exe-unquoted-service-pat-d94f21",
-  "content_hash": "b7a6632c045fd9351a428c3376def8162d273fdd68f76d9066f631cb602957f9",
+  "content_hash": "7f2d80ac600d52abee587d18f691d40dd7874683dff4341937e8f8c1cfb75029",
   "ids": {
     "product": [
       "PRODUCT--misc--odoo--odoo-12-0-20190101-nssm-exe-unquoted-service-pat-d94f21"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:49857",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel--linux-kernel-2-4-18-2-4-19-privileged-file-descr-ca8e74",
-  "content_hash": "4ec85986213281609e761ce4d53a5904a887b6d425145710c8e1d3dde3fe39bb",
+  "content_hash": "e1eab10bf071f2cc9d1cb5cd6a61c18cdfae288b1e4333ea14bc1df21bab719b",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel--linux-kernel-2-4-18-2-4-19-privileged-file-descr-ca8e74"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:21598",
       "kind": "edb-entry",

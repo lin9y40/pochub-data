@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--panabit--ixcache-date-config--panabit-ixcache-date-config-remote-code-executio-b7099b",
-  "content_hash": "bd50c0e4ca275a86605d2d66e99ddcf75e5d8cbe1937e6499dd8ab18ed3a045c",
+  "content_hash": "ccb4d4ca4803fa705f99dfee4a42eed6f5a74632a29351233e38c1d0562f3731",
   "ids": {
     "product": [
       "PRODUCT--panabit--ixcache-date-config--panabit-ixcache-date-config-remote-code-executio-b7099b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:panabit-ixcache-rce",
       "kind": "template",

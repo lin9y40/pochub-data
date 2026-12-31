@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-add-root-user-vl43ck-test-to-etc-passw-9969b3",
-  "content_hash": "e588a2d83252bf98b4cf6b8a5a87bc6d1f1afd1d2a3849c796ed01bdce8d995f",
+  "content_hash": "9a45c08dcbff1ae81a1585737f8c68309d09bd2961d6c5b60e69eaaddee3ab4b",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-add-root-user-vl43ck-test-to-etc-passw-9969b3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47481",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux--linux-modify-ldt-and-br-exception-race-use-after-0f8d4d",
-  "content_hash": "81627104efc793edd887b0ed6908a9ac9bcfdf99f5f58de549d42b2b612f34e3",
+  "content_hash": "42562d2f39dc6ea5270501f3046a514165226faca9e7be8eef32089c4c5125c7",
   "ids": {
     "product": [
       "PRODUCT--misc--linux--linux-modify-ldt-and-br-exception-race-use-after-0f8d4d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47015",
       "kind": "edb-entry",

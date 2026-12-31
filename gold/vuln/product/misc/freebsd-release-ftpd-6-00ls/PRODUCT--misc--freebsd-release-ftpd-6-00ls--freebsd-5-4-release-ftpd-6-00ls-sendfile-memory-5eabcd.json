@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd-release-ftpd-6-00ls--freebsd-5-4-release-ftpd-6-00ls-sendfile-memory-5eabcd",
-  "content_hash": "241c08cf8c9e6cb323da7488c05e340911f26973e83dcdf9db0a73c1c782da42",
+  "content_hash": "0d6fbe5b37642ea36924383c13ae19813e565c6c9a8e7fbb3f112c8ec256e5a2",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd-release-ftpd-6-00ls--freebsd-5-4-release-ftpd-6-00ls-sendfile-memory-5eabcd"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:16119",
       "kind": "edb-entry",

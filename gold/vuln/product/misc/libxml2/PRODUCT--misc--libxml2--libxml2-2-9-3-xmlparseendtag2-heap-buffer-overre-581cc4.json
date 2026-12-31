@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--libxml2--libxml2-2-9-3-xmlparseendtag2-heap-buffer-overre-581cc4",
-  "content_hash": "f3f6a0d27b541837256cb29a4609d2a709271a6862f147ae0e51902eccd967ea",
+  "content_hash": "d1085f896f4e54c38d8dad97e6626a69537c1dd8c0c7041717fed201ddffbc4e",
   "ids": {
     "product": [
       "PRODUCT--misc--libxml2--libxml2-2-9-3-xmlparseendtag2-heap-buffer-overre-581cc4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39492",
       "kind": "edb-entry",

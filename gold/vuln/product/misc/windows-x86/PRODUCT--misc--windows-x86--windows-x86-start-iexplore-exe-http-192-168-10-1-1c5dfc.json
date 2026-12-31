@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--windows-x86--windows-x86-start-iexplore-exe-http-192-168-10-1-1c5dfc",
-  "content_hash": "83f88157c8ef78f34a6530e8618d137594eee5351fe06c8a5cfc8abe5ec119d3",
+  "content_hash": "cac2f9a1b5624717a6ca001b85b2eb013cdd8ca518827bbc5696cacdaf2d7a3e",
   "ids": {
     "product": [
       "PRODUCT--misc--windows-x86--windows-x86-start-iexplore-exe-http-192-168-10-1-1c5dfc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47042",
       "kind": "edb-entry",

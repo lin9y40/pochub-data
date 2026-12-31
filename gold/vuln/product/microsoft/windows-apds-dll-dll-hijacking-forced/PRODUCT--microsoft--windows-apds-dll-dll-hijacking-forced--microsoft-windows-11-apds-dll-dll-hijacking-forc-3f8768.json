@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-apds-dll-dll-hijacking-forced--microsoft-windows-11-apds-dll-dll-hijacking-forc-3f8768",
-  "content_hash": "6268de8669bafe470a5b358d80d0aedeeb0577e9f53d2eca696525f1aed5d414",
+  "content_hash": "fab82ffa357e538904436e4fb7987ed6d0506cd0213e86e89a0fafe00fc558a7",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-apds-dll-dll-hijacking-forced--microsoft-windows-11-apds-dll-dll-hijacking-forc-3f8768"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:51733",
       "kind": "edb-entry",

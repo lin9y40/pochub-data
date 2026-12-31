@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--excel-use-after-free-uaf-crash--microsoft-excel-2003-11-8335-8333-use-after-free-ff7511",
-  "content_hash": "dcd21a73d796c8e6b488fb1ff3351799301f9806c44e36de7b6d1b669e14e316",
+  "content_hash": "8158844f0562a140e92b0367b828f3dd8b83c3417a1e875025ef1f659b732cac",
   "ids": {
     "product": [
       "PRODUCT--microsoft--excel-use-after-free-uaf-crash--microsoft-excel-2003-11-8335-8333-use-after-free-ff7511"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:18078",
       "kind": "edb-entry",

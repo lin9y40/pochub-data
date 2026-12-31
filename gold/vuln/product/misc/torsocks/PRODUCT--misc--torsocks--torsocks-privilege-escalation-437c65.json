@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--torsocks--torsocks-privilege-escalation-437c65",
-  "content_hash": "281caf1ed23e07f1c99c7999c52a97027309e492f5a8c77bcf88fee4c54ca357",
+  "content_hash": "68899928a67d3168a542ca30a45841710a03fcea5c27dc4b16eb68b0c6397e99",
   "ids": {
     "product": [
       "PRODUCT--misc--torsocks--torsocks-privilege-escalation-437c65"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-torsocks",
       "kind": "template",

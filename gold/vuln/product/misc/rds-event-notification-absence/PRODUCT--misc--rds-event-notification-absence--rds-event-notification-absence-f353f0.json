@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-event-notification-absence--rds-event-notification-absence-f353f0",
-  "content_hash": "4166b20decdb28cbe4287de705a153037bc7e553b1fc9a66255a44195856f587",
+  "content_hash": "6086edcd79783eaaa0f0d7f9d6ef2a02037caa0dd2425d4fb3037db88e1c355f",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-event-notification-absence--rds-event-notification-absence-f353f0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-event-notify",
       "kind": "template",

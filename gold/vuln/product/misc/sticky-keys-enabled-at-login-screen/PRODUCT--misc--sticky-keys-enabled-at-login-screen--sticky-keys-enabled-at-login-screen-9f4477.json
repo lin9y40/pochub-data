@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sticky-keys-enabled-at-login-screen--sticky-keys-enabled-at-login-screen-9f4477",
-  "content_hash": "7dbabd5728bb757c959820676c70005182f1a46344000c1d754fdb1fa59d231e",
+  "content_hash": "f256a59f5d10fce6142230c390eae45141aeafd66e2086a7cfc6262464f50c56",
   "ids": {
     "product": [
       "PRODUCT--misc--sticky-keys-enabled-at-login-screen--sticky-keys-enabled-at-login-screen-9f4477"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:sticky-keys-enabled-login",
       "kind": "template",

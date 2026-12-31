@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--database-12c-release-unquoted-service-path--oracle-database-12c-release-1-unquoted-service-p-38418d",
-  "content_hash": "7680dd4f4b2541cc9cc6b176f65e506d220e37230067cfc87688b5ef66db3ace",
+  "content_hash": "dba20b3b6ba677df34c01d3ef45e06f8f19ab3f421675ed83f1f70aa1dcae98d",
   "ids": {
     "product": [
       "PRODUCT--oracle--database-12c-release-unquoted-service-path--oracle-database-12c-release-1-unquoted-service-p-38418d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:52063",
       "kind": "edb-entry",

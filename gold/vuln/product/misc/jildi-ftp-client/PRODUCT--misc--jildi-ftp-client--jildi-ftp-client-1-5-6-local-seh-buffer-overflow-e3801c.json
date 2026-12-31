@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--jildi-ftp-client--jildi-ftp-client-1-5-6-local-seh-buffer-overflow-e3801c",
-  "content_hash": "b886517cb946b507e3dc4554cc61a7d214906be84c94e68c21147824eb06cc5e",
+  "content_hash": "c28ebd83a1f7aedfb522c277c5b655e12d7f808e545f7e6ffde4800ae697d754",
   "ids": {
     "product": [
       "PRODUCT--misc--jildi-ftp-client--jildi-ftp-client-1-5-6-local-seh-buffer-overflow-e3801c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:37197",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dnssec-not-enabled-for-google-cloud-dns-zones--dnssec-not-enabled-for-google-cloud-dns-zones-e32991",
-  "content_hash": "e9299a91e09c159a9839656d35a8c90bf61dfcf6c02f0bafa341770beb53feb1",
+  "content_hash": "24efa7becd9a6b4798a163a395c9dc4a58180390b1ed590eb84ca7519a733d60",
   "ids": {
     "product": [
       "PRODUCT--misc--dnssec-not-enabled-for-google-cloud-dns-zones--dnssec-not-enabled-for-google-cloud-dns-zones-e32991"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-dns-dnssec-unenabled",
       "kind": "template",

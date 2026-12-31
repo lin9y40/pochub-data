@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-local--microsoft-windows-10-local-privilege-escalation-b42ab1",
-  "content_hash": "1b95a1c22a10cdcf01c55297e142da57bf91fe34405da1ab96f0f3396db62c8f",
+  "content_hash": "b10c4d182fc25b9a2bdec1a09c5cf6c146c20c54c17b9a051c1e6894fa29917b",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-local--microsoft-windows-10-local-privilege-escalation-b42ab1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45660",
       "kind": "edb-entry",

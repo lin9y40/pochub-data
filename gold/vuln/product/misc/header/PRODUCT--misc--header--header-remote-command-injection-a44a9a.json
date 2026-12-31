@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--header--header-remote-command-injection-a44a9a",
-  "content_hash": "c239585ee4e55cc442197446a68a9b67c5c6a44354822ea28eff14476509de51",
+  "content_hash": "b7f09ea98bb3d31cf5102cd9a2b30b6c4e19982c0c88bb1b9c3ad67e39c5b338",
   "ids": {
     "product": [
       "PRODUCT--misc--header--header-remote-command-injection-a44a9a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:header-command-injection",
       "kind": "template",

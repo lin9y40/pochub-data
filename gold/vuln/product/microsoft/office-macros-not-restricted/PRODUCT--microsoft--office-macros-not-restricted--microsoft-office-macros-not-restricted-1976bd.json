@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--office-macros-not-restricted--microsoft-office-macros-not-restricted-1976bd",
-  "content_hash": "f2264f965c4da8b4bd35d9a6c7110d38af2019de40856c85bf2e87139f99166a",
+  "content_hash": "4486869f941fa4bdd2e67d0932141c940f5ff057442e56261b1e6face51d602e",
   "ids": {
     "product": [
       "PRODUCT--microsoft--office-macros-not-restricted--microsoft-office-macros-not-restricted-1976bd"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:office-macros-not-restricted",
       "kind": "template",

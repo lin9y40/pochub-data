@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gcp-environment-validation--gcp-environment-validation-92e6a1",
-  "content_hash": "5a41d688e116aa864f12debc1785ee3713e2c8b24dfac95b4841054b0cee37fa",
+  "content_hash": "63abc2ee955599598ec69de637eb6155a57c595153120aeaa89d7b4a501c719c",
   "ids": {
     "product": [
       "PRODUCT--misc--gcp-environment-validation--gcp-environment-validation-92e6a1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcp-env",
       "kind": "template",

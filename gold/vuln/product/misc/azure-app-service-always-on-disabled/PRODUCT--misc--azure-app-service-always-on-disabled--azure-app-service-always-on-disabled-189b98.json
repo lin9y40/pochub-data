@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-app-service-always-on-disabled--azure-app-service-always-on-disabled-189b98",
-  "content_hash": "70592737e0df8b4e5988e950db3195cf8e2e45310f13495a82f2b188cfb3703d",
+  "content_hash": "af348e5fae997aded323315eb961b26e421c746ae1c2cd01f21be103675e6f54",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-app-service-always-on-disabled--azure-app-service-always-on-disabled-189b98"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-appservice-always-on-disabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-message-of-the-day-is-configured-properly--ensure-message-of-the-day-is-configured-properly-75f95b",
-  "content_hash": "c41d8631838a9d548328095f96759fc739826e84a373815a1ddab6908b684c63",
+  "content_hash": "ddc7205b77347f41f5b8d385a0c003061d2192b48f40948b2942164c88cae6fc",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-message-of-the-day-is-configured-properly--ensure-message-of-the-day-is-configured-properly-75f95b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:motd-configured-properly-check",
       "kind": "template",

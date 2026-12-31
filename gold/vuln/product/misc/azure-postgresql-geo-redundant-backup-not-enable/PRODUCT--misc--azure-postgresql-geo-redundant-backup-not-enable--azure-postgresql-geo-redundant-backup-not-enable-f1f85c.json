@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-postgresql-geo-redundant-backup-not-enable--azure-postgresql-geo-redundant-backup-not-enable-f1f85c",
-  "content_hash": "d9a450b2d4fe71bb092935e19cf7da78e09a3982a8e57ff3c68c23fa8b319585",
+  "content_hash": "11c7baf07c1d862e75a92380d2f0d9d34cc6dd800d0bf3165c550d690ad6dc7f",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-postgresql-geo-redundant-backup-not-enable--azure-postgresql-geo-redundant-backup-not-enable-f1f85c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-postgresql-geo-backup-disabled",
       "kind": "template",

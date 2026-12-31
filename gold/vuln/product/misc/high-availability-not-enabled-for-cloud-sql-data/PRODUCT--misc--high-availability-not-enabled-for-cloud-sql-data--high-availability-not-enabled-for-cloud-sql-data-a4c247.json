@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--high-availability-not-enabled-for-cloud-sql-data--high-availability-not-enabled-for-cloud-sql-data-a4c247",
-  "content_hash": "685d78d76c4266152c9db918e43c481e599a7a0d4eb8d7c2369c8889a8787d8f",
+  "content_hash": "88b2271c9f4dddf71e21d264a23f3be454a7cd54797f4a014db631d3c51f0fda",
   "ids": {
     "product": [
       "PRODUCT--misc--high-availability-not-enabled-for-cloud-sql-data--high-availability-not-enabled-for-cloud-sql-data-a4c247"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-ha-not-enabled",
       "kind": "template",

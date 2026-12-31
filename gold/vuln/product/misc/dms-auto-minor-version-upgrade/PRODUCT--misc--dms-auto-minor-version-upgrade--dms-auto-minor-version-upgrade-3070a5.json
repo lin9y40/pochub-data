@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dms-auto-minor-version-upgrade--dms-auto-minor-version-upgrade-3070a5",
-  "content_hash": "ccdad0ffe252648831601cded6e2b9c84cfde3ca5262d79fa2cd9d7b40c2fd7a",
+  "content_hash": "f75cd002c04f4c762dc559f7bd0e0ea0de458974b6bb7e980d6cdb413019f3f6",
   "ids": {
     "product": [
       "PRODUCT--misc--dms-auto-minor-version-upgrade--dms-auto-minor-version-upgrade-3070a5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:dms-version-upgrade",
       "kind": "template",

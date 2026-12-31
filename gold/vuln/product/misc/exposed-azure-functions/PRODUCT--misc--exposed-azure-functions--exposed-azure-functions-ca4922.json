@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--exposed-azure-functions--exposed-azure-functions-ca4922",
-  "content_hash": "51e1ebb5b4870590f668179809648c208698ec11835e235c8c06f3aceb662502",
+  "content_hash": "7d7143a4a10ccbb601bbb2708f56ae0636238c2ddb2fe8be37d54c2e30a18e3c",
   "ids": {
     "product": [
       "PRODUCT--misc--exposed-azure-functions--exposed-azure-functions-ca4922"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-functionapp-public-exposure",
       "kind": "template",

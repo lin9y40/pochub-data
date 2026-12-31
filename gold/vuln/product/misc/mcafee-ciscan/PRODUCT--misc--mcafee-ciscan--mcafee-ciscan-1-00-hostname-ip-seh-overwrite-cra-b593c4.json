@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mcafee-ciscan--mcafee-ciscan-1-00-hostname-ip-seh-overwrite-cra-b593c4",
-  "content_hash": "01c4935afabc11062b253c000ce5fdefd467f7e9e678ddbe966b1cf57c2b1cc9",
+  "content_hash": "0bb5f7b13b54c092ba58c898c81faef687d445cc2c11f3c276b4830927b25257",
   "ids": {
     "product": [
       "PRODUCT--misc--mcafee-ciscan--mcafee-ciscan-1-00-hostname-ip-seh-overwrite-cra-b593c4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39802",
       "kind": "edb-entry",

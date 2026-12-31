@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--basic-analysis-and-security-engine-base--basic-analysis-and-security-engine-base-1-2-4-re-61cd16",
-  "content_hash": "0622f0eddbc33467dcc3ccc9dfc209c83e2f0fa91fe50623f31b5868e0b8efa3",
+  "content_hash": "6b63697a356b0bb21caac704b91ddc5b162dae84749e65ee023d70988c2c6059",
   "ids": {
     "product": [
       "PRODUCT--misc--basic-analysis-and-security-engine-base--basic-analysis-and-security-engine-base-1-2-4-re-61cd16"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:33052",
       "kind": "edb-entry",

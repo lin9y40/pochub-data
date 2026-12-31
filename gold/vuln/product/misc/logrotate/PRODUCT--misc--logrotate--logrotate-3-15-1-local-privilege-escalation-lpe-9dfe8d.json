@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--logrotate--logrotate-3-15-1-local-privilege-escalation-lpe-9dfe8d",
-  "content_hash": "4323c75d3040c0813b3343c0a8bb402a86a37a4a353e7357ac3d2e3804d7c2e1",
+  "content_hash": "78cb4c8ac84f06064f899222bb7ac2b479a5bc4fdef936fd203d29c7fc57443d",
   "ids": {
     "product": [
       "PRODUCT--misc--logrotate--logrotate-3-15-1-local-privilege-escalation-lpe-9dfe8d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47466",
       "kind": "edb-entry",

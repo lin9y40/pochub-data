@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-clusters-without-cloud-monitoring-enabled--gke-clusters-without-cloud-monitoring-enabled-2edfce",
-  "content_hash": "37bc54ac6a7bdaf75949152e72bd2925b23e96f546ed8cc14c37f66f58e0775f",
+  "content_hash": "7c28af7174a8c19bc061538dce71d7c8c3f3eba8093603cb031032734d7274f1",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-clusters-without-cloud-monitoring-enabled--gke-clusters-without-cloud-monitoring-enabled-2edfce"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-monitoring-disabled",
       "kind": "template",

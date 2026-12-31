@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--tmate--tmate-privilege-escalation-6f0d95",
-  "content_hash": "fe7b0bed3859ed0092fdc46d40e8ebe27da4175038fc77d32b8aa488867e597d",
+  "content_hash": "be5a7ddcd296945b0f1287ad284387755c3c6795183188e4295919bc92fbf62c",
   "ids": {
     "product": [
       "PRODUCT--misc--tmate--tmate-privilege-escalation-6f0d95"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-tmate",
       "kind": "template",

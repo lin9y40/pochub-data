@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--tftputil-gui--tftputil-gui-1-3-0-remote-buffer-overflow-crash-205ce2",
-  "content_hash": "af6ec3facfbdcc8a8af1385424c5eafcdfa1ccfb5feb9bebb75344dd3f4d74c8",
+  "content_hash": "faf0c2e0c38830362799fb25c8cad7f17ac710b2ffa20a1b9b8ac8979199d8e0",
   "ids": {
     "product": [
       "PRODUCT--misc--tftputil-gui--tftputil-gui-1-3-0-remote-buffer-overflow-crash-205ce2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:9528",
       "kind": "edb-entry",

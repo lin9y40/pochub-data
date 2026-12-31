@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--apple-bonjour-service-mdnsresponder-exe--apple-bonjour-service-mdnsresponder-exe-unquoted-383e65",
-  "content_hash": "f4ee0ebf7ddf0c35680fec99534168364572daab7cc3a129d9b390203b8827d3",
+  "content_hash": "6fb045193c8dc88af9f88ba2d9a08f7a901671563c9d37a1acc5ca9744b4b6c3",
   "ids": {
     "product": [
       "PRODUCT--misc--apple-bonjour-service-mdnsresponder-exe--apple-bonjour-service-mdnsresponder-exe-unquoted-383e65"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:52061",
       "kind": "edb-entry",

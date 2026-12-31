@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--services-access-not-configured--key-vault-trusted-microsoft-services-access-not-cd4a2f",
-  "content_hash": "72183fb46dfd56433da6bc9d680511da1b6bcf9da2ba3249ba1c30279b634c29",
+  "content_hash": "1edfa552a7e53bc869d56ab1e480dec67db5b5d0e8d2218316f77e9203beac9a",
   "ids": {
     "product": [
       "PRODUCT--microsoft--services-access-not-configured--key-vault-trusted-microsoft-services-access-not-cd4a2f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-keyvault-trusted-ms-unrestricted",
       "kind": "template",

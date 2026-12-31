@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--airbnb-crashpadder-clone-script--airbnb-crashpadder-clone-script-multiple-sql-inj-ac463f",
-  "content_hash": "f0db1c421939c1233c7b2c120620f3a2e72e911ec70ba4f364e633fc60575e7b",
+  "content_hash": "b38df3e279127836be7b1e44ff6dce2edadde22e22c38ebde724d74d650f7a30",
   "ids": {
     "product": [
       "PRODUCT--misc--airbnb-crashpadder-clone-script--airbnb-crashpadder-clone-script-multiple-sql-inj-ac463f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:41817",
       "kind": "edb-entry",

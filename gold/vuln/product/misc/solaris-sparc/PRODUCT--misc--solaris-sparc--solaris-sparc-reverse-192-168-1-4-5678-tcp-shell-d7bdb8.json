@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--solaris-sparc--solaris-sparc-reverse-192-168-1-4-5678-tcp-shell-d7bdb8",
-  "content_hash": "bbbc8cae14c9b548b29f3260bbabbf63c5931f2367c1f8e68fae5764a12a9006",
+  "content_hash": "fe9d8ec8ee80e0604d5019599e79aa51050b0c57eba2199e9cee45d15a36fd89",
   "ids": {
     "product": [
       "PRODUCT--misc--solaris-sparc--solaris-sparc-reverse-192-168-1-4-5678-tcp-shell-d7bdb8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13496",
       "kind": "edb-entry",

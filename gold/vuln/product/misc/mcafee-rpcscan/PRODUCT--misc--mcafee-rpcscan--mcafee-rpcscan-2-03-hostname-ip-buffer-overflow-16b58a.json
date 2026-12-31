@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mcafee-rpcscan--mcafee-rpcscan-2-03-hostname-ip-buffer-overflow-16b58a",
-  "content_hash": "430c730819a29d2ab1e625a6e9ddeebd8582905bbe7fd25d9fbb60fd52cfb90f",
+  "content_hash": "ff55a1eec2c8b93586fb5a0829be2e298b6bf494c83cb689f461a132d45ca39d",
   "ids": {
     "product": [
       "PRODUCT--misc--mcafee-rpcscan--mcafee-rpcscan-2-03-hostname-ip-buffer-overflow-16b58a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39775",
       "kind": "edb-entry",

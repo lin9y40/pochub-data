@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--run-parts--run-parts-privilege-escalation-ff9482",
-  "content_hash": "29bf906543d4c9e50431e7770b1df724f0dde17ef8cd3953a582e5758d8ae794",
+  "content_hash": "604eede5588a9a0189f3ff26da178c9a658147207624a77fc8dd7f643ee0654f",
   "ids": {
     "product": [
       "PRODUCT--misc--run-parts--run-parts-privilege-escalation-ff9482"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-run-parts",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--aws-rds-backtrack--aws-rds-backtrack-disabled-937baa",
-  "content_hash": "0b16602c75919ac37e56b9439712ef2110db6a420237d185c843bdd5bf5fc5f5",
+  "content_hash": "3d56431ee0e1411bcbf823764c3ed58a9055b9e0579f3eb9ef7d3df646524dbc",
   "ids": {
     "product": [
       "PRODUCT--misc--aws-rds-backtrack--aws-rds-backtrack-disabled-937baa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-backtrack-disabled",
       "kind": "template",

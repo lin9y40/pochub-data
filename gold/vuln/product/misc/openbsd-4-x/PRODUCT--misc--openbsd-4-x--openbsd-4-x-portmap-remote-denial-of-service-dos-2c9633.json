@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--openbsd-4-x--openbsd-4-x-portmap-remote-denial-of-service-dos-2c9633",
-  "content_hash": "7f58d234a2f31cd61feb351cd9deaa25308772d1e2a3feeee13f0daf846314d5",
+  "content_hash": "516dbda6f925d460f3830c70b2628424c82f6fccef3768aa434f9d46183edf91",
   "ids": {
     "product": [
       "PRODUCT--misc--openbsd-4-x--openbsd-4-x-portmap-remote-denial-of-service-dos-2c9633"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:38059",
       "kind": "edb-entry",

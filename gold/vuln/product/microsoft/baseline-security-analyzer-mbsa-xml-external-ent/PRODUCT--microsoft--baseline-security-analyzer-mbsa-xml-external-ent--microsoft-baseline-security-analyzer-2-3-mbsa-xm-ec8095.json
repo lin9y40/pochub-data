@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--baseline-security-analyzer-mbsa-xml-external-ent--microsoft-baseline-security-analyzer-2-3-mbsa-xm-ec8095",
-  "content_hash": "379b9d344b67b954e4e2e91e716b6662fab81e297fdea153160751a5ec91c63e",
+  "content_hash": "b97ce36aaf97d8abdbc0df7845d3d6fc026808eb49e42547a2857d2274c4851d",
   "ids": {
     "product": [
       "PRODUCT--microsoft--baseline-security-analyzer-mbsa-xml-external-ent--microsoft-baseline-security-analyzer-2-3-mbsa-xm-ec8095"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45354",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-automatic-login-enabled--macos-automatic-login-enabled-cc7807",
-  "content_hash": "e09f9f476416c1a5c6ad13b944523d0bc16bc3c3e86d13b22ffccd62bca36e26",
+  "content_hash": "127ecbcc74e546e033d91a25768748d14199cddaace15e1bdfad670a41550262",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-automatic-login-enabled--macos-automatic-login-enabled-cc7807"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:auto-login-enabled",
       "kind": "template",

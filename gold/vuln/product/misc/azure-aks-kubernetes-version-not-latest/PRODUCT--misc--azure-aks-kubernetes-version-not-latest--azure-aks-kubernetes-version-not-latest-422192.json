@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-aks-kubernetes-version-not-latest--azure-aks-kubernetes-version-not-latest-422192",
-  "content_hash": "125efefac2550349c22d9e70810b88f6db9ee1a9bde8180262e4dd9236e0078e",
+  "content_hash": "4097b90b8c138970b9e735a856265ae7138e068a09071bf8476ace2dffe42ee8",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-aks-kubernetes-version-not-latest--azure-aks-kubernetes-version-not-latest-422192"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-aks-kubernetes-version-outdated",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gitea--gitea-1-4-0-unauthenticated-directory-traversal-504fa0",
-  "content_hash": "457c1c8b275f8aae884d223c7e5e7347946666a3b30be8f6907788803264e4b0",
+  "content_hash": "20d8e9c0f2341885ed881702a3e78d2ed3870a03e96d34c7fef5ee7f8d6352fd",
   "ids": {
     "product": [
       "PRODUCT--misc--gitea--gitea-1-4-0-unauthenticated-directory-traversal-504fa0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:44996",
       "kind": "edb-entry",

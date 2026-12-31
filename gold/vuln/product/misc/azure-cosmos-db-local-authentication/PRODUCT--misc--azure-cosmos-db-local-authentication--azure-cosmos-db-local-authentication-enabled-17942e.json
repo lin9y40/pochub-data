@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-cosmos-db-local-authentication--azure-cosmos-db-local-authentication-enabled-17942e",
-  "content_hash": "19f946774955adc0d62c70b518dc1d540252a9da21fa323273d3db3e1d1a44d1",
+  "content_hash": "9dd2049e3bfb55f0d73d55c01e8e5d5190f17426cffb72e2253101900a56bf3d",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-cosmos-db-local-authentication--azure-cosmos-db-local-authentication-enabled-17942e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-cosmosdb-local-auth-enabled",
       "kind": "template",

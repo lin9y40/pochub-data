@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--joomla-component-myhome--joomla-component-myhome-nidimm-blind-sql-injecti-bc56a7",
-  "content_hash": "3d1e5a4bcf44651b03fcd7bc6da2ccfdeddd46e7c66064bfec4af3737f28c891",
+  "content_hash": "87ab82ff72dd082809675d25475a802c219773c63723a92194380171f1b2e0d8",
   "ids": {
     "product": [
       "PRODUCT--misc--joomla-component-myhome--joomla-component-myhome-nidimm-blind-sql-injecti-bc56a7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:14313",
       "kind": "edb-entry",

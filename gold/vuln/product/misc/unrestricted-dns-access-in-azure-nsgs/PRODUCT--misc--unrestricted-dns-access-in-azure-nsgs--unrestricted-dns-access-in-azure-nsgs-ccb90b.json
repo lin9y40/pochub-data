@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-dns-access-in-azure-nsgs--unrestricted-dns-access-in-azure-nsgs-ccb90b",
-  "content_hash": "a2a61ab80c7cc0f10b5c2cb8188145379d43d21f3e4d0b62c8d3b11b3b2e364c",
+  "content_hash": "789a2ef8ca634ec156fc024d3ca3fe589ac3e75948a4069eae8dc2a421449a9d",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-dns-access-in-azure-nsgs--unrestricted-dns-access-in-azure-nsgs-ccb90b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-dns-unrestricted",
       "kind": "template",

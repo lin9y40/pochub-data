@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--nuuo-nvrmini-2--nuuo-nvrmini-2-3-0-8-remote-code-execution-rce-47a1e3",
-  "content_hash": "45aa6cb4a73755b30f2f6f1696572ae2f795904fcb7ed89c02337fbcac3bd341",
+  "content_hash": "712d82193de79010ee7508a579fe4ac2bee71ae2b5172afdc285c3ed69fe474f",
   "ids": {
     "product": [
       "PRODUCT--misc--nuuo-nvrmini-2--nuuo-nvrmini-2-3-0-8-remote-code-execution-rce-47a1e3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40209",
       "kind": "edb-entry",

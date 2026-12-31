@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-openai-service-instances-not-using-private--azure-openai-service-instances-not-using-private-1203c0",
-  "content_hash": "0f8980d96c58b35d211e7ea561f59fb82563ae21773225f72af219f8868dded4",
+  "content_hash": "5350782bcf2abb5d55de27aa8da8af581049406b30493eb3d934f66fe27b3dd1",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-openai-service-instances-not-using-private--azure-openai-service-instances-not-using-private-1203c0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-openai-private-endpoints-unconfigured",
       "kind": "template",

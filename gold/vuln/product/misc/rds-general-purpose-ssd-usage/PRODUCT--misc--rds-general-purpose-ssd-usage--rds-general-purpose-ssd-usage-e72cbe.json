@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-general-purpose-ssd-usage--rds-general-purpose-ssd-usage-e72cbe",
-  "content_hash": "c1782335290ce394e0ee89e91370984ad02fa5aad337c9b3e6eda1f2774a5bc9",
+  "content_hash": "afdf8eb1e60d276db713e2bd6c57cdb6d8bbefb3b1dc64e6ef435987d04b1ec5",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-general-purpose-ssd-usage--rds-general-purpose-ssd-usage-e72cbe"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-gp-ssd-usage",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--polkit--polkit-temporary-auth-hijacking-via-pid-reuse-an-dae415",
-  "content_hash": "62d10a3579c12e7ab02958600b40eb69f7913c8c5c8b1dba736363fa7bb84400",
+  "content_hash": "b70605355c6582daf537dbe6e15c7b6f32f560c5d9b4fe945a6da7de5e7655d0",
   "ids": {
     "product": [
       "PRODUCT--misc--polkit--polkit-temporary-auth-hijacking-via-pid-reuse-an-dae415"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46105",
       "kind": "edb-entry",

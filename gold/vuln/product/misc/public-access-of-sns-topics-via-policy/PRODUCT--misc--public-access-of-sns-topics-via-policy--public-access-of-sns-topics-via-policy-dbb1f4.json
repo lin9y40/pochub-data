@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--public-access-of-sns-topics-via-policy--public-access-of-sns-topics-via-policy-dbb1f4",
-  "content_hash": "44c6810471c444f906acb80fdde4850150f0511634aad4788959b83a89960511",
+  "content_hash": "1dd88d494b4863d0443336f837d4bd98d558a2b2e684a7b0a6ab0d5b3658c782",
   "ids": {
     "product": [
       "PRODUCT--misc--public-access-of-sns-topics-via-policy--public-access-of-sns-topics-via-policy-dbb1f4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:sns-topic-public-accessible",
       "kind": "template",

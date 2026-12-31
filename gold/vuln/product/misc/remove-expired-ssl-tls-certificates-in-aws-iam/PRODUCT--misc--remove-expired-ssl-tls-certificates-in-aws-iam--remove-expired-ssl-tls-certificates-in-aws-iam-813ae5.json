@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--remove-expired-ssl-tls-certificates-in-aws-iam--remove-expired-ssl-tls-certificates-in-aws-iam-813ae5",
-  "content_hash": "c9d302cdba1ec28a604b7ab959be17b057264836452003bc7965bf46dc1ce455",
+  "content_hash": "eca0ba59bb2bc5c153ae76ce62601694efa72f1eddf48d82915489861ed5b9b5",
   "ids": {
     "product": [
       "PRODUCT--misc--remove-expired-ssl-tls-certificates-in-aws-iam--remove-expired-ssl-tls-certificates-in-aws-iam-813ae5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:iam-expired-ssl",
       "kind": "template",

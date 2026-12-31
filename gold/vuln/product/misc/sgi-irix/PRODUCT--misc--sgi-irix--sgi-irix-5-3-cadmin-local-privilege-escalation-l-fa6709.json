@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sgi-irix--sgi-irix-5-3-cadmin-local-privilege-escalation-l-fa6709",
-  "content_hash": "06bd9ed8458ea3dbbeff8597f0df95b771d1d73814d4cc0f1f5a0f78650b69d5",
+  "content_hash": "84c708cbc2288afee3cb2bfe58acb63578791ac7764eb4b3b9ce2e0b0316fa3f",
   "ids": {
     "product": [
       "PRODUCT--misc--sgi-irix--sgi-irix-5-3-cadmin-local-privilege-escalation-l-fa6709"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:19268",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--flink-unauthenticated--apache-flink-1-9-x-unauthenticated-arbitrary-fil-64ed3d",
-  "content_hash": "b51e2d73f695fa3572238a770c3b8f06d1de1243445680123ca4e77b97700040",
+  "content_hash": "39ba7f4bd2785fe7e4b143075477d2e9ffc1f4be4dbca2f61e2c243122866f9e",
   "ids": {
     "product": [
       "PRODUCT--apache--flink-unauthenticated--apache-flink-1-9-x-unauthenticated-arbitrary-fil-64ed3d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:48978",
       "kind": "edb-entry",

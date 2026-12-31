@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--vm86--vm86-syscall-task-switch-kernel-panic-denial-of-886fb0",
-  "content_hash": "716734b912fcc43fdd540a7dab585f274e2d6165d190f572f575714261453912",
+  "content_hash": "1172607645545666632ecb0fe94f26539fd480bfb0af2df51d97e15c37b60015",
   "ids": {
     "product": [
       "PRODUCT--misc--vm86--vm86-syscall-task-switch-kernel-panic-denial-of-886fb0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:41766",
       "kind": "edb-entry",

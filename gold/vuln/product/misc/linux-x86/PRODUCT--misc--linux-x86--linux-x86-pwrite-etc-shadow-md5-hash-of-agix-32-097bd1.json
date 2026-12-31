@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-pwrite-etc-shadow-md5-hash-of-agix-32-097bd1",
-  "content_hash": "ec0b9225bc3a896357cdcd7958d962310e46e8324dc8493e08952da4d67569be",
+  "content_hash": "fe07dc4ac192f686eeaf7c1d7b13015fa2cf06d59bc55062d5d74ad9a10e1830",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-pwrite-etc-shadow-md5-hash-of-agix-32-097bd1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43684",
       "kind": "edb-entry",

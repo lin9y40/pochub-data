@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x64--linux-x64-add-user-pwned-pass-using-echo-cmd-to-50d215",
-  "content_hash": "4412f80175147f22538df5888cbf69caffe49ce339c0661478823b1ec727229f",
+  "content_hash": "dbe3aeffc70b27da5f5b80ee1f0035d643a1201b4ce2c3b89f6a46690769b157",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x64--linux-x64-add-user-pwned-pass-using-echo-cmd-to-50d215"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43564",
       "kind": "edb-entry",

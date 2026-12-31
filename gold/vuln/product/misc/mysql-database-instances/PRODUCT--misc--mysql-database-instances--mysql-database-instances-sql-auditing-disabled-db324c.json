@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mysql-database-instances--mysql-database-instances-sql-auditing-disabled-db324c",
-  "content_hash": "12ca69d0b57e8fe7b6df0b92a0ac6657b8c1cf8ebbe45cdfb453f5daaf3cd6a3",
+  "content_hash": "520f771732ccd5cbfd19977cfcbcdeb39c1c85f0d1ad58bea1b1bbb4cf63fa7c",
   "ids": {
     "product": [
       "PRODUCT--misc--mysql-database-instances--mysql-database-instances-sql-auditing-disabled-db324c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:mysql-audit-disabled",
       "kind": "template",

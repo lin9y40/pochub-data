@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--server-tnslsnr80-exe--oracle-8-server-tnslsnr80-exe-denial-of-service-82e0c3",
-  "content_hash": "a6f2a84260eecced0521e9cf79ff98fb22978164860e646c2ccfa56f151437d5",
+  "content_hash": "2c30f998721c31659d500bbd8081f739aaaf2babe088a917e6e931694b758041",
   "ids": {
     "product": [
       "PRODUCT--oracle--server-tnslsnr80-exe--oracle-8-server-tnslsnr80-exe-denial-of-service-82e0c3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:20779",
       "kind": "edb-entry",

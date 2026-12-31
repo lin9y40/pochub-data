@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--wordpress--plugin-file-manager-cross-site-request-forgery--wordpress-plugin-file-manager-3-0-1-cross-site-r-68fc54",
-  "content_hash": "3c9c364913b36ea60105802656c1f8badceff66169878fa4d5ecb0e3d2912ee4",
+  "content_hash": "a082af6ef0c92879eab2a0f545d98bf47f851b153e91c1307f98c674ba5d1339",
   "ids": {
     "product": [
       "PRODUCT--wordpress--plugin-file-manager-cross-site-request-forgery--wordpress-plugin-file-manager-3-0-1-cross-site-r-68fc54"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:41488",
       "kind": "edb-entry",

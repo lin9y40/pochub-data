@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--roles-that-have-pod-create-permissions--roles-that-have-pod-create-permissions-00d02a",
-  "content_hash": "374a8331c9b76a356f644bae2c35f0a16b42c015c0217483ac514925ddf612e7",
+  "content_hash": "5ca49f7b5e3faf9ea894bcea2836eef5fc9bebc5f6a509bfdcc616c48f128dbb",
   "ids": {
     "product": [
       "PRODUCT--misc--roles-that-have-pod-create-permissions--roles-that-have-pod-create-permissions-00d02a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-role-pod-create",
       "kind": "template",

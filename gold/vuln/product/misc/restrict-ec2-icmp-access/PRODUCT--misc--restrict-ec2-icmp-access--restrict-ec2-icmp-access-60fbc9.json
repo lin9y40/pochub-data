@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--restrict-ec2-icmp-access--restrict-ec2-icmp-access-60fbc9",
-  "content_hash": "2a16883faf1221dd3bec0a044e2b3dc00f346f2de29a06f8027f9c7eed57d643",
+  "content_hash": "5dc371c1cb1ce4c657f26312c9d64f1c8305322fa720b5af76d2725b6d76fbfc",
   "ids": {
     "product": [
       "PRODUCT--misc--restrict-ec2-icmp-access--restrict-ec2-icmp-access-60fbc9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ec2-unrestricted-icmp",
       "kind": "template",

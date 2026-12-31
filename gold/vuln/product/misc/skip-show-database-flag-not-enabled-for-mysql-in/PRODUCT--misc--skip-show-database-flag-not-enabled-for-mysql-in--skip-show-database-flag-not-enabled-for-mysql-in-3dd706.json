@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--skip-show-database-flag-not-enabled-for-mysql-in--skip-show-database-flag-not-enabled-for-mysql-in-3dd706",
-  "content_hash": "687d2cde64b5af733b55834c9032ed377772b8da720bcb762cbccfdddebf3b78",
+  "content_hash": "601c18629de46b096c6fd18aca32e4646855e521b07f30151d8fdee1d20b91c9",
   "ids": {
     "product": [
       "PRODUCT--misc--skip-show-database-flag-not-enabled-for-mysql-in--skip-show-database-flag-not-enabled-for-mysql-in-3dd706"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-skip-show-database-disabled",
       "kind": "template",

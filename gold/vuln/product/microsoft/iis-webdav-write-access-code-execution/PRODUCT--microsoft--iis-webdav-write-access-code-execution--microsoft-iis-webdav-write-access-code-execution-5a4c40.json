@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--iis-webdav-write-access-code-execution--microsoft-iis-webdav-write-access-code-execution-5a4c40",
-  "content_hash": "efad0e917fe35f2e03826239370b6398c96fb231954895fc126fc2d2cec9db6f",
+  "content_hash": "f92272e111ba8eddfd9d8eb40524efe36255386cc78e77d5991a4ec115708d37",
   "ids": {
     "product": [
       "PRODUCT--microsoft--iis-webdav-write-access-code-execution--microsoft-iis-webdav-write-access-code-execution-5a4c40"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/windows/iis/iis_webdav_upload_asp",
       "kind": "module",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vm-web-tier-disk-volumes-not-encrypted--azure-vm-web-tier-disk-volumes-not-encrypted-f4156c",
-  "content_hash": "8bdb25f3c587c97f842babc53b84fe9dfbe86b933d9d03145a58518419709308",
+  "content_hash": "6be0b30550e3fb7697e319a8e8083f006d2296edbfb6323fbe5467d6c143ff2a",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vm-web-tier-disk-volumes-not-encrypted--azure-vm-web-tier-disk-volumes-not-encrypted-f4156c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-web-tier-disk-unencrypted",
       "kind": "template",

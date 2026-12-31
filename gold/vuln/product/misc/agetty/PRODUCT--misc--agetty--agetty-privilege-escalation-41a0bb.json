@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--agetty--agetty-privilege-escalation-41a0bb",
-  "content_hash": "a4a69806e6632d32b3d441a08b8d110288ac97e5647f098799aa580d1da54cbc",
+  "content_hash": "759250376c3b0f669125e6a2753556501e89bcea5bcdcbca545be66a7cb95b9a",
   "ids": {
     "product": [
       "PRODUCT--misc--agetty--agetty-privilege-escalation-41a0bb"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-agetty",
       "kind": "template",

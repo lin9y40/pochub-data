@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--asan-suid--asan-suid-local-privilege-escalation-lpe-4f5b86",
-  "content_hash": "2f1833d81693c52de205beffb69d039e31adaa4394118e70ae19bbda6c401f79",
+  "content_hash": "bd2653ec4c149111779bd3d56e41052b94984b699d939ddff6f34bde506d012c",
   "ids": {
     "product": [
       "PRODUCT--misc--asan-suid--asan-suid-local-privilege-escalation-lpe-4f5b86"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47174",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--vm-instance-maintenance-policy-set-to-terminate--vm-instance-maintenance-policy-set-to-terminate-443d52",
-  "content_hash": "82c4e2584fc431c31db56b4eda228a084d7cdfc6d6d14dc1e0775c7f4ba98925",
+  "content_hash": "6d12801a1d9e6cc670adaa4e86fa8472f08adba151091e54e113b5d48a4fe3ac",
   "ids": {
     "product": [
       "PRODUCT--misc--vm-instance-maintenance-policy-set-to-terminate--vm-instance-maintenance-policy-set-to-terminate-443d52"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vm-maintenance-terminate",
       "kind": "template",

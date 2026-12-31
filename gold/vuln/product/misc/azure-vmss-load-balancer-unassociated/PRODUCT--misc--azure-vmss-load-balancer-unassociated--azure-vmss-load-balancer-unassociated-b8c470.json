@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vmss-load-balancer-unassociated--azure-vmss-load-balancer-unassociated-b8c470",
-  "content_hash": "fb12c82458709a26e2c50746bb9b0985370ff8042f68980afe75da4b206a7cac",
+  "content_hash": "c9d92b8c744ec2a5f295d3d3259308cec46e64c10e1de66623eda8ac534de199",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vmss-load-balancer-unassociated--azure-vmss-load-balancer-unassociated-b8c470"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vmss-load-balancer-unassociated",
       "kind": "template",

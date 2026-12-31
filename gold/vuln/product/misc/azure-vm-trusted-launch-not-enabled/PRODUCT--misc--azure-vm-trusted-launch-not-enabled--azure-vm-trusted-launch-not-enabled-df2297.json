@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vm-trusted-launch-not-enabled--azure-vm-trusted-launch-not-enabled-df2297",
-  "content_hash": "4231b7a13fe02ad362e9e638110d486f2738c30d253b479ef1a61535142d918d",
+  "content_hash": "a34432df3ee478127d0407c35bb60d24d2240ad5c98e7998ebe3c7d203c65984",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vm-trusted-launch-not-enabled--azure-vm-trusted-launch-not-enabled-df2297"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-trusted-launch-disabled",
       "kind": "template",

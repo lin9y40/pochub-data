@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--karaf-console--apache-karaf-4-4-3-console-remote-code-execution-c2d06f",
-  "content_hash": "f44c1486975e6b8128730a0fd9602bc992d47bad108ae56b3fef1a694024a02f",
+  "content_hash": "cb578b04b5cd9864ee269edec89635882e49ea31199764e1a96172d778da4e30",
   "ids": {
     "product": [
       "PRODUCT--apache--karaf-console--apache-karaf-4-4-3-console-remote-code-execution-c2d06f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:51895",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-help-program-winhlp32-exe-memory-corrupt--microsoft-windows-help-program-winhlp32-exe-memo-163d9d",
-  "content_hash": "fc2d68d0ccd6e49d36c4fbc4d5279aea5945cccf0901a991f33ce40d67b890aa",
+  "content_hash": "48f238918c8de730bbbf8c1cb9c5ab7bb893effe5f3793b2f1e6d309c5300f78",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-help-program-winhlp32-exe-memory-corrupt--microsoft-windows-help-program-winhlp32-exe-memo-163d9d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:22303",
       "kind": "edb-entry",

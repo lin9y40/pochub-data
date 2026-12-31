@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--openbsd--openbsd-5-5-local-kernel-panic-denial-of-service-8eea34",
-  "content_hash": "1b10d74f34c59924818da40d283299d178e4d03755dee07dd56b2f0a48319f1f",
+  "content_hash": "48d1b8c85a3a97280f687bf90528037538c0273683b4c63d003aef3a87a1f631",
   "ids": {
     "product": [
       "PRODUCT--misc--openbsd--openbsd-5-5-local-kernel-panic-denial-of-service-8eea34"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:35058",
       "kind": "edb-entry",

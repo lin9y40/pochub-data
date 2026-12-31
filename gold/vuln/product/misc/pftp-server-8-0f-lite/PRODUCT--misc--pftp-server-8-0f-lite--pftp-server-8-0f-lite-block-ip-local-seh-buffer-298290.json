@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--pftp-server-8-0f-lite--pftp-server-8-0f-lite-block-ip-local-seh-buffer-298290",
-  "content_hash": "e6eea6ee00f20ad078c9fa99ed7fd775e3326ab6d6491728191ee6c0d387777d",
+  "content_hash": "3eaec0b2dee440372ff25b40f1eaadb1dc5097bf8db4debd82d128a64f976420",
   "ids": {
     "product": [
       "PRODUCT--misc--pftp-server-8-0f-lite--pftp-server-8-0f-lite-block-ip-local-seh-buffer-298290"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:38028",
       "kind": "edb-entry",

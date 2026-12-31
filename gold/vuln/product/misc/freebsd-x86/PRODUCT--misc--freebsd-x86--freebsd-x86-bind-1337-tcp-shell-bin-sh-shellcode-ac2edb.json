@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd-x86--freebsd-x86-bind-1337-tcp-shell-bin-sh-shellcode-ac2edb",
-  "content_hash": "3dfdfa3c3e2791821544e5226bdb9776fb94d0eca94c06c7711cffc8c532ebee",
+  "content_hash": "36259f41fa5fb0a20726af7991f6d7da6ffd375d6f20bb99905792200c029290",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd-x86--freebsd-x86-bind-1337-tcp-shell-bin-sh-shellcode-ac2edb"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13570",
       "kind": "edb-entry",

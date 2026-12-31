@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--block-project-wide-ssh-keys-not-enabled--block-project-wide-ssh-keys-not-enabled-6cc2f0",
-  "content_hash": "0c165a312527f61819a0329313c3e3d7ec4617d571042248dbed01402c13d682",
+  "content_hash": "748b2d811d7624c51e2c5e3fbf1f50b87cfb29c8f9a0933d84dccb9c312d689c",
   "ids": {
     "product": [
       "PRODUCT--misc--block-project-wide-ssh-keys-not-enabled--block-project-wide-ssh-keys-not-enabled-6cc2f0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vm-project-ssh-keys-enabled",
       "kind": "template",

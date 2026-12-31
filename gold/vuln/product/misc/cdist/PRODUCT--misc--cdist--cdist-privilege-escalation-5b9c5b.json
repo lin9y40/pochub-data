@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cdist--cdist-privilege-escalation-5b9c5b",
-  "content_hash": "28ea2e1404b25c9c8c77aff1dfe092616c5682355a787ccb994c856b9c8eb79a",
+  "content_hash": "f6a5f22514d145d8aa234270cfb0a329e5bf255e81f183e2ad028f345faef145",
   "ids": {
     "product": [
       "PRODUCT--misc--cdist--cdist-privilege-escalation-5b9c5b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-cdist",
       "kind": "template",

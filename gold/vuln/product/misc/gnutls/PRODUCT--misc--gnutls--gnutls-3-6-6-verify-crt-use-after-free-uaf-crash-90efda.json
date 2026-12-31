@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gnutls--gnutls-3-6-6-verify-crt-use-after-free-uaf-crash-90efda",
-  "content_hash": "f77aa0523e6b0aa31553c321e661da7d82783cc2ab19051c2bff45cc49b6842d",
+  "content_hash": "0416c703d91f1b2abb2bca20b4439aad7cc5a01d61840d530fc4f249b32a6d3f",
   "ids": {
     "product": [
       "PRODUCT--misc--gnutls--gnutls-3-6-6-verify-crt-use-after-free-uaf-crash-90efda"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46626",
       "kind": "edb-entry",

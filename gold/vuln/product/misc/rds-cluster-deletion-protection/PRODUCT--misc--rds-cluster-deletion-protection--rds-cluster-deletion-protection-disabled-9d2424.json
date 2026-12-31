@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-cluster-deletion-protection--rds-cluster-deletion-protection-disabled-9d2424",
-  "content_hash": "63377ef1026c50d192fcf60fb8058e99748954b3fec79b96eabbec23bf72504e",
+  "content_hash": "037da40cde726050fa5785f541dcd7f5013fa2f1527a40c66a5d2bc79bbb0af9",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-cluster-deletion-protection--rds-cluster-deletion-protection-disabled-9d2424"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-cluster-protection-disabled",
       "kind": "template",

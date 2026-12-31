@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudview-nms-2-00b--cloudview-nms-2-00b-directory-traversal-remote-c-cd03b3",
-  "content_hash": "bbdfd9ff5d50ef1f34a44fd9d1a4f6e395d61cc12429b4c15f393f56c48ec0f0",
+  "content_hash": "4080491c2dcf0cb65691590e99f8be592a9610ee769cc76f588d6676fbb161a4",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudview-nms-2-00b--cloudview-nms-2-00b-directory-traversal-remote-c-cd03b3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:42725",
       "kind": "edb-entry",

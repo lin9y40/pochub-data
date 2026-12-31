@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--export-all-log-entries-using-sinks-not-configure--export-all-log-entries-using-sinks-not-configure-eee394",
-  "content_hash": "3e482d4a862b927741d7413300269be714085e65bfcdde8e895330c38630a417",
+  "content_hash": "0bd71f55130b2a9c13b1ef5dcf7b321ebd8036c9e2e6d84c1b6f4f5b94dd9df1",
   "ids": {
     "product": [
       "PRODUCT--misc--export-all-log-entries-using-sinks-not-configure--export-all-log-entries-using-sinks-not-configure-eee394"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-logging-sink-not-configured",
       "kind": "template",

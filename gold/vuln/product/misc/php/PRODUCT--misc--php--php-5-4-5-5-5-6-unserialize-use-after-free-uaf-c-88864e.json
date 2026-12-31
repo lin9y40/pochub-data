@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--php--php-5-4-5-5-5-6-unserialize-use-after-free-uaf-c-88864e",
-  "content_hash": "b11cd5b4b982541eb7556c219b4a53ae44f192805ef2928aa4fd99fed2754e72",
+  "content_hash": "235876e2682a5767dc8fa32399ef9e4ec5bfe74f2837548f0f105decd590d953",
   "ids": {
     "product": [
       "PRODUCT--misc--php--php-5-4-5-5-5-6-unserialize-use-after-free-uaf-c-88864e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:38125",
       "kind": "edb-entry",

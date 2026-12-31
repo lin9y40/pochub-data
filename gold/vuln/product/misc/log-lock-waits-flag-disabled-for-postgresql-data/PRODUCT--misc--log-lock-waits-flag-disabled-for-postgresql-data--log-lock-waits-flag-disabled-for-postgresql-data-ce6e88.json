@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--log-lock-waits-flag-disabled-for-postgresql-data--log-lock-waits-flag-disabled-for-postgresql-data-ce6e88",
-  "content_hash": "227ee1d0e44d837936e9914f4db629b64a24b4f37fde007c0de6f24f800d5dc0",
+  "content_hash": "819e49778064a00a4232cb144c34579e448af0fc14d2772a9e908c56560f456e",
   "ids": {
     "product": [
       "PRODUCT--misc--log-lock-waits-flag-disabled-for-postgresql-data--log-lock-waits-flag-disabled-for-postgresql-data-ce6e88"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-log-lock-waits-disabled",
       "kind": "template",

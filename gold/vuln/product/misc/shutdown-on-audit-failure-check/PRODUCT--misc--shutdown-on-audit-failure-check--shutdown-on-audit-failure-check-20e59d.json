@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--shutdown-on-audit-failure-check--shutdown-on-audit-failure-check-20e59d",
-  "content_hash": "6553bca6b7314b9471082e24fc799fd99def453fb530c517a8faaaddeeb93a2c",
+  "content_hash": "6a68da3068c8f3e3fbbd83956c53d86477fb0e29b05af1ef6c5aacaf8010beab",
   "ids": {
     "product": [
       "PRODUCT--misc--shutdown-on-audit-failure-check--shutdown-on-audit-failure-check-20e59d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -58,7 +58,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:crash-on-audit-fail",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--nsenter--nsenter-privilege-escalation-4e9065",
-  "content_hash": "763754f0d1e8b5f83432ca12ce6decfc9cac863d41045c04272a201764ef38f9",
+  "content_hash": "aea9bd6a0f09e0c7b9930b5ab20c1513946c560d4d41ef2aff852e59e6d7ee2c",
   "ids": {
     "product": [
       "PRODUCT--misc--nsenter--nsenter-privilege-escalation-4e9065"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-nsenter",
       "kind": "template",

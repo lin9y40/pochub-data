@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x64--linux-x64-read-etc-passwd-write-to-tmp-outfile-s-3447e3",
-  "content_hash": "33d8b066663f94760991a4b5cc145bd1c3c89c579a08e27725663f57779c48f5",
+  "content_hash": "6eccfa221ed7db7768f03a41c5795e863053277d0ff1412181cccafdf1932ce6",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x64--linux-x64-read-etc-passwd-write-to-tmp-outfile-s-3447e3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:36359",
       "kind": "edb-entry",

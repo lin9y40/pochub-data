@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dhcp-server--dhcp-server-2-5-2-bootfile-buffer-overflow-crash-1e752c",
-  "content_hash": "13a2ff1fa60b72243678acd14fef62adb9e47dbb1469b7abfd8cc61fb8ae5271",
+  "content_hash": "f6edef7e6a477ae508048fad6f00f5bfb6dfdfb17db6073eac17ebde5c036e17",
   "ids": {
     "product": [
       "PRODUCT--misc--dhcp-server--dhcp-server-2-5-2-bootfile-buffer-overflow-crash-1e752c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46721",
       "kind": "edb-entry",

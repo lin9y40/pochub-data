@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dataface--dataface-action-local-file-inclusion-lfi-9c30fb",
-  "content_hash": "3f7fbaeb3e69cf0be1ceab20fefa0421627242dac0a8258d66bd639567544726",
+  "content_hash": "f2fbea9356aedd2cb1d11263dce95a55c5963dac837a8e301c33658fd6024d6d",
   "ids": {
     "product": [
       "PRODUCT--misc--dataface--dataface-action-local-file-inclusion-lfi-9c30fb"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:17367",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--restrict-anonymous-access-disabled--restrict-anonymous-access-disabled-5df838",
-  "content_hash": "736a5c9b857b2a2c8a040b337daf3f6eac6f1c6205f1c7dd3a23d49ec9599518",
+  "content_hash": "a841771ed10da4441ec4096a46b8a24ab43a8011949f255ee88e966faa6373aa",
   "ids": {
     "product": [
       "PRODUCT--misc--restrict-anonymous-access-disabled--restrict-anonymous-access-disabled-5df838"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:restrict-anonymous-access-disabled",
       "kind": "template",

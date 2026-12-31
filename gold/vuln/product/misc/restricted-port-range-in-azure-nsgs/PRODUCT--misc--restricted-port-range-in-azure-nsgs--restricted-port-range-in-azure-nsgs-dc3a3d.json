@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--restricted-port-range-in-azure-nsgs--restricted-port-range-in-azure-nsgs-dc3a3d",
-  "content_hash": "1977a2dcf00ec04129b2da4c01b06204535b90e4ee43139c24532c0c2733b84b",
+  "content_hash": "b8419084f71c586dddf033979bb3d37016ef9dd4657d59adf6f18170f14f3c62",
   "ids": {
     "product": [
       "PRODUCT--misc--restricted-port-range-in-azure-nsgs--restricted-port-range-in-azure-nsgs-dc3a3d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-restricted-port-range",
       "kind": "template",

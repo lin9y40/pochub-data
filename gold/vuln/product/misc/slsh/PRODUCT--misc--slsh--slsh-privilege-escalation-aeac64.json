@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--slsh--slsh-privilege-escalation-aeac64",
-  "content_hash": "2c39c940a96f8f1dd651b101ddc2e35972fc8cad7dae0b18d30ecc22b2c96ec1",
+  "content_hash": "1b6df31a82609898aa2841b4520a5163b10600c30845c1ff8d42033270300fde",
   "ids": {
     "product": [
       "PRODUCT--misc--slsh--slsh-privilege-escalation-aeac64"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-slsh",
       "kind": "template",

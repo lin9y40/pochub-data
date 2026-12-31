@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vmss-zone-redundant-configuration-not-enab--azure-vmss-zone-redundant-configuration-not-enab-428153",
-  "content_hash": "61b717ed3d89220add09b0c24e47b6d4b7a3458fb31047d7600d0fcf0f880e61",
+  "content_hash": "e0cb49d315b4218a019a48377c9ed71cc8811c033df657ee7876b16f274a802b",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vmss-zone-redundant-configuration-not-enab--azure-vmss-zone-redundant-configuration-not-enab-428153"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vmss-zone-redundancy-missing",
       "kind": "template",

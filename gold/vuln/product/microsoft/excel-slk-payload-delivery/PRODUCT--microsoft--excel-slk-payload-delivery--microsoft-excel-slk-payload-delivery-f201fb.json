@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--excel-slk-payload-delivery--microsoft-excel-slk-payload-delivery-f201fb",
-  "content_hash": "4ed3931d6e7534b66d954650eb38d2d930dfb728c229757806409d31261cbad1",
+  "content_hash": "90f4e3fb2b6621bfbc2a6bae504d1466799a84ad09b9ae6585a3510dd0093b19",
   "ids": {
     "product": [
       "PRODUCT--microsoft--excel-slk-payload-delivery--microsoft-excel-slk-payload-delivery-f201fb"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/windows/fileformat/office_excel_slk",
       "kind": "module",

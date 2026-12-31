@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted--unrestricted-ssh-access-cefa85",
-  "content_hash": "e9e6e8e5ecff55a6ecb8579f38a9a424a3fe8a06f0a151391ecf6ceec2f6edce",
+  "content_hash": "2fc551838065d084994c9a163ca3a32165e20a2131bb8e4e99d644a5f691eae1",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted--unrestricted-ssh-access-cefa85"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:unrestricted-ssh-access",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-udp-access-in-azure-nsgs--unrestricted-udp-access-in-azure-nsgs-c41fe2",
-  "content_hash": "3c2a5732ca41471e16d80f77c39e6aeca20c206fa991181f9b6855ba2fbd7475",
+  "content_hash": "b0e32235bb1401d38c199f5620282e0d92fc2a0eeeabc844e7192ba1a5eed0e4",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-udp-access-in-azure-nsgs--unrestricted-udp-access-in-azure-nsgs-c41fe2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-udp-unrestricted",
       "kind": "template",

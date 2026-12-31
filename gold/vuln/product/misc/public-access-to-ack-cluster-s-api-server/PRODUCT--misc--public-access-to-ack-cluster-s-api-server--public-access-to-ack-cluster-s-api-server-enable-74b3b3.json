@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--public-access-to-ack-cluster-s-api-server--public-access-to-ack-cluster-s-api-server-enable-74b3b3",
-  "content_hash": "35dfb9c0aa6fd0c81fff1adb24da30122c10ba0180530b18fa266e69073bc2f7",
+  "content_hash": "7a3b2c99b6048229bbce89a7b5009fa0bcf7e87ccaf74af9bd7ee3634c4ee46c",
   "ids": {
     "product": [
       "PRODUCT--misc--public-access-to-ack-cluster-s-api-server--public-access-to-ack-cluster-s-api-server-enable-74b3b3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ack-cluster-api-public",
       "kind": "template",

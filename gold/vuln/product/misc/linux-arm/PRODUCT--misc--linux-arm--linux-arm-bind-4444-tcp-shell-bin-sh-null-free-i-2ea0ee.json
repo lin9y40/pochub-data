@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-arm--linux-arm-bind-4444-tcp-shell-bin-sh-null-free-i-2ea0ee",
-  "content_hash": "f5e307525a0330b4973a811372100dada1def52358c1d6dc2b688858f6d82b04",
+  "content_hash": "ec92653c41934b0657f002d1ac8d14ceafaca25d7fb27264c2af168a8a39087d",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-arm--linux-arm-bind-4444-tcp-shell-bin-sh-null-free-i-2ea0ee"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:44143",
       "kind": "edb-entry",

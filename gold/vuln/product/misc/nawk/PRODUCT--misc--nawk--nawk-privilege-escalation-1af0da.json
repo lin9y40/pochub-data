@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--nawk--nawk-privilege-escalation-1af0da",
-  "content_hash": "77c678c47636da24249241e1370e4ca03fa425d975994c052c48d0793cf6a64f",
+  "content_hash": "8e4d917a5c9f6ee06b48c5eaf8e791207b669138e4133ac7ae87f8a4f5c1c50a",
   "ids": {
     "product": [
       "PRODUCT--misc--nawk--nawk-privilege-escalation-1af0da"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-nawk",
       "kind": "template",

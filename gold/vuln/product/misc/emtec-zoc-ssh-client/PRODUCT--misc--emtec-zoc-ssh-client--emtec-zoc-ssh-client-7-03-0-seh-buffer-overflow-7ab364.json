@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--emtec-zoc-ssh-client--emtec-zoc-ssh-client-7-03-0-seh-buffer-overflow-7ab364",
-  "content_hash": "bf9d7fe64cef401d3756b44b775022ae881dc415c35c97687e9cb0c20e3adab1",
+  "content_hash": "1aa4f0fc4a2fdce5be7928d1c36e317121f36fc42698358c15689745b6556a58",
   "ids": {
     "product": [
       "PRODUCT--misc--emtec-zoc-ssh-client--emtec-zoc-ssh-client-7-03-0-seh-buffer-overflow-7ab364"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:37068",
       "kind": "edb-entry",

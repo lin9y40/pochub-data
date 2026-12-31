@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sw-httpd-server-0-x--sw-httpd-server-0-x-remote-denial-of-service-dos-7d80ba",
-  "content_hash": "27a58ab4787cd20af63ea2687d96ffba76a792a1e70f027882625a299c962c37",
+  "content_hash": "bf5ab1534691b5ca50ebb96571f5809f47a0835e8abe4f0fed1c18f836f54095",
   "ids": {
     "product": [
       "PRODUCT--misc--sw-httpd-server-0-x--sw-httpd-server-0-x-remote-denial-of-service-dos-7d80ba"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:8245",
       "kind": "edb-entry",

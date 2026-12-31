@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd--freebsd-ftpd-proftpd-remote-command-execution-797585",
-  "content_hash": "7681c96fefd9716385ebd5c0dc4bd841f75a14bfd10dd9873693185eb5f8d3d9",
+  "content_hash": "f0280192dd42fe5a800f82bb9976d2a1e35f1ee34489f5169a3ab866884e526d",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd--freebsd-ftpd-proftpd-remote-command-execution-797585"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:18181",
       "kind": "edb-entry",

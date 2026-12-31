@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--allow-unencrypted-ftp--allow-unencrypted-ftp-aa8a9e",
-  "content_hash": "0fa6e2d807d001eda62cb36a16755bcbc34be8ce6b0acfa4b176a3d664259a1e",
+  "content_hash": "2365ca4517fec8d2b4e8fcbfd71e4b763957428a86860c5123b0a22250c75068",
   "ids": {
     "product": [
       "PRODUCT--misc--allow-unencrypted-ftp--allow-unencrypted-ftp-aa8a9e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:allow-unencrypted-ftp",
       "kind": "template",

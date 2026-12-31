@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-postgresql-storage-auto-growth-disabled--azure-postgresql-storage-auto-growth-disabled-840ec6",
-  "content_hash": "34f94d426f21000702f9765e9b9fb7c1541cbebd68bc9e10c9191e3a8d81eb66",
+  "content_hash": "356dcc17b3b3f6a73ebddf1368641323c7f6f8a76de6d2fa95dc63a131206fd1",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-postgresql-storage-auto-growth-disabled--azure-postgresql-storage-auto-growth-disabled-840ec6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-postgresql-storage-autogrow-disabled",
       "kind": "template",

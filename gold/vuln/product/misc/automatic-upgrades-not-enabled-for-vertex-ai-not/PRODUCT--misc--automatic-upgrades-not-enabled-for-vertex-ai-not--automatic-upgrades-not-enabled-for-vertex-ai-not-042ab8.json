@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--automatic-upgrades-not-enabled-for-vertex-ai-not--automatic-upgrades-not-enabled-for-vertex-ai-not-042ab8",
-  "content_hash": "ba1036780ed86a29919480c4cb07081684df6962a822a76f58fe561d26891809",
+  "content_hash": "fdb40e703031b6ace89adb92600b3a4339645024f4a1ff6c9de5d690dad533d6",
   "ids": {
     "product": [
       "PRODUCT--misc--automatic-upgrades-not-enabled-for-vertex-ai-not--automatic-upgrades-not-enabled-for-vertex-ai-not-042ab8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vertexai-auto-upgrades",
       "kind": "template",

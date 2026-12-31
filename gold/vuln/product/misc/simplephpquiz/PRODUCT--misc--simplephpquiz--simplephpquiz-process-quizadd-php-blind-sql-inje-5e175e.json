@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--simplephpquiz--simplephpquiz-process-quizadd-php-blind-sql-inje-5e175e",
-  "content_hash": "adcf53d5e249b8a168ab63a28a7d186faf5aaf03f2cbb691eb46033da49661c6",
+  "content_hash": "c17fa8cb62b2d61fe8c150c2c14d04afbff24f7a9516af2ee89d5c9ee572c51f",
   "ids": {
     "product": [
       "PRODUCT--misc--simplephpquiz--simplephpquiz-process-quizadd-php-blind-sql-inje-5e175e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40292",
       "kind": "edb-entry",

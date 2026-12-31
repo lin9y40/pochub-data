@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--hyper-v-enhanced-session-mode-enabled--hyper-v-enhanced-session-mode-enabled-f2ae90",
-  "content_hash": "8b0f088116abbd04797977c825298079c808d81ce9b25a2d00bc000588516505",
+  "content_hash": "d7a99ecb2045473b78ead38bb41587bde10eb5764f5bdb2f670ebc0468be93a3",
   "ids": {
     "product": [
       "PRODUCT--misc--hyper-v-enhanced-session-mode-enabled--hyper-v-enhanced-session-mode-enabled-f2ae90"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:hyperv-enhanced-session-mode-enabled",
       "kind": "template",

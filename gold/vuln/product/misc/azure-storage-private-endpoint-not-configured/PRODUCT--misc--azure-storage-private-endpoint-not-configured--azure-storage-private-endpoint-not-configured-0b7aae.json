@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-private-endpoint-not-configured--azure-storage-private-endpoint-not-configured-0b7aae",
-  "content_hash": "f38bef50a2476bb1974de4fa0dbdd9a640877b87cdb20679bf6ee70b9c5fc646",
+  "content_hash": "6220a4f5164fc49c22f6e081bdbac851fde4a39336cce6b98374a38a6600e4da",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-private-endpoint-not-configured--azure-storage-private-endpoint-not-configured-0b7aae"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-private-endpoint-unconfigured",
       "kind": "template",

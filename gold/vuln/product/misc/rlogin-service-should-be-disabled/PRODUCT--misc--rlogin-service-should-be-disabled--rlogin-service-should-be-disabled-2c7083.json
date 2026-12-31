@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rlogin-service-should-be-disabled--rlogin-service-should-be-disabled-2c7083",
-  "content_hash": "0705229dddf39e12a9723ba67b354364cfb463963ab6eef9345822eb1ab7f780",
+  "content_hash": "02c0fcc890f9aa1a6cdf21ab197447020255e1acf646b104f8231dec3bf689c8",
   "ids": {
     "product": [
       "PRODUCT--misc--rlogin-service-should-be-disabled--rlogin-service-should-be-disabled-2c7083"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:linux-rlogin-service",
       "kind": "template",

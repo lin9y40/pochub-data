@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-postgresql-server-connection-throttling-di--azure-postgresql-server-connection-throttling-di-9d2037",
-  "content_hash": "d15cdb6525070803c6fea9de33c541e1f63c754575171643edeb780bdd96267b",
+  "content_hash": "2193032bc4932913ff6737c936b655c033fd8425f8fad170507edd70535ee05c",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-postgresql-server-connection-throttling-di--azure-postgresql-server-connection-throttling-di-9d2037"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-postgres-connection-throttling-disabled",
       "kind": "template",

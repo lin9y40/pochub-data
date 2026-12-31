@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-openai-public-network-access-not-disabled--azure-openai-public-network-access-not-disabled-dd55d9",
-  "content_hash": "594acbb9945d6b4677359145c7e15ad1f787c5ce78d600f4e6bd1f17b997e7e0",
+  "content_hash": "36e3c004f6794cea7ce7948569b7de64175c04ddacf14e0c4580331ccd05b658",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-openai-public-network-access-not-disabled--azure-openai-public-network-access-not-disabled-dd55d9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-openai-public-access-disabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--golden-ftp-server--golden-ftp-server-1-92-user-pass-heap-buffer-ove-42dd1d",
-  "content_hash": "df4a1efd783f421bfdb25720fc14c4b2b06416e7847db9c3cd8506fcae369bde",
+  "content_hash": "f59e6bf9ad0b1e7241e5e2548c9e5b934709266fce2c037f77114d78ed10eac7",
   "ids": {
     "product": [
       "PRODUCT--misc--golden-ftp-server--golden-ftp-server-1-92-user-pass-heap-buffer-ove-42dd1d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:2916",
       "kind": "edb-entry",

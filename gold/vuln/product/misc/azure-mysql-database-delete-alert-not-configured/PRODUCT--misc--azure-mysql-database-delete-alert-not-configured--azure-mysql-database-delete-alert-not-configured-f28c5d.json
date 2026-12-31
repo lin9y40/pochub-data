@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-mysql-database-delete-alert-not-configured--azure-mysql-database-delete-alert-not-configured-f28c5d",
-  "content_hash": "4083a20387ee466876b0687477dd52313c3456a902f33d3042ee9d62c58b418d",
+  "content_hash": "7bfd14f0567b901738c31e2c8d223118e1ed89b7d54ffaaa9a3ef5c3a8ba2130",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-mysql-database-delete-alert-not-configured--azure-mysql-database-delete-alert-not-configured-f28c5d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-db-mysql-delete-unalerted",
       "kind": "template",

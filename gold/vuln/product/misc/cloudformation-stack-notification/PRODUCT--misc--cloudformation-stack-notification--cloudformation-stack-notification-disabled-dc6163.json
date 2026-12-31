@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudformation-stack-notification--cloudformation-stack-notification-disabled-dc6163",
-  "content_hash": "7c8b81fab62876a04b3b9392b74b074213f10baef9b6cfb891f9561fcc1e4250",
+  "content_hash": "569fe89684ec290fdf63433b2bc18d2464801f07ce50a195b01db6fb6aa0fc6b",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudformation-stack-notification--cloudformation-stack-notification-disabled-dc6163"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:stack-notification-disabled",
       "kind": "template",

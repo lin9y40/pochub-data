@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-media-player-remote-null-pointer-derefer--microsoft-windows-media-player-11-0-5721-5262-re-389dd5",
-  "content_hash": "adc56edc64c3fc3802298f2dae03e1d564b1312ea17461ff9f76cd6c0e916347",
+  "content_hash": "89f7bc2d683433c71f72dafad841d655b9249207a97be7e4240bfb22dc895bc2",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-media-player-remote-null-pointer-derefer--microsoft-windows-media-player-11-0-5721-5262-re-389dd5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:18271",
       "kind": "edb-entry",

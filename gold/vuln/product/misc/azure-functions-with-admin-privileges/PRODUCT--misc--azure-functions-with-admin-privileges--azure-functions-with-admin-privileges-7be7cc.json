@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-functions-with-admin-privileges--azure-functions-with-admin-privileges-7be7cc",
-  "content_hash": "4b1be9786d6f5e5f087c5563d65f33b98b534a5ff8fa39f3963eef1624afcc30",
+  "content_hash": "734729e706ef3f081b0da48f43763af0a68cca3734b26053652e797f39271015",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-functions-with-admin-privileges--azure-functions-with-admin-privileges-7be7cc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-functionapp-admin-privileges",
       "kind": "template",

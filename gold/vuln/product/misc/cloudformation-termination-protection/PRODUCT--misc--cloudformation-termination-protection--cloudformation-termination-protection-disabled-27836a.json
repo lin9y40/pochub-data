@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudformation-termination-protection--cloudformation-termination-protection-disabled-27836a",
-  "content_hash": "e689e38df95090946d6cb246be003fd953ebd510b945627207e2f6c99751143e",
+  "content_hash": "1af6ef361661602d1209d62835b90a72c274397bcb957fc3c773858ecd282cd4",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudformation-termination-protection--cloudformation-termination-protection-disabled-27836a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:stack-termination-disabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-unrestricted-mysql-database-access--check-for-unrestricted-mysql-database-access-8416e6",
-  "content_hash": "c08bda92df273fc056013243563489aa5c1c0308a019917acb5bb9e6da5d27d3",
+  "content_hash": "124d5474dede0b0f80db27b41e0094ef4bd4249fb10a6331ba29b60c6d081f4e",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-unrestricted-mysql-database-access--check-for-unrestricted-mysql-database-access-8416e6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-unrestricted-mysql-access",
       "kind": "template",

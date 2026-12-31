@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--internet-explorer-li-element-memory-corruption-c--microsoft-internet-explorer-6-7-8-li-element-mem-e58ae3",
-  "content_hash": "9983ba4ca8c2522d7ecefbbbf6a6764d5469dac697af4e3f653d8508840449f1",
+  "content_hash": "dcf406ef767e6a77bccc45a7631ade969b4107c6ee71117c53374a7d944d62bc",
   "ids": {
     "product": [
       "PRODUCT--microsoft--internet-explorer-li-element-memory-corruption-c--microsoft-internet-explorer-6-7-8-li-element-mem-e58ae3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:33175",
       "kind": "edb-entry",

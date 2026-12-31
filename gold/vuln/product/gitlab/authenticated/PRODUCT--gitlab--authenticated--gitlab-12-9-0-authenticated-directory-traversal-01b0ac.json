@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--gitlab--authenticated--gitlab-12-9-0-authenticated-directory-traversal-01b0ac",
-  "content_hash": "00cf3ca76509fdc8bb1bda6c1cceddec86be72a1d0c685fd29af11159f6d02c7",
+  "content_hash": "133b7e4ce73ce0acb3aad81a5cf09b25d78073ffd25314cebdab7e5aa51a835a",
   "ids": {
     "product": [
       "PRODUCT--gitlab--authenticated--gitlab-12-9-0-authenticated-directory-traversal-01b0ac"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:49076",
       "kind": "edb-entry",

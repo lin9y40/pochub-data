@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-sql-tde-protector-not-using-byok--azure-sql-tde-protector-not-using-byok-03ca34",
-  "content_hash": "342384c1751dd589ae237482fbdb46cce5af6d7a3dbaf671d6339e11538a6ae6",
+  "content_hash": "5563f2b8b99a1c576592a6772633e65f8a07c4b80887e4f11c3a5e722ab2cb89",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-sql-tde-protector-not-using-byok--azure-sql-tde-protector-not-using-byok-03ca34"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-sql-tde-cmk-not-used",
       "kind": "template",

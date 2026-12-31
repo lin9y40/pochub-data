@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-echo-hello-world-random-bytewise-xor-i-2cce71",
-  "content_hash": "69f771337c32e68cb9860f74e98c85661fb5de465cfc074910ac6abc580a82f8",
+  "content_hash": "8e187f7cc3b9be06a2faafa7a6257e0f1460e3b63d1f6523384c873eea6fec85",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-echo-hello-world-random-bytewise-xor-i-2cce71"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45418",
       "kind": "edb-entry",

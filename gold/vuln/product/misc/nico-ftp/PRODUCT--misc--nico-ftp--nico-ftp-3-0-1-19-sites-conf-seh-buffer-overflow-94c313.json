@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--nico-ftp--nico-ftp-3-0-1-19-sites-conf-seh-buffer-overflow-94c313",
-  "content_hash": "f0e7b8a8ee623faa32c2484f1e084e2841028a0a005bd41fc00aec8feed69cd3",
+  "content_hash": "cd77f3bf34d9ac6574434a8c4fe26afb801433b86a3bd8d0323be10c00af170c",
   "ids": {
     "product": [
       "PRODUCT--misc--nico-ftp--nico-ftp-3-0-1-19-sites-conf-seh-buffer-overflow-94c313"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45531",
       "kind": "edb-entry",

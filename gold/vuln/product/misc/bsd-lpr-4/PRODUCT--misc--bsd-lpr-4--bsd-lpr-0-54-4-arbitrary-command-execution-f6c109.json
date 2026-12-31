@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--bsd-lpr-4--bsd-lpr-0-54-4-arbitrary-command-execution-f6c109",
-  "content_hash": "087a153a320ce2bbc5c7e1782dafd13825ed5d56ceaa938b0006b73b8b4262b4",
+  "content_hash": "6812f6da23ab7496b68bda1d0fc18950bf6d677f09cd24c64dc9f40e0f5f736d",
   "ids": {
     "product": [
       "PRODUCT--misc--bsd-lpr-4--bsd-lpr-0-54-4-arbitrary-command-execution-f6c109"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:20316",
       "kind": "edb-entry",

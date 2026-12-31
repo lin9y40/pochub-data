@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--offset2lib--offset2lib-bypassing-full-aslr-on-64-bit-linux-0d596b",
-  "content_hash": "ff048881f851cbe56835289575626d72fa1a3900bc8425c04e35b047ad359cd1",
+  "content_hash": "5219e1e7f53cf393b3bbf92cb6777d2fff0be1f2759e756beb92d0504e3324e4",
   "ids": {
     "product": [
       "PRODUCT--misc--offset2lib--offset2lib-bypassing-full-aslr-on-64-bit-linux-0d596b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:35472",
       "kind": "edb-entry",

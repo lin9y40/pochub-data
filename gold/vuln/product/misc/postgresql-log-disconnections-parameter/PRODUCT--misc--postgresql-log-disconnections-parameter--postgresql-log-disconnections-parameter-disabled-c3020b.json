@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--postgresql-log-disconnections-parameter--postgresql-log-disconnections-parameter-disabled-c3020b",
-  "content_hash": "6a9899a40927a8f632c81adb8c95b1b3ab6b9d1935bd3a7f750696a2105d8716",
+  "content_hash": "78a8009d7010697e9c803133264532e239ab2d060ec5b4be5d8c3ac895ccfedc",
   "ids": {
     "product": [
       "PRODUCT--misc--postgresql-log-disconnections-parameter--postgresql-log-disconnections-parameter-disabled-c3020b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:log-disconnections-disabled",
       "kind": "template",

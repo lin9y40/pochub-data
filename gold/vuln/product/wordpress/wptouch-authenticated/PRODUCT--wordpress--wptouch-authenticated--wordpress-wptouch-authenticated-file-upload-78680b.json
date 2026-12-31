@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--wordpress--wptouch-authenticated--wordpress-wptouch-authenticated-file-upload-78680b",
-  "content_hash": "c67aabb50e2b75e178d4b03542f49f803e6e5dbb0f77403c07c03db5809a23f8",
+  "content_hash": "83ccc9f6efcd0d1371861cfe40d97531d3b7f5b4314feefcb9aa1f172bf6f68d",
   "ids": {
     "product": [
       "PRODUCT--wordpress--wptouch-authenticated--wordpress-wptouch-authenticated-file-upload-78680b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/unix/webapp/wp_wptouch_file_upload",
       "kind": "module",

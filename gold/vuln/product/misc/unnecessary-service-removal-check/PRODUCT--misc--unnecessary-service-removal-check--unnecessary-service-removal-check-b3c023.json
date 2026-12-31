@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unnecessary-service-removal-check--unnecessary-service-removal-check-b3c023",
-  "content_hash": "eabcfdce3c8a858e40fb14884d449e08aba41751fe63aabb3e1301e22c28f0f0",
+  "content_hash": "faa6e85e2429dec8999bf96e6f64c62c891bd6247e85972dcd1893a55a828a8a",
   "ids": {
     "product": [
       "PRODUCT--misc--unnecessary-service-removal-check--unnecessary-service-removal-check-b3c023"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:unnecessary-service-check",
       "kind": "template",

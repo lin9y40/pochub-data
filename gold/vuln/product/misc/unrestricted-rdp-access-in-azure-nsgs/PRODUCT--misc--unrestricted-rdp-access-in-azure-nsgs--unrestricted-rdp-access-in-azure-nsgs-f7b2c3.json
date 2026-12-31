@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-rdp-access-in-azure-nsgs--unrestricted-rdp-access-in-azure-nsgs-f7b2c3",
-  "content_hash": "f2b5d6ddd3ed27acc9160a10e262f33a6e37e9b8eadb3b3b029ce2a88b525477",
+  "content_hash": "d150f44dc6b60cc770e0e68dec189181820ecd81e4507b12b307d8be840e59d2",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-rdp-access-in-azure-nsgs--unrestricted-rdp-access-in-azure-nsgs-f7b2c3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-rdp-unrestricted",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--notepad--notepad-5-4-5-c-cpp-local-stack-buffer-overflow-f66160",
-  "content_hash": "b9c70a0877738f6b2d3a72d774c9be3ba37fd6bc938fa892a0f70f99d1d1c266",
+  "content_hash": "e4c4c7e3b00f585ef5c919a81ff7c935ebf4b15994016bd68f7f3b42e730503b",
   "ids": {
     "product": [
       "PRODUCT--misc--notepad--notepad-5-4-5-c-cpp-local-stack-buffer-overflow-f66160"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:9701",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--transparent-data-encryption--transparent-data-encryption-disabled-9b8083",
-  "content_hash": "45e013f26e4ba78b59300ae16e0b55f3071e7231c8816015044914166224217a",
+  "content_hash": "cf26acfdb445a37d6864d9fcd6be2c9812d01a8a14448e393d531cf76e70f0b3",
   "ids": {
     "product": [
       "PRODUCT--misc--transparent-data-encryption--transparent-data-encryption-disabled-9b8083"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:transparent-encryption-disabled",
       "kind": "template",

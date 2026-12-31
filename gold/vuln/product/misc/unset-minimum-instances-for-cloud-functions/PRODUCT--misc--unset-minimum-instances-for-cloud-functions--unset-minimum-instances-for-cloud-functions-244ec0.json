@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unset-minimum-instances-for-cloud-functions--unset-minimum-instances-for-cloud-functions-244ec0",
-  "content_hash": "e17892a6992a3fe6626a6ec0e7b618990e9c91f49d4f0b1788ce89c124d070a4",
+  "content_hash": "f245e9d2f2e65e6d716f25f10018852832c89b23dc39cfbb285abef3a35822a1",
   "ids": {
     "product": [
       "PRODUCT--misc--unset-minimum-instances-for-cloud-functions--unset-minimum-instances-for-cloud-functions-244ec0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-func-min-instances-unset",
       "kind": "template",

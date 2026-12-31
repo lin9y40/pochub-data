@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--tcpdump--tcpdump-4-9-3-multiple-heap-based-out-of-bounds-eb72e5",
-  "content_hash": "11aa7990766c39215207c061cf8813af2c9d5bbc46271d598c29f98ac3cd1226",
+  "content_hash": "c67c2716c8be12ea05b50120e68091a64cbc7925d25b853cff1b9d2ffbcc1e06",
   "ids": {
     "product": [
       "PRODUCT--misc--tcpdump--tcpdump-4-9-3-multiple-heap-based-out-of-bounds-eb72e5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46476",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--vpc-endpoints-not-deployed--vpc-endpoints-not-deployed-0da22e",
-  "content_hash": "003963dec3ff0575b4d0f54d1b2d39becbae5380ef13ebe62d4ae8c62dd6f2ca",
+  "content_hash": "4e6433281e3894961dcb67a3beaf8d09cb4a9c4bfba9369986e8d7144d03e409",
   "ids": {
     "product": [
       "PRODUCT--misc--vpc-endpoints-not-deployed--vpc-endpoints-not-deployed-0da22e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:vpc-endpoints-not-deployed",
       "kind": "template",

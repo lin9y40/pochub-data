@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--office-web-component-memory-access-violation--microsoft-office-2003-web-component-memory-acces-8d1aa0",
-  "content_hash": "a15ceefc0c3aa52f7017c8930e3d382319b19d2a0e249ff6b7989dbd46a4519c",
+  "content_hash": "02f2fb4c21a9a21adaba675f2d6a3a2dabeb9ac61d488a71f4483128097d425e",
   "ids": {
     "product": [
       "PRODUCT--microsoft--office-web-component-memory-access-violation--microsoft-office-2003-web-component-memory-acces-8d1aa0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:30749",
       "kind": "edb-entry",

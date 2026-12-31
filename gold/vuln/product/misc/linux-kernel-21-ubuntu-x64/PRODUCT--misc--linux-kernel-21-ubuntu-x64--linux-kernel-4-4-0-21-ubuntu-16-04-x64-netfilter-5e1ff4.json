@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel-21-ubuntu-x64--linux-kernel-4-4-0-21-ubuntu-16-04-x64-netfilter-5e1ff4",
-  "content_hash": "4bfb0fd8fb99854d2c8949b2a595441c72802d440c9682f6c7b1f4c2e9e366b7",
+  "content_hash": "0bb644cd92925127435cd1e71824acd088acd9c4f3805a1108ba4565e38408c0",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel-21-ubuntu-x64--linux-kernel-4-4-0-21-ubuntu-16-04-x64-netfilter-5e1ff4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40049",
       "kind": "edb-entry",

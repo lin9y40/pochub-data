@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--security-command-center-api-disabled--security-command-center-api-disabled-a8f299",
-  "content_hash": "d1ef063b006113ae246088779e335a73de450c5731225841160e607476bb5688",
+  "content_hash": "67ef609c7b959f1ca43aee14afb0c4bea9c329dd91e0a55833442b362559b0b7",
   "ids": {
     "product": [
       "PRODUCT--misc--security-command-center-api-disabled--security-command-center-api-disabled-a8f299"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-security-center-api-disabled",
       "kind": "template",

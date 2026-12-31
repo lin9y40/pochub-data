@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cpanel--cpanel-multiple-cross-site-request-forgery-csrf-923bb3",
-  "content_hash": "203a84b2eae11b5e927b96c055f12f63619b95f34c9bd13aefb0b72ca1a285ef",
+  "content_hash": "52de8d455bdfd91c35ae7bdd832bea2161f5ab9dcd649de5445f476a0094b309",
   "ids": {
     "product": [
       "PRODUCT--misc--cpanel--cpanel-multiple-cross-site-request-forgery-csrf-923bb3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:11527",
       "kind": "edb-entry",

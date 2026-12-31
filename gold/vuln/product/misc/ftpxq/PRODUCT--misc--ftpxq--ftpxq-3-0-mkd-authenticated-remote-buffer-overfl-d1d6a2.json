@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ftpxq--ftpxq-3-0-mkd-authenticated-remote-buffer-overfl-d1d6a2",
-  "content_hash": "9d05f619c914c9e68f90b8725ef5ebf6ee4ae4c14a086c5c1a0b07a93ca35c55",
+  "content_hash": "2f89c8ecdb0daa559b9626942bde9450dd641df65e1828881c8b70314db1d9c1",
   "ids": {
     "product": [
       "PRODUCT--misc--ftpxq--ftpxq-3-0-mkd-authenticated-remote-buffer-overfl-d1d6a2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:10160",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--pub-sub-subscription-cross-project-access--pub-sub-subscription-cross-project-access-c81c4d",
-  "content_hash": "615a9eb3b9f7d7e4a67325be0e20a1fe8a6dcc6697822e8a3b5d2f01430fb2df",
+  "content_hash": "979411230be5188ec393a32f098504f0d34aa2635ba3243e0701b25f61db5c0e",
   "ids": {
     "product": [
       "PRODUCT--misc--pub-sub-subscription-cross-project-access--pub-sub-subscription-cross-project-access-c81c4d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-pubsub-crossproject-access",
       "kind": "template",

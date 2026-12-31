@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-insecure-etc-hostconfig-permissions--macos-insecure-etc-hostconfig-permissions-07cdc5",
-  "content_hash": "def91becf0b727a402bf94d0e96465658049480396f8a6de57fbb7fc38610ec5",
+  "content_hash": "5cf45457db33452cadc5dbb35f606deed526bd1c287406095ede31496c130b68",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-insecure-etc-hostconfig-permissions--macos-insecure-etc-hostconfig-permissions-07cdc5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:insecure-etc-hostconfig-permissions",
       "kind": "template",

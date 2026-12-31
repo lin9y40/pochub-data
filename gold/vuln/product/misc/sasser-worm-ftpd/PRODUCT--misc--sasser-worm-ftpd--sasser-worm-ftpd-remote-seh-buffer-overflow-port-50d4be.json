@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sasser-worm-ftpd--sasser-worm-ftpd-remote-seh-buffer-overflow-port-50d4be",
-  "content_hash": "81fe782e9e6de6d6dade2bc7d9ff1110908177ed5d6da166b6af1fc6426b125f",
+  "content_hash": "ee4e08df1d3ddacc78108edfd923a9a98a29e77e62db5b544522f84b6a2739b8",
   "ids": {
     "product": [
       "PRODUCT--misc--sasser-worm-ftpd--sasser-worm-ftpd-remote-seh-buffer-overflow-port-50d4be"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:297",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--tack--tack-1-07-local-stack-buffer-overflow-400a49",
-  "content_hash": "d811070a37e624eb4ff036f744524cfff21d4ab02b4b0029164419878d5889ac",
+  "content_hash": "6ef9dbc8af22423f365b6ce48ba17be25c3818f4907a5151164773dac14d84d6",
   "ids": {
     "product": [
       "PRODUCT--misc--tack--tack-1-07-local-stack-buffer-overflow-400a49"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:38685",
       "kind": "edb-entry",

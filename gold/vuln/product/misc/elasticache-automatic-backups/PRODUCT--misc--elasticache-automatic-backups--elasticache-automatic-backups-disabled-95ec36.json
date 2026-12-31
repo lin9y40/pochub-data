@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--elasticache-automatic-backups--elasticache-automatic-backups-disabled-95ec36",
-  "content_hash": "a65c89d9a58b5b112cff5576bf68f859425782d9035932ed89235de9f2db297b",
+  "content_hash": "722e3fe5f7c349694911f714b5ae8e8e0b12841e35e93456de721d1e1a3f0b13",
   "ids": {
     "product": [
       "PRODUCT--misc--elasticache-automatic-backups--elasticache-automatic-backups-disabled-95ec36"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cache-automatic-backups-disabled",
       "kind": "template",

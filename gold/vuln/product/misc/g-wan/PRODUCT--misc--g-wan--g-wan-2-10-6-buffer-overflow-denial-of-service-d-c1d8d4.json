@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--g-wan--g-wan-2-10-6-buffer-overflow-denial-of-service-d-c1d8d4",
-  "content_hash": "d5946208ef3591a0c9c8620c35fac632d0b0c7ae64ef016fb74b30e9b173d991",
+  "content_hash": "213f3ff2092687607b9c4e6c7b230b6471777e4c061b996f1c4f5c26f025bd9c",
   "ids": {
     "product": [
       "PRODUCT--misc--g-wan--g-wan-2-10-6-buffer-overflow-denial-of-service-d-c1d8d4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:36234",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--actiontrail-log-buckets--actiontrail-log-buckets-publicly-exposed-a52d24",
-  "content_hash": "5dce3a3017427e0e6a890006a9e8629f9c31c497bc222eda1ea7149afebd70a2",
+  "content_hash": "543764e243ba0d6f72ae48b0b938224f85fb2def076015b49aaead67eaca95a4",
   "ids": {
     "product": [
       "PRODUCT--misc--actiontrail-log-buckets--actiontrail-log-buckets-publicly-exposed-a52d24"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:public-actiontrail-bucket",
       "kind": "template",

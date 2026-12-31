@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-unrestricted-ssh-access--check-for-unrestricted-ssh-access-ac2f51",
-  "content_hash": "9b01d843efc59f48efbc5140c276d8aaaab50330a80cb4641a0fb1b83266257d",
+  "content_hash": "9a363010375bb60dd7cda4281e580caf46b36ea370e99d7c83a22d3adcb65684",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-unrestricted-ssh-access--check-for-unrestricted-ssh-access-ac2f51"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-unrestricted-ssh-access",
       "kind": "template",

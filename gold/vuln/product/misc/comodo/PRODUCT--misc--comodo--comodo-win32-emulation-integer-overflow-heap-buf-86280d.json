@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--comodo--comodo-win32-emulation-integer-overflow-heap-buf-86280d",
-  "content_hash": "265b5d9b417e0777e419a62e032debdec9048e2022a59ddf2372634cbb8c3f0c",
+  "content_hash": "6bce9c0a9556a375261cb3a03816ec04dc298b397afad471e2620abc42d97c51",
   "ids": {
     "product": [
       "PRODUCT--misc--comodo--comodo-win32-emulation-integer-overflow-heap-buf-86280d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39605",
       "kind": "edb-entry",

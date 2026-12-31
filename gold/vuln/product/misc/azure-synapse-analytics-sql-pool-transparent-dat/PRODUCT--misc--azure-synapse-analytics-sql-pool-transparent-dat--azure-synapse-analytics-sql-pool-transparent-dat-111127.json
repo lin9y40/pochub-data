@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-synapse-analytics-sql-pool-transparent-dat--azure-synapse-analytics-sql-pool-transparent-dat-111127",
-  "content_hash": "bbea91fab7fd9a51351f0f908f78ea688f592fca16eee02b2299fb26841f3611",
+  "content_hash": "98bc17e53e9ffa06ba6627da04509fa11f1a2de1f743013a5d5db3259197901a",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-synapse-analytics-sql-pool-transparent-dat--azure-synapse-analytics-sql-pool-transparent-dat-111127"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-synapse-sqlpool-tde-disabled",
       "kind": "template",

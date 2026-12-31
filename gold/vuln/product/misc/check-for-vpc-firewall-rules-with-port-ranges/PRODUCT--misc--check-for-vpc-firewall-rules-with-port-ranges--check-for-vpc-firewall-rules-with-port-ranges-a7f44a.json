@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-vpc-firewall-rules-with-port-ranges--check-for-vpc-firewall-rules-with-port-ranges-a7f44a",
-  "content_hash": "15cc4b190510898dae427305fa39431e795fff893cdc69406e984f0baada3cb8",
+  "content_hash": "d56e1d848b3acf6433ed0bf55393583916a6ddf314c47a4f00a111c41cee4303",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-vpc-firewall-rules-with-port-ranges--check-for-vpc-firewall-rules-with-port-ranges-a7f44a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vpc-firewall-port-ranges",
       "kind": "template",

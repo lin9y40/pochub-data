@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ec2-unrestricted-cifs-access--ec2-unrestricted-cifs-access-3ffb97",
-  "content_hash": "e52e8ee1942ef1bedcf3065bec8855d384e3256d57ef6caf1486c8e619484771",
+  "content_hash": "d92a8a7778742e80ef8f73bc406a7ff5030855c13ed14447c111aff2b08e3367",
   "ids": {
     "product": [
       "PRODUCT--misc--ec2-unrestricted-cifs-access--ec2-unrestricted-cifs-access-3ffb97"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ec2-unrestricted-cifs",
       "kind": "template",

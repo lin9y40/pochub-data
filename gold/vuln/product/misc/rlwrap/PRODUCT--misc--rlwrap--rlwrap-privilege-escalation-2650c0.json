@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rlwrap--rlwrap-privilege-escalation-2650c0",
-  "content_hash": "ca910e5900abbb0679b2346e12cdf7dc5e35cc2e5b5cd9ff78176e926f29d4ac",
+  "content_hash": "6fb3d36578957b5509ccd671f856dd9acf4c8935d3fc0ff6fa889c53bb78f0cb",
   "ids": {
     "product": [
       "PRODUCT--misc--rlwrap--rlwrap-privilege-escalation-2650c0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-rlwrap",
       "kind": "template",

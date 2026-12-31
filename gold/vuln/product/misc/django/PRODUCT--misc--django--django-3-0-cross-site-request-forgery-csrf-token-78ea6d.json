@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--django--django-3-0-cross-site-request-forgery-csrf-token-78ea6d",
-  "content_hash": "80c348f018896465bd119c6db38c41c2bc30fbc5119463a52afcc08891d5ef10",
+  "content_hash": "959cb3004e6b325e1c01e37eec29fd6119d35d692ab0472fdb30f5ba48d86668",
   "ids": {
     "product": [
       "PRODUCT--misc--django--django-3-0-cross-site-request-forgery-csrf-token-78ea6d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:48303",
       "kind": "edb-entry",

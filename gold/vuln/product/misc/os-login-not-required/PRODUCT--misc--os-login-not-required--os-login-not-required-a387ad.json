@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--os-login-not-required--os-login-not-required-a387ad",
-  "content_hash": "fc6571b97e7330381cfb91daf1a9e7f91ee4e6fdc0cf48a264c270b0e35e1253",
+  "content_hash": "ad180e22cb8dc06b8e2054774073a95560757cfd98e0ad58d592309be28486df",
   "ids": {
     "product": [
       "PRODUCT--misc--os-login-not-required--os-login-not-required-a387ad"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-org-os-login",
       "kind": "template",

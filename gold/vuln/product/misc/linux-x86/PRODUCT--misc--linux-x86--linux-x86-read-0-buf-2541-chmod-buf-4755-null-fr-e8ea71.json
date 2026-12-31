@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-read-0-buf-2541-chmod-buf-4755-null-fr-e8ea71",
-  "content_hash": "ff54fbe0c08f6d004016850a8f22ae2f869c3f0f7085f10e323bc524088f946d",
+  "content_hash": "f87f291b0b3ef699ad0a0a3322e2abc4d39f3fd2cf3bfca60807c369329af7f6",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-read-0-buf-2541-chmod-buf-4755-null-fr-e8ea71"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13406",
       "kind": "edb-entry",

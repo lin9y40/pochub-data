@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-conditional-exit-eax-0-and-edx-0-null-3b10e1",
-  "content_hash": "1252fab5abe34fe8d5e140001e2e74cc728b7af8e427df0fda961aaa6c3f3bac",
+  "content_hash": "b6b50bbc17bcecacae04c672f0fb13614c8489f7a70d89ccb941a38c3f9d288c",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-conditional-exit-eax-0-and-edx-0-null-3b10e1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13396",
       "kind": "edb-entry",

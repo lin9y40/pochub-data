@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel-ubuntu-x86--linux-kernel-2-6-34-ubuntu-10-10-x86-cap-sys-adm-4845b8",
-  "content_hash": "c829290c7e44aa2f463d1cde1afea5fc6977f0b0dce2cf80613f74b752496bbb",
+  "content_hash": "9906d818d8a1988acf03e69ec87d4ef10b5b59fd41c00989ffdafe583c3fa6fe",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel-ubuntu-x86--linux-kernel-2-6-34-ubuntu-10-10-x86-cap-sys-adm-4845b8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:15916",
       "kind": "edb-entry",

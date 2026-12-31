@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-minimum-tls-version-not-set-to-tls--azure-storage-minimum-tls-version-not-set-to-tls-3c2e12",
-  "content_hash": "cee321c1e7ecf0a0b8a2c758f295afafcebe627e3cc3d5aa2db3deb8da7d765a",
+  "content_hash": "b4cddf218c70d868067a890e766ca11f511b68574afd0876c3d898fcd72fe0f0",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-minimum-tls-version-not-set-to-tls--azure-storage-minimum-tls-version-not-set-to-tls-3c2e12"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-min-tls-version",
       "kind": "template",

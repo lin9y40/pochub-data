@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-setuid-0-break-chroot-10x-loop-null-fr-f81e2b",
-  "content_hash": "73fc179b95a6feb0808a1897cddd3294575742dc3f3fb3e29a28dff4d0fe594e",
+  "content_hash": "78f262c872a709eefc8990ff55b85b663fca5abfce4dc4977dd207444ed10e30",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-setuid-0-break-chroot-10x-loop-null-fr-f81e2b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43631",
       "kind": "edb-entry",

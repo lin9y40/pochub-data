@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--zte-zxhn-h168n--zte-zxhn-h168n-3-1-authentication-bypass-local-f-bbe860",
-  "content_hash": "f407ddbaa0a9f56e20aee1ed90a605c39412b1191952a9979685d1c7ff19cec4",
+  "content_hash": "dbb77624fee1a1d22d044eb40155f17c3896aef4faaa61566b56734588c1e480",
   "ids": {
     "product": [
       "PRODUCT--misc--zte-zxhn-h168n--zte-zxhn-h168n-3-1-authentication-bypass-local-f-bbe860"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:52191",
       "kind": "edb-entry",

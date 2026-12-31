@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--access-logging-for-oss-buckets--access-logging-for-oss-buckets-disabled-7597e9",
-  "content_hash": "b08a0ef840bf44105508a3f9ad5473e96d3e4761d0930697db9bc9dbcacea07b",
+  "content_hash": "24d43f069823a2ec66d8a20f7bb33c92baa06f89369d7a290399d62980fcc014",
   "ids": {
     "product": [
       "PRODUCT--misc--access-logging-for-oss-buckets--access-logging-for-oss-buckets-disabled-7597e9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:access-logoss-disabled",
       "kind": "template",

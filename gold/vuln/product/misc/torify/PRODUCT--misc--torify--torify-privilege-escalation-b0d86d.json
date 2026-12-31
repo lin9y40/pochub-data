@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--torify--torify-privilege-escalation-b0d86d",
-  "content_hash": "c66c125303fa259503d2edddb9d412672f4506c647048bf4fbd92c6b07121ae9",
+  "content_hash": "2bad6a8563036d3a6bc261d44417f203f5c27cc010172c3d86c607957c0432e7",
   "ids": {
     "product": [
       "PRODUCT--misc--torify--torify-privilege-escalation-b0d86d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-torify",
       "kind": "template",

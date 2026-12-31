@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--serva32-rc1--serva32-1-2-00-rc1-buffer-overflow-crash-directo-d17500",
-  "content_hash": "70bd9e4825ed6e6ef42c7b766cc530d8f15553c6f4d9e20574a543b0650ca76b",
+  "content_hash": "f0c0582a4ab8d7ce27e1be0cc9f33ca2f4029cad41cd905a915e00d05e53334b",
   "ids": {
     "product": [
       "PRODUCT--misc--serva32-rc1--serva32-1-2-00-rc1-buffer-overflow-crash-directo-d17500"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:17266",
       "kind": "edb-entry",

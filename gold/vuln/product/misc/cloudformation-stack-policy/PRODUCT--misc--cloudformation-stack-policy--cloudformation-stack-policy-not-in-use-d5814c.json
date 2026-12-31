@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudformation-stack-policy--cloudformation-stack-policy-not-in-use-d5814c",
-  "content_hash": "03920a5956be9c08877050dca7025eb7d148fcfebe9d0fbb49e2d300e5519705",
+  "content_hash": "bb6c145cdb6729f5f0966d53208a3965bab2e2c14ef7e0583b0a2667e278f4a1",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudformation-stack-policy--cloudformation-stack-policy-not-in-use-d5814c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:stack-policy-not-inuse",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mod-ntlm-0-x--mod-ntlm-0-x-authorization-heap-buffer-overflow-5c1106",
-  "content_hash": "3d016b9c4d46d0997410a1b4adf99fe7ebad080b07f8c596a0f2449c6dc75549",
+  "content_hash": "d59adb1a1cbe535ef8e4add3b617fec09a4868ff5dbe9fcf9f9bf624b21c4801",
   "ids": {
     "product": [
       "PRODUCT--misc--mod-ntlm-0-x--mod-ntlm-0-x-authorization-heap-buffer-overflow-5c1106"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:22512",
       "kind": "edb-entry",

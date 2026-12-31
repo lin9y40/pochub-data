@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-explorer-out-of-bounds-read-crash--microsoft-windows-explorer-out-of-bounds-read-cr-e51838",
-  "content_hash": "f2e983c1530dbf8f47ac1d33300cf6858fd76f93450ca5376f101f40851b1662",
+  "content_hash": "8ab1d51cadbcc12106946ea0ef4c5f7273d9c33138f614643eb6719d662c4adc",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-explorer-out-of-bounds-read-crash--microsoft-windows-explorer-out-of-bounds-read-cr-e51838"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45320",
       "kind": "edb-entry",

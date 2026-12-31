@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--logging-disabled-on-http-s-load-balancers--logging-disabled-on-http-s-load-balancers-a58350",
-  "content_hash": "85fb390b954e7c0b20b5955d806761ec1fbcda104857daa010f5b16baa7dff8d",
+  "content_hash": "5d1d31d8050cc6067520d399c77bdc638a04d31cccb536d69721fe60ebb358b3",
   "ids": {
     "product": [
       "PRODUCT--misc--logging-disabled-on-http-s-load-balancers--logging-disabled-on-http-s-load-balancers-a58350"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-https-lb-logging-disabled",
       "kind": "template",

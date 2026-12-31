@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--enable-cloud-dns-logging-for-vpc-networks--enable-cloud-dns-logging-for-vpc-networks-1c4970",
-  "content_hash": "98c1685012dff2fadab8d0edb9b44be679ac8275e8b393b696d96eb80236c3d4",
+  "content_hash": "029b9d3720a634152cf5091d3210254aafc8f10e4df9616d1cd4ba80d6fceb62",
   "ids": {
     "product": [
       "PRODUCT--misc--enable-cloud-dns-logging-for-vpc-networks--enable-cloud-dns-logging-for-vpc-networks-1c4970"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-dns-logging-not-enabled",
       "kind": "template",

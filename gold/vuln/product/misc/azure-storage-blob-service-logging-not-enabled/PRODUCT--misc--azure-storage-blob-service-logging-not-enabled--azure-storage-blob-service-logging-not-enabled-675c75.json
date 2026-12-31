@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-blob-service-logging-not-enabled--azure-storage-blob-service-logging-not-enabled-675c75",
-  "content_hash": "372633da83f335ae147f03e7746c8099dd647cb05f2ca3d131be4c5667938ca7",
+  "content_hash": "5d9aee368acc7b30fc8e9feddbc61b1bb9d0b19db85b4bf3101f2c5184cffada",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-blob-service-logging-not-enabled--azure-storage-blob-service-logging-not-enabled-675c75"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-blob-service-logging-disabled",
       "kind": "template",

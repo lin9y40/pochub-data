@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vm-create-update-alert-not-configured--azure-vm-create-update-alert-not-configured-12e0ef",
-  "content_hash": "ab9711a057dbeb726746a219af48052023f8105342542e94a13074d57614c6b3",
+  "content_hash": "9b37b6848db4675695ba7cc4e6c4f0865b8c2f5f4ad7b868e41e85488efc89e7",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vm-create-update-alert-not-configured--azure-vm-create-update-alert-not-configured-12e0ef"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-create-update-unalerted",
       "kind": "template",

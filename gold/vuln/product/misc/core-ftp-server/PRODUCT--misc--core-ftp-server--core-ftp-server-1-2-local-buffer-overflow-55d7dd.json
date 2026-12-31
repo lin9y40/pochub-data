@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--core-ftp-server--core-ftp-server-1-2-local-buffer-overflow-55d7dd",
-  "content_hash": "7c82b74e86e7322f5a5de590a06b4f3b486e83275226e58cbf9e6f6ccc5a2714",
+  "content_hash": "dd8b3baa97bb4a9b18614f697fad55590f7798877bd322debd0b29c5da5550d5",
   "ids": {
     "product": [
       "PRODUCT--misc--core-ftp-server--core-ftp-server-1-2-local-buffer-overflow-55d7dd"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39480",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--mysql-com-create-db-authenticated-format-string--oracle-mysql-5-0-45-com-create-db-authenticated-729ed7",
-  "content_hash": "576e3a6a0c943d4cf932b3345ae746838796d6f0fba883d409c23f517980f050",
+  "content_hash": "67fedaa6501c4aef96d2b84406a459987840782face907bd78857558a3781359",
   "ids": {
     "product": [
       "PRODUCT--oracle--mysql-com-create-db-authenticated-format-string--oracle-mysql-5-0-45-com-create-db-authenticated-729ed7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:9085",
       "kind": "edb-entry",

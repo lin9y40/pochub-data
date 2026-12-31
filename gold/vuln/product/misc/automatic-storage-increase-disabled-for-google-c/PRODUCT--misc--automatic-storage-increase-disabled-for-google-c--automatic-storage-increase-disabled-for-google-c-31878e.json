@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--automatic-storage-increase-disabled-for-google-c--automatic-storage-increase-disabled-for-google-c-31878e",
-  "content_hash": "58aabbaaccd9ea2e4681b4da3453b040fea45708674d25538d41727f08c98c7a",
+  "content_hash": "e4dce3f667e830ecc38bde9c62d07cecef581e44564ea3c49fb26d1a40eef6e1",
   "ids": {
     "product": [
       "PRODUCT--misc--automatic-storage-increase-disabled-for-google-c--automatic-storage-increase-disabled-for-google-c-31878e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-auto-storage-disabled",
       "kind": "template",

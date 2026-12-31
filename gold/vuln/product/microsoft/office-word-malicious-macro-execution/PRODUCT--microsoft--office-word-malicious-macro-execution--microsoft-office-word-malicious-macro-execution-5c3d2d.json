@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--office-word-malicious-macro-execution--microsoft-office-word-malicious-macro-execution-5c3d2d",
-  "content_hash": "d120c3dd2c222df027eb708ea5408e7e19e75da3618e9611bd9106631c93dc70",
+  "content_hash": "f71b29c83657d9948ba25e8c4c641d787e06dac52c3491838b18e81858019740",
   "ids": {
     "product": [
       "PRODUCT--microsoft--office-word-malicious-macro-execution--microsoft-office-word-malicious-macro-execution-5c3d2d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/multi/fileformat/office_word_macro",
       "kind": "module",

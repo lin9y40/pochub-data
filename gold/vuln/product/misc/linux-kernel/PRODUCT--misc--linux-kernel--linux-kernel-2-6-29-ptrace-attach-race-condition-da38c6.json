@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel--linux-kernel-2-6-29-ptrace-attach-race-condition-da38c6",
-  "content_hash": "e17ea4b7c81617d6e4ff57637d4e9df0e18621c23964b992f4dc1dd25cabcf86",
+  "content_hash": "1f8df97de8040cd6995fdfed1b95743103aa64ef36bd759b7db59b3a92ed8da9",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel--linux-kernel-2-6-29-ptrace-attach-race-condition-da38c6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:8678",
       "kind": "edb-entry",

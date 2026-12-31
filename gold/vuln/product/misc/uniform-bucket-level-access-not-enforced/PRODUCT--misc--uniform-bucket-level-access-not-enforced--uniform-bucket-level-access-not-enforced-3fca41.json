@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--uniform-bucket-level-access-not-enforced--uniform-bucket-level-access-not-enforced-3fca41",
-  "content_hash": "d194bfcbda8208518d924e0393db58c74216e99242b814290590b02bd3e13ba9",
+  "content_hash": "a739a4b196e52a16f8ea9723b076305ec74c9dab5e20b6c6f3471e0802189d21",
   "ids": {
     "product": [
       "PRODUCT--misc--uniform-bucket-level-access-not-enforced--uniform-bucket-level-access-not-enforced-3fca41"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-org-uniform-bucket-access",
       "kind": "template",

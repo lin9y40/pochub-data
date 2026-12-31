@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--multi-threaded-http-server--multi-threaded-http-server-1-1-directory-travers-ddfc69",
-  "content_hash": "ed4da23a5b0e3c626f0a8ad75d22f5618aae4b4744e3dff68112e1ad1d25a2c3",
+  "content_hash": "9c03009af5d0c1a61a4642cdf7e1ca9eab9f7adf844f43e016db2086a8696d03",
   "ids": {
     "product": [
       "PRODUCT--misc--multi-threaded-http-server--multi-threaded-http-server-1-1-directory-travers-ddfc69"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:12304",
       "kind": "edb-entry",

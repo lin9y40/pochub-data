@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--windows-x86--windows-x86-winexec-cmd-exe-0-dynamic-peb-shellc-4cc3c6",
-  "content_hash": "2e806424ac8457fbfc9195a160918a9213660c61b0c99e1d15cb881877f2a1cd",
+  "content_hash": "9a9cd5fa602b2013c1de21b17ea354e001954bde1e614953f75314f3f34cb378",
   "ids": {
     "product": [
       "PRODUCT--misc--windows-x86--windows-x86-winexec-cmd-exe-0-dynamic-peb-shellc-4cc3c6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39900",
       "kind": "edb-entry",

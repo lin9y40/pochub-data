@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mersenne-prime95-build-9--mersenne-prime95-30-7-build-9-remote-code-execut-6af60b",
-  "content_hash": "ef06b0f6e18f32329e2194d206699e5cae334d2c574fd49b8e3bb0578582c5a3",
+  "content_hash": "ecca8b8e94f3f706deb0589def7dd8c311a2ec857b16aa6f080ef849b24fee29",
   "ids": {
     "product": [
       "PRODUCT--misc--mersenne-prime95-build-9--mersenne-prime95-30-7-build-9-remote-code-execut-6af60b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:50905",
       "kind": "edb-entry",

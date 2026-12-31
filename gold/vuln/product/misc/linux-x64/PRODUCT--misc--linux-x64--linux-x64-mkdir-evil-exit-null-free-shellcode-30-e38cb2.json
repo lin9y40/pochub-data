@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x64--linux-x64-mkdir-evil-exit-null-free-shellcode-30-e38cb2",
-  "content_hash": "1694b528381f9659d9ab669578f9f895d51e593635a400569a74d7b760b5b537",
+  "content_hash": "72466dbbe7d8ea5e3fdcbde2e1f05d96e0e20bbfc53744b2f08722de8b500122",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x64--linux-x64-mkdir-evil-exit-null-free-shellcode-30-e38cb2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:42791",
       "kind": "edb-entry",

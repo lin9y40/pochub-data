@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--iam-users-with-administrative-roles--iam-users-with-administrative-roles-cdb524",
-  "content_hash": "b91bed2f8b7b5a60ec977c1073f84a434e8eaf19942168dc7d10ac25f4ce1bef",
+  "content_hash": "1e0351540f595a2777a9196288149e6a173ed27d4ef32bdb100961977978d968",
   "ids": {
     "product": [
       "PRODUCT--misc--iam-users-with-administrative-roles--iam-users-with-administrative-roles-cdb524"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-iam-admin-roles",
       "kind": "template",

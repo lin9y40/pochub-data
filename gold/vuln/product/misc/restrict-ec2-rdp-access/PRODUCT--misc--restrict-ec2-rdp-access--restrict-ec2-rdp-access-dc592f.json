@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--restrict-ec2-rdp-access--restrict-ec2-rdp-access-dc592f",
-  "content_hash": "14dc300bba6979340e4869059900b8f10b969b6ac2f485b5663b045d6fe83ae1",
+  "content_hash": "d9e67d0da91f35f134eacc59806b23486f00a10df2045857222c380162003617",
   "ids": {
     "product": [
       "PRODUCT--misc--restrict-ec2-rdp-access--restrict-ec2-rdp-access-dc592f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ec2-unrestricted-rdp",
       "kind": "template",

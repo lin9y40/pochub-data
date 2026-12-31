@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mfa-not-enabled-on-aws-root-account--mfa-not-enabled-on-aws-root-account-100d3b",
-  "content_hash": "a7f8a9f2fc1c9051106d66934e8e1dee44f0c4ece1f4897611058714933ae4d5",
+  "content_hash": "57c0007d39bee8a8e048e718e09d27ac8d6457761588ff26fa4447529d0621ff",
   "ids": {
     "product": [
       "PRODUCT--misc--mfa-not-enabled-on-aws-root-account--mfa-not-enabled-on-aws-root-account-100d3b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:iam-root-mfa",
       "kind": "template",

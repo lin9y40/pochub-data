@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-redis-cache-tls-version-not-latest--azure-redis-cache-tls-version-not-latest-27a6ca",
-  "content_hash": "722c174d62d10abd555d932dd497f91f96cdec24515bd02a5a98878fa6849950",
+  "content_hash": "91a6f4a9e12544eeb41feeca26fb9f42d565016c0546b249ec3a13970ca317d6",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-redis-cache-tls-version-not-latest--azure-redis-cache-tls-version-not-latest-27a6ca"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-redis-tls-version-outdated",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--detect-kube-apiserver-token-auth-file-usage--detect-kube-apiserver-token-auth-file-usage-002771",
-  "content_hash": "3dc8045e03f0c73153f3d3c6a8778d043feccfdc775a762e98d146cb4245ec08",
+  "content_hash": "6cef0fa58208322025cd5d5e50074afc6630a0952420be4040801ea8fee8ddee",
   "ids": {
     "product": [
       "PRODUCT--misc--detect-kube-apiserver-token-auth-file-usage--detect-kube-apiserver-token-auth-file-usage-002771"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-apiserver-token-auth-file",
       "kind": "template",

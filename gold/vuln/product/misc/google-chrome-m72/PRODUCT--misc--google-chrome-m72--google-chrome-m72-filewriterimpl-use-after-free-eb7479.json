@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--google-chrome-m72--google-chrome-m72-filewriterimpl-use-after-free-eb7479",
-  "content_hash": "a32b5792ed2d2072f5e44e1263a0b733a30a4c1579544d5d9fd41139c811a6ba",
+  "content_hash": "eb0b301802557644e2ce4dc79a444756f89c2aeeebdac01f2fd36fc51599381d",
   "ids": {
     "product": [
       "PRODUCT--misc--google-chrome-m72--google-chrome-m72-filewriterimpl-use-after-free-eb7479"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46475",
       "kind": "edb-entry",

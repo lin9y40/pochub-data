@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ash--ash-privilege-escalation-c38393",
-  "content_hash": "e9c745be969454e45415bb66cf22b2b2fdb12ea43e6818fbe1e9cb3eecdc7bf5",
+  "content_hash": "ecb3f16dae11b2bcfb51b709c2e3eed8ac028ab16a6089292a37809777be2a5d",
   "ids": {
     "product": [
       "PRODUCT--misc--ash--ash-privilege-escalation-c38393"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-ash",
       "kind": "template",

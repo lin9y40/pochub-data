@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-legacy-networks--check-for-legacy-networks-e64f1e",
-  "content_hash": "4847b58a6e87683f9138bd7f12cd1fa71d7a7bbcacefa6f529bf7acf1ecd5e5d",
+  "content_hash": "c55bdffc9b016d575ed023b1140f1af5f5ab58d966f852e5e854bae41cd5694c",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-legacy-networks--check-for-legacy-networks-e64f1e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-check-legacy-networks",
       "kind": "template",

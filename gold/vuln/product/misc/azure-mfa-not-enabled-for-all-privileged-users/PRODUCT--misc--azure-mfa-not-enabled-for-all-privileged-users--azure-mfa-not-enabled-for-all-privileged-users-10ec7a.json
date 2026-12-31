@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-mfa-not-enabled-for-all-privileged-users--azure-mfa-not-enabled-for-all-privileged-users-10ec7a",
-  "content_hash": "f61d78e354fd9ba8f27fcc09a28a3efab4c89cb49aeee5b2c78bac7c3b4ad305",
+  "content_hash": "29cf56b67758c45b758c287763b34b8d5c76f0f0fc2c00d266578d545f136a6a",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-mfa-not-enabled-for-all-privileged-users--azure-mfa-not-enabled-for-all-privileged-users-10ec7a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-mfa-not-enabled-privileged-users",
       "kind": "template",

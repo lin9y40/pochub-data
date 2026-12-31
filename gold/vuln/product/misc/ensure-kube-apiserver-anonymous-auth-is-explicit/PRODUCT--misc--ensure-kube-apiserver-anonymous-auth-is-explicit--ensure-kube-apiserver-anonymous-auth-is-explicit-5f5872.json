@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-kube-apiserver-anonymous-auth-is-explicit--ensure-kube-apiserver-anonymous-auth-is-explicit-5f5872",
-  "content_hash": "182017d49ae9fc83dc6c7f2c366c01b258324c67ac5675208b90579e5f46f43a",
+  "content_hash": "da8425fb2d04bde6f01da4522d86158441db25c17fa5ad7b018bf2ba52bf5f95",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-kube-apiserver-anonymous-auth-is-explicit--ensure-kube-apiserver-anonymous-auth-is-explicit-5f5872"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-apiserver-anonymous-access",
       "kind": "template",

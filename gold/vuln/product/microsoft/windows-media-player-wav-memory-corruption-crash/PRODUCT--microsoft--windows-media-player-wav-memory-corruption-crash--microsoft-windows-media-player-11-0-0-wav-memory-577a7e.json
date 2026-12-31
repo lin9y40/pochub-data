@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-media-player-wav-memory-corruption-crash--microsoft-windows-media-player-11-0-0-wav-memory-577a7e",
-  "content_hash": "39ef7fadab69c38418a27a2a5debbe46e4ddeebef034dc1c351657f866b49ded",
+  "content_hash": "a79a5842fab79c1275f92582309c71c99d1fcd7008d569539b4fb31c53809b0d",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-media-player-wav-memory-corruption-crash--microsoft-windows-media-player-11-0-0-wav-memory-577a7e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:25408",
       "kind": "edb-entry",

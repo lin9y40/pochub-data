@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--timeout--timeout-privilege-escalation-fd35ab",
-  "content_hash": "63eddb9a92f02206bd5ab3b0105260cdf8c849e92daa1147f48055f6d85cb4d9",
+  "content_hash": "0c8eb3d14a8396d0fd01d41eff6c1c7039242cb9ad684f2c58858db7bce982b2",
   "ids": {
     "product": [
       "PRODUCT--misc--timeout--timeout-privilege-escalation-fd35ab"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-timeout",
       "kind": "template",

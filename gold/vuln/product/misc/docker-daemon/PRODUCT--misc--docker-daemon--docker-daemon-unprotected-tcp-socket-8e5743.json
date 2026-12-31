@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--docker-daemon--docker-daemon-unprotected-tcp-socket-8e5743",
-  "content_hash": "fa182cac444b8240b7dd9c180828486d3f6b3bde6741a6bc3d4f8e41c67d103d",
+  "content_hash": "c75bc1aa9cd0f630856a2b681fdbda0e47db84c6839b8ba9f32c23da6be2b203",
   "ids": {
     "product": [
       "PRODUCT--misc--docker-daemon--docker-daemon-unprotected-tcp-socket-8e5743"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:42356",
       "kind": "edb-entry",

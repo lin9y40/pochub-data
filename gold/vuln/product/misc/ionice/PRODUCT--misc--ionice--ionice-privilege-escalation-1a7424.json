@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ionice--ionice-privilege-escalation-1a7424",
-  "content_hash": "dcdb81efefa45f86afec918d704fb80501551abe3f620c7fad2ccb0c54de43f0",
+  "content_hash": "685aae47c883ef7bb8ab52a276bf6033807d967d5faf8246819764019d3e5c0b",
   "ids": {
     "product": [
       "PRODUCT--misc--ionice--ionice-privilege-escalation-1a7424"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-ionice",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cpulimit--cpulimit-privilege-escalation-99d68c",
-  "content_hash": "2ed9bb14d17fa2f1fccd4feecf26935a78d58ac9608291b65ddac4873bd12965",
+  "content_hash": "f309d9a1064b5f2f36ed7f07f62d28dc5cf04b98258d20b31dc02ff3726a1198",
   "ids": {
     "product": [
       "PRODUCT--misc--cpulimit--cpulimit-privilege-escalation-99d68c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-cpulimit",
       "kind": "template",

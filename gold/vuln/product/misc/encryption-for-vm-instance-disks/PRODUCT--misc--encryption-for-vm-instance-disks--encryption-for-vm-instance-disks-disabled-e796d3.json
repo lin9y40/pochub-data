@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--encryption-for-vm-instance-disks--encryption-for-vm-instance-disks-disabled-e796d3",
-  "content_hash": "9a8566779f2c54baa2ada78293b8e395fd3e7104a300a08ba89f2bbd2431383a",
+  "content_hash": "8130409fb4d7459f83a5ed26000580130d64ab10ca076c483698f657e97a0856",
   "ids": {
     "product": [
       "PRODUCT--misc--encryption-for-vm-instance-disks--encryption-for-vm-instance-disks-disabled-e796d3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:unattached-vminstance-encryption-disabled",
       "kind": "template",

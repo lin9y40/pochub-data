@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--configure-retention-policies-with-bucket-lock-fo--configure-retention-policies-with-bucket-lock-fo-55b52c",
-  "content_hash": "9dd56ca23162121770875426c0cd9c9052f206e428653f989429ab0b14bfb9ec",
+  "content_hash": "0603b4b1ec4fa6197f344959228ea01cf0b357e7d8aa655bbf8492eaeec2fc96",
   "ids": {
     "product": [
       "PRODUCT--misc--configure-retention-policies-with-bucket-lock-fo--configure-retention-policies-with-bucket-lock-fo-55b52c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-bucket-lock-not-configured",
       "kind": "template",

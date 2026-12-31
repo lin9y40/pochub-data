@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--user-home-directory-and-shell-environment-file-o--user-home-directory-and-shell-environment-file-o-ff92f8",
-  "content_hash": "d061517ac7e36a26b807cbe14b7fdaf036bcefb50d729f528c97f455e34a5354",
+  "content_hash": "9e29f1ef136d81fd55f1fe7790a6ccb7964936b91aadf9833d26d33e6101b94c",
   "ids": {
     "product": [
       "PRODUCT--misc--user-home-directory-and-shell-environment-file-o--user-home-directory-and-shell-environment-file-o-ff92f8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:home-env-permission",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--nat-gateway-subnets-not-restricted-to-specific-v--nat-gateway-subnets-not-restricted-to-specific-v-eb8560",
-  "content_hash": "96d01fa13f64500b8a9cb749f2b36a6e4a96cbb893e3f473db37457c04f2061c",
+  "content_hash": "a22471552868c5be2f653d6d6c820dbaaaddae03b46f28293a9e0b8a2adb3334",
   "ids": {
     "product": [
       "PRODUCT--misc--nat-gateway-subnets-not-restricted-to-specific-v--nat-gateway-subnets-not-restricted-to-specific-v-eb8560"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-nat-subnet-unrestricted",
       "kind": "template",

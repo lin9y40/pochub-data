@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-disable-network-card-sbin-ifconfig-eth-4f7161",
-  "content_hash": "b681c45ded5e487ca047c1af03a6e02f3849bab118abdbbbfcf625f2d56112a0",
+  "content_hash": "f6bf7404533a6a94b86d3d2430538672114dfbbbd0b29eda5ac8b4524d1f9111",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-disable-network-card-sbin-ifconfig-eth-4f7161"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13310",
       "kind": "edb-entry",

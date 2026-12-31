@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-clusters-without-critical-notifications-enab--gke-clusters-without-critical-notifications-enab-e31aa7",
-  "content_hash": "97e04ee0691044369fdfaeade7c8a776a9dcf90a562597c2f47bf561f85842c3",
+  "content_hash": "6e74b4b2428015707e78b4b1c865358ae94647a7feff3ca79650ddcb1cf2979c",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-clusters-without-critical-notifications-enab--gke-clusters-without-critical-notifications-enab-e31aa7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-notifications-disabled",
       "kind": "template",

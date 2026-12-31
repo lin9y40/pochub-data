@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-sql-database-create-update-alert-not-confi--azure-sql-database-create-update-alert-not-confi-e522e5",
-  "content_hash": "8ed3637df559723cd5fcf7013f11eeaf4464a8ac941c0ffc51d162f1c2652594",
+  "content_hash": "bd7ab92c593a759faf0f66bdfbc9345eea1f7010a46f6081e2de4993ff82d698",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-sql-database-create-update-alert-not-confi--azure-sql-database-create-update-alert-not-confi-e522e5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-sql-db-update-unalerted",
       "kind": "template",

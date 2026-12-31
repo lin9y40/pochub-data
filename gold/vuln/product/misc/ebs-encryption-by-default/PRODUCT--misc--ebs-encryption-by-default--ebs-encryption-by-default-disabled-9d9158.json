@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ebs-encryption-by-default--ebs-encryption-by-default-disabled-9d9158",
-  "content_hash": "d3dcb44198193bdb9e5ebf37ceba91ab4934a5b2cc88300f28c77ec1fbdfd28d",
+  "content_hash": "7da6f07f88fb9da46d8490e61872891992047b6676b91ce5683b8d8cd4199795",
   "ids": {
     "product": [
       "PRODUCT--misc--ebs-encryption-by-default--ebs-encryption-by-default-disabled-9d9158"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ebs-default-encryption-disabled",
       "kind": "template",

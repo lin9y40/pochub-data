@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--winrm-vbs--microsoft-winrm-vbs-remote-code-execution-rce-me-59cf47",
-  "content_hash": "02668b10c24cf8d12e4533916a2b266849ecceade519f18dc7b565d27c0c3173",
+  "content_hash": "8ce67b3c29d8bdae391dbebf653e292f17a054ab9f648e6832881e69bfbcc11c",
   "ids": {
     "product": [
       "PRODUCT--microsoft--winrm-vbs--microsoft-winrm-vbs-remote-code-execution-rce-me-59cf47"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:22526",
       "kind": "edb-entry",

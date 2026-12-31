@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel--linux-kernel-2-4-2-6-sigqueue-blocking-denial-of-4ec1be",
-  "content_hash": "461e2b24f87239137fa7f806110560dd9dfe016a01c00b8868feb23bbe8061dc",
+  "content_hash": "26ed9e5a74b8abf5004f4cb23877e513c506650a0d56d6a4bd0d3338ad4b5675",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel--linux-kernel-2-4-2-6-sigqueue-blocking-denial-of-4ec1be"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23946",
       "kind": "edb-entry",

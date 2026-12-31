@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--use-vpc-service-controls-for-cloud-storage-bucke--use-vpc-service-controls-for-cloud-storage-bucke-81f5b5",
-  "content_hash": "4ce2a8b60503dc3e919fa0f301afb42e670a6847fd9419a98935093878e5c439",
+  "content_hash": "cdbb2d06fa17a9d4278695345ad7b0e3d7044a70633fca25e1f4d8b7b216da75",
   "ids": {
     "product": [
       "PRODUCT--misc--use-vpc-service-controls-for-cloud-storage-bucke--use-vpc-service-controls-for-cloud-storage-bucke-81f5b5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -58,7 +58,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vpc-service-controls-not-configured",
       "kind": "template",

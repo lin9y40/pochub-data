@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--google-cloud-apis-and-services-not-restricted--google-cloud-apis-and-services-not-restricted-ce3dd4",
-  "content_hash": "eab3a10015eae45aa93ccdc173c3bb942b970e8c246ce883af123bbace71121e",
+  "content_hash": "5d0a2f56846a2e0336fef72ee25b92153874daab3dfe26b8eee74b6c4b2a1cc5",
   "ids": {
     "product": [
       "PRODUCT--misc--google-cloud-apis-and-services-not-restricted--google-cloud-apis-and-services-not-restricted-ce3dd4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-org-allowed-apis",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-remote-login-warning-banner-is-configured--ensure-remote-login-warning-banner-is-configured-d651aa",
-  "content_hash": "02d35657e5c332f86f1f893ce293ea64d4e00d9870700e75a4fde6c11a018fc0",
+  "content_hash": "ee6b7b018b5affa72053bd2c050f70c625fdf6cdea629cb45aede5ec552e2b34",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-remote-login-warning-banner-is-configured--ensure-remote-login-warning-banner-is-configured-d651aa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:remote-login-warning-banner-configured-check",
       "kind": "template",

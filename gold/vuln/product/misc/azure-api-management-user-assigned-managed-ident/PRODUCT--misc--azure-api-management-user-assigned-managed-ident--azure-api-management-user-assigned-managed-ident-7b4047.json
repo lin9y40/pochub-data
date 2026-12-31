@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-api-management-user-assigned-managed-ident--azure-api-management-user-assigned-managed-ident-7b4047",
-  "content_hash": "dcec63e7f77472821b9bb54b97d08e6686a5ba9a2ed949ce0d4ec44413b0709e",
+  "content_hash": "5bf3ba17b2ef8664a253567e097c54b2aaa4939da7a180e0be9881275a7eb38e",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-api-management-user-assigned-managed-ident--azure-api-management-user-assigned-managed-ident-7b4047"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-apim-user-assigned-id-not-used",
       "kind": "template",

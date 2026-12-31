@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-node-pools-without-secure-boot-enabled--gke-node-pools-without-secure-boot-enabled-0c6d67",
-  "content_hash": "313078dcbd463ad7c1f093f9196dd967618fb5f108dc6519d928cc016a364cfc",
+  "content_hash": "d0af3a747e5e04d2c587ae416c4db33d42250237f29df027a3c10aed02e4a9ab",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-node-pools-without-secure-boot-enabled--gke-node-pools-without-secure-boot-enabled-0c6d67"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-secure-boot-disabled",
       "kind": "template",

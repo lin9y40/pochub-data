@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ephone-disk-ios--ephone-disk-1-0-2-ios-local-file-inclusion-lfi-c-3f02bd",
-  "content_hash": "d7323e494f3754f26e3c04da4ab1270acb8aa2ad0af32b0af3a07e8f9c370d44",
+  "content_hash": "709ce83ac0ef3458ea34e4aaf5aeb02dc0924b4d36f95dd054a8d8fcf3fecf89",
   "ids": {
     "product": [
       "PRODUCT--misc--ephone-disk-ios--ephone-disk-1-0-2-ios-local-file-inclusion-lfi-c-3f02bd"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:32560",
       "kind": "edb-entry",

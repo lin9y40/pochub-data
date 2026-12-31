@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-kernel-ntqueryvirtualmemory-memorymapped--microsoft-windows-kernel-ntqueryvirtualmemory-me-a8340d",
-  "content_hash": "7a05d248c2805291f384fc663d368dde48f95806bb586ef23851d32a68e3cfb3",
+  "content_hash": "22a8b3633101db53e969e800099c1f06e5205d3f2d9e701a12688229f2cc22e0",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-kernel-ntqueryvirtualmemory-memorymapped--microsoft-windows-kernel-ntqueryvirtualmemory-me-a8340d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43380",
       "kind": "edb-entry",

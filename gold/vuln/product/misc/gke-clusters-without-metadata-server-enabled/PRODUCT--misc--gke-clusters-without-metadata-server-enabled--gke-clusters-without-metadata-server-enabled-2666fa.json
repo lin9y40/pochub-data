@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-clusters-without-metadata-server-enabled--gke-clusters-without-metadata-server-enabled-2666fa",
-  "content_hash": "8eb8a817a75315974ffa65dd0cd1e68bd493f625f0ec3abdef0f88933e06f5ce",
+  "content_hash": "0612fb4d79459c6bd7f1ded298752240a5d7446ac4bb224029361dd219f8e9ac",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-clusters-without-metadata-server-enabled--gke-clusters-without-metadata-server-enabled-2666fa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-metadata-server-disabled",
       "kind": "template",

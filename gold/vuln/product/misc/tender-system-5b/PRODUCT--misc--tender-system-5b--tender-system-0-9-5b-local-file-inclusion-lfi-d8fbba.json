@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--tender-system-5b--tender-system-0-9-5b-local-file-inclusion-lfi-d8fbba",
-  "content_hash": "29d0dc5f1b419f5d2b2ad169e9bd7318f08b76bde3157c3b7404037e5b3fbea4",
+  "content_hash": "3fd80fa6588c7c63248e2c80f4126f8f1a9e9aa522d61b98ceb5872b36bef0dd",
   "ids": {
     "product": [
       "PRODUCT--misc--tender-system-5b--tender-system-0-9-5b-local-file-inclusion-lfi-d8fbba"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:10445",
       "kind": "edb-entry",

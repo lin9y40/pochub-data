@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freeftpd--freeftpd-1-0-10-pass-remote-seh-buffer-overflow-0fb5dc",
-  "content_hash": "1b9678eb7334dd0e5bb71ab1ecb77744cc5922036d51bbd38ee3a88737c08d73",
+  "content_hash": "215b8c30d08a0af4833ca86d09d17c976465265febca96db14189ac9532685c8",
   "ids": {
     "product": [
       "PRODUCT--misc--freeftpd--freeftpd-1-0-10-pass-remote-seh-buffer-overflow-0fb5dc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:28170",
       "kind": "edb-entry",

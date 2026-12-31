@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-clusters-without-vpc-native-traffic-routing--gke-clusters-without-vpc-native-traffic-routing-4be894",
-  "content_hash": "4be0f82e5e3ca4b4921e7e3c7389f2cd0d8098d9e1278749ede1de907fa5139d",
+  "content_hash": "c260c9222c35f648e9561c5a97b3c7180fddbfe03cbc5d87a096d49ab403ab01",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-clusters-without-vpc-native-traffic-routing--gke-clusters-without-vpc-native-traffic-routing-4be894"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-vpc-native-disabled",
       "kind": "template",

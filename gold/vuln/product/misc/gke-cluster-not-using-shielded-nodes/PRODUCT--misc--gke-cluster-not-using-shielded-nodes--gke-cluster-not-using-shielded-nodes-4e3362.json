@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-cluster-not-using-shielded-nodes--gke-cluster-not-using-shielded-nodes-4e3362",
-  "content_hash": "ae806e678217825d1727156e66dd78ed60934b6b7a429afe86c730d82f24a932",
+  "content_hash": "3d6e5bbe28d4fbace685c314bbafdfae548ee8a1b25ab0804f9ab5078e2e56ea",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-cluster-not-using-shielded-nodes--gke-cluster-not-using-shielded-nodes-4e3362"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-shielded-nodes-disabled",
       "kind": "template",

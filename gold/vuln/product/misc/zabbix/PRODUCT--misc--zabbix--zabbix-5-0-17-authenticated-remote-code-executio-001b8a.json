@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--zabbix--zabbix-5-0-17-authenticated-remote-code-executio-001b8a",
-  "content_hash": "31dc8fba9d46d58baf4d47d1ea962698c148ded7ec7529771ac9b60a1805eb25",
+  "content_hash": "6b6eba033a335ce2f7abf991f24b94a4090e9a26a9b048f51fff19e589b607bc",
   "ids": {
     "product": [
       "PRODUCT--misc--zabbix--zabbix-5-0-17-authenticated-remote-code-executio-001b8a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:50816",
       "kind": "edb-entry",

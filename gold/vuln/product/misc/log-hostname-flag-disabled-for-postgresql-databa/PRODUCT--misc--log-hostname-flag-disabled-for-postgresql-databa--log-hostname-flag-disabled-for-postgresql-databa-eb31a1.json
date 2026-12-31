@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--log-hostname-flag-disabled-for-postgresql-databa--log-hostname-flag-disabled-for-postgresql-databa-eb31a1",
-  "content_hash": "ffaf4ece2886d94167d82ad3fcc8087e1507e18779e418da27c7bb97e76cc16f",
+  "content_hash": "06265325bd78e1ac02ff0d58ae921fb47fd127ed5bdf11fea84b7492938d4cf6",
   "ids": {
     "product": [
       "PRODUCT--misc--log-hostname-flag-disabled-for-postgresql-databa--log-hostname-flag-disabled-for-postgresql-databa-eb31a1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-postgresql-log-hostname-disabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--solaris-x86--solaris-x86-setuid-0-bin-cat-etc-shadow-null-fre-fb34f6",
-  "content_hash": "7af1403a78ffeabf8ccb7a6ad451448792bccd80b73e170b9c58fc3db02bf291",
+  "content_hash": "330bfc64925256f1cb4772029b0a6bdfe842cb49cba1ee7437098a5911ad1e61",
   "ids": {
     "product": [
       "PRODUCT--misc--solaris-x86--solaris-x86-setuid-0-bin-cat-etc-shadow-null-fre-fb34f6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43624",
       "kind": "edb-entry",

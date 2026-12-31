@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-secure-transfer-not-enabled--azure-storage-secure-transfer-not-enabled-f58dda",
-  "content_hash": "d734dfac4e2f3165f078d0fc40190fa672c96cd5dd3e43c43265ad3216fbdf6c",
+  "content_hash": "d0e1af2e947e0c41a05ef72f3da5d07ec39cb4c6a2355e47862608ba2965d7f4",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-secure-transfer-not-enabled--azure-storage-secure-transfer-not-enabled-f58dda"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-secure-transfer",
       "kind": "template",

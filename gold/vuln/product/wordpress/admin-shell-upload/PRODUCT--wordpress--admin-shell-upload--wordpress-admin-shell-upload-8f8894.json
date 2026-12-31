@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--wordpress--admin-shell-upload--wordpress-admin-shell-upload-8f8894",
-  "content_hash": "a4741a060f4e553b4c02451f0e199ad66165d91d68dac2d3cbcab5d94de02f76",
+  "content_hash": "5a6fe2a1f9174627cea90ce3a6874dacc3c57b0b577190f5721b457797bab506",
   "ids": {
     "product": [
       "PRODUCT--wordpress--admin-shell-upload--wordpress-admin-shell-upload-8f8894"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/unix/webapp/wp_admin_shell_upload",
       "kind": "module",

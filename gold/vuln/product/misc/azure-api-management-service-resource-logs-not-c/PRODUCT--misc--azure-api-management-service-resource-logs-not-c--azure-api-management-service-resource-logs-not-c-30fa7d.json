@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-api-management-service-resource-logs-not-c--azure-api-management-service-resource-logs-not-c-30fa7d",
-  "content_hash": "17b09dd616db38fccce13592272ad35ae89d5454f6e519d0c68b358dfe5d45e6",
+  "content_hash": "2fcb8a9860376014ddf40c194fcd5ab199fdd5de45f3f112b9c712219a06293b",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-api-management-service-resource-logs-not-c--azure-api-management-service-resource-logs-not-c-30fa7d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-apim-resource-logs-not-configured",
       "kind": "template",

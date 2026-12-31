@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-sql-failover-groups-not-enabled--azure-sql-failover-groups-not-enabled-1e5265",
-  "content_hash": "db8346e09168b941504e4ad5b923349259c6b06bc8e52e73b9b8187d6f0baf43",
+  "content_hash": "f177c25fe21fcd25dc5f610835f16772677e056cb7bfc4b8e9a6c268ba67fbfd",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-sql-failover-groups-not-enabled--azure-sql-failover-groups-not-enabled-1e5265"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-sql-failover-not-enabled",
       "kind": "template",

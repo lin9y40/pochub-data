@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--videolan-vlc-media-player--videolan-vlc-media-player-2-2-1-mp4-heap-memory-d98694",
-  "content_hash": "7acd367d6e2d4589b14322dd66086e2616783f835ecd0e38a7eaf504a480c20b",
+  "content_hash": "9cbe5927c6f99e6e2cbb41366b0f320406460c1d1ca801b62735074ccf849d36",
   "ids": {
     "product": [
       "PRODUCT--misc--videolan-vlc-media-player--videolan-vlc-media-player-2-2-1-mp4-heap-memory-d98694"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39353",
       "kind": "edb-entry",

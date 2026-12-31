@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--tftpd64--tftpd64-4-64-tftpd32-svc-unquoted-service-path-99f12f",
-  "content_hash": "97a14c37bf1deb0a0ab26f0d7f7b4dc0e1c789cfc6ace4e208dd3f995106aa92",
+  "content_hash": "b3261596a4a05862f250d5bb13fab2fe5675ffa10ef7a3639d86118ff3e9693b",
   "ids": {
     "product": [
       "PRODUCT--misc--tftpd64--tftpd64-4-64-tftpd32-svc-unquoted-service-path-99f12f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:50004",
       "kind": "edb-entry",

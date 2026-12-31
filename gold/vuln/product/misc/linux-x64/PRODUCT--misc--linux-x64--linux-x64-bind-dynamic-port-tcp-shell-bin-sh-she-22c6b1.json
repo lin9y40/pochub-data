@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x64--linux-x64-bind-dynamic-port-tcp-shell-bin-sh-she-22c6b1",
-  "content_hash": "9943542e0bff5d9a36cbd3da1f74c8f13341a28f0af2c672c716c7f892645adc",
+  "content_hash": "1b6f4a2ab9a78c5d9f805a250fdb66050ecd08502e0b54ffa70a5a4cbf09b09f",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x64--linux-x64-bind-dynamic-port-tcp-shell-bin-sh-she-22c6b1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39728",
       "kind": "edb-entry",

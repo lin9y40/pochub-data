@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd-x86--freebsd-x86-load-kernel-module-sbin-kldload-tmp-ad8fb7",
-  "content_hash": "475ac270afbe0f49daecfb0c333798dfe0f4ce0b3e435e5be43a23470efdb7b2",
+  "content_hash": "33cc9cef63fc24f6312165043162b35533979c8d0dcb15d047474c9caa4b5525",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd-x86--freebsd-x86-load-kernel-module-sbin-kldload-tmp-ad8fb7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13275",
       "kind": "edb-entry",

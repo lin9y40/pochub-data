@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rdp--rdp-ntlm-information-disclosure-8a590a",
-  "content_hash": "f93382bb36ff9f066e3bd46fc82b239c1cf64fc4b64992fa8d6518fbca609d51",
+  "content_hash": "2b5e9a3959ac4b009bedb63075f6bec5f6bad63fa61e6b81672d06d294170597",
   "ids": {
     "product": [
       "PRODUCT--misc--rdp--rdp-ntlm-information-disclosure-8a590a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rdp-ntlm-info",
       "kind": "template",

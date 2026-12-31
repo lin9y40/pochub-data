@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--cisco--ios-xe-snmp-write-access-guestshell-linux-payloa--cisco-ios-xe-snmp-write-access-guestshell-linux-ef5674",
-  "content_hash": "d382d2daa1ad7981983501fe4bf8f4c4dcd26565feabdcdd3ddd9ce6ee60c868",
+  "content_hash": "2126aa426803603d73179bf7f47d258965e88311d11ae9a8667dcfce2351ce71",
   "ids": {
     "product": [
       "PRODUCT--cisco--ios-xe-snmp-write-access-guestshell-linux-payloa--cisco-ios-xe-snmp-write-access-guestshell-linux-ef5674"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/linux/snmp/cisco_ios_xe_snmp_guestshell",
       "kind": "module",

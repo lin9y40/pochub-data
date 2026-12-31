@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-defender-for-cloud-automatic-provisioning--azure-defender-for-cloud-automatic-provisioning-93e57d",
-  "content_hash": "bad49200fda883d57d26cf979dc4d72024f5a5c3486ddb6f6be44604574a934f",
+  "content_hash": "14db8e5eb61ee542118d11679e999e6f31296effe3be06b9081033bad1407843",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-defender-for-cloud-automatic-provisioning--azure-defender-for-cloud-automatic-provisioning-93e57d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-defender-auto-provisioning-disabled",
       "kind": "template",

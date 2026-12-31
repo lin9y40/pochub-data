@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-security-solution-delete-alert-not-configu--azure-security-solution-delete-alert-not-configu-1265df",
-  "content_hash": "ad070ee1c88aaf17ce9c4ddf738aaf080086ff97987a5d6a2e0e037c73bf5ba8",
+  "content_hash": "713d000a33984e5a962c98b5190a1cb9455c37f3e5aa69f1cfdcb4f45128a652",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-security-solution-delete-alert-not-configu--azure-security-solution-delete-alert-not-configu-1265df"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-security-solution-delete-unalerted",
       "kind": "template",

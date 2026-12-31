@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-chown-root-root-bin-sh-shellcode-48-by-934d53",
-  "content_hash": "8874b0c2f5dc7eb85d5b456f6b96bab5e2fb1ad6c9aa80ccdb3647a177bd73e5",
+  "content_hash": "6349db47b207616c6ceffa513ba10d1e5f833f9bf25433352b3376c4cbfbde0d",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-chown-root-root-bin-sh-shellcode-48-by-934d53"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13742",
       "kind": "edb-entry",

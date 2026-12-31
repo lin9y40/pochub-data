@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--default-vpc-network-in-use--default-vpc-network-in-use-763cf3",
-  "content_hash": "bbc4deb7371110c6716355c5481a745ef131e2bc967a060feb5ae88b46d15a79",
+  "content_hash": "2112ae6e84a681dbc13ff387228adfec6972c03d19be7acd7df84bd7fa71d66d",
   "ids": {
     "product": [
       "PRODUCT--misc--default-vpc-network-in-use--default-vpc-network-in-use-763cf3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-default-vpc-in-use",
       "kind": "template",

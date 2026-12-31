@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--xiongmai-uc-httpd--xiongmai-uc-httpd-local-file-inclusion-lfi-direc-0a7f84",
-  "content_hash": "79659c52b38adf0a4ffe136071991406d483a83931b26552c4d39f2e7eff919f",
+  "content_hash": "5eadd7a4b96574043e2857ef35e4e6c0139a11988e2df2c3c595d426d5cdc948",
   "ids": {
     "product": [
       "PRODUCT--misc--xiongmai-uc-httpd--xiongmai-uc-httpd-local-file-inclusion-lfi-direc-0a7f84"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:42085",
       "kind": "edb-entry",

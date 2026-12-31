@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--uac-elevate-without-prompting-enabled--uac-elevate-without-prompting-enabled-5e6b0f",
-  "content_hash": "73aa634fa139d31c6551f480d38419779fc0d2022f8df50b99435d2c128291d4",
+  "content_hash": "735be17672fae2dee23bbec701c89e04ffa6e517d9475ae3c42bc7ac99787984",
   "ids": {
     "product": [
       "PRODUCT--misc--uac-elevate-without-prompting-enabled--uac-elevate-without-prompting-enabled-5e6b0f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:uac-elevate-without-prompt",
       "kind": "template",

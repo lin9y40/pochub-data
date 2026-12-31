@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gnu-a2ps--gnu-a2ps-anything-to-postscript-not-suid-local-b-f48a45",
-  "content_hash": "fa8265cc8a5f79fe357d3779f567d5eb33dbcb4dfdf54eab2186b4f0eee0e2d0",
+  "content_hash": "c3c0a50b639791b18b746d5947c29023cb42f59a42af7ba79f8afaa5740a0470",
   "ids": {
     "product": [
       "PRODUCT--misc--gnu-a2ps--gnu-a2ps-anything-to-postscript-not-suid-local-b-f48a45"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:816",
       "kind": "edb-entry",

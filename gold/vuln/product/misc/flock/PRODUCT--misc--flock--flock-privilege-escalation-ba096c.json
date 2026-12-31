@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--flock--flock-privilege-escalation-ba096c",
-  "content_hash": "ce7e3c572648dbfe3409024fc0859f39ba9a057b4b4fd8f68e55a41e9b135b34",
+  "content_hash": "a5f0381c2360aa0df4ffeee9836547cc0fa493b0551a3c592509ba11578d8c92",
   "ids": {
     "product": [
       "PRODUCT--misc--flock--flock-privilege-escalation-ba096c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-flock",
       "kind": "template",

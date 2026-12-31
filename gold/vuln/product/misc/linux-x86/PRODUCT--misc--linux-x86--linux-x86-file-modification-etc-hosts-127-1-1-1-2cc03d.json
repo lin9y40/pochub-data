@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-file-modification-etc-hosts-127-1-1-1-2cc03d",
-  "content_hash": "5bea0be11124a738a8bf606f3c6ada93d6a12cc5cfa9304c6eaac9eddbd3cdaf",
+  "content_hash": "829cf52e7ef0570180e41f980851afaa5fd9757f95db19201da6d44ea7923c96",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-file-modification-etc-hosts-127-1-1-1-2cc03d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45417",
       "kind": "edb-entry",

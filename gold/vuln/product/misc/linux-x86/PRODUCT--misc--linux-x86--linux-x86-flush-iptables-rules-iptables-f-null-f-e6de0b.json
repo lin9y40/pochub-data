@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-flush-iptables-rules-iptables-f-null-f-e6de0b",
-  "content_hash": "ebc0b27c2453596c64434b8c1a5d0eafd79c7657406146600973268934ad72f1",
+  "content_hash": "c344db60e4b90104e5d6c8cca57ef776c28462d06ae89903459bbc4b0f8f37ab",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-flush-iptables-rules-iptables-f-null-f-e6de0b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46491",
       "kind": "edb-entry",

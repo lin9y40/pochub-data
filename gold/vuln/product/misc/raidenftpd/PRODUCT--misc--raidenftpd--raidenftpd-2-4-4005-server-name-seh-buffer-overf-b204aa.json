@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--raidenftpd--raidenftpd-2-4-4005-server-name-seh-buffer-overf-b204aa",
-  "content_hash": "e69c30a0408dd9c8f7e836e1c8dddc80be044a40b507eb031fe8a66619a9f54b",
+  "content_hash": "46ef59c7384ecf462ed9593d78459eb4a796d416136e5ab3692961db06e2b01b",
   "ids": {
     "product": [
       "PRODUCT--misc--raidenftpd--raidenftpd-2-4-4005-server-name-seh-buffer-overf-b204aa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:51611",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel--linux-kernel-2-4-28-2-6-9-memory-leak-local-deni-9c25ad",
-  "content_hash": "242aea4c7be9107d20db0e2ad7c9056c3ee2a42f55c14c8129fd6d1fcc092453",
+  "content_hash": "339ddf5324fb57b4e7add399b6f15840c7a090e5d3702d0d20724988821da797",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel--linux-kernel-2-4-28-2-6-9-memory-leak-local-deni-9c25ad"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:691",
       "kind": "edb-entry",

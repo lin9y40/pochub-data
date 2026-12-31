@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--xdg-user-dir--xdg-user-dir-privilege-escalation-681ce7",
-  "content_hash": "1b49274d1ed51b76290b4f4e1df1c8c876ef9757209f419a6c2c7722e981a699",
+  "content_hash": "e4cbe82d550877bc9f77ae716a857f0d4ea2289858e3cda1dd25ee9a3004d17d",
   "ids": {
     "product": [
       "PRODUCT--misc--xdg-user-dir--xdg-user-dir-privilege-escalation-681ce7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-xdg-user-dir",
       "kind": "template",

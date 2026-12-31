@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--publicly-accessible-google-cloud-functions--publicly-accessible-google-cloud-functions-32bb2d",
-  "content_hash": "dd17eda220db34c48ecf8fac186cf04b395563ffa525b8aa6f37db9ebe69e67b",
+  "content_hash": "00ccd207cc7df81c71a5132e9777a0c560dff3d0d1ef133eae7f71f5bd069969",
   "ids": {
     "product": [
       "PRODUCT--misc--publicly-accessible-google-cloud-functions--publicly-accessible-google-cloud-functions-32bb2d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-func-public-access",
       "kind": "template",

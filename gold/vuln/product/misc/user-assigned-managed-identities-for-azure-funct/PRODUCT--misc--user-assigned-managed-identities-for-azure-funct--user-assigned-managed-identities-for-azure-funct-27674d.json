@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--user-assigned-managed-identities-for-azure-funct--user-assigned-managed-identities-for-azure-funct-27674d",
-  "content_hash": "bb9996cb5e9855460530afb8bcb5d4672556181e6c7a06fec520f8bf4d8f7010",
+  "content_hash": "f38a707b5af26d03d122340f3e9dfbc4a23080f41faf590f6e0e82768d0f0d98",
   "ids": {
     "product": [
       "PRODUCT--misc--user-assigned-managed-identities-for-azure-funct--user-assigned-managed-identities-for-azure-funct-27674d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-functionapp-user-assigned-id-missing",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--apple-mac-os-x-x--apple-mac-os-x-10-5-x-ptrace-mutex-handling-loca-79beb7",
-  "content_hash": "1996ae8e18208743dbdc066000e3570364a77a7bc3ea54408d5600083d8f9373",
+  "content_hash": "fdfe832b4490ab6fc776fe56baa9299cf3281173d6592c0534d61ab58b46e454",
   "ids": {
     "product": [
       "PRODUCT--misc--apple-mac-os-x-x--apple-mac-os-x-10-5-x-ptrace-mutex-handling-loca-79beb7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:33337",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-gdm-login-banner-is-configured--ensure-gdm-login-banner-is-configured-02293c",
-  "content_hash": "d65b5882378c093053e1f99b9f6f1f2947672b2fb2d91e35a950886c2cb269ac",
+  "content_hash": "9387026a712f29c83d75dfe37b50b93863dba47ede17072faae0edebd1a78ffa",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-gdm-login-banner-is-configured--ensure-gdm-login-banner-is-configured-02293c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gdm-login-banner-configured-check",
       "kind": "template",

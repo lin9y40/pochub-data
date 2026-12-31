@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-powershell-unsanitized-filename-command--microsoft-windows-powershell-unsanitized-filenam-4b0247",
-  "content_hash": "f2b5c476f001f9ac6ca12d9dc3b71e84071050fe882659d1585217521f9d606a",
+  "content_hash": "a193d7fa804655fc75f7fc0741dba63c00babd792c204242f2d1e89f3e9930af",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-powershell-unsanitized-filename-command--microsoft-windows-powershell-unsanitized-filenam-4b0247"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47248",
       "kind": "edb-entry",

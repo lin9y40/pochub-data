@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--office-dde-payload-delivery--microsoft-office-dde-payload-delivery-b14ea8",
-  "content_hash": "7678d6caabdac896a6c71e2dc79844607c745280eb0312d2cad5fabc28dc6dff",
+  "content_hash": "71e1922adb59936d54876cb7b93e1658589798c3135c7eb2734e8f16c3406efc",
   "ids": {
     "product": [
       "PRODUCT--microsoft--office-dde-payload-delivery--microsoft-office-dde-payload-delivery-b14ea8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/windows/fileformat/office_dde_delivery",
       "kind": "module",

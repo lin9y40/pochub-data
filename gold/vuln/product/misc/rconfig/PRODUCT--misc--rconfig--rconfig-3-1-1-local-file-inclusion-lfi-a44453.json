@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rconfig--rconfig-3-1-1-local-file-inclusion-lfi-a44453",
-  "content_hash": "f486d7d1c7a382e22af9a5b9f7a57395b9b24bf10f7d15706242a3cf64d6d848",
+  "content_hash": "8aec896d6a161e4f9cb2461f26f01c2c57b2fcdc4444e4b13a1c92630311b222",
   "ids": {
     "product": [
       "PRODUCT--misc--rconfig--rconfig-3-1-1-local-file-inclusion-lfi-a44453"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39898",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vm-accelerated-networking-not-enabled--azure-vm-accelerated-networking-not-enabled-37b1de",
-  "content_hash": "598830100f5743235b2291f4522d2e0647ead4789331a5b82ac7023769669749",
+  "content_hash": "bb67592a95de09bce3d86a5ef230cc4d3ee129dc3cf636bdedb019a01bc47fc0",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vm-accelerated-networking-not-enabled--azure-vm-accelerated-networking-not-enabled-37b1de"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-accelerated-networking-not-enabled",
       "kind": "template",

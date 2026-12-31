@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ibm-db2--ibm-db2-semaphore-signaling-denial-of-service-do-0ffb4c",
-  "content_hash": "be4f71873d571f51f7ea18a484cb62fb26f8526aa5573e5de7e33c7d4183949a",
+  "content_hash": "545d5422353d991273f71f8c2b2c3dfbfc58c9e433bd182715d2c8167e2d5c45",
   "ids": {
     "product": [
       "PRODUCT--misc--ibm-db2--ibm-db2-semaphore-signaling-denial-of-service-do-0ffb4c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:24679",
       "kind": "edb-entry",

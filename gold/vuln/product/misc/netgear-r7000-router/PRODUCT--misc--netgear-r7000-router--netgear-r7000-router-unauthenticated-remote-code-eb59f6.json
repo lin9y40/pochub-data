@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--netgear-r7000-router--netgear-r7000-router-unauthenticated-remote-code-eb59f6",
-  "content_hash": "3743554c49332ee45a4d7b59c1172c4a09e3fb1f1ed66ec197f5a3c779239b15",
+  "content_hash": "d31921a7703602aedcef44828dfb7331ffa1c8c1feb30d00d9902b1df3318cc9",
   "ids": {
     "product": [
       "PRODUCT--misc--netgear-r7000-router--netgear-r7000-router-unauthenticated-remote-code-eb59f6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:48588",
       "kind": "edb-entry",

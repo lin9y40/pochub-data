@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freebsd-x86--freebsd-x86-reverse-127-0-0-1-1337-tcp-shell-bin-f84795",
-  "content_hash": "03d7c6415ab2802636ad0dfc64836561e3771131317f2373fac1282a86e1b370",
+  "content_hash": "3b9693558219b99e984a3cb0d91466fc0dd5a2b15806764fea77373ef9c00537",
   "ids": {
     "product": [
       "PRODUCT--misc--freebsd-x86--freebsd-x86-reverse-127-0-0-1-1337-tcp-shell-bin-f84795"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:16025",
       "kind": "edb-entry",

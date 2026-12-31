@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--amsn-web-app--amsn-0-98-9-web-app-local-file-inclusion-lfi-sql-3dfc5b",
-  "content_hash": "6eb6eeb9a8ad882bb85c96c3f21917ed2a8fdb636460d68a6e2fbc0cf7793156",
+  "content_hash": "b37e947afbb6abc06b5e73f4b8ff4352253f796ad671627926d4941439fa33e5",
   "ids": {
     "product": [
       "PRODUCT--misc--amsn-web-app--amsn-0-98-9-web-app-local-file-inclusion-lfi-sql-3dfc5b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:28960",
       "kind": "edb-entry",

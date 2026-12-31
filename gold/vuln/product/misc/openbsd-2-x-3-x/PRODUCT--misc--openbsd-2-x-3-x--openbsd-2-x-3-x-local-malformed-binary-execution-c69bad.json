@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--openbsd-2-x-3-x--openbsd-2-x-3-x-local-malformed-binary-execution-c69bad",
-  "content_hash": "64d59577903ebc5efb80d059d194e0f950e1e18f6d41520571cf200e50513814",
+  "content_hash": "cffd7f9ba9dc5b0078c7874e1969382e041de48071cdba40c4489d68da569f70",
   "ids": {
     "product": [
       "PRODUCT--misc--openbsd-2-x-3-x--openbsd-2-x-3-x-local-malformed-binary-execution-c69bad"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23339",
       "kind": "edb-entry",

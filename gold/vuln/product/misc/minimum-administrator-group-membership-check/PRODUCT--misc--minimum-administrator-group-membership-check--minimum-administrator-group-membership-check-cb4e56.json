@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--minimum-administrator-group-membership-check--minimum-administrator-group-membership-check-cb4e56",
-  "content_hash": "de87ee8060e551a1234656ce4e7ae2d99d214a841834c5394db900fb106f279c",
+  "content_hash": "e6da674e7b40e1fcfe773989df15a16733a6e5e444c262d8ea6ae3ece3e55431",
   "ids": {
     "product": [
       "PRODUCT--misc--minimum-administrator-group-membership-check--minimum-administrator-group-membership-check-cb4e56"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:admin-group-minimal",
       "kind": "template",

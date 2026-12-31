@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--apple-macos-ios-imageio--apple-macos-ios-imageio-malformed-tiff-image-hea-727ec6",
-  "content_hash": "c47b066950d4978f09f6c5d5bf67412f2a6c343fe4c451af4415ec7293cbb1c3",
+  "content_hash": "aeb01efea91be7f9b90f463026125ec5176f3c59a2b6c5ad4bbb576025a6e20c",
   "ids": {
     "product": [
       "PRODUCT--misc--apple-macos-ios-imageio--apple-macos-ios-imageio-malformed-tiff-image-hea-727ec6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47970",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--enable-usage-and-storage-logs-for-cloud-storage--enable-usage-and-storage-logs-for-cloud-storage-89996c",
-  "content_hash": "975bfa2897c914cff214f8680125ddb64ef1ded811b9f2cbb6b6065d40db5810",
+  "content_hash": "15fd5a3486cc12df7698db8976994e02ba87c9f4a382353be31c7216ed12e03e",
   "ids": {
     "product": [
       "PRODUCT--misc--enable-usage-and-storage-logs-for-cloud-storage--enable-usage-and-storage-logs-for-cloud-storage-89996c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-storage-logs-not-enabled",
       "kind": "template",

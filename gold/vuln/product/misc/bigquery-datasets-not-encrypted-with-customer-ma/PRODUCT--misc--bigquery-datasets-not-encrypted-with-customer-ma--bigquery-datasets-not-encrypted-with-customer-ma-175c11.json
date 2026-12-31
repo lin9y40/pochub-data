@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--bigquery-datasets-not-encrypted-with-customer-ma--bigquery-datasets-not-encrypted-with-customer-ma-175c11",
-  "content_hash": "f15a0331b8bee139756edfa4ae0addf29dc8412463007cac3b60e8ad1ca02e6d",
+  "content_hash": "e2d6120c070a3fdf359a55d2da6f333138abebad0f6283da860213321a17899b",
   "ids": {
     "product": [
       "PRODUCT--misc--bigquery-datasets-not-encrypted-with-customer-ma--bigquery-datasets-not-encrypted-with-customer-ma-175c11"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-bigquery-cmk-not-enabled",
       "kind": "template",

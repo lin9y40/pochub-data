@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cuckoo-sandbox-guest--cuckoo-sandbox-guest-2-0-1-xmlrpc-privileged-rem-5e2fbc",
-  "content_hash": "18ff0f9db8fe63d3a964edb0b42f76a5d415762fc57104eb44984e8ed7f242ce",
+  "content_hash": "c9b14c75b4033eb1b2b86ce70001f97ebe5ed7317d5b1496f88083609158e1ee",
   "ids": {
     "product": [
       "PRODUCT--misc--cuckoo-sandbox-guest--cuckoo-sandbox-guest-2-0-1-xmlrpc-privileged-rem-5e2fbc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40043",
       "kind": "edb-entry",

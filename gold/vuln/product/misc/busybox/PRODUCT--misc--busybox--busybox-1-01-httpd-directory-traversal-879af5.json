@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--busybox--busybox-1-01-httpd-directory-traversal-879af5",
-  "content_hash": "d57254d7a0be44192580cbd56a0466d25768dfb900cb8602f8a31c4814c37a64",
+  "content_hash": "dc5467780ef86aad37ef4aa23d3ad92c694f3e3067cb742ddde78e896c59eac3",
   "ids": {
     "product": [
       "PRODUCT--misc--busybox--busybox-1-01-httpd-directory-traversal-879af5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:28595",
       "kind": "edb-entry",

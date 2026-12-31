@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-gdm-autorun-never-is-enabled--ensure-gdm-autorun-never-is-enabled-87e58c",
-  "content_hash": "12d8ee08562c6b16b264a9d2765c3755ffff4c41e982e467e98ad5cf45efaafc",
+  "content_hash": "6f06841e9695171fb80fc5ad0aaf02264e32eec94ad7a1588a9d964e327cca74",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-gdm-autorun-never-is-enabled--ensure-gdm-autorun-never-is-enabled-87e58c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gdm-autorun-never-enabled-check",
       "kind": "template",

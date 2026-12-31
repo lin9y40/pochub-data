@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--freepbx--freepbx-13-0-35-remotemod-authenticated-remote-c-5e1dae",
-  "content_hash": "aca5b01f75c65974f279eb2e284b6e77b4b4e1314bab4b2d944a1d5e92bf7e8e",
+  "content_hash": "d5d6b4d46a3f38be086c8dfea122d1c323bd793d7d4c73544b2582abac369a25",
   "ids": {
     "product": [
       "PRODUCT--misc--freepbx--freepbx-13-0-35-remotemod-authenticated-remote-c-5e1dae"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40296",
       "kind": "edb-entry",

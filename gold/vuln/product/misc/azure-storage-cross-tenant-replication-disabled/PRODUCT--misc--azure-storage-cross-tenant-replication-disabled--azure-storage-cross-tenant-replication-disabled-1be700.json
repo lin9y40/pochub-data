@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-cross-tenant-replication-disabled--azure-storage-cross-tenant-replication-disabled-1be700",
-  "content_hash": "a957de2bf72a983a7c1a4cf85f5d9f76d2bf9fded431e824a385ffaa00634b11",
+  "content_hash": "9d3f209b7672c27e08f9bb610f1b939ef656db006ca59aec8bfa6736bcff61d1",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-cross-tenant-replication-disabled--azure-storage-cross-tenant-replication-disabled-1be700"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-cross-tenant-replication-disabled",
       "kind": "template",

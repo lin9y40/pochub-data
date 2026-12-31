@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudfront-custom-ssl-tls-certificates--cloudfront-custom-ssl-tls-certificates-in-use-fb0f95",
-  "content_hash": "5134b685f53a21effe89c3c0f6dbe592289166d4c7111687a5d7132b18d684a7",
+  "content_hash": "d661d3d7e424c6f7cbb1c0f0f00356b4b9fb38b3973abdc03d4419ac228a1f39",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudfront-custom-ssl-tls-certificates--cloudfront-custom-ssl-tls-certificates-in-use-fb0f95"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudfront-custom-certificates",
       "kind": "template",

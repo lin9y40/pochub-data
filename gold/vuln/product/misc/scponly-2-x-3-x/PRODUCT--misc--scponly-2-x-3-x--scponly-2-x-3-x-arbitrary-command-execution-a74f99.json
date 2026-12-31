@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--scponly-2-x-3-x--scponly-2-x-3-x-arbitrary-command-execution-a74f99",
-  "content_hash": "f589f5378a9e5ab6a6b30969473900458aa8de5230e9b0c50b2c0e8e262aec48",
+  "content_hash": "194a44cc57534535f23b12c55ea9164bac3e60a6a4f4991470f58e1b53363f68",
   "ids": {
     "product": [
       "PRODUCT--misc--scponly-2-x-3-x--scponly-2-x-3-x-arbitrary-command-execution-a74f99"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:24794",
       "kind": "edb-entry",

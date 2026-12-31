@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--pdfium--pdfium-out-of-bounds-read-with-shading-pattern-b-79e5b8",
-  "content_hash": "42dac95c2147128c3b39b1278e69bf628456815d39fe7b9b59f76be72bfba802",
+  "content_hash": "39cee058c97161b1d72024f7cb46a2c59551013a40fc2ac38791360b0336f415",
   "ids": {
     "product": [
       "PRODUCT--misc--pdfium--pdfium-out-of-bounds-read-with-shading-pattern-b-79e5b8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:44083",
       "kind": "edb-entry",

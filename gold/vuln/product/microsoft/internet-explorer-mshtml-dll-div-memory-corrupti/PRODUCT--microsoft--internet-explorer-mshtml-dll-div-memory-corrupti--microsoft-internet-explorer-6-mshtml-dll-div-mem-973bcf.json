@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--internet-explorer-mshtml-dll-div-memory-corrupti--microsoft-internet-explorer-6-mshtml-dll-div-mem-973bcf",
-  "content_hash": "3f6f59ba67d8e6de74c76253b433f6c871598c4f376fdc690d11c94d855cfb61",
+  "content_hash": "3bef985866e0eeaae04624843da79aad045f0ee146633d63679037002fa5d000",
   "ids": {
     "product": [
       "PRODUCT--microsoft--internet-explorer-mshtml-dll-div-memory-corrupti--microsoft-internet-explorer-6-mshtml-dll-div-mem-973bcf"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:1394",
       "kind": "edb-entry",

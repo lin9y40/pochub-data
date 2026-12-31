@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-app-service-remote-debugging-enabled--azure-app-service-remote-debugging-enabled-9a588a",
-  "content_hash": "92810dddfe37a2696bb0c7df8ea74c24ed0c952c76cd509ab5544b224f907526",
+  "content_hash": "68ef7123fdb55045d3b1feadb88035ced9d5ba5d9bcf1eda586557464880ca34",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-app-service-remote-debugging-enabled--azure-app-service-remote-debugging-enabled-9a588a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-appservice-remote-debugging-enabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sun-solaris-sparc-x86--sun-solaris-sparc-x86-so-reuseaddr-local-socket-6dd297",
-  "content_hash": "973fba9c40d580c6bc6143952fa5c1c60c465b3e8a90edd4f017d325029ac560",
+  "content_hash": "369fee0c9ff565ddf4fe1d3bc5e7794168ad10e824a84cc23d699c13a3f5c029",
   "ids": {
     "product": [
       "PRODUCT--misc--sun-solaris-sparc-x86--sun-solaris-sparc-x86-so-reuseaddr-local-socket-6dd297"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:1092",
       "kind": "edb-entry",

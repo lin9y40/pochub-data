@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--openbsd--openbsd-4-0-vga-local-privilege-escalation-lpe-1ffa1b",
-  "content_hash": "2d50240e8fe5651aa5816b491876c8d16a24be973688a442690ffad6482b1695",
+  "content_hash": "f4d0095e193c4a387124b37436f1418aa371c5b6900c8adbe80cd82233b71722",
   "ids": {
     "product": [
       "PRODUCT--misc--openbsd--openbsd-4-0-vga-local-privilege-escalation-lpe-1ffa1b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:5979",
       "kind": "edb-entry",

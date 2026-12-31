@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudwatch-alarm-action-not-set--cloudwatch-alarm-action-not-set-1ba830",
-  "content_hash": "f16888b4249f512f4c6bd0f3430939631322c11fe6d655e0b41dda308f182354",
+  "content_hash": "2349ef870c0c20228668ab60ea95ecd9ada2c62e86b50d5b506c79d1898cb579",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudwatch-alarm-action-not-set--cloudwatch-alarm-action-not-set-1ba830"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cw-alarm-action-set",
       "kind": "template",

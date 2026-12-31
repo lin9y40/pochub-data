@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vm-not-using-approved-image--azure-vm-not-using-approved-image-c63572",
-  "content_hash": "b6ab7549b3842824a981c4b0b9828a4ac2415de900fa452511312f11e0b7c323",
+  "content_hash": "74dddc2446708870c5f35002904edacc9fecb053dbb9a29f3917bc8086789217",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vm-not-using-approved-image--azure-vm-not-using-approved-image-c63572"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-unapproved-image",
       "kind": "template",

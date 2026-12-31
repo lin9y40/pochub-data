@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-nis-client-is-not-installed--ensure-nis-client-is-not-installed-223399",
-  "content_hash": "d767c077aa398c82e92b85197b5b9ab655a9310e0fa8f900a4fa7f6bfa9258c4",
+  "content_hash": "74a6670f21e2194dcb8bcd97eebec3e9b4a096119e3c7f7716230e9010b90280",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-nis-client-is-not-installed--ensure-nis-client-is-not-installed-223399"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:nis-client",
       "kind": "template",

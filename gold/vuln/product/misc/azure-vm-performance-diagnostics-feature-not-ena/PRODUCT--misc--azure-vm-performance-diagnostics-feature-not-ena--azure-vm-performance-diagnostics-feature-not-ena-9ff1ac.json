@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vm-performance-diagnostics-feature-not-ena--azure-vm-performance-diagnostics-feature-not-ena-9ff1ac",
-  "content_hash": "bf83637ce494bdc0f947e703b92599c72432dcb01ebce06976c5b6e621689d18",
+  "content_hash": "1bfa6e6942c58561483ab6ec476b1665dc97755784828f55cb1c27d378ce2d3d",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vm-performance-diagnostics-feature-not-ena--azure-vm-performance-diagnostics-feature-not-ena-9ff1ac"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-performance-diagnostics-unenabled",
       "kind": "template",

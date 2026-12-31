@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-ldap-server-service-is-not-installed--ensure-ldap-server-service-is-not-installed-effe43",
-  "content_hash": "da8b01cb741103e32cc99d42e59aa12d6fac26530694358f55fa4df1fd431ba5",
+  "content_hash": "dcac5babfa42813395f5a1432b869f57de5af84c9d5d7b4f73b930977d409617",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-ldap-server-service-is-not-installed--ensure-ldap-server-service-is-not-installed-effe43"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ldap-server",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--database-11g-release-oracledbconsoleorcl-unquote--oracle-database-11g-release-2-oracledbconsoleorc-2ca8d3",
-  "content_hash": "44e44e5e775c5de1c353120691803c45608583ef231235b63516a72b593f749e",
+  "content_hash": "88e7cc0dbd3419a1319ff6f3a4ce529d6361a3963de5b659799d438cc6de716c",
   "ids": {
     "product": [
       "PRODUCT--oracle--database-11g-release-oracledbconsoleorcl-unquote--oracle-database-11g-release-2-oracledbconsoleorc-2ca8d3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:48418",
       "kind": "edb-entry",

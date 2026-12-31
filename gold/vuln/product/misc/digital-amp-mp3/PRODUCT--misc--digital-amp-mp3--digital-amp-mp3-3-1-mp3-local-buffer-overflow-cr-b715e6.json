@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--digital-amp-mp3--digital-amp-mp3-3-1-mp3-local-buffer-overflow-cr-b715e6",
-  "content_hash": "7d3f5b4564ab13f3786f74a51e8c7c422d04c27ba001dbdb725e2839c7f4b760",
+  "content_hash": "417f5f79f18ff09c5bb7cdc556bd51499fc9e83396f005b71fc54a9f2494ef48",
   "ids": {
     "product": [
       "PRODUCT--misc--digital-amp-mp3--digital-amp-mp3-3-1-mp3-local-buffer-overflow-cr-b715e6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:11320",
       "kind": "edb-entry",

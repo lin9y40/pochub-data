@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-security-posture-dashboard-not-enabled--gke-security-posture-dashboard-not-enabled-c12332",
-  "content_hash": "ade799629a9a720537dcabfabaaab264f88f0c4317c08d3b655e995c67546011",
+  "content_hash": "ea310e8630e1c92fe5f14266f7f4ff609d48e8be51d38f712646cabd2e0dfc84",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-security-posture-dashboard-not-enabled--gke-security-posture-dashboard-not-enabled-c12332"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-security-posture-disabled",
       "kind": "template",

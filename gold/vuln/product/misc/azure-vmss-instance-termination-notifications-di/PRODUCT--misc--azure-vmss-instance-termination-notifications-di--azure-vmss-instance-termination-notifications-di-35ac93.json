@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vmss-instance-termination-notifications-di--azure-vmss-instance-termination-notifications-di-35ac93",
-  "content_hash": "53a396f08b38e533b30775ea0f154325fe934ed01781c51a0cf80d38d82024bb",
+  "content_hash": "0ecc2c72b6c345aa1076d7ecd3ece8ef8ce2135816cc13267360a8960f559407",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vmss-instance-termination-notifications-di--azure-vmss-instance-termination-notifications-di-35ac93"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -58,7 +58,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vmss-termination-notif-disabled",
       "kind": "template",

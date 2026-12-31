@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--juzaweb-cms--juzaweb-cms-3-4-2-authenticated-remote-code-exec-5d07d5",
-  "content_hash": "02c29b142aafc89880ecd2c23db255252d2a8b5f86f50c8de1dd34c1a3a30bc1",
+  "content_hash": "11a1800cbb344a62fe2ae4410156520a88b4f0b5dcceed0769dc6cdbed5d595d",
   "ids": {
     "product": [
       "PRODUCT--misc--juzaweb-cms--juzaweb-cms-3-4-2-authenticated-remote-code-exec-5d07d5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:52518",
       "kind": "edb-entry",

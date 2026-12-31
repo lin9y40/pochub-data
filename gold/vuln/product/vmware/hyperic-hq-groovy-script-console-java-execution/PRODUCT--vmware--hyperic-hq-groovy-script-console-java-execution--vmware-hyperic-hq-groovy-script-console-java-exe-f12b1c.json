@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--vmware--hyperic-hq-groovy-script-console-java-execution--vmware-hyperic-hq-groovy-script-console-java-exe-f12b1c",
-  "content_hash": "212e55935ed25cc5995a742dc99fd54f0a8a377857443debbea583064ae1ce5a",
+  "content_hash": "90c550e107c452c88a7e6b4304bf3f0de0631272d4ad0207941583b8735e15eb",
   "ids": {
     "product": [
       "PRODUCT--vmware--hyperic-hq-groovy-script-console-java-execution--vmware-hyperic-hq-groovy-script-console-java-exe-f12b1c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/multi/http/hyperic_hq_script_console",
       "kind": "module",

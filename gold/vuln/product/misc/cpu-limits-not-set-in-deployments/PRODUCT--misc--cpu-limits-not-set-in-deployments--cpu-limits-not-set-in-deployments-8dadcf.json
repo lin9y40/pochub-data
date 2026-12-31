@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cpu-limits-not-set-in-deployments--cpu-limits-not-set-in-deployments-8dadcf",
-  "content_hash": "662fab00db2a67cc1775b0195546332a7e75a6d7a9b77ebae32ee9a1d7f15e6f",
+  "content_hash": "ff56881362d5a47578ea8b472f2b498e80b2c491627388fa0639140e30854e0d",
   "ids": {
     "product": [
       "PRODUCT--misc--cpu-limits-not-set-in-deployments--cpu-limits-not-set-in-deployments-8dadcf"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-cpu-limits-not-set",
       "kind": "template",

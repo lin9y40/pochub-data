@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--guardduty-s3-protection--guardduty-s3-protection-disabled-f81654",
-  "content_hash": "06b6c21f4631f0f7cc32efd9de4cdef9ca56aa80d0a1ff8ed21c8c3a657ac5b7",
+  "content_hash": "98e8e2fd9c84719aff001c629e1f7643a79c20b022075b076b611dbaba7f36e5",
   "ids": {
     "product": [
       "PRODUCT--misc--guardduty-s3-protection--guardduty-s3-protection-disabled-f81654"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:s3-protection-disabled",
       "kind": "template",

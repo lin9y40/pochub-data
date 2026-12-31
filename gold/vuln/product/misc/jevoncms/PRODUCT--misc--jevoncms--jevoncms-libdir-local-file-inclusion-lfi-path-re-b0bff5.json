@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--jevoncms--jevoncms-libdir-local-file-inclusion-lfi-path-re-b0bff5",
-  "content_hash": "781ff1ebfa7f2a2b8c8af671c5440f421d00002577dc8d641e24cc614f852e16",
+  "content_hash": "7dbb5783285c73eb4858705271ae9bd6951b01cc6cc0fc5d1b99fe2fe1baef29",
   "ids": {
     "product": [
       "PRODUCT--misc--jevoncms--jevoncms-libdir-local-file-inclusion-lfi-path-re-b0bff5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:12071",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-postgresql-log-disconnections-not-enabled--azure-postgresql-log-disconnections-not-enabled-79f995",
-  "content_hash": "d4550fdf91176616601444abd078b81b845ad75328c4c03a2a3d0ae29c183eeb",
+  "content_hash": "582e3bbbf302f75bd0ddb468be671cbce8d64bfd55c72341c2daebbfc4407bf4",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-postgresql-log-disconnections-not-enabled--azure-postgresql-log-disconnections-not-enabled-79f995"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-postgres-log-disconnections-disabled",
       "kind": "template",

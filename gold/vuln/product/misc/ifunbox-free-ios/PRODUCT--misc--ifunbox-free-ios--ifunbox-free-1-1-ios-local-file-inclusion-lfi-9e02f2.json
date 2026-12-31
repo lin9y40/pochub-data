@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ifunbox-free-ios--ifunbox-free-1-1-ios-local-file-inclusion-lfi-9e02f2",
-  "content_hash": "8411c656f7b2770d504c191e58a3c27b917b186cc545e9ce470e712697bc048b",
+  "content_hash": "ae4d2cf989f6f008494aee96382f03e5bc5633c404f1c92abe6abffc24c29026",
   "ids": {
     "product": [
       "PRODUCT--misc--ifunbox-free-ios--ifunbox-free-1-1-ios-local-file-inclusion-lfi-9e02f2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:35037",
       "kind": "edb-entry",

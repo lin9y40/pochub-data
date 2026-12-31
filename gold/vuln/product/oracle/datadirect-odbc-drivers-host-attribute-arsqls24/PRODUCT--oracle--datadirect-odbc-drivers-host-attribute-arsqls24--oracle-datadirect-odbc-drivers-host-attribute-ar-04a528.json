@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--datadirect-odbc-drivers-host-attribute-arsqls24--oracle-datadirect-odbc-drivers-host-attribute-ar-04a528",
-  "content_hash": "ca8c55cb9b51ed474086d9301812fea85ab3573891f505efacd48a5776468db6",
+  "content_hash": "b71dd03f81f0ca2f258e4c87e8cb742b068272218b57d58e55ac8919883a876f",
   "ids": {
     "product": [
       "PRODUCT--oracle--datadirect-odbc-drivers-host-attribute-arsqls24--oracle-datadirect-odbc-drivers-host-attribute-ar-04a528"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:18052",
       "kind": "edb-entry",

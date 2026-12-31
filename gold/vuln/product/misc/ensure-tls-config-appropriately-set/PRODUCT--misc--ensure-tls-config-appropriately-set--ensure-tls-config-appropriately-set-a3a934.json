@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-tls-config-appropriately-set--ensure-tls-config-appropriately-set-a3a934",
-  "content_hash": "4fc8b6ce6b9741ff4b198ef602d29729aff60e40298853c10609d1b29936cc76",
+  "content_hash": "b84125988d9074d7026006171023fadbb2560c9863d60de10371c1607c8a9024",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-tls-config-appropriately-set--ensure-tls-config-appropriately-set-a3a934"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-tls-config-set",
       "kind": "template",

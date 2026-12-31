@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--kaspersky-ksn-for-linux--kaspersky-ksn-for-linux-5-2-denial-of-service-do-6bd633",
-  "content_hash": "e9a9d57e860669d58f5d7ae23bbf56171bc906d53389694899d393541487335c",
+  "content_hash": "72e41e3ff681e898ed2ea073b2886f9e685377367b771b016cb772b5e2ceaca7",
   "ids": {
     "product": [
       "PRODUCT--misc--kaspersky-ksn-for-linux--kaspersky-ksn-for-linux-5-2-denial-of-service-do-6bd633"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:44521",
       "kind": "edb-entry",

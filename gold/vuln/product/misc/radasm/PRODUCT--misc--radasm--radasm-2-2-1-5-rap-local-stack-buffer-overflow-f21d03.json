@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--radasm--radasm-2-2-1-5-rap-local-stack-buffer-overflow-f21d03",
-  "content_hash": "80a23a1b6316d736d5ffad04ee853ce3decd039f7071fdf1527ef45546eb389b",
+  "content_hash": "b87965385e97c26d76409a098d5c34b37f9b32249a8ac2dec9699cdcb2187800",
   "ids": {
     "product": [
       "PRODUCT--misc--radasm--radasm-2-2-1-5-rap-local-stack-buffer-overflow-f21d03"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:8177",
       "kind": "edb-entry",

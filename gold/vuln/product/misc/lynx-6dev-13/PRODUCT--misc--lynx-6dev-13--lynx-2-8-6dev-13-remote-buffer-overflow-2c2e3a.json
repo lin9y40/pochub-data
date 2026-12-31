@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--lynx-6dev-13--lynx-2-8-6dev-13-remote-buffer-overflow-2c2e3a",
-  "content_hash": "90eaff77ad32b785a2f5a0f7f257261d3680f16482e27f0c7d1b9d5ff0e23c8c",
+  "content_hash": "dcd9409693b3f96d08abdf9d40c1d6e76d765b31bb95c623645770791a7caa00",
   "ids": {
     "product": [
       "PRODUCT--misc--lynx-6dev-13--lynx-2-8-6dev-13-remote-buffer-overflow-2c2e3a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:1288",
       "kind": "edb-entry",

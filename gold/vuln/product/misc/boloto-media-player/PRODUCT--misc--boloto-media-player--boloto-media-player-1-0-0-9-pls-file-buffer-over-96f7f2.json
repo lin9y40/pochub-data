@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--boloto-media-player--boloto-media-player-1-0-0-9-pls-file-buffer-over-96f7f2",
-  "content_hash": "768a4c8b1d0f7b8a850cec15344571eac4892debb6d124b61b96bf4118b37365",
+  "content_hash": "2ec010fc585977f54a8fb35e2f36678103f576390e0869081f0c5db769a7e7fd",
   "ids": {
     "product": [
       "PRODUCT--misc--boloto-media-player--boloto-media-player-1-0-0-9-pls-file-buffer-over-96f7f2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:9871",
       "kind": "edb-entry",

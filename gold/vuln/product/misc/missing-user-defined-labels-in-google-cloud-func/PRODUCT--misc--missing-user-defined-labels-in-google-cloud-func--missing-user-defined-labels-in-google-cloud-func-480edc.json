@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--missing-user-defined-labels-in-google-cloud-func--missing-user-defined-labels-in-google-cloud-func-480edc",
-  "content_hash": "8d10a042c1e10c9d72aeb09b53176a7a99b845c21e3db9fa6e955a9e30773ad8",
+  "content_hash": "db6b55c6d1ca4138d60ae4f3b3edb7fc8f195f01762df52e228461aeb52ae648",
   "ids": {
     "product": [
       "PRODUCT--misc--missing-user-defined-labels-in-google-cloud-func--missing-user-defined-labels-in-google-cloud-func-480edc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-func-missing-labels",
       "kind": "template",

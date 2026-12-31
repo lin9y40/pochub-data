@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-static-website-configuration-revie--azure-storage-static-website-configuration-revie-9f2676",
-  "content_hash": "0e46dbff275d332385ac60f3bd1bab6353de964db79041b83904674ca4c8d823",
+  "content_hash": "9d87998a81885c46b0ce6b63db05fd71fc7008b1a14b24e9a3044bc584ae3a05",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-static-website-configuration-revie--azure-storage-static-website-configuration-revie-9f2676"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-static-website-review",
       "kind": "template",

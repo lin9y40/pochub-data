@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vmss-health-monitoring-not-enabled--azure-vmss-health-monitoring-not-enabled-8bdc3c",
-  "content_hash": "b75cfeaf0947248649eb6aba98642246ee0ef7e33d8d82d7b5131de72d704734",
+  "content_hash": "a41e50ee7dbe0f3916e6eeb3ed2ce7f42b6eb38cd8331052a7240346b84a80a3",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vmss-health-monitoring-not-enabled--azure-vmss-health-monitoring-not-enabled-8bdc3c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vmss-health-monitoring-missing",
       "kind": "template",

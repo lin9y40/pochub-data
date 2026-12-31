@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel-642-4--linux-kernel-2-6-32-642-3-16-0-4-inode-integer-o-01e626",
-  "content_hash": "d2c5984bc5b545b11c54e00591be02135ba12470967fd667264ed17254ea1471",
+  "content_hash": "646a59f090da45d49e703102d24327fb96506b86879a9a2f53fd98093fae3962",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel-642-4--linux-kernel-2-6-32-642-3-16-0-4-inode-integer-o-01e626"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40819",
       "kind": "edb-entry",

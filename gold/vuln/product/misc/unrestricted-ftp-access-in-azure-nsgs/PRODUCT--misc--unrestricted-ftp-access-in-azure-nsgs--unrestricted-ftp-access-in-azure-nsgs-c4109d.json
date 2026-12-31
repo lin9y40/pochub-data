@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-ftp-access-in-azure-nsgs--unrestricted-ftp-access-in-azure-nsgs-c4109d",
-  "content_hash": "a0c9b2a0104a98e73be1e27732349317a3bfd5b472a4083094e14c53ac8f75b4",
+  "content_hash": "ab47f4bae92eca6c79efe3a28f901c42ad29646ba4b32082a82174fdd2c39b6b",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-ftp-access-in-azure-nsgs--unrestricted-ftp-access-in-azure-nsgs-c4109d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-ftp-unrestricted",
       "kind": "template",

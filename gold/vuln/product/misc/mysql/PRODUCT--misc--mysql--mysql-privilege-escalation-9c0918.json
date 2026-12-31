@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mysql--mysql-privilege-escalation-9c0918",
-  "content_hash": "05f38e65f5d3eeda2e059c171705c98536016b9c667170836ae5b5e7816aa2cd",
+  "content_hash": "26f2629d75c5531736872e84a67c745fe975db405b8c65f8cb4041d32e35bb24",
   "ids": {
     "product": [
       "PRODUCT--misc--mysql--mysql-privilege-escalation-9c0918"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-mysql",
       "kind": "template",

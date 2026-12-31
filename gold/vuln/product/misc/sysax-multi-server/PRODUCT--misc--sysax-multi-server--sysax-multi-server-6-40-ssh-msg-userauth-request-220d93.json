@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sysax-multi-server--sysax-multi-server-6-40-ssh-msg-userauth-request-220d93",
-  "content_hash": "c01584c026b1d8b7ab2e37da2fe8ff8d55a865eaed176b6ca1be2443771c4bbf",
+  "content_hash": "71be7b99c513b55b63f6802b57d4089e1bb764e7346d01c8f7d932a9d80b82f6",
   "ids": {
     "product": [
       "PRODUCT--misc--sysax-multi-server--sysax-multi-server-6-40-ssh-msg-userauth-request-220d93"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:38014",
       "kind": "edb-entry",

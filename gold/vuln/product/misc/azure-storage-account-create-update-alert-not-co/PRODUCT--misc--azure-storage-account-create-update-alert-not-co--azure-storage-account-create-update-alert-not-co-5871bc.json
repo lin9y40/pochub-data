@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-account-create-update-alert-not-co--azure-storage-account-create-update-alert-not-co-5871bc",
-  "content_hash": "1f8b82ebb6ac1db555be662afb05951d8cdf73f3f80ce4ad1063e27c751d58fd",
+  "content_hash": "5305f0d9492d264c5de3773c308f4788972ac53eb9d975177511a77fe4fb4ca9",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-account-create-update-alert-not-co--azure-storage-account-create-update-alert-not-co-5871bc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-account-update-unalerted",
       "kind": "template",

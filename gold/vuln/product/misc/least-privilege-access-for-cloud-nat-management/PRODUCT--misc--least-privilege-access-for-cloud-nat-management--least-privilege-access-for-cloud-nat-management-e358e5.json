@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--least-privilege-access-for-cloud-nat-management--least-privilege-access-for-cloud-nat-management-e358e5",
-  "content_hash": "fadb9a4b75393eca6b7eb47d4540a4662b67904505bc38dbbbf950b3d1510795",
+  "content_hash": "50b308a6cdd3bb0aef1453452001504b10526055b18a65851b932e91d75a4d1b",
   "ids": {
     "product": [
       "PRODUCT--misc--least-privilege-access-for-cloud-nat-management--least-privilege-access-for-cloud-nat-management-e358e5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-iam-least-privilege-nat",
       "kind": "template",

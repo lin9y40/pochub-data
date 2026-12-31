@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rancher-server--rancher-server-docker-daemon-remote-code-executi-ddd75c",
-  "content_hash": "94ee4c684c27f268641a2c13c9e77f568564baaf1f37aead133a0ce0da916d86",
+  "content_hash": "1ea0be60ca06666bbebf442944ea5d45a12ce30bc107c982a8e3cd65b9c7bb27",
   "ids": {
     "product": [
       "PRODUCT--misc--rancher-server--rancher-server-docker-daemon-remote-code-executi-ddd75c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:42964",
       "kind": "edb-entry",

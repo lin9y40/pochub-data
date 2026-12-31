@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-arm--linux-arm-ifconfig-eth0-192-168-0-2-up-shellcode-44cef9",
-  "content_hash": "fc35a8d6d39f3350708c795f340dd2206cf261fe91b51d41425f54f479f47cdb",
+  "content_hash": "ba8652a1ef6032b91121a71117e4ac0c1c44d81793c1a76ebfea0cef92f769ea",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-arm--linux-arm-ifconfig-eth0-192-168-0-2-up-shellcode-44cef9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:15317",
       "kind": "edb-entry",

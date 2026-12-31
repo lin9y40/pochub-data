@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--configure-dead-lettering-for-pub-sub-triggered-f--configure-dead-lettering-for-pub-sub-triggered-f-e1edb7",
-  "content_hash": "de66708834417ec03e9e0bf57febfcc4795888c1bd457f78d6af3d0c934857d9",
+  "content_hash": "9bd5e3e877d9a99991b702d3ca354b346eb9783aa18aa254f3863a7c360cb478",
   "ids": {
     "product": [
       "PRODUCT--misc--configure-dead-lettering-for-pub-sub-triggered-f--configure-dead-lettering-for-pub-sub-triggered-f-e1edb7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-func-pubsub-dlt-missing",
       "kind": "template",

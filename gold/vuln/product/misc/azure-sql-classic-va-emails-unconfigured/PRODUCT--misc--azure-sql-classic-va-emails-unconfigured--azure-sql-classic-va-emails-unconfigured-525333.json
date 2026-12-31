@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-sql-classic-va-emails-unconfigured--azure-sql-classic-va-emails-unconfigured-525333",
-  "content_hash": "7c92062fd4e5d8ea82583100383879930a6f1a3bf7fcdbe35892bd9e5cfaa918",
+  "content_hash": "c034ccb7f03a59f6fb28eb0adce0546188da7c5c46ebcfabb2936caa09e28d45",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-sql-classic-va-emails-unconfigured--azure-sql-classic-va-emails-unconfigured-525333"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-sql-va-emails-unconfigured",
       "kind": "template",

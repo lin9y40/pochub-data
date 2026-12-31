@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--openbsd-x86--openbsd-x86-add-root-user-w00w00-shellcode-112-b-e6ad6e",
-  "content_hash": "0c610a3617f1882aef342ac735b13e61539c3cfbad6f9e71ef8f0f0e590fdc41",
+  "content_hash": "23b80d0f938fd708d274d55453df13b21154e5713283a94a8ca7cb956b8c8ad6",
   "ids": {
     "product": [
       "PRODUCT--misc--openbsd-x86--openbsd-x86-add-root-user-w00w00-shellcode-112-b-e6ad6e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13477",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--privileged-containers-found-in-deployments--privileged-containers-found-in-deployments-c28b32",
-  "content_hash": "6c010b674c9698a94e9d47a717fbff4921326aa545244872c1535e7acffd8553",
+  "content_hash": "3cc16ae6ccc7a841a35d3e2c6758f421cfa66f2b5422adafabb006bdd5ee0021",
   "ids": {
     "product": [
       "PRODUCT--misc--privileged-containers-found-in-deployments--privileged-containers-found-in-deployments-c28b32"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-privileged-containers",
       "kind": "template",

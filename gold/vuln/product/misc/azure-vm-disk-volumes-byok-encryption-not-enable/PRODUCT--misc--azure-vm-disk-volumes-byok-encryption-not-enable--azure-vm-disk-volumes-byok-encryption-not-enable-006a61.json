@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vm-disk-volumes-byok-encryption-not-enable--azure-vm-disk-volumes-byok-encryption-not-enable-006a61",
-  "content_hash": "0462d1a8c83d762f522c286e12e8fe6b5287920c2da9ecd75f850235bb65b697",
+  "content_hash": "1154e5a0e1d2ce6108dd3fee10c1e1c1908f1bacff5f960ad0deff69c1e46d68",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vm-disk-volumes-byok-encryption-not-enable--azure-vm-disk-volumes-byok-encryption-not-enable-006a61"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-byok-disk-volumes-not-enabled",
       "kind": "template",

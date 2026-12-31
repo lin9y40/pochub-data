@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudtrail-global-events-enablement--cloudtrail-global-events-enablement-76442c",
-  "content_hash": "48a084317b304837ade5c4336f4f3bfe86eef6c20f96c10c1cb015045d4ba672",
+  "content_hash": "72275c9ff14fc1e18c1b1b0bc0866fd6af209ccd18e38de8a908dcf5087a27ed",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudtrail-global-events-enablement--cloudtrail-global-events-enablement-76442c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudtrail-global-disabled",
       "kind": "template",

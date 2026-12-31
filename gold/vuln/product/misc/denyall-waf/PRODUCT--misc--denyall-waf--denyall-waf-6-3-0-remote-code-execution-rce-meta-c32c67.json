@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--denyall-waf--denyall-waf-6-3-0-remote-code-execution-rce-meta-c32c67",
-  "content_hash": "4f67712462471fcc9ebe8d840391da879175ac0d05377ac249ce7bd22ac9452a",
+  "content_hash": "c356d511765b4a5edf07670f53d0e9b1214e5512a368b2656bd8e4b3268bbacb",
   "ids": {
     "product": [
       "PRODUCT--misc--denyall-waf--denyall-waf-6-3-0-remote-code-execution-rce-meta-c32c67"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:42769",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cowon-jetaudio--cowon-jetaudio-8-1-3-mp4-use-after-free-uaf-cras-6fc6eb",
-  "content_hash": "661ec0270c9b02ff5aa6b3aee3da9e8f8ecdbf96a008af6386be4c36378fb8e7",
+  "content_hash": "13bf0913673b4f9b32a97546b13e514a513c5d9869a748313c0b8af94e9d9dbe",
   "ids": {
     "product": [
       "PRODUCT--misc--cowon-jetaudio--cowon-jetaudio-8-1-3-mp4-use-after-free-uaf-cras-6fc6eb"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:35827",
       "kind": "edb-entry",

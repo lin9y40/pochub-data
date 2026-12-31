@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--entra-id-authentication-not-enabled--azure-vm-microsoft-entra-id-authentication-not-e-72c979",
-  "content_hash": "cd32b6f1f3feee59948459b7dad2e865cd8c31a48bcbbadd1495d1822b9b101c",
+  "content_hash": "85c9c6f89a5f1ab225949f446ed66a66b0012a77f0cbfd47c0da78bc81cce2a3",
   "ids": {
     "product": [
       "PRODUCT--microsoft--entra-id-authentication-not-enabled--azure-vm-microsoft-entra-id-authentication-not-e-72c979"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-entra-id-unenabled",
       "kind": "template",

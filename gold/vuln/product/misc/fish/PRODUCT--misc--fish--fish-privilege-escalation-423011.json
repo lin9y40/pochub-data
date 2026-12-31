@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--fish--fish-privilege-escalation-423011",
-  "content_hash": "45492381602affe0134c4e20ca3c1a9be8f196e0526b52d25bed02bee3ab72e0",
+  "content_hash": "17d13fde6da8594e8c1c7358f1715402880f274768d29fe7c9c812bef8cead00",
   "ids": {
     "product": [
       "PRODUCT--misc--fish--fish-privilege-escalation-423011"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-fish",
       "kind": "template",

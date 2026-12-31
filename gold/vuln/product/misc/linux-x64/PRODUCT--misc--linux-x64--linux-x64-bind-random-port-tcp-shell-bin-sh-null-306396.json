@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x64--linux-x64-bind-random-port-tcp-shell-bin-sh-null-306396",
-  "content_hash": "5ee5dd52696ed59068152bb937e8822e650737984a1e47faba50aacad53ee832",
+  "content_hash": "8fe3e817d8cc99bae6ae8e568c4c40233ef870a08012c8ef8a82872691a52eea",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x64--linux-x64-bind-random-port-tcp-shell-bin-sh-null-306396"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43597",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unnecessary-rpc-service-rstatd-enabled--unnecessary-rpc-service-rstatd-enabled-2ff828",
-  "content_hash": "6c0653b29df90af656f955ea2d302044935b63432ba92ef0ca097339861531fc",
+  "content_hash": "3f64358ad5c4cc0554634ff9189a1e474959d2818c09b879e42b98d604af9261",
   "ids": {
     "product": [
       "PRODUCT--misc--unnecessary-rpc-service-rstatd-enabled--unnecessary-rpc-service-rstatd-enabled-2ff828"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rpc-enabled",
       "kind": "template",

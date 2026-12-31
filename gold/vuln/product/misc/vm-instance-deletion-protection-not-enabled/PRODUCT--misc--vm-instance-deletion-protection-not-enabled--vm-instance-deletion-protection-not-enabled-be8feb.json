@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--vm-instance-deletion-protection-not-enabled--vm-instance-deletion-protection-not-enabled-be8feb",
-  "content_hash": "7fcf4a231d6ef826cf74f26a7065a20cd419aa93455eb520455a71da0b5cd13f",
+  "content_hash": "cc85c351fa13f5a79fc001ab064f69e0defda441e406bd1dc551c146484e4636",
   "ids": {
     "product": [
       "PRODUCT--misc--vm-instance-deletion-protection-not-enabled--vm-instance-deletion-protection-not-enabled-be8feb"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vm-deletion-protection-disabled",
       "kind": "template",

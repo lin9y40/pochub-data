@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sqlite3--sqlite3-privilege-escalation-93336b",
-  "content_hash": "ed36b352e4621b01ec67619328d824cf06170cc8d913e3c04893f57c848d13ce",
+  "content_hash": "4ac9b7c811a13d9b8684a1743fa8c28637aed129e9c73e19e5ee7c176bcc46de",
   "ids": {
     "product": [
       "PRODUCT--misc--sqlite3--sqlite3-privilege-escalation-93336b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-sqlite3",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel-rc1--linux-kernel-2-6-37-rc1-serial-multiport-struct-10a81b",
-  "content_hash": "822d5cba2c6b00e9bd15640d38dfca33ca6d294eab2c30c9c782346ac47d1710",
+  "content_hash": "f2e90830c9c3329c2a2e179bfd3e497443c161b06b0655efbaed77bc84547f67",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel-rc1--linux-kernel-2-6-37-rc1-serial-multiport-struct-10a81b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:18080",
       "kind": "edb-entry",

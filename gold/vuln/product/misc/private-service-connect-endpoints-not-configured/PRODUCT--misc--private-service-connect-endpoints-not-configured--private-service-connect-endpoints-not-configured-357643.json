@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--private-service-connect-endpoints-not-configured--private-service-connect-endpoints-not-configured-357643",
-  "content_hash": "b95e583ddd1569add25b889fee1b2e433f996d1a4398631a4b3535db731b0ee6",
+  "content_hash": "c7b480d6b342bfd88802daede6aba63eb33d638fcd9631f2acd4ada1c663d869",
   "ids": {
     "product": [
       "PRODUCT--misc--private-service-connect-endpoints-not-configured--private-service-connect-endpoints-not-configured-357643"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vpc-private-service-connect",
       "kind": "template",

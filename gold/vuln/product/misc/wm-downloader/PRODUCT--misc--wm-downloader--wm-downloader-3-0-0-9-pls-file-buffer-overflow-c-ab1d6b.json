@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--wm-downloader--wm-downloader-3-0-0-9-pls-file-buffer-overflow-c-ab1d6b",
-  "content_hash": "17a2573040f4e630ff19abe83e1015eb800cd7e2834da04822dfb4734f65aee1",
+  "content_hash": "120e20bdc3cf3af387d2d39d16d49d9364a73f3baa7c271d66188b108bcee451",
   "ids": {
     "product": [
       "PRODUCT--misc--wm-downloader--wm-downloader-3-0-0-9-pls-file-buffer-overflow-c-ab1d6b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:11374",
       "kind": "edb-entry",

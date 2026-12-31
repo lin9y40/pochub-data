@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gnu-inetutils-ftpd--gnu-inetutils-ftpd-1-4-2-ld-so-preload-remote-co-483d8b",
-  "content_hash": "a15298f11355cfae449fa538933a908c3e5b7d5ef32d66d037f6b29f70796412",
+  "content_hash": "fa28cfb35c4d987ac765babd6dd60f3d58db2102f643071898f322a10ee4415c",
   "ids": {
     "product": [
       "PRODUCT--misc--gnu-inetutils-ftpd--gnu-inetutils-ftpd-1-4-2-ld-so-preload-remote-co-483d8b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:2936",
       "kind": "edb-entry",

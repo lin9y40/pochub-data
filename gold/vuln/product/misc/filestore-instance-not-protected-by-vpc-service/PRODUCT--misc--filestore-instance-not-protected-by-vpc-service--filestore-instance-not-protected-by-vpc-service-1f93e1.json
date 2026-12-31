@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--filestore-instance-not-protected-by-vpc-service--filestore-instance-not-protected-by-vpc-service-1f93e1",
-  "content_hash": "631f17b781002f5a46b6e981e8d8c6bde2f3aef15a0ee38d0fa88e794e3cb257",
+  "content_hash": "aae58f3bd0cb0f475c4e7015e3f7e836f36553dfc84c51512c0cee710af22850",
   "ids": {
     "product": [
       "PRODUCT--misc--filestore-instance-not-protected-by-vpc-service--filestore-instance-not-protected-by-vpc-service-1f93e1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -58,7 +58,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-filestore-no-vpc-controls",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--bash--bash-privilege-escalation-3ec3cb",
-  "content_hash": "356835a4a2c8f49890ff6f9ab9fa81e5ba53b3ec1cbf10a69ee11dde1a8c3eb9",
+  "content_hash": "bb41e0abfb67d1500a4c808b244b66161259dc58d845f3c3c6f3033ed2725f6e",
   "ids": {
     "product": [
       "PRODUCT--misc--bash--bash-privilege-escalation-3ec3cb"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-bash",
       "kind": "template",

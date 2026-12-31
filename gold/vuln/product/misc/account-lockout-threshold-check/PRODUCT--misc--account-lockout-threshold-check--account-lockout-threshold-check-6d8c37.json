@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--account-lockout-threshold-check--account-lockout-threshold-check-6d8c37",
-  "content_hash": "4c35386a0aaad256cd8e77a58a53f994638a122cc17946086e3d4f12fabf0eab",
+  "content_hash": "76bd008bd1a9a195f10055020699ee3a81bbb7361e61ee5381f31a6df18d2d22",
   "ids": {
     "product": [
       "PRODUCT--misc--account-lockout-threshold-check--account-lockout-threshold-check-6d8c37"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:account-lockout-threshold",
       "kind": "template",

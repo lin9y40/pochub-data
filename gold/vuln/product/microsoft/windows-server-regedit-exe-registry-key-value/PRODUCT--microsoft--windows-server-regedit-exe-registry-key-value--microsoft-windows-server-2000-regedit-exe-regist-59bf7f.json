@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-server-regedit-exe-registry-key-value--microsoft-windows-server-2000-regedit-exe-regist-59bf7f",
-  "content_hash": "351aa1dc77ad428576f1c3302aec96738729127354f9f4ba28387c53b871a4b7",
+  "content_hash": "a43b15753e5de0c8625e87657e22dbfa404b011a3b403b189bc3665d365070ca",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-server-regedit-exe-registry-key-value--microsoft-windows-server-2000-regedit-exe-regist-59bf7f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:22528",
       "kind": "edb-entry",

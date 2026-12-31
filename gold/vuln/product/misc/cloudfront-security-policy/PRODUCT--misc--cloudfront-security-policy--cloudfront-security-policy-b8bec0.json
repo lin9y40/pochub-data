@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudfront-security-policy--cloudfront-security-policy-b8bec0",
-  "content_hash": "e90fc060b094b69caad3cc41cb100ab87f0e9fc338f2c6f91da03a21c16d434a",
+  "content_hash": "59a8d32cdb4ea902507229151e0b6f2aae3ecb9e168e10fdfcce05aff6d38d52",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudfront-security-policy--cloudfront-security-policy-b8bec0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudfront-security-policy",
       "kind": "template",

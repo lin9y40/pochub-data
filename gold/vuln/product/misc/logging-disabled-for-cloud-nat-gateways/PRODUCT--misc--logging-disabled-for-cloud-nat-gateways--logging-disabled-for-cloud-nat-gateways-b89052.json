@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--logging-disabled-for-cloud-nat-gateways--logging-disabled-for-cloud-nat-gateways-b89052",
-  "content_hash": "fb9cb9c4677e9355eb6a0b11d7b96015f34da7e7ec0d3a506b9463363e3173ba",
+  "content_hash": "32285cd6a6d7b3da9d15c76ab2d1668111e556b95ab7bf146327ee2742aec86e",
   "ids": {
     "product": [
       "PRODUCT--misc--logging-disabled-for-cloud-nat-gateways--logging-disabled-for-cloud-nat-gateways-b89052"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-nat-logging-disabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-unused-load-balancer-check--azure-unused-load-balancer-check-81f909",
-  "content_hash": "3ece784e8256f0f96f1416eb75d55f9ec192d4c371f57e396f11216e9b6e7d5e",
+  "content_hash": "2455b8e0247a0c9bc4b753a90ff14ce2bd34d495c56f673ec2ca3818765103e7",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-unused-load-balancer-check--azure-unused-load-balancer-check-81f909"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-lb-unused",
       "kind": "template",

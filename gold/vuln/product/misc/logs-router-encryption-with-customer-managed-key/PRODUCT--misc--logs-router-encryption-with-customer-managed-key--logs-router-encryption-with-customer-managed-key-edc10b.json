@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--logs-router-encryption-with-customer-managed-key--logs-router-encryption-with-customer-managed-key-edc10b",
-  "content_hash": "4d7b74295e68d3482dc1894bbad393cd151a116a24dfb05b97dd65f7177de863",
+  "content_hash": "287fb89d90c720038a364375d951d21bd939d5b5cbc498c52f43ea7051bb7477",
   "ids": {
     "product": [
       "PRODUCT--misc--logs-router-encryption-with-customer-managed-key--logs-router-encryption-with-customer-managed-key-edc10b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-logs-router-cmek-not-enabled",
       "kind": "template",

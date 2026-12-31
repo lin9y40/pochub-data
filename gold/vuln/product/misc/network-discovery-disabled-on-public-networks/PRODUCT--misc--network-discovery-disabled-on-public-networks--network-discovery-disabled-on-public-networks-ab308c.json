@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--network-discovery-disabled-on-public-networks--network-discovery-disabled-on-public-networks-ab308c",
-  "content_hash": "22ae50143c16060898a25c76e082105f4f0f6d70c70734730f9b39d887061f8f",
+  "content_hash": "c7f8263b8352068b00a6fe2a512d7666f064a26b2cdade01e95f8e153f236300",
   "ids": {
     "product": [
       "PRODUCT--misc--network-discovery-disabled-on-public-networks--network-discovery-disabled-on-public-networks-ab308c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:network-discovery-public-disabled",
       "kind": "template",

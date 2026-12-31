@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--lm-hash-storage-enabled--lm-hash-storage-enabled-fc7364",
-  "content_hash": "25af39c3f846b613d3a392d849f607d0e823f9cee80b9eac875545a168f1b1a1",
+  "content_hash": "4c20efa77b55df835c3c48491cd2b1fa350c8b000ed51d76dbae9a78936a0dee",
   "ids": {
     "product": [
       "PRODUCT--misc--lm-hash-storage-enabled--lm-hash-storage-enabled-fc7364"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:lm-hash-storage-enabled",
       "kind": "template",

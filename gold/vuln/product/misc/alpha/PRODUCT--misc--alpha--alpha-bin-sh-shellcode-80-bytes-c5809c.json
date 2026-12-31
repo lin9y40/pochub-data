@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--alpha--alpha-bin-sh-shellcode-80-bytes-c5809c",
-  "content_hash": "4f8059ce6c6c80d152ce13929680b0b849e967493763071fcec668ed406aaa30",
+  "content_hash": "2f26d394fdb7fdb381f7587a717a12cd38a9a41d1c8c3f449e7837c0a30e1dd9",
   "ids": {
     "product": [
       "PRODUCT--misc--alpha--alpha-bin-sh-shellcode-80-bytes-c5809c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43480",
       "kind": "edb-entry",

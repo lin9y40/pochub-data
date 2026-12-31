@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel-x--linux-kernel-2-2-x-non-readable-file-ptrace-loca-e89b6c",
-  "content_hash": "09c9d74628e71031123d7a4e146d49066f627cab8ab94c3bc506e4d9376fb744",
+  "content_hash": "c9f428755527cbeff47bd00881e081e9e2eca1a0a405615b11255b4259767487",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel-x--linux-kernel-2-2-x-non-readable-file-ptrace-loca-e89b6c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:20458",
       "kind": "edb-entry",

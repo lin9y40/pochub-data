@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-rpc-access-in-azure-nsgs--unrestricted-rpc-access-in-azure-nsgs-2a6165",
-  "content_hash": "610ee8037b7a0ac757eb6200cd371eb48f3c87e5c22319828480353033af1129",
+  "content_hash": "7a0aa9a586802890693bbb646b23827b3107481c308eac7f2010399d2661cac1",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-rpc-access-in-azure-nsgs--unrestricted-rpc-access-in-azure-nsgs-2a6165"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-rpc-unrestricted",
       "kind": "template",

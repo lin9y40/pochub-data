@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--restrict-s3-buckets-full-control-access-for-auth--restrict-s3-buckets-full-control-access-for-auth-6953e9",
-  "content_hash": "9edcc4ad27cd603e81d91b1cbde00706105c535acd4f1398f573010a820c3311",
+  "content_hash": "a2b6920e485f131c8fd2e5b98edc69949497ef67b02c5e0dda938cfd892f2469",
   "ids": {
     "product": [
       "PRODUCT--misc--restrict-s3-buckets-full-control-access-for-auth--restrict-s3-buckets-full-control-access-for-auth-6953e9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:s3-auth-fullcontrol",
       "kind": "template",

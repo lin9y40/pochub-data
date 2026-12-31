@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-clusters-without-release-channel--gke-clusters-without-release-channel-configurati-b5ce7e",
-  "content_hash": "5d2418b5b580b1a66e3a0ee67010a5c88379cf064375183b37281874c5d3c6ea",
+  "content_hash": "ab71c6d3f3bf471fcedc62173c54b5ba2dd60052029947e2ac0c07e344784939",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-clusters-without-release-channel--gke-clusters-without-release-channel-configurati-b5ce7e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-release-channel-disabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--julia--julia-privilege-escalation-f30aa8",
-  "content_hash": "63b682177ee190f7b80421bc2c7365ef944b526dab0499730f1381ca8e7301ab",
+  "content_hash": "5a75a1039aabb983e27a48d461ceec37250424e8c56d1b353fe04437bf398141",
   "ids": {
     "product": [
       "PRODUCT--misc--julia--julia-privilege-escalation-f30aa8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-julia",
       "kind": "template",

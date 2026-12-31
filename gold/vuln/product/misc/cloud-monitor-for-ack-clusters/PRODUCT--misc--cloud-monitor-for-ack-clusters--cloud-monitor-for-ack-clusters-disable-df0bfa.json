@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloud-monitor-for-ack-clusters--cloud-monitor-for-ack-clusters-disable-df0bfa",
-  "content_hash": "fbfc918b796c814eb43fdb2eafe0a8bd615f2952f57206296fb760cd945b865e",
+  "content_hash": "024e096bc66e334ef67c32e85cfd30bf6e009aafccf77925a0ae01cffe432791",
   "ids": {
     "product": [
       "PRODUCT--misc--cloud-monitor-for-ack-clusters--cloud-monitor-for-ack-clusters-disable-df0bfa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ack-cluster-cloud-monitor-disable",
       "kind": "template",

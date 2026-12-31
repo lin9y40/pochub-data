@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-ssh-access-in-ec2--unrestricted-ssh-access-in-ec2-72b543",
-  "content_hash": "de95e5ac56d42c12c44b69e37a69c1ba791812a0430539c088e41f84875ba07c",
+  "content_hash": "76c6e82ba42fd3aa0942e4a274fcbe3f1792af4428db7b4b9881f397275b1da5",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-ssh-access-in-ec2--unrestricted-ssh-access-in-ec2-72b543"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ec2-unrestricted-ssh",
       "kind": "template",

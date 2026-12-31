@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ssh-agent--ssh-agent-privilege-escalation-0e1108",
-  "content_hash": "ce67cb58938247c24caaab67a2511986a692a7f080963f540694183a58a4daeb",
+  "content_hash": "df05f2899d524473cd58c0d0afe3c21725ec8dc94b37934a96674e4b55df1a39",
   "ids": {
     "product": [
       "PRODUCT--misc--ssh-agent--ssh-agent-privilege-escalation-0e1108"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-ssh-agent",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-unrestricted-dns-access--check-for-unrestricted-dns-access-acb6d4",
-  "content_hash": "f55c73da9935239e9eacdb665c393267683203959d0a3f1439650ac477854de8",
+  "content_hash": "bdd2f3bc689132cbc51af29ca6e2584f5eec299251c91a6a1fe4c716e7c45a4b",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-unrestricted-dns-access--check-for-unrestricted-dns-access-acb6d4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-unrestricted-dns-access",
       "kind": "template",

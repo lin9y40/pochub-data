@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dovecot-with-exim--dovecot-with-exim-sender-address-remote-command-3a3800",
-  "content_hash": "038f7c2a9317a47c306ea64dbb2b0c0feccfae5f075586819697e4e7a618f5af",
+  "content_hash": "340e0fafe2a1584409f09f9039aa691e924d18331171dc96b0b8008feb40ee90",
   "ids": {
     "product": [
       "PRODUCT--misc--dovecot-with-exim--dovecot-with-exim-sender-address-remote-command-3a3800"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:25297",
       "kind": "edb-entry",

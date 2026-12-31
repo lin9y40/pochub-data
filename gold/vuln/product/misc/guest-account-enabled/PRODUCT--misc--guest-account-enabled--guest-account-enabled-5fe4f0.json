@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--guest-account-enabled--guest-account-enabled-5fe4f0",
-  "content_hash": "52021ef5ecf25a80db40692d7991a8e63d679fe5efc95617995c8358da5cab20",
+  "content_hash": "96355ef113929fa4342c62105ef041c4f4c99e5b37649a39db68b26e60d73d50",
   "ids": {
     "product": [
       "PRODUCT--misc--guest-account-enabled--guest-account-enabled-5fe4f0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:guest-account-enabled",
       "kind": "template",

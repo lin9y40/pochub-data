@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-log-exports--rds-log-exports-disabled-6acfa2",
-  "content_hash": "37e6e31b44c7a42d16c80bc11bea36dcbce1c833a14f78be50adeb7363210bc4",
+  "content_hash": "df80674575ceb071fe79ce41326a1238951c99ba27b744c5773c45c3d2f17f1e",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-log-exports--rds-log-exports-disabled-6acfa2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-log-export-disabled",
       "kind": "template",

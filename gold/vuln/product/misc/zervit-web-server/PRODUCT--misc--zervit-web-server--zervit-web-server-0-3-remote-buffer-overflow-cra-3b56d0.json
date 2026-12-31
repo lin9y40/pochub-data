@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--zervit-web-server--zervit-web-server-0-3-remote-buffer-overflow-cra-3b56d0",
-  "content_hash": "4dd2721e9aa51253ff9f0098a1a07c5d9730666c6f5acaa541f745bde6b26f79",
+  "content_hash": "f374703ecea2b7c337d7adbb60352fd66924b16c09466208f8fa9d8561f95631",
   "ids": {
     "product": [
       "PRODUCT--misc--zervit-web-server--zervit-web-server-0-3-remote-buffer-overflow-cra-3b56d0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:8500",
       "kind": "edb-entry",

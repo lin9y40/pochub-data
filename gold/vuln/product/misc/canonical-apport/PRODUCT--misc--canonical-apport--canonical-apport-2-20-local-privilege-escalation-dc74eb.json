@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--canonical-apport--canonical-apport-2-20-local-privilege-escalation-dc74eb",
-  "content_hash": "d5cc34c011922c69df624374c858a4923a2137477895827e35555f220e5bc203",
+  "content_hash": "ea4d219e8be7fa58769d41e9e9e7cab6548fd2e05765933faafcd43a477f1bb5",
   "ids": {
     "product": [
       "PRODUCT--misc--canonical-apport--canonical-apport-2-20-local-privilege-escalation-dc74eb"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:49572",
       "kind": "edb-entry",

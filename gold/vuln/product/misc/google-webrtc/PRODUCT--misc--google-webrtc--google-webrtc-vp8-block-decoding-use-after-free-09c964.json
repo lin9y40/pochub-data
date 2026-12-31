@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--google-webrtc--google-webrtc-vp8-block-decoding-use-after-free-09c964",
-  "content_hash": "481bb6e8d40c8d5ff235888d101f7e4ea6ea95ffadb2cf06d6334687a0742ffb",
+  "content_hash": "457e9098d4adc5c553d7ba96b7c25c22730cab6c50f3367769f51cf9a4a08e39",
   "ids": {
     "product": [
       "PRODUCT--misc--google-webrtc--google-webrtc-vp8-block-decoding-use-after-free-09c964"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45121",
       "kind": "edb-entry",

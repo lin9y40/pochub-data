@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-etcd-cert-and-key-set--ensure-etcd-cert-and-key-set-7c37c7",
-  "content_hash": "6cb51984ac3f3ea7e9524af2bfeb432edf5e26cf29e26329de1fc9b9e6f75d8a",
+  "content_hash": "599dfec785d5e6c910573dd3bbb5c698c77f5a78ed7811688aa004f07204a1af",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-etcd-cert-and-key-set--ensure-etcd-cert-and-key-set-7c37c7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-etcd-files-set",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--iis-asp-server-name-spoof--microsoft-iis-5-0-500-100-asp-server-name-spoof-e05fa1",
-  "content_hash": "2780c1a8ec8139517807967b2cfea92e2fef9467600b299d9f494167a2121710",
+  "content_hash": "2d05a939466f9732be4fc4e498f9567657ab3930fb25fab70dbe0643e30fc7db",
   "ids": {
     "product": [
       "PRODUCT--microsoft--iis-asp-server-name-spoof--microsoft-iis-5-0-500-100-asp-server-name-spoof-e05fa1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:1178",
       "kind": "edb-entry",

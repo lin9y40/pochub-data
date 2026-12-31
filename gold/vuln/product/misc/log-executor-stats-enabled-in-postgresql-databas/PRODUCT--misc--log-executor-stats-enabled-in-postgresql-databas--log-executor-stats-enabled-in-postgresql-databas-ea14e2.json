@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--log-executor-stats-enabled-in-postgresql-databas--log-executor-stats-enabled-in-postgresql-databas-ea14e2",
-  "content_hash": "36c73a45b3f84102011b207237bb1e57d74ba23ce38943eac5aa9f2d82e5bb4a",
+  "content_hash": "12982bb73cdc2c4f15e66b08dbd7d8a020dcf626565db1672b6c7547d965f5d5",
   "ids": {
     "product": [
       "PRODUCT--misc--log-executor-stats-enabled-in-postgresql-databas--log-executor-stats-enabled-in-postgresql-databas-ea14e2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-pg-log-executor-stats-enabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--custom-ram-policies-with-full-administrative-pri--custom-ram-policies-with-full-administrative-pri-62dbd1",
-  "content_hash": "f0cea93f0e5b4d62a2ac528c0c62279a0a60669fb2a14a4dbcd971ec8dd49fb0",
+  "content_hash": "4208bfea1c99644e9c2fd7c9848ece3a8c59d8f746a6754a4a3833dc5ee1f522",
   "ids": {
     "product": [
       "PRODUCT--misc--custom-ram-policies-with-full-administrative-pri--custom-ram-policies-with-full-administrative-pri-62dbd1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:custom-ram-policy-admin-priv",
       "kind": "template",

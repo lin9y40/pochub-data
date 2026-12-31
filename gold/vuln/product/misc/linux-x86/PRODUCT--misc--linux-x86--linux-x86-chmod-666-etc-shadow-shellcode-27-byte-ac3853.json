@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-chmod-666-etc-shadow-shellcode-27-byte-ac3853",
-  "content_hash": "06b1908e2852b4eb5a8ad56558bc6cd68487b0f0a130ca9ae29e8c6bc7a3da89",
+  "content_hash": "b0c7716f79497350e599247afd680f84da6cdc6b64b453c59d62dc08fbcbc008",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-chmod-666-etc-shadow-shellcode-27-byte-ac3853"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13576",
       "kind": "edb-entry",

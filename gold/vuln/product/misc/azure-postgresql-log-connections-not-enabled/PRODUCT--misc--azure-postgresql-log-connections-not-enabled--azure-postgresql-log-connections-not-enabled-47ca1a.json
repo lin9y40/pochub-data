@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-postgresql-log-connections-not-enabled--azure-postgresql-log-connections-not-enabled-47ca1a",
-  "content_hash": "1062763b0dd79e39a80169a5394affc8571eda9aacaa51bf044c2fb0650819dc",
+  "content_hash": "3bec55b87eb27f6e6f095b5c47fb5576c1d6588ab55cb7b9041121b64d270df6",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-postgresql-log-connections-not-enabled--azure-postgresql-log-connections-not-enabled-47ca1a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-postgres-log-connections-disabled",
       "kind": "template",

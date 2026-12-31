@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-multi-az--rds-multi-az-disabled-2c8e66",
-  "content_hash": "3d059d1cfb6c296d20f73f1459e5b06148a7889084935780c13cb72abff09404",
+  "content_hash": "74843b124ed8dc2954575f0f0dd62b1da483c2e1add20f176600dcff8cb7fb0f",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-multi-az--rds-multi-az-disabled-2c8e66"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-multi-az",
       "kind": "template",

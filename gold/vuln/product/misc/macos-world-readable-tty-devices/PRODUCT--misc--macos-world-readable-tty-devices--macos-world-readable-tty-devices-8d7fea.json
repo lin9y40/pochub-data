@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-world-readable-tty-devices--macos-world-readable-tty-devices-8d7fea",
-  "content_hash": "31244b70cc9a4273c879cbb17f5c66de7cf354b3d974bcf34efc638fc64ee4a6",
+  "content_hash": "137e8a3987e8ca3119d76b9c70ac13a811b40c59adbf96b1143e25b550298f4f",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-world-readable-tty-devices--macos-world-readable-tty-devices-8d7fea"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:insecure-tty-permissions",
       "kind": "template",

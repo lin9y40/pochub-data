@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-ftp-server-service-is-not-installed--ensure-ftp-server-service-is-not-installed-8c9017",
-  "content_hash": "c91b0a3556f5fa905b77b4b4e4f9aeb485c05564208f4a96941bf146010736eb",
+  "content_hash": "c3f8ab00cb34061e429e8f435ca1721f00a088ff69f5944fe31169ec8fbc360b",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-ftp-server-service-is-not-installed--ensure-ftp-server-service-is-not-installed-8c9017"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ftp-server",
       "kind": "template",

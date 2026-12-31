@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--solaris-sparc-dtprintinfo-local--oracle-solaris-10-sparc-dtprintinfo-local-privil-eb7c4d",
-  "content_hash": "a9e8a6dc123c9325665405b561bf88ce4e23215a29a644db87d445a4fdde7415",
+  "content_hash": "155ff37902093180b4bc681a37c6e3ce46b6ad673a92c5437f1892253ac465a0",
   "ids": {
     "product": [
       "PRODUCT--oracle--solaris-sparc-dtprintinfo-local--oracle-solaris-10-sparc-dtprintinfo-local-privil-eb7c4d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:49518",
       "kind": "edb-entry",

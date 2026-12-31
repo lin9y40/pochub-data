@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--idle-shutdown-not-enabled-for-vertex-ai-notebook--idle-shutdown-not-enabled-for-vertex-ai-notebook-9abd30",
-  "content_hash": "3496a8abf3bb92e9a1846e8365d0fcec86ea727c0d569abed4bff9177bb957b4",
+  "content_hash": "01b3f0e2cb50ddf842c94a97c1abd02b39825ffd2a4ff545d8052d63e5d2ace7",
   "ids": {
     "product": [
       "PRODUCT--misc--idle-shutdown-not-enabled-for-vertex-ai-notebook--idle-shutdown-not-enabled-for-vertex-ai-notebook-9abd30"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -58,7 +58,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vertexai-idle-shutdown",
       "kind": "template",

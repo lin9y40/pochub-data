@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--restrict-administrator-access-for-service-accoun--restrict-administrator-access-for-service-accoun-4bb859",
-  "content_hash": "3df84791004f0cbdcad94ad9b554ea3e85ff7992a4ab009a341c2ed95c86d53e",
+  "content_hash": "1aebfd3566d6b5607826523ada58a246b5df6e56c613070738c4237e12eebfe3",
   "ids": {
     "product": [
       "PRODUCT--misc--restrict-administrator-access-for-service-accoun--restrict-administrator-access-for-service-accoun-4bb859"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-service-account-admin-restriction",
       "kind": "template",

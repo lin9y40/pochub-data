@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--firehose-delivery-stream-server-side-encryption--firehose-delivery-stream-server-side-encryption-048e70",
-  "content_hash": "3ee213c480bc73c8396f4daf78abf3ad7a12bd065630fcb21b1fa21122f966a8",
+  "content_hash": "b6f9c22a1d422b9a5fa22e985d888d61222d0b20528c0f68b05a86191cf286a5",
   "ids": {
     "product": [
       "PRODUCT--misc--firehose-delivery-stream-server-side-encryption--firehose-delivery-stream-server-side-encryption-048e70"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:firehose-server-side-encryption",
       "kind": "template",

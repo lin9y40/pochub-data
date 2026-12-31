@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--windows-remote-management-winrm-enabled--windows-remote-management-winrm-enabled-0a40e5",
-  "content_hash": "926f9a57505975c18f9eef3ec57864d2b80539218663b4a060f3421b344a5170",
+  "content_hash": "7b50efbac3080bc944e105a4d280a78c80b2db2b55e764dfbd542beb019d55d5",
   "ids": {
     "product": [
       "PRODUCT--misc--windows-remote-management-winrm-enabled--windows-remote-management-winrm-enabled-0a40e5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:winrm-enabled",
       "kind": "template",

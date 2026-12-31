@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--postgresql-log-duration-parameter--postgresql-log-duration-parameter-disabled-8aee3d",
-  "content_hash": "c29c02f94dde2823b2590c8e0353293a1fa1148ed4986fa9169042d3d6994539",
+  "content_hash": "d45b99f7c17119c39634affa92a83ed968666e56aab395133135039201e19b0a",
   "ids": {
     "product": [
       "PRODUCT--misc--postgresql-log-duration-parameter--postgresql-log-duration-parameter-disabled-8aee3d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:log-duration-disabled",
       "kind": "template",

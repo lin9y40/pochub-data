@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--swf-opener--swf-opener-1-3-swf-off-by-one-buffer-overflow-cr-db93e6",
-  "content_hash": "c16b32a64628a4f2e2d7136363c1fd1d04cc7945ec20be37b3f917957c80a5e0",
+  "content_hash": "99fa605ae2573028fc65526e547929a0595a741868929a7d1b090bc361e60fb6",
   "ids": {
     "product": [
       "PRODUCT--misc--swf-opener--swf-opener-1-3-swf-off-by-one-buffer-overflow-cr-db93e6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:8378",
       "kind": "edb-entry",

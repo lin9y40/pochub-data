@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-shared-key-access--azure-storage-shared-key-access-enabled-82885c",
-  "content_hash": "1f7824c9cd96edb34118c8f28a5a435eb27dd30a5fe4ff9fb80101c41ccc769a",
+  "content_hash": "b3f2ff95f16386332f6029a183a2b4d09734893aa41f2d408b095ef64bcb2524",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-shared-key-access--azure-storage-shared-key-access-enabled-82885c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-shared-key-access-enabled",
       "kind": "template",

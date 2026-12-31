@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gnu-gdb--gnu-gdb-6-6-process-coff-symbol-upx-file-buffer-705650",
-  "content_hash": "7c4f8627b5a2243ce488f7896c9a6ab597e2eab9cba6e41553a5a75eaaed95e8",
+  "content_hash": "2a22a2fe5d7437ea53bb7009c6ac5e599299e9cbef631190522c668c6b07700e",
   "ids": {
     "product": [
       "PRODUCT--misc--gnu-gdb--gnu-gdb-6-6-process-coff-symbol-upx-file-buffer-705650"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:30142",
       "kind": "edb-entry",

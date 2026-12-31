@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ssl-tls-not-enforced-for-cloud-sql-incoming-conn--ssl-tls-not-enforced-for-cloud-sql-incoming-conn-f081db",
-  "content_hash": "9d16569681d4e8e0bf61a0626aeedb47bb5a4b46f1b32deceff10dd936cbad2e",
+  "content_hash": "839ce0f07fafe3f57746d4dac2be180ae2f2bb2370e115a8094ca14e1a366844",
   "ids": {
     "product": [
       "PRODUCT--misc--ssl-tls-not-enforced-for-cloud-sql-incoming-conn--ssl-tls-not-enforced-for-cloud-sql-incoming-conn-f081db"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-ssl-not-enforced",
       "kind": "template",

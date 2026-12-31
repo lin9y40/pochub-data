@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--windows-x86-xp-sp2--windows-x86-xp-sp2-cmd-exe-null-free-shellcode-5-bb4149",
-  "content_hash": "f83ab40540f235b63ff72edc42894cfa0ea452009bfc6f8a5f47926c9dc11b76",
+  "content_hash": "145841f87fd04d9bd4ab95eb8b950dfb1aa140994efee037d93ee7052dd87c00",
   "ids": {
     "product": [
       "PRODUCT--misc--windows-x86-xp-sp2--windows-x86-xp-sp2-cmd-exe-null-free-shellcode-5-bb4149"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13511",
       "kind": "edb-entry",

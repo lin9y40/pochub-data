@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-set-proc-sys-net-ipv4-ip-forward-to-0-669c6e",
-  "content_hash": "39133c4b3b1503fa4d6fe208b8e48063d46e03bd44d6fb33f4939605465b8360",
+  "content_hash": "fcb38995819d1dd6801f670631f0184f7dd8c7718c8064f879521a701445788d",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-set-proc-sys-net-ipv4-ip-forward-to-0-669c6e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43743",
       "kind": "edb-entry",

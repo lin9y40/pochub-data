@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-load-balancer-create-or-update-alert-not-c--azure-load-balancer-create-or-update-alert-not-c-20616e",
-  "content_hash": "8d418c5b86f06b863e0cc07d14697b92ee7d97223a51e2cdf0a0ab48d828f4fd",
+  "content_hash": "d667f8f836ef79701eb418dc70fe06054e84157b846a572586e65a7a1ff41ade",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-load-balancer-create-or-update-alert-not-c--azure-load-balancer-create-or-update-alert-not-c-20616e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-lb-create-update-missing",
       "kind": "template",

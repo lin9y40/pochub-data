@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--expired-acm-certificates--expired-acm-certificates-92cee0",
-  "content_hash": "7cd52ac342e7181a343f9caab4c518c05228ddf84cb5cec406d5b90729d5fb5d",
+  "content_hash": "33c664ff30b812dc3fcdac3a931d96ba491042b97b3d56851be99bb3c685e38f",
   "ids": {
     "product": [
       "PRODUCT--misc--expired-acm-certificates--expired-acm-certificates-92cee0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:acm-cert-expired",
       "kind": "template",

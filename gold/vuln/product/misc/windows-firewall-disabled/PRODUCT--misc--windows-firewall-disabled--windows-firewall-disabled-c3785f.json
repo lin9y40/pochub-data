@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--windows-firewall-disabled--windows-firewall-disabled-c3785f",
-  "content_hash": "6c3d0e39323e28456d86e20200cc5182ed0b403e873f45a19a039a1ee5a2c72a",
+  "content_hash": "b5fb1b20c1c64aa9bd4c99a440e668127daf725061cca70d4bbd20da71891943",
   "ids": {
     "product": [
       "PRODUCT--misc--windows-firewall-disabled--windows-firewall-disabled-c3785f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:windows-firewall-disabled",
       "kind": "template",

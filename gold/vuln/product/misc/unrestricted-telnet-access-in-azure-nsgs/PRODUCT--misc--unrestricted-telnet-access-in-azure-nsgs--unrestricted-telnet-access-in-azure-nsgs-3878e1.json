@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-telnet-access-in-azure-nsgs--unrestricted-telnet-access-in-azure-nsgs-3878e1",
-  "content_hash": "934798b06b9809f05cde76eb405eb4d6fc7de33dc980abe7f32320cff62520dc",
+  "content_hash": "7b51fd9ef99b028f78e0854a8e63eaa99d25d5ff9ac0a1b64e073396852cc864",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-telnet-access-in-azure-nsgs--unrestricted-telnet-access-in-azure-nsgs-3878e1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-telnet-unrestricted",
       "kind": "template",

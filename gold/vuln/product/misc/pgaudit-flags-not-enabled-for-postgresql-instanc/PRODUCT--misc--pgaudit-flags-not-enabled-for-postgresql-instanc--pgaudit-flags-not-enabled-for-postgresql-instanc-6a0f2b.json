@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--pgaudit-flags-not-enabled-for-postgresql-instanc--pgaudit-flags-not-enabled-for-postgresql-instanc-6a0f2b",
-  "content_hash": "0f58c1d02c75d4befbf5cd88ff0f0e7d13804f2f6fc889623285184108d3508b",
+  "content_hash": "a215f0bb05a7cb1a8e3aa30d316f4ad04a3511b86f93437e556b17fe5235e28a",
   "ids": {
     "product": [
       "PRODUCT--misc--pgaudit-flags-not-enabled-for-postgresql-instanc--pgaudit-flags-not-enabled-for-postgresql-instanc-6a0f2b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-sql-pgaudit-not-enabled",
       "kind": "template",

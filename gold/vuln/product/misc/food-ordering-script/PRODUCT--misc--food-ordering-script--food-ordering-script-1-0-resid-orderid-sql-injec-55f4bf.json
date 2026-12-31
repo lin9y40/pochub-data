@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--food-ordering-script--food-ordering-script-1-0-resid-orderid-sql-injec-55f4bf",
-  "content_hash": "6d4b3f75753ff1eb77f3e7c49695dff17c71e19c85db78825c99fa70a421652e",
+  "content_hash": "fad9aca5f909a03fe96c47d5b1107b238d7e7b9db278391cec07f44db8bab33c",
   "ids": {
     "product": [
       "PRODUCT--misc--food-ordering-script--food-ordering-script-1-0-resid-orderid-sql-injec-55f4bf"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:42482",
       "kind": "edb-entry",

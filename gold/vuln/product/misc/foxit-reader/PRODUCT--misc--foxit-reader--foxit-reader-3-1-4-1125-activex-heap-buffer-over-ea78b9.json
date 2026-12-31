@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--foxit-reader--foxit-reader-3-1-4-1125-activex-heap-buffer-over-ea78b9",
-  "content_hash": "5b93541d393f0b3aee6b1d1df75c8daca0a91364ae7df9291789c1e7b2b19246",
+  "content_hash": "9211bca5e49de1bf92562bda8ee6b678559a80c9e06bd48a0336a8a31ba54112",
   "ids": {
     "product": [
       "PRODUCT--misc--foxit-reader--foxit-reader-3-1-4-1125-activex-heap-buffer-over-ea78b9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:11196",
       "kind": "edb-entry",

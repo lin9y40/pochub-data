@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ibm-aix--ibm-aix-3-2-5-ifs-local-privilege-escalation-lpe-8d3645",
-  "content_hash": "cea1ae10de6f5cab6ef46023ce9c921a1aaca12ef12cf2240b9e6aac2b415519",
+  "content_hash": "237e3a4909e2ccde321c000c3348801e4a1ffc977e4ff40a2104344d2eadfbdf",
   "ids": {
     "product": [
       "PRODUCT--misc--ibm-aix--ibm-aix-3-2-5-ifs-local-privilege-escalation-lpe-8d3645"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:19344",
       "kind": "edb-entry",

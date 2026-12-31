@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-shutdown-sbin-halt-null-free-shellcode-09a5c6",
-  "content_hash": "58ceb0b81acb04e688515a79be97ee16d43e89c611813743d964b35a854e6c73",
+  "content_hash": "07d05ec599742db38908764677acb0dff9b1c48fe5fddb6aaca8d470d42974c8",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-shutdown-sbin-halt-null-free-shellcode-09a5c6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:37289",
       "kind": "edb-entry",

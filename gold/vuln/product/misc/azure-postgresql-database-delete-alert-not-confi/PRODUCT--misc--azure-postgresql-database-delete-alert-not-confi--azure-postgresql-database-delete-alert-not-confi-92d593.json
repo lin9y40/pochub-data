@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-postgresql-database-delete-alert-not-confi--azure-postgresql-database-delete-alert-not-confi-92d593",
-  "content_hash": "40a5bfddd2dcdbf5395c06c37bbf4cad52d7a432fff24dc6469125472771e647",
+  "content_hash": "3cf02fd0966d68924e2c65e96a97a4d89c03d9d8afb4f76348d709b4db37a9c4",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-postgresql-database-delete-alert-not-confi--azure-postgresql-database-delete-alert-not-confi-92d593"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-postgresql-db-delete-unalerted",
       "kind": "template",

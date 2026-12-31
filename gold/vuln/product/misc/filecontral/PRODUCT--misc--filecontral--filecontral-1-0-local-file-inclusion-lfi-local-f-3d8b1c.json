@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--filecontral--filecontral-1-0-local-file-inclusion-lfi-local-f-3d8b1c",
-  "content_hash": "fd3fb8db07968578fb952646dec96818183b661b970c7091984296542583d37f",
+  "content_hash": "38cebf67bef5543c4027ebe889c9ff87e03cfd386831056fe093598756e2a0ae",
   "ids": {
     "product": [
       "PRODUCT--misc--filecontral--filecontral-1-0-local-file-inclusion-lfi-local-f-3d8b1c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:37939",
       "kind": "edb-entry",

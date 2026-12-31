@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--host-ports-should-not-be-used--host-ports-should-not-be-used-893423",
-  "content_hash": "3b55b2d84385ed459b609bb8e81476f5d56cf07ec6ea5dce5bc2c62a28609a87",
+  "content_hash": "b16f8fabbee40ba7ff5a4e952e85b682dbb73b768b9ef335629040a72a85e6c0",
   "ids": {
     "product": [
       "PRODUCT--misc--host-ports-should-not-be-used--host-ports-should-not-be-used-893423"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-host-ports-check",
       "kind": "template",

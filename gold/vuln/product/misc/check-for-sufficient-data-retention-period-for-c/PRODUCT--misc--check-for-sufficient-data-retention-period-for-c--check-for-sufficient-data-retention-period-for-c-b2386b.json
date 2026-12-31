@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-sufficient-data-retention-period-for-c--check-for-sufficient-data-retention-period-for-c-b2386b",
-  "content_hash": "02980ae2df88077b768ef7b0167de75c5c48c9ec94921a0dbd0c6ab7bfada927",
+  "content_hash": "62ea2c14cc9332c6c5b9f288d67b27642130f2581d661c15fcc2bc52e675056b",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-sufficient-data-retention-period-for-c--check-for-sufficient-data-retention-period-for-c-b2386b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-insufficient-data-retention-period",
       "kind": "template",

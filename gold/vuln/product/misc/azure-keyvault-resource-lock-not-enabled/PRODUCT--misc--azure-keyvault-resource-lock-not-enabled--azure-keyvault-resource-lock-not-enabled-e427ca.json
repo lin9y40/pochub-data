@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-keyvault-resource-lock-not-enabled--azure-keyvault-resource-lock-not-enabled-e427ca",
-  "content_hash": "75594b91ca5c7a58ae4f68e0be8f6acbb6d968391998d037c5a7292e1e055b38",
+  "content_hash": "e2ae10d6256df9fbb231479f50fa31f292f9daec64e70d959f0f1206419437ee",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-keyvault-resource-lock-not-enabled--azure-keyvault-resource-lock-not-enabled-e427ca"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-keyvault-resource-lock-check",
       "kind": "template",

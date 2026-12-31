@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vnet-ddos-unprotected-check--azure-vnet-ddos-unprotected-check-0f84b0",
-  "content_hash": "d133b68e275026f7ae72f91a80770819691b9b3f57d64ad10f4133a0abe5cccf",
+  "content_hash": "4b0dfb262d93d5c15d1914d94f8c5a8f60eb31ea5612db5d4e20b3a988b68580",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vnet-ddos-unprotected-check--azure-vnet-ddos-unprotected-check-0f84b0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vnet-ddos-protection",
       "kind": "template",

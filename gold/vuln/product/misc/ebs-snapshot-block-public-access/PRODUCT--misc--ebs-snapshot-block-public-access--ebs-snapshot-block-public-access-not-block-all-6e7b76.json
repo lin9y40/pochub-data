@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ebs-snapshot-block-public-access--ebs-snapshot-block-public-access-not-block-all-6e7b76",
-  "content_hash": "615fde841cd39c9fc232667aec86a2e271c0f5032f05f711d5fb229e0c34151c",
+  "content_hash": "787e2676b781c2397e01c5a72dd6a9191644bd761efdd61df014b11bdc72a4e7",
   "ids": {
     "product": [
       "PRODUCT--misc--ebs-snapshot-block-public-access--ebs-snapshot-block-public-access-not-block-all-6e7b76"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ebs-snapshot-block-public-access-not-block-all",
       "kind": "template",

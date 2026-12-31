@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--pub-sub-topics-not-encrypted-with-customer-manag--pub-sub-topics-not-encrypted-with-customer-manag-3baaf8",
-  "content_hash": "80188f5483d461be2713c112382bbeb344e6768329196db474e32e5da4366580",
+  "content_hash": "d44ce1dca5ed61dfbaea7b77ff8c336a7361985000f3eaa210d5b2ffe603f3e8",
   "ids": {
     "product": [
       "PRODUCT--misc--pub-sub-topics-not-encrypted-with-customer-manag--pub-sub-topics-not-encrypted-with-customer-manag-3baaf8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-pubsub-cmek-disabled",
       "kind": "template",

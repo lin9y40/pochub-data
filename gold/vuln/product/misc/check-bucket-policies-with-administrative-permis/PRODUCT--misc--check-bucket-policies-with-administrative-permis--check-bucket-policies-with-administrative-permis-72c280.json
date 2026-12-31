@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-bucket-policies-with-administrative-permis--check-bucket-policies-with-administrative-permis-72c280",
-  "content_hash": "164624684faeab471ec4402b17e8d3cdbe9af4fb16d14a04129114816a5d1aed",
+  "content_hash": "9bdec4686c32521c3065eb5792ab29c81c219634a40f487ef0a916cdbc4c9fc3",
   "ids": {
     "product": [
       "PRODUCT--misc--check-bucket-policies-with-administrative-permis--check-bucket-policies-with-administrative-permis-72c280"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-bucket-policies-admin-permissions",
       "kind": "template",

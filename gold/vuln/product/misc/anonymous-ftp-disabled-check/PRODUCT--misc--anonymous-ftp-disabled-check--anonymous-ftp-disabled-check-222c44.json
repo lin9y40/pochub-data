@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--anonymous-ftp-disabled-check--anonymous-ftp-disabled-check-222c44",
-  "content_hash": "3a33ecca9accc0c79849714358a949228ab21ac758e43e7fcb70dfb58aed2187",
+  "content_hash": "0a954fe55f055e2e00513c961a183c251aa8c2618c0c7be1e08f7bb5970188d6",
   "ids": {
     "product": [
       "PRODUCT--misc--anonymous-ftp-disabled-check--anonymous-ftp-disabled-check-222c44"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ftp-anonymous-check",
       "kind": "template",

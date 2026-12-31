@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudtrail-s3-object-lock--cloudtrail-s3-object-lock-af60fa",
-  "content_hash": "c3a4d610906d451f5f12e1ef279de428b59bbab1424f3fcbf560aa96b24c762f",
+  "content_hash": "0493c28ebda3254f5a54fec692ccb820835a66825e255a3bce52792e7f1f4f26",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudtrail-s3-object-lock--cloudtrail-s3-object-lock-af60fa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:s3-object-lock-not-enabled",
       "kind": "template",

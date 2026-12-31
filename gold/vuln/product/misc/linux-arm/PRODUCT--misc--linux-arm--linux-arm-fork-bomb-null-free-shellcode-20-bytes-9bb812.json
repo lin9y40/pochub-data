@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-arm--linux-arm-fork-bomb-null-free-shellcode-20-bytes-9bb812",
-  "content_hash": "983d13b4821e3272654aa2050b95c89a10458ee1a3b1c7d2107fa9c901fe441c",
+  "content_hash": "74d6d349e9aa6ef7c23b7398336eacf17f6cd67209c9c12e104eeafc16fb9b54",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-arm--linux-arm-fork-bomb-null-free-shellcode-20-bytes-9bb812"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47473",
       "kind": "edb-entry",

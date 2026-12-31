@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sun-solaris--sun-solaris-2-6-7-0-in-ftpd-unauthenticated-cwd-8a5f38",
-  "content_hash": "fab6a6e66a286d15867d0ce2503bad1a44b95c8edd7247d02f49740b4cfcc384",
+  "content_hash": "8e9f192764b9573bcd8b82ef1b77fc05129505230787659041a95de6e2906fa9",
   "ids": {
     "product": [
       "PRODUCT--misc--sun-solaris--sun-solaris-2-6-7-0-in-ftpd-unauthenticated-cwd-8a5f38"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:20745",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--vm-virtualbox-ovf-memory-corruption-crash--oracle-vm-virtualbox-4-3-28-ovf-memory-corruptio-fe6916",
-  "content_hash": "86a3e2cc62e3d5007e60d0009b08230d2f0216b5175e04acac5f9bc4ff244aa8",
+  "content_hash": "fa416a760a17f2036d40d553f3943c5fbf60a77bf6d16e311e86a812b5de781a",
   "ids": {
     "product": [
       "PRODUCT--oracle--vm-virtualbox-ovf-memory-corruption-crash--oracle-vm-virtualbox-4-3-28-ovf-memory-corruptio-fe6916"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40618",
       "kind": "edb-entry",

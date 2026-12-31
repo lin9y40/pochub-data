@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-key-vault-delete-alert-not-configured--azure-key-vault-delete-alert-not-configured-4e5ef8",
-  "content_hash": "627cae14f477be9c7eb8737c8e4e53bbcaca5c182a52ae70df67017813cdffeb",
+  "content_hash": "3881a4df3c9c5600c5c095a54b4822cf476c87ba5b076517f0448dc9cb69049e",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-key-vault-delete-alert-not-configured--azure-key-vault-delete-alert-not-configured-4e5ef8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-key-vault-delete-unalerted",
       "kind": "template",

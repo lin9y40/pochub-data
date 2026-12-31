@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--php-openssl-seal-uninitialized-memory-code-execu--apache-2-4-7-php-7-0-2-openssl-seal-uninitialize-f56251",
-  "content_hash": "4989e2d9969697297dd06f7b5d1b207cc3cf9cbb9d870d45f71b8a6468471c40",
+  "content_hash": "d0f33c3573b699aaefed1564b6de838c203844fabe08ca30317f6c2633c562e5",
   "ids": {
     "product": [
       "PRODUCT--apache--php-openssl-seal-uninitialized-memory-code-execu--apache-2-4-7-php-7-0-2-openssl-seal-uninitialize-f56251"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40142",
       "kind": "edb-entry",

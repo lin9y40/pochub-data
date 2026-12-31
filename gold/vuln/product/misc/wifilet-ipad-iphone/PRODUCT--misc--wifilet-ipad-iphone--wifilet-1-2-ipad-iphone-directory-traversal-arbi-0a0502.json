@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--wifilet-ipad-iphone--wifilet-1-2-ipad-iphone-directory-traversal-arbi-0a0502",
-  "content_hash": "4444cb2e4fbb9a1c994d260679151c501e343fd96d3a28398fb3d8f6d6af6bd6",
+  "content_hash": "b56d7057214c96cf33105930a7ae45546d41476cc57394f9721034a5af82f7f6",
   "ids": {
     "product": [
       "PRODUCT--misc--wifilet-ipad-iphone--wifilet-1-2-ipad-iphone-directory-traversal-arbi-0a0502"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:24550",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--robin-twombly-a1-http-server--robin-twombly-a1-http-server-1-0-buffer-overflow-b83e08",
-  "content_hash": "49992978da7f240534dd7e67305dc535b15c6e5dd806c25169cba0c0dd7f0f88",
+  "content_hash": "20eb0580112dd4e25b45cc04cef6aeee1185775e24550aca2e601072c896d51a",
   "ids": {
     "product": [
       "PRODUCT--misc--robin-twombly-a1-http-server--robin-twombly-a1-http-server-1-0-buffer-overflow-b83e08"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:20656",
       "kind": "edb-entry",

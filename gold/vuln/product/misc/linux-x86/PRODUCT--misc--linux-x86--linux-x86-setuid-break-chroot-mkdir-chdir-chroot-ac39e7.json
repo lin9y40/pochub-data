@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-setuid-break-chroot-mkdir-chdir-chroot-ac39e7",
-  "content_hash": "701522c74ca8f1b96510c977bd3f455fb210c8f7192617d71bf06407625a13f8",
+  "content_hash": "d9fe438803d52e3cdbeb3155faee3b15586e92329999ae427a88e8f5755a7a3b",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-setuid-break-chroot-mkdir-chdir-chroot-ac39e7"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13577",
       "kind": "edb-entry",

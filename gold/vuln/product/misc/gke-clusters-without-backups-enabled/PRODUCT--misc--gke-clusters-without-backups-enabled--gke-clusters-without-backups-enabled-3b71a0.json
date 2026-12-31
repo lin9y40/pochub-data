@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-clusters-without-backups-enabled--gke-clusters-without-backups-enabled-3b71a0",
-  "content_hash": "4560f233fdf1872154b385f0822dcccd281f085f8c1b0793a09c38130efa038a",
+  "content_hash": "062437d7884009b43874b9db154954b11a69659f838bf94c2000f7b049c64183",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-clusters-without-backups-enabled--gke-clusters-without-backups-enabled-3b71a0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-backups-disabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--managed-nat-gateway-usage--managed-nat-gateway-usage-a14a15",
-  "content_hash": "1b1ea5b123d1515dd4489afad8671ebf2e29da5eb5169f0b4d4d5b8fb2a57f79",
+  "content_hash": "896d2f06132308750c1540bf5c5228b4dce92ad219b5db21c204aa8878a580fa",
   "ids": {
     "product": [
       "PRODUCT--misc--managed-nat-gateway-usage--managed-nat-gateway-usage-a14a15"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:nat-gateway-use",
       "kind": "template",

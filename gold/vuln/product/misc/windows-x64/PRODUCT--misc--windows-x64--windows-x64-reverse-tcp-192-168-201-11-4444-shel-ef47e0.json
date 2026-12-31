@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--windows-x64--windows-x64-reverse-tcp-192-168-201-11-4444-shel-ef47e0",
-  "content_hash": "295f5aac25b525b1aa0ca06245e680c6ec06b322d11c2e504e67c34425e4073a",
+  "content_hash": "b84db9ed80e15c276e2bb2549f9a6ec7b897b9e4a06a5ed19c79b707aed0a633",
   "ids": {
     "product": [
       "PRODUCT--misc--windows-x64--windows-x64-reverse-tcp-192-168-201-11-4444-shel-ef47e0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:50291",
       "kind": "edb-entry",

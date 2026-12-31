@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unshare--unshare-privilege-escalation-8b007d",
-  "content_hash": "82e66f130297404209931737485962781eca647ddaf6a033429e479ecb1c82ad",
+  "content_hash": "b109477f265a94f2a866e71e0d67b96eabdb7b45a302d78f736d697593f4813f",
   "ids": {
     "product": [
       "PRODUCT--misc--unshare--unshare-privilege-escalation-8b007d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-unshare",
       "kind": "template",

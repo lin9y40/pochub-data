@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--directwrite-afdko-interpreter-stack-underflow-in--microsoft-directwrite-afdko-interpreter-stack-un-23fe95",
-  "content_hash": "908a75f1086948d75350ec2211ca50001bcab2f86ec5fb2f8b22f7ea0af0ec5f",
+  "content_hash": "6848dd1e154ab42898e6fb3340141332a5dd9b0d0ff6e1d100c9a31d629da06b",
   "ids": {
     "product": [
       "PRODUCT--microsoft--directwrite-afdko-interpreter-stack-underflow-in--microsoft-directwrite-afdko-interpreter-stack-un-23fe95"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47091",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-write-to-etc-passwd-with-uid-0-gid-0-s-ffba08",
-  "content_hash": "08bed25fce7066544f5c9ec1847da1088858f96fbf661e0744dd3c53f4136f2a",
+  "content_hash": "012cd3f0ba8298f118101d8df414641b891f3171ae0948218053fbc687f65ab6",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-write-to-etc-passwd-with-uid-0-gid-0-s-ffba08"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43643",
       "kind": "edb-entry",

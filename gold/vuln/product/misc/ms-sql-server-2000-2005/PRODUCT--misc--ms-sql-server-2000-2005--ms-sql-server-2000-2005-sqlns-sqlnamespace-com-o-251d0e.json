@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ms-sql-server-2000-2005--ms-sql-server-2000-2005-sqlns-sqlnamespace-com-o-251d0e",
-  "content_hash": "4434ab2aae146cec544d7490ab7fdb7b35800591bec464e3305e952419f396b5",
+  "content_hash": "84c77834079e7d93a6092e743b54560082f3054b03952a77044aef3ade7900e5",
   "ids": {
     "product": [
       "PRODUCT--misc--ms-sql-server-2000-2005--ms-sql-server-2000-2005-sqlns-sqlnamespace-com-o-251d0e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:38005",
       "kind": "edb-entry",

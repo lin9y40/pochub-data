@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-cp-bin-sh-tmp-katy-chmod-4555-tmp-katy-f08226",
-  "content_hash": "7dc4ed8a67d384627a8858cc48c566592e075eb1eacf37912724a81764f7f1bc",
+  "content_hash": "4aeba1c7f08513bfe2725bec971b78d64fee6825863005430fc0fa58220adb57",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-cp-bin-sh-tmp-katy-chmod-4555-tmp-katy-f08226"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13438",
       "kind": "edb-entry",

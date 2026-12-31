@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--couchdb-stored-dom-based-cross-site-scripting--apache-couchdb-2-3-0-stored-dom-based-cross-site-f83bb0",
-  "content_hash": "fc2c651b63ea9ca8c034173e6fbf479d6f8eeae708e1e606350b9bca6d85de44",
+  "content_hash": "ad4dba51cd716459497e0bf4454abebd580fb9e9d21b02c2da91d91c95115d98",
   "ids": {
     "product": [
       "PRODUCT--apache--couchdb-stored-dom-based-cross-site-scripting--apache-couchdb-2-3-0-stored-dom-based-cross-site-f83bb0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:46406",
       "kind": "edb-entry",

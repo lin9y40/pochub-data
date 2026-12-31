@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-smtp-open-relay-misconfigured--linux-smtp-open-relay-misconfigured-b94019",
-  "content_hash": "263e063e106a361798edf1f69f66656a6228b24f17a133e5906d97ad1c71b846",
+  "content_hash": "218fbcf6f9cbd65bb1c08014a0a15a71d7fa8e4b5efe11f046fbbabe4bd5d3a6",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-smtp-open-relay-misconfigured--linux-smtp-open-relay-misconfigured-b94019"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:smtp-open-relay",
       "kind": "template",

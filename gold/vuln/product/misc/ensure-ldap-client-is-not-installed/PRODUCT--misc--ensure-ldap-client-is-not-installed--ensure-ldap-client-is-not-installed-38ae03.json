@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-ldap-client-is-not-installed--ensure-ldap-client-is-not-installed-38ae03",
-  "content_hash": "f4a65d48fc9e7b609d5df618f2db4f998316e4d79bad35ec55b3ff5976580708",
+  "content_hash": "a47630c2173eafd2ec0e6baea94052104da646bff524fb025e32da1e786491ed",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-ldap-client-is-not-installed--ensure-ldap-client-is-not-installed-38ae03"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ldap-client",
       "kind": "template",

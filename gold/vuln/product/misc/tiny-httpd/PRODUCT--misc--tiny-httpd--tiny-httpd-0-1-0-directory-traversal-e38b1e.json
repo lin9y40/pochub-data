@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--tiny-httpd--tiny-httpd-0-1-0-directory-traversal-e38b1e",
-  "content_hash": "20c5dbd3b3b83d5a110c2d4aa14973b64f4eab7039ddcfd2d86117822fe5e3aa",
+  "content_hash": "4dec87426d8aa4ca777a6954d29a7ca7ad0cfaac0a13eedd273d032d3248d188",
   "ids": {
     "product": [
       "PRODUCT--misc--tiny-httpd--tiny-httpd-0-1-0-directory-traversal-e38b1e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:42790",
       "kind": "edb-entry",

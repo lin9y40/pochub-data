@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--business-transaction-management-flashtunnelservi--oracle-business-transaction-management-flashtunn-c21623",
-  "content_hash": "1c8a8c888d26df403193663a9b4f0b9cddcf1c1c82d8f807811e615e6e0abb29",
+  "content_hash": "d228d0d21e135eb7e3a999da9f0e98683486dc46974cf70b97452788b0f1373d",
   "ids": {
     "product": [
       "PRODUCT--oracle--business-transaction-management-flashtunnelservi--oracle-business-transaction-management-flashtunn-c21623"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/windows/http/oracle_btm_writetofile",
       "kind": "module",

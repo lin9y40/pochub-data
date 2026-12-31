@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--image-pull-policy-set-to-always--image-pull-policy-set-to-always-46b428",
-  "content_hash": "0002cd250e5f74bb4e9704fe40925a0082f3c9542fc7f96ee4bf2cc0eeefb9ef",
+  "content_hash": "ce48b5e86d1f30708f8c4b3568af1a66f35a7799ee8d69ff7ef73dc2fe4abb33",
   "ids": {
     "product": [
       "PRODUCT--misc--image-pull-policy-set-to-always--image-pull-policy-set-to-always-46b428"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-image-pull-policy-always",
       "kind": "template",

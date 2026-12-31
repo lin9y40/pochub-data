@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-iopl-3-asm-cli-while-1-null-free-shell-53fcc3",
-  "content_hash": "02db19a30cd5405d2ae57ea3aa807adff1676d53aaf87a93378699907bcff2b0",
+  "content_hash": "3ef0c4887d781bece4e3892e0798de5517fc9d7cfec9b94e3c269ab4846d9c70",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-iopl-3-asm-cli-while-1-null-free-shell-53fcc3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13335",
       "kind": "edb-entry",

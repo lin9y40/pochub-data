@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vm-boot-diagnostics-not-enabled--azure-vm-boot-diagnostics-not-enabled-35361d",
-  "content_hash": "53af0f9b64f3d172eaac237546107107ab9963893d43c2eb668bf47a3908695d",
+  "content_hash": "35a92255a9496b3b1c97cf17a570da2da9453f4e838ae00dfd62d4edb54475a4",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vm-boot-diagnostics-not-enabled--azure-vm-boot-diagnostics-not-enabled-35361d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-boot-diagnostics-not-enabled",
       "kind": "template",

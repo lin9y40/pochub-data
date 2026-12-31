@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--kubernetes-cluster-logging--kubernetes-cluster-logging-f1d5f8",
-  "content_hash": "f2030a782817c320fccdf0f3aff21f20bc82dc9a2c1687be27fd464c13474c19",
+  "content_hash": "bc80b185d4099b8c5cb4f760b155a06626e0c8f7aa5cd3d98125fb65c0f437cc",
   "ids": {
     "product": [
       "PRODUCT--misc--kubernetes-cluster-logging--kubernetes-cluster-logging-f1d5f8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:eks-cluster-logging",
       "kind": "template",

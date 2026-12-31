@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mpg123-0-59r--mpg123-0-59r-malformed-mp3-memory-corruption-cra-ab73cc",
-  "content_hash": "26040a8185bb146337b012c617bc9f10cc4ffe71cf164bfbe8174bf3b3fe094b",
+  "content_hash": "26f07e1d8ae15438205f283b2a9c034884094e3908b75e9bc0d16f010587d3f2",
   "ids": {
     "product": [
       "PRODUCT--misc--mpg123-0-59r--mpg123-0-59r-malformed-mp3-memory-corruption-cra-ab73cc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:1634",
       "kind": "edb-entry",

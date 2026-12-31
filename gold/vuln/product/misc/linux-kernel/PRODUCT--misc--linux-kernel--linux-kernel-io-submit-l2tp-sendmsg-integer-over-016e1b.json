@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel--linux-kernel-io-submit-l2tp-sendmsg-integer-over-016e1b",
-  "content_hash": "3c174d30e150a869423be3ad0903f2373af24ec77ddc027dee5af9fd1f38cf7a",
+  "content_hash": "2d490b045d0e7737dbb8c4f7c9d66508a494dd43ca8aeba23da84f713ddae3ab",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel--linux-kernel-io-submit-l2tp-sendmsg-integer-over-016e1b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39505",
       "kind": "edb-entry",

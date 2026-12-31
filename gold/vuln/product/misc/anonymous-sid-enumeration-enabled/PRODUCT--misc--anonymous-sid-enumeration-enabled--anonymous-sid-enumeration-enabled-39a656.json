@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--anonymous-sid-enumeration-enabled--anonymous-sid-enumeration-enabled-39a656",
-  "content_hash": "36f65aa0a63227bac36c9c4e56a8177ddebf149914943c4da47f82deae096ecf",
+  "content_hash": "966179a24cf36590ed1e01666ace2377e814935411f83111602e4372bd8f5290",
   "ids": {
     "product": [
       "PRODUCT--misc--anonymous-sid-enumeration-enabled--anonymous-sid-enumeration-enabled-39a656"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:anonymous-sid-enumeration-enabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-kube-controller-manager-bind-address-is-s--ensure-kube-controller-manager-bind-address-is-s-2eaeda",
-  "content_hash": "b40c955717a300785e4324231fbcb4086c20d734f07aa8010ad8ca8ea66f3c68",
+  "content_hash": "97f443a0b5a5453acf50c0d9aec5eefdf33a05bd8b9a15dea4802fed5b0ce7b3",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-kube-controller-manager-bind-address-is-s--ensure-kube-controller-manager-bind-address-is-s-2eaeda"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-controller-manager-bind-address",
       "kind": "template",

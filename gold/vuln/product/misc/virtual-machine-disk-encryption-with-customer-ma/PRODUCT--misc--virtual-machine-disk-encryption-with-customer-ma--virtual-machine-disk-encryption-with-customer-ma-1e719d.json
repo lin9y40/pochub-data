@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--virtual-machine-disk-encryption-with-customer-ma--virtual-machine-disk-encryption-with-customer-ma-1e719d",
-  "content_hash": "9dfe6db85ecc09e0e0d6cb3265f169a81b9667afbb2553e8cb057ef317b4def4",
+  "content_hash": "ffa9ee43661cfac25d5ef6f0bba3ae6002d9e3dd9f25e4d13c4aef913612e3d2",
   "ids": {
     "product": [
       "PRODUCT--misc--virtual-machine-disk-encryption-with-customer-ma--virtual-machine-disk-encryption-with-customer-ma-1e719d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vm-disk-cmk-not-enabled",
       "kind": "template",

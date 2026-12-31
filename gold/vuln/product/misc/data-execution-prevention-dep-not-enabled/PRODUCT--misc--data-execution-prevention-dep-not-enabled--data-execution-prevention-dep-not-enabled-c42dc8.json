@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--data-execution-prevention-dep-not-enabled--data-execution-prevention-dep-not-enabled-c42dc8",
-  "content_hash": "807137418358a9ac0fae92f028a1a3fe385281a57c93dc902f41cec598588c6c",
+  "content_hash": "664f87292f02ca00243f71c06ac98fcf740ae5e1246e061ccc528a631fe2e4ad",
   "ids": {
     "product": [
       "PRODUCT--misc--data-execution-prevention-dep-not-enabled--data-execution-prevention-dep-not-enabled-c42dc8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:windows-dep-disabled",
       "kind": "template",

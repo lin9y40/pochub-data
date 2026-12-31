@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--usb-storage-devices-not-restricted--usb-storage-devices-not-restricted-d7c324",
-  "content_hash": "c78f6e8da42fd133530ae3db9cb5350d6d8013fda01638858f1b8d8c1129f212",
+  "content_hash": "bf58ecdb1eb84aeb11c243b945bed66bf58b31ff5117885646b710835caf0629",
   "ids": {
     "product": [
       "PRODUCT--misc--usb-storage-devices-not-restricted--usb-storage-devices-not-restricted-d7c324"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:usb-storage-not-restricted",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dual-dhcp-dns-server--dual-dhcp-dns-server-7-29-buffer-overflow-crash-131607",
-  "content_hash": "d5a3ed530b6823c26b8e775b4e1153570eae6350cec35d584b0fd3d6bf392071",
+  "content_hash": "d8f21cb536bcc877f6e1ed3a3edc3a12cc330feef1c40d1962982adb18ebf677",
   "ids": {
     "product": [
       "PRODUCT--misc--dual-dhcp-dns-server--dual-dhcp-dns-server-7-29-buffer-overflow-crash-131607"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40885",
       "kind": "edb-entry",

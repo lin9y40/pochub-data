@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sudo-nopasswd--sudo-nopasswd-privilege-escalation-85fa3b",
-  "content_hash": "1441af37160c6b6e0dfbeff18f36c14bee6165c179569ddbd902ab3bd7b256a9",
+  "content_hash": "6ffb364ddd0cbff951c2ea9cef61b5c904999a624f9145cc1e0a713de59f5394",
   "ids": {
     "product": [
       "PRODUCT--misc--sudo-nopasswd--sudo-nopasswd-privilege-escalation-85fa3b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:sudo-nopasswd",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--administrator-account-rename-check--administrator-account-rename-check-ec8e5c",
-  "content_hash": "840b931ff27b77cad11e70481a9ba29f86660c03c6885313452e0cfcfac2b321",
+  "content_hash": "b531554048620450cf68f91eadb2db17faaff4b34030481fbacfa4888c2c4644",
   "ids": {
     "product": [
       "PRODUCT--misc--administrator-account-rename-check--administrator-account-rename-check-ec8e5c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:admin-account-rename",
       "kind": "template",

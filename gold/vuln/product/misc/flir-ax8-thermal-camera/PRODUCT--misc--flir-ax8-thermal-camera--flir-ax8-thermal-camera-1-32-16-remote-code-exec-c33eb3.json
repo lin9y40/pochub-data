@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--flir-ax8-thermal-camera--flir-ax8-thermal-camera-1-32-16-remote-code-exec-c33eb3",
-  "content_hash": "04e798b8da8b8494d1284014cad434ca24475968e3eacf6b6cc6a171b96da84f",
+  "content_hash": "573cc7920e46880b99cea90f219b86061b0a18a2e08f031acd71351dfedf8680",
   "ids": {
     "product": [
       "PRODUCT--misc--flir-ax8-thermal-camera--flir-ax8-thermal-camera-1-32-16-remote-code-exec-c33eb3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:45602",
       "kind": "edb-entry",

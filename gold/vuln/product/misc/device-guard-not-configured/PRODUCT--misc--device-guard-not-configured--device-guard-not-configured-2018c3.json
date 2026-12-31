@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--device-guard-not-configured--device-guard-not-configured-2018c3",
-  "content_hash": "b58fb1adb2f6a059e4b1bce88313af79f3506f227eee6d73fe157b68530a8438",
+  "content_hash": "c0490267e179dda0e55e4ccedf649fc9552f67e38accf009b78d886dff6ad9ee",
   "ids": {
     "product": [
       "PRODUCT--misc--device-guard-not-configured--device-guard-not-configured-2018c3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:device-guard-not-configured",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel-centos-rhel--linux-kernel-3-10-0-centos-rhel-7-1-cdc-acm-null-f78e56",
-  "content_hash": "dfe25da1e898f67e772a060f0c94ffe4b4d74b4832d0788527906a12a3fb08fd",
+  "content_hash": "1edfa488c06deb6157a8d3890f251f7b70fd611755ddc281addbafd91fb55fc3",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel-centos-rhel--linux-kernel-3-10-0-centos-rhel-7-1-cdc-acm-null-f78e56"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:39543",
       "kind": "edb-entry",

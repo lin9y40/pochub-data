@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--php--php-privilege-escalation-fd7821",
-  "content_hash": "7d30b64800c3c62096540507e6bbcf22a085de876f22702c3f2249a1b5b05e76",
+  "content_hash": "5fb5cf606ea8536111d7bcc9a05afbbfd327eea548b93777d5715e6be0390b1a",
   "ids": {
     "product": [
       "PRODUCT--misc--php--php-privilege-escalation-fd7821"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-python",
       "kind": "template",

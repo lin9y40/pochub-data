@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-copy-etc-passwd-to-tmp-outfile-null-fr-697c91",
-  "content_hash": "004567ce5fb5b4d74c9092cb766ee7d2f9536ce0b0531409d30ee3d22c59ee1d",
+  "content_hash": "d2d20bbf8b6deeca9f92d2f33e68e1f79bc1c90292dd199b2438964299f4ce38",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-copy-etc-passwd-to-tmp-outfile-null-fr-697c91"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43750",
       "kind": "edb-entry",

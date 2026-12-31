@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--macos-insecure-etc-inetd-conf-permissions--macos-insecure-etc-inetd-conf-permissions-bda647",
-  "content_hash": "c843614c720ae0bfafd12615e34ddd6530973cb54f811d7f517204be5677a353",
+  "content_hash": "8a119415a341858f7e67c00823745bd5faef8a7a8a4d2cdbee63b494038bd101",
   "ids": {
     "product": [
       "PRODUCT--misc--macos-insecure-etc-inetd-conf-permissions--macos-insecure-etc-inetd-conf-permissions-bda647"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:insecure-etc-inetd-conf-permissions",
       "kind": "template",

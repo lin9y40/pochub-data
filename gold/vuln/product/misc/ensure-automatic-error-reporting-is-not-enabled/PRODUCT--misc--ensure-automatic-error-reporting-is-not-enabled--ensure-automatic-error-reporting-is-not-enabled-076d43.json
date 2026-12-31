@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-automatic-error-reporting-is-not-enabled--ensure-automatic-error-reporting-is-not-enabled-076d43",
-  "content_hash": "57fec73660a01dc88605b46838d83b8e0acd901429da354a0be7d76e90094135",
+  "content_hash": "a2337ff76ab24988be0bb80c4fc58b7e928e1cb8fc5565d89bd6274d2a3f2137",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-automatic-error-reporting-is-not-enabled--ensure-automatic-error-reporting-is-not-enabled-076d43"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:apport-error-reporting-disabled-check",
       "kind": "template",

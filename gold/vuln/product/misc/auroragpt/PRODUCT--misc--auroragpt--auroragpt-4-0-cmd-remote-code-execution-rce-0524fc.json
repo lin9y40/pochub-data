@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--auroragpt--auroragpt-4-0-cmd-remote-code-execution-rce-0524fc",
-  "content_hash": "71660613834c75ae6cfda296a606a0e1bb30fd610dd2f1613d35f341b89ba85a",
+  "content_hash": "3fec6e98b2c4434c5b14c8396b5cf5ba17ee50abbfe396c4c5e55ef6224bd097",
   "ids": {
     "product": [
       "PRODUCT--misc--auroragpt--auroragpt-4-0-cmd-remote-code-execution-rce-0524fc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:12155",
       "kind": "edb-entry",

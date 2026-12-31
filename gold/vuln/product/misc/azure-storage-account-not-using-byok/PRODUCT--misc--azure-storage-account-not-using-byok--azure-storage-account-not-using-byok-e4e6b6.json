@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-storage-account-not-using-byok--azure-storage-account-not-using-byok-e4e6b6",
-  "content_hash": "6ff4ad8a8caae699de09a9f4c01b250b36c4f3021362e379c5c3f9ffdd241ef9",
+  "content_hash": "6cc2c6a8e76ae31e0e98d8169bb352befbbb73bb0a51aace282ef937f293e7d1",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-storage-account-not-using-byok--azure-storage-account-not-using-byok-e4e6b6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-storage-byok-not-used",
       "kind": "template",

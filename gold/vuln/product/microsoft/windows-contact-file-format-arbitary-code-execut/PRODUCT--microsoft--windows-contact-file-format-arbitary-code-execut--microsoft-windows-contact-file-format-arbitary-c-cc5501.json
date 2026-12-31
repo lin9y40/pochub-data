@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--microsoft--windows-contact-file-format-arbitary-code-execut--microsoft-windows-contact-file-format-arbitary-c-cc5501",
-  "content_hash": "7e0685357871e55e9cfefe403cf9e8127290ec7bc4c59273f818df1517d38abc",
+  "content_hash": "9c2f0de2776d12c4ca855619d8d3e5055a67dd3f51c4622a9bf42f7792c04920",
   "ids": {
     "product": [
       "PRODUCT--microsoft--windows-contact-file-format-arbitary-code-execut--microsoft-windows-contact-file-format-arbitary-c-cc5501"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/windows/fileformat/microsoft_windows_contact",
       "kind": "module",

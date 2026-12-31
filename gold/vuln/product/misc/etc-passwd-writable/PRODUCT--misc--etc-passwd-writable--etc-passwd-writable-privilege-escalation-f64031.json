@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--etc-passwd-writable--etc-passwd-writable-privilege-escalation-f64031",
-  "content_hash": "d7147e59cf4ab99696e13ed8b2dfa2f7e64ddf1c7e3784821f9df4c2bd3914fa",
+  "content_hash": "b34145618d662655368dc13d6b9c58301816d914da6ed481ba617d55b1c653ae",
   "ids": {
     "product": [
       "PRODUCT--misc--etc-passwd-writable--etc-passwd-writable-privilege-escalation-f64031"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:writable-etc-passwd",
       "kind": "template",

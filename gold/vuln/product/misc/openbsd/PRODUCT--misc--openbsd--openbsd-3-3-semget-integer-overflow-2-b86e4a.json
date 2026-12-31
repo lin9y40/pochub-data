@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--openbsd--openbsd-3-3-semget-integer-overflow-2-b86e4a",
-  "content_hash": "08f218a38d9d8a5768fef430a5fe2fc9a2945405797ab59b45d8148dae5316cd",
+  "content_hash": "5175cad1c1682493fe849abbb54e8cdb8613c363466a76ed3b51fb637e037d19",
   "ids": {
     "product": [
       "PRODUCT--misc--openbsd--openbsd-3-3-semget-integer-overflow-2-b86e4a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23047",
       "kind": "edb-entry",

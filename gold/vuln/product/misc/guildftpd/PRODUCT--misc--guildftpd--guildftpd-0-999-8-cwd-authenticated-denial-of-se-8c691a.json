@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--guildftpd--guildftpd-0-999-8-cwd-authenticated-denial-of-se-8c691a",
-  "content_hash": "b4d94590a524f7049ab87f4767f42eb5c0ade4fa88bb20f36127529b6e77d7a3",
+  "content_hash": "7c0af7663b76ad29a07bd37d7f010b54df07bf61f322db949dbdba308f32a95d",
   "ids": {
     "product": [
       "PRODUCT--misc--guildftpd--guildftpd-0-999-8-cwd-authenticated-denial-of-se-8c691a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:22790",
       "kind": "edb-entry",

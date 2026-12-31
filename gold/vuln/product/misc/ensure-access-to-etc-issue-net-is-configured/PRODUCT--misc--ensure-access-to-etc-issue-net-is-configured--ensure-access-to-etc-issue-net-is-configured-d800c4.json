@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-access-to-etc-issue-net-is-configured--ensure-access-to-etc-issue-net-is-configured-d800c4",
-  "content_hash": "6db416e548ed0faa00553739db1bf7fa1ba6e5aed6acdd0b1c2a1b7847c2fb55",
+  "content_hash": "bb4913438710409561cccc500e4436a2f2be2839963fb8c30f652c6cd68fb42d",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-access-to-etc-issue-net-is-configured--ensure-access-to-etc-issue-net-is-configured-d800c4"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:issue-net-file-permissions-check",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloudfront-logging-disabled--cloudfront-logging-disabled-dc98ba",
-  "content_hash": "f3d07f14a6fe7b89d10948f055e3fe9a3d304960ec17dc34dbaa7fbcae477b91",
+  "content_hash": "53a17ef549cc54129687b2d29b3fa7f18b9692ebcae4112d828c1084b7d61d5a",
   "ids": {
     "product": [
       "PRODUCT--misc--cloudfront-logging-disabled--cloudfront-logging-disabled-dc98ba"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudfront-logging-disabled",
       "kind": "template",

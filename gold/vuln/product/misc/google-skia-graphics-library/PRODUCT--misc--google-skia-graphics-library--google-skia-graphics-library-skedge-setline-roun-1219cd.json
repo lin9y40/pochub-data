@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--google-skia-graphics-library--google-skia-graphics-library-skedge-setline-roun-1219cd",
-  "content_hash": "8a6a2c0a78f74831661122bf4d4627cbdcf0545d6a5d90cd8a2d81a0e17f0d30",
+  "content_hash": "f01e0b9165ab65e58b22bbfa3cb93ad8661a28c838e69c09975592a8a1a6fa92",
   "ids": {
     "product": [
       "PRODUCT--misc--google-skia-graphics-library--google-skia-graphics-library-skedge-setline-roun-1219cd"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:42070",
       "kind": "edb-entry",

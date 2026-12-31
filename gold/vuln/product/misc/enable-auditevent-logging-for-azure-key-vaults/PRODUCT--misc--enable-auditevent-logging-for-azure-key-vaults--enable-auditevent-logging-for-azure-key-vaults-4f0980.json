@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--enable-auditevent-logging-for-azure-key-vaults--enable-auditevent-logging-for-azure-key-vaults-4f0980",
-  "content_hash": "8e3aa20a099b7325b1a39bc997db533cd869d1454d0464a556b8623e82a97364",
+  "content_hash": "ffb7438be41d8d7f787e0b159f90bfd90e80fad4617edc3eb6bc55a0e016f0be",
   "ids": {
     "product": [
       "PRODUCT--misc--enable-auditevent-logging-for-azure-key-vaults--enable-auditevent-logging-for-azure-key-vaults-4f0980"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-keyvault-audit-not-enabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--tencent-wechat--tencent-wechat-memory-corruption-in-caudiojbm-in-667ffb",
-  "content_hash": "97d6e84b86bff7f85f0588ceffdb99d02db22e0899fd4c46dfb3fe865b737d72",
+  "content_hash": "d6fac26f7ac3b31d19a4c485da288f452bacb67f17f02300dd571991ae8370d9",
   "ids": {
     "product": [
       "PRODUCT--misc--tencent-wechat--tencent-wechat-memory-corruption-in-caudiojbm-in-667ffb"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47920",
       "kind": "edb-entry",

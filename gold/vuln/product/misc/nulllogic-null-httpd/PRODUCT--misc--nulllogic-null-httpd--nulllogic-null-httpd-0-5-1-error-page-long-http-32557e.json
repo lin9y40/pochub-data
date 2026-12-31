@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--nulllogic-null-httpd--nulllogic-null-httpd-0-5-1-error-page-long-http-32557e",
-  "content_hash": "23eb4f6ecf67f1c04dbd5622ccad48cf2c0ac4a67c4ee373fc6d7075f317ba25",
+  "content_hash": "62204b3d3addff06e93b1d8ecf6ff2f0ba461bc955dd0982464a216480c4febd",
   "ids": {
     "product": [
       "PRODUCT--misc--nulllogic-null-httpd--nulllogic-null-httpd-0-5-1-error-page-long-http-32557e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23176",
       "kind": "edb-entry",

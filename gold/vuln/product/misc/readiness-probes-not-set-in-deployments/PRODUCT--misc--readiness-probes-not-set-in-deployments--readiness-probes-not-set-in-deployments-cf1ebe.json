@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--readiness-probes-not-set-in-deployments--readiness-probes-not-set-in-deployments-cf1ebe",
-  "content_hash": "480caf2fc107091b53f6517f80d982500b32cb16a761828cf4b78d0faf9363f0",
+  "content_hash": "c44e259ea665964557dfc3d3ef81a5d7496ba91bf4f996f30bea10ff61ca8ff2",
   "ids": {
     "product": [
       "PRODUCT--misc--readiness-probes-not-set-in-deployments--readiness-probes-not-set-in-deployments-cf1ebe"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-readiness-probe-not-set",
       "kind": "template",

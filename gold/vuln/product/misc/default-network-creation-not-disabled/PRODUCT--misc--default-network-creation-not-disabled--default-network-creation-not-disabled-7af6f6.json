@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--default-network-creation-not-disabled--default-network-creation-not-disabled-7af6f6",
-  "content_hash": "2a265a255bf297daa1f7ebc6c1e5f589f6a2a8999920ec4e81248832e1cf950d",
+  "content_hash": "61be0254ac481448f1e7faf671cd79bb510a2c6dfb57a9c69d7d69bce8776770",
   "ids": {
     "product": [
       "PRODUCT--misc--default-network-creation-not-disabled--default-network-creation-not-disabled-7af6f6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-org-default-network",
       "kind": "template",

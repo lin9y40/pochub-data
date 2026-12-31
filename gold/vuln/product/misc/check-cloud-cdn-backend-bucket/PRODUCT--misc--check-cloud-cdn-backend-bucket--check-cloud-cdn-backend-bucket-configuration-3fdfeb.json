@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-cloud-cdn-backend-bucket--check-cloud-cdn-backend-bucket-configuration-3fdfeb",
-  "content_hash": "89e5514a86c9f32485ee031522e1e05d3c06d05aba7af869ae23af3b67168f8e",
+  "content_hash": "d34ee41ee08d370ec107467f0c35db4929a2df7fac5896e44c4f49a96560ebd0",
   "ids": {
     "product": [
       "PRODUCT--misc--check-cloud-cdn-backend-bucket--check-cloud-cdn-backend-bucket-configuration-3fdfeb"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-cdn-backend-bucket",
       "kind": "template",

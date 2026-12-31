@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-mips-little-endian--linux-mips-little-endian-chmod-etc-passwd-666-nu-b74850",
-  "content_hash": "c873073f8573095dbbc9a0eed44eacea6c8f50a03f0f4c2220a71af12c76e3d6",
+  "content_hash": "6bc265b5c5f8c4b9325785f6c21f44b7d1d7f7087f58147cf4a7964e1d154e48",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-mips-little-endian--linux-mips-little-endian-chmod-etc-passwd-666-nu-b74850"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:36276",
       "kind": "edb-entry",

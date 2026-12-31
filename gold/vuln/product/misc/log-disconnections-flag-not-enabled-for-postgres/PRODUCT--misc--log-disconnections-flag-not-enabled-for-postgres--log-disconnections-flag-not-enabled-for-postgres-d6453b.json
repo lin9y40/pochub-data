@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--log-disconnections-flag-not-enabled-for-postgres--log-disconnections-flag-not-enabled-for-postgres-d6453b",
-  "content_hash": "723ca997ad8d124844ed4646de61934cb2bf542835b03c1cf6d1af3d68bd2ab1",
+  "content_hash": "10e3eae1791d794c67c5799a8d226135986037344cc96c1258cf900f3fb79757",
   "ids": {
     "product": [
       "PRODUCT--misc--log-disconnections-flag-not-enabled-for-postgres--log-disconnections-flag-not-enabled-for-postgres-d6453b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-postgresql-log-disconnections-unenabled",
       "kind": "template",

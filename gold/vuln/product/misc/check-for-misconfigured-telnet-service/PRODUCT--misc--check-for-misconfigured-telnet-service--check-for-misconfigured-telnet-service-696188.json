@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--check-for-misconfigured-telnet-service--check-for-misconfigured-telnet-service-696188",
-  "content_hash": "813543311ff2e9389024472b48c5e3b043140062c179ea90f7485e86e173a49e",
+  "content_hash": "064a5b48e490548ec0f55e3a12f4b335dffb09f3c4694e906a80a45fa6f7cefc",
   "ids": {
     "product": [
       "PRODUCT--misc--check-for-misconfigured-telnet-service--check-for-misconfigured-telnet-service-696188"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:telnet-service-misconfiguration",
       "kind": "template",

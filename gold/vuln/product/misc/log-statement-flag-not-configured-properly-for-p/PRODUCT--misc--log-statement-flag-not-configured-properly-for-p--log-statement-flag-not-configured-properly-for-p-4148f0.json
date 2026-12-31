@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--log-statement-flag-not-configured-properly-for-p--log-statement-flag-not-configured-properly-for-p-4148f0",
-  "content_hash": "314b8c185e3b5a434dac58e745efa1d15858ac1712a357f05f9c167043f02ab0",
+  "content_hash": "321ebb11db24319b66ad2ad78b22c221915e59e709ecdfde34d4b0996bc1b8c3",
   "ids": {
     "product": [
       "PRODUCT--misc--log-statement-flag-not-configured-properly-for-p--log-statement-flag-not-configured-properly-for-p-4148f0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-pg-log-statement-flag-not-configured",
       "kind": "template",

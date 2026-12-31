@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--phpbugtracker--phpbugtracker-0-9-query-php-multiple-sql-injecti-b6ad5e",
-  "content_hash": "9b72f0c94ff39b8a467ac4f45a5303d17341d4bd88b6287149c94fdfcad679ec",
+  "content_hash": "8272b3a91761207d8513e3a011a3c2a232e1c6d280e6992ed8772c40a881c00a",
   "ids": {
     "product": [
       "PRODUCT--misc--phpbugtracker--phpbugtracker-0-9-query-php-multiple-sql-injecti-b6ad5e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:24003",
       "kind": "edb-entry",

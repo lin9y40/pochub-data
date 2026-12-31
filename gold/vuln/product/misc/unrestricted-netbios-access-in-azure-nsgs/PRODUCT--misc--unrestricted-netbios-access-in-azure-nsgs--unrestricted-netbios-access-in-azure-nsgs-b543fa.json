@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-netbios-access-in-azure-nsgs--unrestricted-netbios-access-in-azure-nsgs-b543fa",
-  "content_hash": "5d631d9eee8643a4dbc1283ecee0e7b0066bd84887229e739c74a0abbab4529c",
+  "content_hash": "cbbc55212569177cbab3832ffdfbee93d7048afa3b90ca58e5a562bbe8fdd701",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-netbios-access-in-azure-nsgs--unrestricted-netbios-access-in-azure-nsgs-b543fa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-netbios-unrestricted",
       "kind": "template",

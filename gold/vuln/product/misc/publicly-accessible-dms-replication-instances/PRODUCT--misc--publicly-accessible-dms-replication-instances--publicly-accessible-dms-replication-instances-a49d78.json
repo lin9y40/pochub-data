@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--publicly-accessible-dms-replication-instances--publicly-accessible-dms-replication-instances-a49d78",
-  "content_hash": "e3fea33ab09ec3f8e49857ce5c9f067ba3828088bad2f073c0edee65a5d68442",
+  "content_hash": "59898c6a124520db22b6f0394a464d9fe9f4d59413b643cdd490907343a72104",
   "ids": {
     "product": [
       "PRODUCT--misc--publicly-accessible-dms-replication-instances--publicly-accessible-dms-replication-instances-a49d78"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:dms-public-access",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-mkdir-hack-chmod-777-exit-0-null-free-bccb40",
-  "content_hash": "d1bae52c145ba441c779a0b2ab1ffadc60dd3597c6b579627ebb49a5cfb86771",
+  "content_hash": "c7766e935f5461b448c8736715805f2a98d3fd62e801c3695a975af7be2a8ec6",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-mkdir-hack-chmod-777-exit-0-null-free-bccb40"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:37358",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-encryption-in-transit--rds-encryption-in-transit-disabled-ba3b40",
-  "content_hash": "952dcf1516498ce8e2b149bef948fe0965f731913708fd8e9ed0cf271cfa4823",
+  "content_hash": "34708288943d28ea4f302628661591cd83e3b65a09c7879b37bab9901ff61ee4",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-encryption-in-transit--rds-encryption-in-transit-disabled-ba3b40"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:encryption-intransit-disabled",
       "kind": "template",

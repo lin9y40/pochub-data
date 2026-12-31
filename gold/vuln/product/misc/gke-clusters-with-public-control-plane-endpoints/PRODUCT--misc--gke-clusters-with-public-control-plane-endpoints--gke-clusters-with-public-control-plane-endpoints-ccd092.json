@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gke-clusters-with-public-control-plane-endpoints--gke-clusters-with-public-control-plane-endpoints-ccd092",
-  "content_hash": "7537605eb7e83539588569dc4b3c297b9e1ce9653c4b57c1d365666e2747d67c",
+  "content_hash": "f87b6abd9e1d3f414edb433fb2c798a0750a12a3d4daf8b6de024c8167415e88",
   "ids": {
     "product": [
       "PRODUCT--misc--gke-clusters-with-public-control-plane-endpoints--gke-clusters-with-public-control-plane-endpoints-ccd092"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-gke-public-endpoint-enabled",
       "kind": "template",

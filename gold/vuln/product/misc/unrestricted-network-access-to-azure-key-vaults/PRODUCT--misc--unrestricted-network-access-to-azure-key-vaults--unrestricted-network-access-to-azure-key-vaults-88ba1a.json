@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-network-access-to-azure-key-vaults--unrestricted-network-access-to-azure-key-vaults-88ba1a",
-  "content_hash": "eb58930df318f46569c8b7921f710e2b97d0c02f8d5b2e236d857c072656746a",
+  "content_hash": "7fde9c958db84e8c6873d6d81febceefa0bcd67165f9d3b68def6cf2b941da33",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-network-access-to-azure-key-vaults--unrestricted-network-access-to-azure-key-vaults-88ba1a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-keyvault-network-unrestricted",
       "kind": "template",

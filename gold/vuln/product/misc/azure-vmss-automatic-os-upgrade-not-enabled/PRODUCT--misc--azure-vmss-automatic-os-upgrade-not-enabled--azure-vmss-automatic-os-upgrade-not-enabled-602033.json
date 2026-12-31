@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-vmss-automatic-os-upgrade-not-enabled--azure-vmss-automatic-os-upgrade-not-enabled-602033",
-  "content_hash": "2b02658be31ff46a31620b7dc6cf75ddac7eb218b1de60127e23277841abe8a3",
+  "content_hash": "49ef727741db215d697a18d4b96cc10ddbb11a9a2d099e83effad12f3345d564",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-vmss-automatic-os-upgrade-not-enabled--azure-vmss-automatic-os-upgrade-not-enabled-602033"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vmss-auto-os-upgrade-missing",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--improper-bucket-server-side-encryption--improper-bucket-server-side-encryption-038a32",
-  "content_hash": "fad77f824be4052ceabcd739f1b73d442f9d864f830aa28b403ed6b24b55a038",
+  "content_hash": "025e4ad5c44c4316426efe5af039822f3b71a4d97b81b01c2cb75403230c73f7",
   "ids": {
     "product": [
       "PRODUCT--misc--improper-bucket-server-side-encryption--improper-bucket-server-side-encryption-038a32"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:improper-bucket-sse",
       "kind": "template",

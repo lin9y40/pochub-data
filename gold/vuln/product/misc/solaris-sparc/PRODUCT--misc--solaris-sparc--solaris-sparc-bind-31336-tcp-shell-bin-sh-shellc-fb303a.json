@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--solaris-sparc--solaris-sparc-bind-31336-tcp-shell-bin-sh-shellc-fb303a",
-  "content_hash": "cc861de2a6eb3144b2044c6a9558f4154aa3ccefef275cd6cb380a7e6edd06d3",
+  "content_hash": "e39fa2aab308f9900686aabf8e1f5931ffadec9d9e152a616004ab14d2e6b13f",
   "ids": {
     "product": [
       "PRODUCT--misc--solaris-sparc--solaris-sparc-bind-31336-tcp-shell-bin-sh-shellc-fb303a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43623",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--bsd-x86--bsd-x86-bind-2222-tcp-shell-bin-sh-null-free-she-fb2072",
-  "content_hash": "1a979aac5fb82b53ba012975e16b317b6f26c8f73fcdf0c25f3c94fe6c96da68",
+  "content_hash": "f7f0157a97e01feadaa86143f3225bc8eaf3256629eff6a3263ef645e6c9f645",
   "ids": {
     "product": [
       "PRODUCT--misc--bsd-x86--bsd-x86-bind-2222-tcp-shell-bin-sh-null-free-she-fb2072"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43629",
       "kind": "edb-entry",

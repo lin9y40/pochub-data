@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--apple-macos--apple-macos-10-15-1-fseventsd-memory-corruption-d636a5",
-  "content_hash": "5e848ac861bb366f1384cb5e6d8704f1d2e311dd263cf1b093dd4b8c448e6a14",
+  "content_hash": "1dfc9720a65500c9391615e4627fb845ee9f387cf7f7575b9843b814c07ec1c9",
   "ids": {
     "product": [
       "PRODUCT--misc--apple-macos--apple-macos-10-15-1-fseventsd-memory-corruption-d636a5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47578",
       "kind": "edb-entry",

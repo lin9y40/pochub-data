@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--hard-disk-default-share-removal-check--hard-disk-default-share-removal-check-7c9041",
-  "content_hash": "b1867a49658462b51a135a293d9b10803f9a8da253d7ae173d6f6f3fcccd0faf",
+  "content_hash": "cbaa926d3f867bf9a636068b9e85d42c5de3a018b4fb1d5c9445be1d0a1f6457",
   "ids": {
     "product": [
       "PRODUCT--misc--hard-disk-default-share-removal-check--hard-disk-default-share-removal-check-7c9041"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:hard-disk-default-share",
       "kind": "template",

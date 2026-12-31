@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sql-buddy--sql-buddy-1-3-3-directory-traversal-139344",
-  "content_hash": "dbbfaf65b6bf03a366fac9df5fe18e80aeb5533612647ab63b4bc6b675810e8f",
+  "content_hash": "a726842275e1f5ce338607655f65ff1cca1813ef121099b04d022293e558fbf4",
   "ids": {
     "product": [
       "PRODUCT--misc--sql-buddy--sql-buddy-1-3-3-directory-traversal-139344"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:36993",
       "kind": "edb-entry",

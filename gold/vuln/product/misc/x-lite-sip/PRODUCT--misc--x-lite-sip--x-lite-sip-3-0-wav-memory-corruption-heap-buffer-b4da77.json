@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--x-lite-sip--x-lite-sip-3-0-wav-memory-corruption-heap-buffer-b4da77",
-  "content_hash": "1ec5a04e5c9f0f22a6e4e40a21e4fbb506bf27cf39bbc7990c55e3fa69c8d742",
+  "content_hash": "2d4e263578c0df0ca1ca8c8455163c76e9cf08a73045395c105d0847c1188919",
   "ids": {
     "product": [
       "PRODUCT--misc--x-lite-sip--x-lite-sip-3-0-wav-memory-corruption-heap-buffer-b4da77"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:11338",
       "kind": "edb-entry",

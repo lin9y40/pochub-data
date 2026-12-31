@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cloud-asset-inventory-not-enabled--cloud-asset-inventory-not-enabled-d1675a",
-  "content_hash": "50bd2e84594fd65a2a9646f76dfefea972ac9675059351dff325f5aa358886ad",
+  "content_hash": "50e775e4cc3eefb2af9ee7ac3d1b3e218ff347b66f784c65745e3017cf33e3f4",
   "ids": {
     "product": [
       "PRODUCT--misc--cloud-asset-inventory-not-enabled--cloud-asset-inventory-not-enabled-d1675a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-cloud-asset-disabled",
       "kind": "template",

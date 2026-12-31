@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--dns-zone-transfer-allowed-to-any-host--dns-zone-transfer-allowed-to-any-host-52c35d",
-  "content_hash": "0f3ca2feec6533a3155cb5692500abc3869305c4eef12ba0148ef53ca37afff9",
+  "content_hash": "82d406ac8767f31f465062de489d5b25999131f5fcb01761535617be9b3643f3",
   "ids": {
     "product": [
       "PRODUCT--misc--dns-zone-transfer-allowed-to-any-host--dns-zone-transfer-allowed-to-any-host-52c35d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:dns-zone-transfer-any",
       "kind": "template",

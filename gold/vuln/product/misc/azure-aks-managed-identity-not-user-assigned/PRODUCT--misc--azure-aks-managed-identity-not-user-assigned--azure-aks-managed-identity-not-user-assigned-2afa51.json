@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-aks-managed-identity-not-user-assigned--azure-aks-managed-identity-not-user-assigned-2afa51",
-  "content_hash": "817311bd584d2fa57ef5b1aade347c2d3aa5861e4232cd0f1ff38058ade6a52f",
+  "content_hash": "5b46a87dfcdfa43402b3c6b7a4565c7e0a0a690511ea14856fd395aeecb62487",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-aks-managed-identity-not-user-assigned--azure-aks-managed-identity-not-user-assigned-2afa51"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-aks-not-user-assigned",
       "kind": "template",

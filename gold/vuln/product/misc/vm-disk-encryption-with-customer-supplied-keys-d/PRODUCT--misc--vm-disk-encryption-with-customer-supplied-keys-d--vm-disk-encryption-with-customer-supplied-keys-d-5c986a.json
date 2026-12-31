@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--vm-disk-encryption-with-customer-supplied-keys-d--vm-disk-encryption-with-customer-supplied-keys-d-5c986a",
-  "content_hash": "888e59d61b3584f9c37143b888038f19eff1256e708865a6cac3a77304faab9e",
+  "content_hash": "d78de8c8b90e33227b7a53f7facdddd00be082b949e54a817f3cb609d2a4f38e",
   "ids": {
     "product": [
       "PRODUCT--misc--vm-disk-encryption-with-customer-supplied-keys-d--vm-disk-encryption-with-customer-supplied-keys-d-5c986a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vm-disk-csek-disabled",
       "kind": "template",

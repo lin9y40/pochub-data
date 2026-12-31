@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-search-service-managed-identity-not-enable--azure-search-service-managed-identity-not-enable-369ed9",
-  "content_hash": "d347bec2f87cbf575dc7f7a2ba6be6901613324009f23e8b944f226405dd9304",
+  "content_hash": "a7a7d678f283cc1a6b760b616a54374b0cb224e838389e00801c663f5163da12",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-search-service-managed-identity-not-enable--azure-search-service-managed-identity-not-enable-369ed9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-search-service-managed-identity-disabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--snes9k-0-09z--snes9k-0-09z-port-number-seh-buffer-overflow-829de8",
-  "content_hash": "0668f57766723427220763d1e3a275a8369a829338116e04af7143475b84eabd",
+  "content_hash": "d2df2c560b3c5aefdf2f2a8fe87757cafa7e70ab0942bddfe97c1752d70470ad",
   "ids": {
     "product": [
       "PRODUCT--misc--snes9k-0-09z--snes9k-0-09z-port-number-seh-buffer-overflow-829de8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:48686",
       "kind": "edb-entry",

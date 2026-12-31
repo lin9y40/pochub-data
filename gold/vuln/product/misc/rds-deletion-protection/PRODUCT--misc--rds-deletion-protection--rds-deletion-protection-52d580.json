@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--rds-deletion-protection--rds-deletion-protection-52d580",
-  "content_hash": "4f63f5209caa2862da7ac75a1f1a061382fb1417defc876bd2d5f52c3a32a134",
+  "content_hash": "8fd2a1fd9c373585ca3acdce432a16e5cc048caf3780ec06decf81f005992451",
   "ids": {
     "product": [
       "PRODUCT--misc--rds-deletion-protection--rds-deletion-protection-52d580"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:rds-deletion-protection",
       "kind": "template",

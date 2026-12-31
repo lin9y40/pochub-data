@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-postgresql-access-from-azure-services-disa--azure-postgresql-access-from-azure-services-disa-84ed54",
-  "content_hash": "229efeafc40e9717ca4dd18eec51dd5ac2fabe3c3427b4a849cdbd83ea5916ce",
+  "content_hash": "dd972bb6b44a32b37e2ea3954c52d2dabb4fad97e282ce57220a356512de954b",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-postgresql-access-from-azure-services-disa--azure-postgresql-access-from-azure-services-disa-84ed54"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-postgres-allow-azure-services-disabled",
       "kind": "template",

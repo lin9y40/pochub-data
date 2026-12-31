@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--sendmail-postfix-execution-restrictions-misconfi--sendmail-postfix-execution-restrictions-misconfi-32b4a6",
-  "content_hash": "6fd7ccc9a2fb9689d1d25893c728c28cc27053c10a98c0603eb49a3bb5bd3ac9",
+  "content_hash": "3760a2e63f3a6c05cb79adf941d5524e68e30d3329aef5a9f906b391a15d1a3b",
   "ids": {
     "product": [
       "PRODUCT--misc--sendmail-postfix-execution-restrictions-misconfi--sendmail-postfix-execution-restrictions-misconfi-32b4a6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:sendmail-postfix-execution-restrictions",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--lftp--lftp-privilege-escalation-b66dff",
-  "content_hash": "d2fb49ea02ae261b40f3201ec3c4d4acd40ebf7d921534d87cb7bdc9dd530d67",
+  "content_hash": "60627d2110adea129597e3e7dc8a6b3404166ec1be96fd382ca0f6931567aef4",
   "ids": {
     "product": [
       "PRODUCT--misc--lftp--lftp-privilege-escalation-b66dff"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-lftp",
       "kind": "template",

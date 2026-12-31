@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--liveness-probe-not-configured-in-deployments--liveness-probe-not-configured-in-deployments-3f1a2f",
-  "content_hash": "48e089b9c0c29010f9755d8be14eeb8ab22918e6fbf91b8acfadfd5635063362",
+  "content_hash": "6d8b7718543b943866a1d220193b21eb53fc22dfcf47ceac2e0bc70594231c85",
   "ids": {
     "product": [
       "PRODUCT--misc--liveness-probe-not-configured-in-deployments--liveness-probe-not-configured-in-deployments-3f1a2f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-liveness-probe-not-configured",
       "kind": "template",

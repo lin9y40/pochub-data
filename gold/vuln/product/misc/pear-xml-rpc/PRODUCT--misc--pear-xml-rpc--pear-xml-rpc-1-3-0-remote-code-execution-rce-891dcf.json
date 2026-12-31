@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--pear-xml-rpc--pear-xml-rpc-1-3-0-remote-code-execution-rce-891dcf",
-  "content_hash": "aec8d6f946e744167f1e6d668f44404964c7467aed340ac4c06bc4eb19f38dc7",
+  "content_hash": "abf6afe4f1385fd17889f53d957cb4b72825da933d2431161dd2911993965777",
   "ids": {
     "product": [
       "PRODUCT--misc--pear-xml-rpc--pear-xml-rpc-1-3-0-remote-code-execution-rce-891dcf"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:43828",
       "kind": "edb-entry",

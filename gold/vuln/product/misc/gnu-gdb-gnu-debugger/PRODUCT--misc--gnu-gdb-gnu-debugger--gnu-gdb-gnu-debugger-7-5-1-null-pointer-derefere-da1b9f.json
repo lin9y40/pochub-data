@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--gnu-gdb-gnu-debugger--gnu-gdb-gnu-debugger-7-5-1-null-pointer-derefere-da1b9f",
-  "content_hash": "6b4184b82b089d2632c96f61ee74cae7e1ae264507ddc2d5a0ebfcad5f5b3047",
+  "content_hash": "691111acaca3b72751217704fb13190eae736cbe9580f65031f365b24ea59146",
   "ids": {
     "product": [
       "PRODUCT--misc--gnu-gdb-gnu-debugger--gnu-gdb-gnu-debugger-7-5-1-null-pointer-derefere-da1b9f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23523",
       "kind": "edb-entry",

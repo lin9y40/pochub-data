@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--public-cloudtrail-buckets--public-cloudtrail-buckets-f7349f",
-  "content_hash": "00665a63e520ea57541e29aa56ae0b814db94e4a136a9149b52ce1774379421b",
+  "content_hash": "04d596e3f5c537c93b6c9674a39880207b6ec8ce81ae3979c28907787808c50f",
   "ids": {
     "product": [
       "PRODUCT--misc--public-cloudtrail-buckets--public-cloudtrail-buckets-f7349f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:cloudtrail-public-buckets",
       "kind": "template",

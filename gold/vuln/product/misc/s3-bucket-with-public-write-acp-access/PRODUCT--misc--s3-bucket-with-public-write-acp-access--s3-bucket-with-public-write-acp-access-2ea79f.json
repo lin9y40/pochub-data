@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--s3-bucket-with-public-write-acp-access--s3-bucket-with-public-write-acp-access-2ea79f",
-  "content_hash": "f801d0a8518ea5ed04f479ad50d9b087b1b4b3e05fa11a1737ae1e4129fe489f",
+  "content_hash": "5dea61745b579b1b5b3b3ce0d591354cafa613e8f9d52b790294119d5313f437",
   "ids": {
     "product": [
       "PRODUCT--misc--s3-bucket-with-public-write-acp-access--s3-bucket-with-public-write-acp-access-2ea79f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:s3-public-write-acp",
       "kind": "template",

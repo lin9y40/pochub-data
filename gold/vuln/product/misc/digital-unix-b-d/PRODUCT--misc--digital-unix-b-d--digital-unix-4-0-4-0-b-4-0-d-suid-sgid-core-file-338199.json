@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--digital-unix-b-d--digital-unix-4-0-4-0-b-4-0-d-suid-sgid-core-file-338199",
-  "content_hash": "44eb95b87d7d914c7e3e36f39947718cbdc639746a92768d329444dc6463bc0b",
+  "content_hash": "68376b7fadec9ccc4742876d84fc7c46f533b50430388678a79099b9ab919371",
   "ids": {
     "product": [
       "PRODUCT--misc--digital-unix-b-d--digital-unix-4-0-4-0-b-4-0-d-suid-sgid-core-file-338199"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:19068",
       "kind": "edb-entry",

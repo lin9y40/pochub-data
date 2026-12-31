@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-arm--linux-arm-chmod-etc-shadow-0777-polymorphic-shel-9371fc",
-  "content_hash": "3db374c48f7819b2db4809ba0652aa34c8c339c9484ca70ce6f0a1d21f7b6411",
+  "content_hash": "c78e7fc0de280dac1ad67beac8a2057dc44cfccd30b3fa8e510dac7abe9b2fa6",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-arm--linux-arm-chmod-etc-shadow-0777-polymorphic-shel-9371fc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:14142",
       "kind": "edb-entry",

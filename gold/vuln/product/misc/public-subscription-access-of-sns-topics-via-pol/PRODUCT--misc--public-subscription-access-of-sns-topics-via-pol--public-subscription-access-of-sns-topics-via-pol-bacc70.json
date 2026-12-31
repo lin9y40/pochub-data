@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--public-subscription-access-of-sns-topics-via-pol--public-subscription-access-of-sns-topics-via-pol-bacc70",
-  "content_hash": "b0d994dd54b385ab409763586ffd4151e03efb3b3de04d0d8ffe3d51932fb72b",
+  "content_hash": "fdf61595c4ee46fadb4241bbe4c00bf929f752b1dd5dff4c9b56b97b70d494a9",
   "ids": {
     "product": [
       "PRODUCT--misc--public-subscription-access-of-sns-topics-via-pol--public-subscription-access-of-sns-topics-via-pol-bacc70"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:sns-public-subscribe-access",
       "kind": "template",

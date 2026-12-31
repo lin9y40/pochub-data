@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--postgresql--postgresql-8-2-8-3-8-4-udf-for-command-execution-dc4d22",
-  "content_hash": "9a91b44609c7006a59721249c33c46059bae47f73a6efaf2252211522fceb1cb",
+  "content_hash": "c0a4f6db83fae8857c7697b8bf75474a6332948a05a57d4ac24c390d52ff0745",
   "ids": {
     "product": [
       "PRODUCT--misc--postgresql--postgresql-8-2-8-3-8-4-udf-for-command-execution-dc4d22"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:7855",
       "kind": "edb-entry",

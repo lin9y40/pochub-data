@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-policy--azure-policy-not-allowed-resource-types-policy-a-58d129",
-  "content_hash": "7f8bd982eda5482e8f37cefc3c583e6f46c666c585ab020642b00bfa26a753f3",
+  "content_hash": "1daeaad691f0f6959e3f68df2d23f24d77e94a031178dbaf700d2d41de1eca98",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-policy--azure-policy-not-allowed-resource-types-policy-a-58d129"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-policy-not-allowed-types-unassigned",
       "kind": "template",

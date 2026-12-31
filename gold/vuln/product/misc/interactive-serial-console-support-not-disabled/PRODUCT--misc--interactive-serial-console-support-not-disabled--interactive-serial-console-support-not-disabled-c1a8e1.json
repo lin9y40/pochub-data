@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--interactive-serial-console-support-not-disabled--interactive-serial-console-support-not-disabled-c1a8e1",
-  "content_hash": "2a53f048fe1aac49272020e23e517497016475aad1aabd0bd8428e16fb94cc2b",
+  "content_hash": "242795b975c2dac42ecd9ef70b608c9eee3f15544f574b27e26e67f410147b29",
   "ids": {
     "product": [
       "PRODUCT--misc--interactive-serial-console-support-not-disabled--interactive-serial-console-support-not-disabled-c1a8e1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-vm-serial-console-enabled",
       "kind": "template",

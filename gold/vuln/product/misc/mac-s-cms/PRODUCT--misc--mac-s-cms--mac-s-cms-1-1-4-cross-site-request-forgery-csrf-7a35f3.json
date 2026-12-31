@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--mac-s-cms--mac-s-cms-1-1-4-cross-site-request-forgery-csrf-7a35f3",
-  "content_hash": "35f4ac73af3e6a538cbbe9044f1a4092108ee1e8f06a12b92a811f896c8292a3",
+  "content_hash": "caebd4d0abc2a777e40812e8f809d1f7a3959e6add948ce05f8afe8608c485d8",
   "ids": {
     "product": [
       "PRODUCT--misc--mac-s-cms--mac-s-cms-1-1-4-cross-site-request-forgery-csrf-7a35f3"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:27598",
       "kind": "edb-entry",

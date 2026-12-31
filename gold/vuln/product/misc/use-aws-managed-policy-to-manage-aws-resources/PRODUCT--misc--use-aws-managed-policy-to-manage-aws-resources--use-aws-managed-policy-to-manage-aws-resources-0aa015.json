@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--use-aws-managed-policy-to-manage-aws-resources--use-aws-managed-policy-to-manage-aws-resources-0aa015",
-  "content_hash": "80e8da61c9ba9e69699275faf20345def7b901b83984369f0dfd3b86dff5b6f2",
+  "content_hash": "9738d2e0cb77d3753837d1a2864a9c98e33a8a90657405a5d5a2b151816eea0f",
   "ids": {
     "product": [
       "PRODUCT--misc--use-aws-managed-policy-to-manage-aws-resources--use-aws-managed-policy-to-manage-aws-resources-0aa015"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:eks-aws-managed-iam-policy",
       "kind": "template",

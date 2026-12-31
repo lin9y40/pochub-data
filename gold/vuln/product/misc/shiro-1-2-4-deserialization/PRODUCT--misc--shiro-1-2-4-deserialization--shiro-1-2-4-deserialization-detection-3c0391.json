@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--shiro-1-2-4-deserialization--shiro-1-2-4-deserialization-detection-3c0391",
-  "content_hash": "ea213a0a53c9ef3d8445f000a76cd39f4720624fff3e90e98eaced215edc1659",
+  "content_hash": "1dbff1bafb1fb838731e1a2065cdcdba700e69ce703a92f6b9a51058a837b104",
   "ids": {
     "product": [
       "PRODUCT--misc--shiro-1-2-4-deserialization--shiro-1-2-4-deserialization-detection-3c0391"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:shiro-deserialization-detection",
       "kind": "template",

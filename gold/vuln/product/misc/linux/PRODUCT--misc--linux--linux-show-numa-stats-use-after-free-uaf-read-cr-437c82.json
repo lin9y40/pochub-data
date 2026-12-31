@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux--linux-show-numa-stats-use-after-free-uaf-read-cr-437c82",
-  "content_hash": "67f38c4313189d79fa1b3e2102c478ef8d0e24ae72fcacc2ec7014f1051261f6",
+  "content_hash": "6e235f3b9d65c6069c29c47f8c57d38aa4ae22f3bc5e76970b4b295439943297",
   "ids": {
     "product": [
       "PRODUCT--misc--linux--linux-show-numa-stats-use-after-free-uaf-read-cr-437c82"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47236",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--wireshark--wireshark-1-2-5-lwres-getaddrbyname-stack-buffer-b103ed",
-  "content_hash": "a03ec32c4191e3d41a6dbf9c5633d6894835f8f31f4253d640cb98db48e644d7",
+  "content_hash": "83b775d42e07cd8deb8fde19a618ac82cc9f00a8ba0a5b9ce6e0d0796ab63e5d",
   "ids": {
     "product": [
       "PRODUCT--misc--wireshark--wireshark-1-2-5-lwres-getaddrbyname-stack-buffer-b103ed"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:11453",
       "kind": "edb-entry",

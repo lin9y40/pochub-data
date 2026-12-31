@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--built-in-administrator-account-has-blank-passwor--built-in-administrator-account-has-blank-passwor-9865cc",
-  "content_hash": "389b2dfaed064a2add4f7d255dfccb47fedda58a3d1f8aff99b4fd6a6722db1b",
+  "content_hash": "e55cda347fb9c5d5b102f36f29c12e32c69807af14dfdce4706abf05c6b633c4",
   "ids": {
     "product": [
       "PRODUCT--misc--built-in-administrator-account-has-blank-passwor--built-in-administrator-account-has-blank-passwor-9865cc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:windows-administrator-blank-password",
       "kind": "template",

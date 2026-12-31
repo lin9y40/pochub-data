@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-virtual-machine-deallocate-alert-not-confi--azure-virtual-machine-deallocate-alert-not-confi-4113a8",
-  "content_hash": "266bc69bdab8b883059ef2c1837e3b9fc773dbb89017e893b7bbefa8331b5874",
+  "content_hash": "d718d1d3cf8c0a9611c2a79c4bca7a6201417b870e5dc65e9bffdd7af2325e1c",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-virtual-machine-deallocate-alert-not-confi--azure-virtual-machine-deallocate-alert-not-confi-4113a8"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-deallocate-unalerted",
       "kind": "template",

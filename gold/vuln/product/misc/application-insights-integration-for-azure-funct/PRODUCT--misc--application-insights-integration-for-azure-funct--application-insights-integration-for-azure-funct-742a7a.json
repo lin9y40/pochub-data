@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--application-insights-integration-for-azure-funct--application-insights-integration-for-azure-funct-742a7a",
-  "content_hash": "e65588894fad66e573840bc5d914ea47941bca875419df3566ecea9abc2b78d8",
+  "content_hash": "447820d4c61028b6df79cec3c8daa798e9d3ac2aeac6a95c10c29da0e34af4f6",
   "ids": {
     "product": [
       "PRODUCT--misc--application-insights-integration-for-azure-funct--application-insights-integration-for-azure-funct-742a7a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-functionapp-appinsights-missing",
       "kind": "template",

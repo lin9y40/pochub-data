@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--wordpress--inboundio-marketing-php-upload--wordpress-inboundio-marketing-php-upload-vulnera-991b0d",
-  "content_hash": "b0d0cec1317c186dea7e6f6378ddc96dc0093fc02199d7bd1b766b822c080510",
+  "content_hash": "e6a385955180f92c6304037e2a244ff4c290e439cf6ba9dd058687ebe946ce46",
   "ids": {
     "product": [
       "PRODUCT--wordpress--inboundio-marketing-php-upload--wordpress-inboundio-marketing-php-upload-vulnera-991b0d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "weaponized": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "weaponized",
     "counts": {
       "weaponized": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "msf:exploit/unix/webapp/wp_inboundio_marketing_file_upload",
       "kind": "module",

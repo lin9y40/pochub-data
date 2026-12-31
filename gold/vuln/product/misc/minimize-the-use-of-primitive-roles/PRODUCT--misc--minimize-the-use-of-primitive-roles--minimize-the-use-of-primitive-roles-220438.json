@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--minimize-the-use-of-primitive-roles--minimize-the-use-of-primitive-roles-220438",
-  "content_hash": "57b216d048922cdf58387ebb2b6ead6d98abfbdab46a84622f2d471ccc3acaea",
+  "content_hash": "934f1e86465f3b983d1c81f6fdb7363080f5bcc3a3306690cf2a850fbfb9cc1b",
   "ids": {
     "product": [
       "PRODUCT--misc--minimize-the-use-of-primitive-roles--minimize-the-use-of-primitive-roles-220438"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-iam-primitive-roles",
       "kind": "template",

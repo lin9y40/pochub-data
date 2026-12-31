@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--global-service-multi-region-logging--global-service-multi-region-logging-disabled-a56dce",
-  "content_hash": "164715fe04e1b5856bde49476a03dc773de1137c13c6387ec2eefa16ecc5d857",
+  "content_hash": "4462b810cc38ee1921537dc0a53f1d322103afd943c6dceefdc10b47543b09dc",
   "ids": {
     "product": [
       "PRODUCT--misc--global-service-multi-region-logging--global-service-multi-region-logging-disabled-a56dce"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:multi-region-logging-disabled",
       "kind": "template",

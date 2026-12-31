@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--cerberus-ftp-server--cerberus-ftp-server-3-0-3-remote-buffer-overflow-7f4db0",
-  "content_hash": "c062decb3178d74ec3cd77cc5b7867dd837cfa06d4463c48ebde41742243b6ea",
+  "content_hash": "93b2f5b884265a6fb8681a388169e47735dfafca3f57f8156647c4cc97ddadd8",
   "ids": {
     "product": [
       "PRODUCT--misc--cerberus-ftp-server--cerberus-ftp-server-3-0-3-remote-buffer-overflow-7f4db0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:9667",
       "kind": "edb-entry",

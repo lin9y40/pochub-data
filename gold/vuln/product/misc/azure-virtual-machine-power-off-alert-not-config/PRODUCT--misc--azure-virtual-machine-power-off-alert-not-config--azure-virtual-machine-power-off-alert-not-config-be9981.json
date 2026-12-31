@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-virtual-machine-power-off-alert-not-config--azure-virtual-machine-power-off-alert-not-config-be9981",
-  "content_hash": "122c3670933ba78ca47fab858b46396c18f73f07dfc3a79fd2e663fc16dbd057",
+  "content_hash": "2caf325ff4782378b48c6ef8d4f5439a7fda7ae2cb03bf598306c7ea271a6489",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-virtual-machine-power-off-alert-not-config--azure-virtual-machine-power-off-alert-not-config-be9981"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-vm-poweroff-unalerted",
       "kind": "template",

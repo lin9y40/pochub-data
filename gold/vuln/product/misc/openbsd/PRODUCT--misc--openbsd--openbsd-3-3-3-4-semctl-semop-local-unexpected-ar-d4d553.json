@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--openbsd--openbsd-3-3-3-4-semctl-semop-local-unexpected-ar-d4d553",
-  "content_hash": "6802664cb3c2a95f7afb973539c1b8965897a7936afac9b1927bc7ea871da4d8",
+  "content_hash": "9c77fcf249ea2689c00098f2d70c1c30cce50911fb0c7c9bbf6749c1e6914304",
   "ids": {
     "product": [
       "PRODUCT--misc--openbsd--openbsd-3-3-3-4-semctl-semop-local-unexpected-ar-d4d553"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23392",
       "kind": "edb-entry",

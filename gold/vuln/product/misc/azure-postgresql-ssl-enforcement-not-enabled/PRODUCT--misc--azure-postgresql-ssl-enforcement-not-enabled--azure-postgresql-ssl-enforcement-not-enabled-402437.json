@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-postgresql-ssl-enforcement-not-enabled--azure-postgresql-ssl-enforcement-not-enabled-402437",
-  "content_hash": "17b31c215162d0e1029dc1483484aa921654ffc518bc8ae5d371dc83b9a5c890",
+  "content_hash": "6c8cb4a963cbb0870d99994051fe0797fab0bb667227d37c1e85980c5f2ee75b",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-postgresql-ssl-enforcement-not-enabled--azure-postgresql-ssl-enforcement-not-enabled-402437"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-postgresql-ssl-enforcement",
       "kind": "template",

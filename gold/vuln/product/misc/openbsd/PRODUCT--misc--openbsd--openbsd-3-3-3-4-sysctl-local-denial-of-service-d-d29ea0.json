@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--openbsd--openbsd-3-3-3-4-sysctl-local-denial-of-service-d-d29ea0",
-  "content_hash": "f068574d4e8345b24303e644b0fd19ba7edc5dd7883d83b4c37263b9dd9ed0b8",
+  "content_hash": "3dc43481b630b2b822ecfced8d706b5adef2af1cec27c1fdd092d3f219d7672a",
   "ids": {
     "product": [
       "PRODUCT--misc--openbsd--openbsd-3-3-3-4-sysctl-local-denial-of-service-d-d29ea0"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:23389",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel-x--linux-kernel-2-6-x-kvm-pit-ioport-read-local-mem-632836",
-  "content_hash": "95f3c87cc2f9b708a0ea7c768f3cf5adf597635e146a83d19567b88bc59e88a0",
+  "content_hash": "c71d948bdc79bf3494a8ac35004ec3ff845b0f35c8378bc541903a9dc080dc7b",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel-x--linux-kernel-2-6-x-kvm-pit-ioport-read-local-mem-632836"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:33592",
       "kind": "edb-entry",

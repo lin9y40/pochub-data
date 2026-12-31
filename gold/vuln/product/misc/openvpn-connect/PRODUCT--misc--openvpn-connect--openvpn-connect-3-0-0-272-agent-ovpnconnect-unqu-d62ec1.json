@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--openvpn-connect--openvpn-connect-3-0-0-272-agent-ovpnconnect-unqu-d62ec1",
-  "content_hash": "e8961429d66dcda58bf4ebd6cf43c87168c1efa43c8fb9baa84654baea0f667e",
+  "content_hash": "17415e44dde39a824a1118843939b54a2c7c6834aeb254980ac8873e06e8d320",
   "ids": {
     "product": [
       "PRODUCT--misc--openvpn-connect--openvpn-connect-3-0-0-272-agent-ovpnconnect-unqu-d62ec1"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:47575",
       "kind": "edb-entry",

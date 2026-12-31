@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--s3-bucket-mfa-delete-configuration-check--s3-bucket-mfa-delete-configuration-check-7e841f",
-  "content_hash": "4f7718abedaa41f43eef4ee5b5cab1569340dff3a140f40a84b011f89cf4afe9",
+  "content_hash": "5ae837896b02071df52ddaec5edddee6be368a624b2b459a89808269cf146be4",
   "ids": {
     "product": [
       "PRODUCT--misc--s3-bucket-mfa-delete-configuration-check--s3-bucket-mfa-delete-configuration-check-7e841f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:s3-mfa-delete-check",
       "kind": "template",

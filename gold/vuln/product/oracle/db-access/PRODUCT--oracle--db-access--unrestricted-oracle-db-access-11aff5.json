@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--db-access--unrestricted-oracle-db-access-11aff5",
-  "content_hash": "3e4d61d614faa7c36878637ee0bf0989578b969db5e01b2f42ea23ada2511e04",
+  "content_hash": "f24c47e046467a6a759392a11eb9abe6290376dbcce04d03fc0fcc958e2453d5",
   "ids": {
     "product": [
       "PRODUCT--oracle--db-access--unrestricted-oracle-db-access-11aff5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:ec2-unrestricted-oracle",
       "kind": "template",

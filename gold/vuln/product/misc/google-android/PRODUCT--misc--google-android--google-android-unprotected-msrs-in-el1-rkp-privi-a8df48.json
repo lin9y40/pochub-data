@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--google-android--google-android-unprotected-msrs-in-el1-rkp-privi-a8df48",
-  "content_hash": "cd5291a77a413999d52298f64c1423cc417a94b790873ed8c10d77e94e3d1cd8",
+  "content_hash": "66c07dc4243e35cdae7a1b3cce5ce8d68767c9e2f0adfb8551c9200b4bb8e43a",
   "ids": {
     "product": [
       "PRODUCT--misc--google-android--google-android-unprotected-msrs-in-el1-rkp-privi-a8df48"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:41212",
       "kind": "edb-entry",

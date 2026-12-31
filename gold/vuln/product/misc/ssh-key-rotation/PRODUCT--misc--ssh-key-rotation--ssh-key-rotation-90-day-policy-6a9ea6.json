@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ssh-key-rotation--ssh-key-rotation-90-day-policy-6a9ea6",
-  "content_hash": "c376f680dce240d649f01614aac3cc6f69720fed7568503ffb2179a6909bc31e",
+  "content_hash": "12aa7f567dadb72a04249722c61b0718b6ddffb501f4f4a509abeb8d9c2dbe7d",
   "ids": {
     "product": [
       "PRODUCT--misc--ssh-key-rotation--ssh-key-rotation-90-day-policy-6a9ea6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:iam-ssh-keys-rotation",
       "kind": "template",

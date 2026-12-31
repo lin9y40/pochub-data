@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--pods-run-with-root-user-id--pods-run-with-root-user-id-c40ae9",
-  "content_hash": "8b3fa51dec80e37702db828881b6c027979fa5748c835e16c55873feb22180cc",
+  "content_hash": "5e8dd71f9ac5d11639440ff7d5a643021dd5c0f8aba13f0684853b16e7711e2f",
   "ids": {
     "product": [
       "PRODUCT--misc--pods-run-with-root-user-id--pods-run-with-root-user-id-c40ae9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-root-user-id",
       "kind": "template",

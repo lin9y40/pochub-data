@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--putty--putty-0-60-denial-of-service-dos-389c41",
-  "content_hash": "8709c278a8ca4fa03d2dab2d2c64e1dcc4181aa6e859fe2972e76f5cf2d7036f",
+  "content_hash": "e1a830d56b029d8bdd177ec709328dc09406d9c4ed91ca3d42ded3cc5ecddd96",
   "ids": {
     "product": [
       "PRODUCT--misc--putty--putty-0-60-denial-of-service-dos-389c41"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:18270",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ensure-that-encryption-providers-are-configured--ensure-that-encryption-providers-are-configured-9ed436",
-  "content_hash": "ddcb06bf1656633eb23dcd2f2545fbbc5072b6dad970e452d46d3c019c71784f",
+  "content_hash": "28eb2a0785f64c270921f90926f128d5483a0fea29157c5f95a9d0560366ddfe",
   "ids": {
     "product": [
       "PRODUCT--misc--ensure-that-encryption-providers-are-configured--ensure-that-encryption-providers-are-configured-9ed436"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-enc-prov-conf",
       "kind": "template",

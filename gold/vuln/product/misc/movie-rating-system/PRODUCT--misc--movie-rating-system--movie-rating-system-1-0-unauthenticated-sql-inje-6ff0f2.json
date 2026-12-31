@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--movie-rating-system--movie-rating-system-1-0-unauthenticated-sql-inje-6ff0f2",
-  "content_hash": "b1a4a44737a29289db43054604995f0255bca1e317e6780783664eb3e7061e19",
+  "content_hash": "9feb2036574b0183f1c9cc233614cf843c86484e564320deab07687bc736dde8",
   "ids": {
     "product": [
       "PRODUCT--misc--movie-rating-system--movie-rating-system-1-0-unauthenticated-sql-inje-6ff0f2"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:50622",
       "kind": "edb-entry",

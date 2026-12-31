@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-kernel--linux-kernel-2-4-0-so-attach-filter-kernel-stack-7b726a",
-  "content_hash": "a3aaddc14e4a87bed6c2e7cb19798bd9a934702353130e01ca5514a20d93cf77",
+  "content_hash": "eed0ae5cdad37d28af6ee3b290c53adab529d4d03b774a0ca18ab27a015e504e",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-kernel--linux-kernel-2-4-0-so-attach-filter-kernel-stack-7b726a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:15481",
       "kind": "edb-entry",

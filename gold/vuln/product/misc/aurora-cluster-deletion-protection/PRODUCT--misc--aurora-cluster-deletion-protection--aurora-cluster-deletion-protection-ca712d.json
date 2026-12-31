@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--aurora-cluster-deletion-protection--aurora-cluster-deletion-protection-ca712d",
-  "content_hash": "7c5e35a52b8cbbb753116d0a5322dfe77f4643c1e262a7f8623adfcf62a9f218",
+  "content_hash": "2881dbb5bcd734b1fe287d282b4fb364a1c4c45a2c05a6ae69574391087f2e81",
   "ids": {
     "product": [
       "PRODUCT--misc--aurora-cluster-deletion-protection--aurora-cluster-deletion-protection-ca712d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:aurora-delete-protect",
       "kind": "template",

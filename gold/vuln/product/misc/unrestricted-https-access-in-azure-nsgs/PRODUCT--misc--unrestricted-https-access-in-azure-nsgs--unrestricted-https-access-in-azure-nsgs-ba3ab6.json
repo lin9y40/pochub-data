@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--unrestricted-https-access-in-azure-nsgs--unrestricted-https-access-in-azure-nsgs-ba3ab6",
-  "content_hash": "75ba6d9657fe7e53e46e3b3a83919aa87bab1ee03fc06dbbe5ee255567061cfd",
+  "content_hash": "8189eb7ec25afb5d6809a244594338fff21e4dc90d5cb208b7acde668daf9524",
   "ids": {
     "product": [
       "PRODUCT--misc--unrestricted-https-access-in-azure-nsgs--unrestricted-https-access-in-azure-nsgs-ba3ab6"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-nsg-https-unrestricted",
       "kind": "template",

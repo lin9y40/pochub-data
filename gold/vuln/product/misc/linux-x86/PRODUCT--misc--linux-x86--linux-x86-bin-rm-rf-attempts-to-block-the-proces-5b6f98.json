@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--linux-x86--linux-x86-bin-rm-rf-attempts-to-block-the-proces-5b6f98",
-  "content_hash": "3d8e7f9550c6bc0d8afbea502b7a89d019c09d07fbcb54d9d4e99414242b2ff0",
+  "content_hash": "451dbe1bfdb6cb4f720f4b00d74eee02ad55ebcf3f1642593b9ea4a555a05744",
   "ids": {
     "product": [
       "PRODUCT--misc--linux-x86--linux-x86-bin-rm-rf-attempts-to-block-the-proces-5b6f98"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -54,7 +54,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:13341",
       "kind": "edb-entry",

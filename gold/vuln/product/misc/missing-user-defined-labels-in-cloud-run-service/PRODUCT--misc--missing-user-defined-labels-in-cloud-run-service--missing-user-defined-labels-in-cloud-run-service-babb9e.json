@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--missing-user-defined-labels-in-cloud-run-service--missing-user-defined-labels-in-cloud-run-service-babb9e",
-  "content_hash": "104b16ea062f6e012f8d80e6d7fdcce5df05d92cb6b912ff1e33a691fb4ebb94",
+  "content_hash": "0b1a3405afff7d9f42eb4530943db3619c771380e98d957b4521e92d0214a640",
   "ids": {
     "product": [
       "PRODUCT--misc--missing-user-defined-labels-in-cloud-run-service--missing-user-defined-labels-in-cloud-run-service-babb9e"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:gcloud-run-services-user-labels-missing",
       "kind": "template",

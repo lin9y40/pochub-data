@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--default-namespace-usage-in-deployments--default-namespace-usage-in-deployments-68888d",
-  "content_hash": "aa9ebd401f6fdc6d2e0ce67632d8440426861afa0264c9de206f436e59a95751",
+  "content_hash": "0458c09799b0878bcee703d3d000adf6ba2a0a006dd5cc9b9a7a27426c4725ed",
   "ids": {
     "product": [
       "PRODUCT--misc--default-namespace-usage-in-deployments--default-namespace-usage-in-deployments-68888d"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:k8s-default-namespace-used",
       "kind": "template",

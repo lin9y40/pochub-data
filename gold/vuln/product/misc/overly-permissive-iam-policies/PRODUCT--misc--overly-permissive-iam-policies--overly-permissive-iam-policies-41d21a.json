@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--overly-permissive-iam-policies--overly-permissive-iam-policies-41d21a",
-  "content_hash": "742073ff1ec5eef11a2f83392a9061c3b2b8dee61e883c3781580ea82eb8a3f8",
+  "content_hash": "1f6b76fd0d259939acf3a6fc8351d7ebd0be3e057db298cd7cf529d917266296",
   "ids": {
     "product": [
       "PRODUCT--misc--overly-permissive-iam-policies--overly-permissive-iam-policies-41d21a"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:iam-full-admin-privileges",
       "kind": "template",

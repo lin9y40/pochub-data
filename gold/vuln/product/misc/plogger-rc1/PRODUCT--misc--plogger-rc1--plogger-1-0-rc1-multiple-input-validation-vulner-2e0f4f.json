@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--plogger-rc1--plogger-1-0-rc1-multiple-input-validation-vulner-2e0f4f",
-  "content_hash": "b89263405560da1bb4a23a8894632d3c6a1fe747f4fa010d8c3f0c7e9ffde75a",
+  "content_hash": "18b1ffaf86e6fc83153b44b266e69063bccfca1f8c0814eab98171d8f6a0c37f",
   "ids": {
     "product": [
       "PRODUCT--misc--plogger-rc1--plogger-1-0-rc1-multiple-input-validation-vulner-2e0f4f"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:38354",
       "kind": "edb-entry",

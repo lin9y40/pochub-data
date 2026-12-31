@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--do-not-display-last-user-name-disabled--do-not-display-last-user-name-disabled-c5cc0c",
-  "content_hash": "fcdedfcdd8c4bba93099749ffddd2de5e60b92ea7b9b4ff41f6e58249a42e4a5",
+  "content_hash": "e9a291f10fa2e5c8ad38f749145da021dbd6d0a439285601f22e2e71e24ce4e8",
   "ids": {
     "product": [
       "PRODUCT--misc--do-not-display-last-user-name-disabled--do-not-display-last-user-name-disabled-c5cc0c"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:display-last-username-enabled",
       "kind": "template",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-api-management-https-enforcement-not-confi--azure-api-management-https-enforcement-not-confi-e2cca9",
-  "content_hash": "57f2b82b6453b0aacfe1c45f5c2d97aa391147df5a5a09bcf5f81295edc2adba",
+  "content_hash": "eb444dd903d160bd91af2b303616b76e2b2fcc4e7b28aa23c3616d3445f2560b",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-api-management-https-enforcement-not-confi--azure-api-management-https-enforcement-not-confi-e2cca9"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-apim-https-enforcement-missing",
       "kind": "template",

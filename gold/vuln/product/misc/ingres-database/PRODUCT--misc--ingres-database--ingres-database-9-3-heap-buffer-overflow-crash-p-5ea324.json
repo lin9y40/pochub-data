@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ingres-database--ingres-database-9-3-heap-buffer-overflow-crash-p-5ea324",
-  "content_hash": "91a5f40e3ff019d1628edf6ae49a584d790be6ce2af664bf3f50da5df1429121",
+  "content_hash": "c53cec8c8563cf6ac579ef2f870bf9e704e7ce69c8b44e35b54afd8fe16f1d63",
   "ids": {
     "product": [
       "PRODUCT--misc--ingres-database--ingres-database-9-3-heap-buffer-overflow-crash-p-5ea324"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:33579",
       "kind": "edb-entry",

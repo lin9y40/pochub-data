@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--zsh--zsh-privilege-escalation-3de1ca",
-  "content_hash": "c60388fb84039ec1036f9248813a4ffdf08126dc92378e8c5a8756face105c4e",
+  "content_hash": "585afc6298f01e362e45f566ca4a2926ed5419269d8bbd033338a1f089651b69",
   "ids": {
     "product": [
       "PRODUCT--misc--zsh--zsh-privilege-escalation-3de1ca"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-zsh",
       "kind": "template",

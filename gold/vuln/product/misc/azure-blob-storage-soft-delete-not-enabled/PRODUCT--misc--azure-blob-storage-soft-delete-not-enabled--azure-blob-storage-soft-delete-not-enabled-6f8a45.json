@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-blob-storage-soft-delete-not-enabled--azure-blob-storage-soft-delete-not-enabled-6f8a45",
-  "content_hash": "c3e7691ce64a104b1a0d45e3c93102c9fc874f84834abb5eaae5e84de471cfe4",
+  "content_hash": "ae4594d7708937a78ec0a5240f72c5dcb3bd8e20eb968f5dbb9b5a35636820df",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-blob-storage-soft-delete-not-enabled--azure-blob-storage-soft-delete-not-enabled-6f8a45"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-blob-soft-delete-disabled",
       "kind": "template",

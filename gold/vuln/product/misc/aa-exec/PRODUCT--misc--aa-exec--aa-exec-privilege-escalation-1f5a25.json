@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--aa-exec--aa-exec-privilege-escalation-1f5a25",
-  "content_hash": "a0a244cffe286af016c90e5ccbf4b49812807999247f8e7bad842c9fa8cd883c",
+  "content_hash": "41a8026ffe8c5c06a98bac0a269f46007da78f2669234721df4fb1d15091e01e",
   "ids": {
     "product": [
       "PRODUCT--misc--aa-exec--aa-exec-privilege-escalation-1f5a25"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-aa-exec",
       "kind": "template",

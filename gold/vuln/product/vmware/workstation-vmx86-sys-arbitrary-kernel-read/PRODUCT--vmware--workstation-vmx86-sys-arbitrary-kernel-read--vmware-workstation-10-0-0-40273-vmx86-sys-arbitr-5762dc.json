@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--vmware--workstation-vmx86-sys-arbitrary-kernel-read--vmware-workstation-10-0-0-40273-vmx86-sys-arbitr-5762dc",
-  "content_hash": "3bb591e9d2cf84ad274570e95a357f5d48be38381e1920548dbf06950b809b8d",
+  "content_hash": "c0ce1dcdff6a1d0bc4e46e870a906b3b806e315fa1d9e4934707986a9209e13e",
   "ids": {
     "product": [
       "PRODUCT--vmware--workstation-vmx86-sys-arbitrary-kernel-read--vmware-workstation-10-0-0-40273-vmx86-sys-arbitr-5762dc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:35182",
       "kind": "edb-entry",

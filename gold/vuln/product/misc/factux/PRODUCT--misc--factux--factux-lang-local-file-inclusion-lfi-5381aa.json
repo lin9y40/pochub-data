@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--factux--factux-lang-local-file-inclusion-lfi-5381aa",
-  "content_hash": "0006d34ab7f08c07deadcdec903880a0a35d1da2bb542a7e03d40d19a2bb6a1b",
+  "content_hash": "f9c4453e4b0971a4f9bb5dcb9a218ad443975e5adc611562c0d122b44787fe7f",
   "ids": {
     "product": [
       "PRODUCT--misc--factux--factux-lang-local-file-inclusion-lfi-5381aa"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:12521",
       "kind": "edb-entry",

@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--ltrace--ltrace-privilege-escalation-e92d35",
-  "content_hash": "e8fe744a07f9eb15ba52060e6c4cb450d9caf135c0e2802e47f661f8a0c7b436",
+  "content_hash": "34a03c2bcfc4a724e769b86caa8b8f760a942915739f889df888d083d098ce9d",
   "ids": {
     "product": [
       "PRODUCT--misc--ltrace--ltrace-privilege-escalation-e92d35"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:privesc-ltrace",
       "kind": "template",

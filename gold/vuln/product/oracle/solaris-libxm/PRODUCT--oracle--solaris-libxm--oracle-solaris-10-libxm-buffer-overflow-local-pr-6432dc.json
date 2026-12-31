@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--oracle--solaris-libxm--oracle-solaris-10-libxm-buffer-overflow-local-pr-6432dc",
-  "content_hash": "049b271345ffbea32ca4feb7e3225a83af4342040aab2bf78d5204c4d6959192",
+  "content_hash": "e682204e60db3cb7421c804056019c1cfc9ef31626d215745e10b7787e9ab366",
   "ids": {
     "product": [
       "PRODUCT--oracle--solaris-libxm--oracle-solaris-10-libxm-buffer-overflow-local-pr-6432dc"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:51209",
       "kind": "edb-entry",

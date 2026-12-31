@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--azure-sql-database-rename-alert-not-configured--azure-sql-database-rename-alert-not-configured-ddb52b",
-  "content_hash": "609937856c40c0d284a5eaaf58ac2a5b522b715231b0768b28039c6ca760bc48",
+  "content_hash": "a3a1ac145852e542ff0e208585d71151c9aabe47a92b0e4ed054cbb394a8ba89",
   "ids": {
     "product": [
       "PRODUCT--misc--azure-sql-database-rename-alert-not-configured--azure-sql-database-rename-alert-not-configured-ddb52b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:azure-sql-database-rename-unalerted",
       "kind": "template",

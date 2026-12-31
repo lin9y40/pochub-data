@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--queue-server-side-encryption--queue-server-side-encryption-disabled-83a4b5",
-  "content_hash": "c51f594e257e095ace566155031ec703aa26562550c7f5d13cc6355c38487dd7",
+  "content_hash": "44b96b906ebcd420da94e46a82483e738a61ef8acd5dd025b24ad35a71dd6d73",
   "ids": {
     "product": [
       "PRODUCT--misc--queue-server-side-encryption--queue-server-side-encryption-disabled-83a4b5"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -56,7 +56,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "nuclei:sqs-encryption-disabled",
       "kind": "template",

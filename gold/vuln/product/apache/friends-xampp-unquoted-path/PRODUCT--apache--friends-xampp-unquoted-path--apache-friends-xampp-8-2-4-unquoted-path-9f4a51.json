@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--apache--friends-xampp-unquoted-path--apache-friends-xampp-8-2-4-unquoted-path-9f4a51",
-  "content_hash": "bd8e1c019457c8080680601eae791fc9662d8d3605b29eae4b6d06bdb6957512",
+  "content_hash": "2badde83a1a8951aabaec3c29319bdcb09199db89e6552910d5ed33da3f0080c",
   "ids": {
     "product": [
       "PRODUCT--apache--friends-xampp-unquoted-path--apache-friends-xampp-8-2-4-unquoted-path-9f4a51"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:51585",
       "kind": "edb-entry",

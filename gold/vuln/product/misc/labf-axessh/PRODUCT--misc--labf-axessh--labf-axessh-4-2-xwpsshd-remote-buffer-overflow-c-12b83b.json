@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--labf-axessh--labf-axessh-4-2-xwpsshd-remote-buffer-overflow-c-12b83b",
-  "content_hash": "a02aec0fbf20e680c22405ac3c79a938d78150732762513c1f8abdf3e9cc0596",
+  "content_hash": "53885b2cea9e19440101fd4b9f0395049804c0dd6b961728db4aa5eb00d066a2",
   "ids": {
     "product": [
       "PRODUCT--misc--labf-axessh--labf-axessh-4-2-xwpsshd-remote-buffer-overflow-c-12b83b"
@@ -17,7 +17,7 @@
     "label_counts": {
       "poc": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "poc",
     "counts": {
       "poc": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:40699",
       "kind": "edb-entry",

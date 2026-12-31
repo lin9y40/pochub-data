@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "PRODUCT--misc--nginx-x--nginx-0-6-x-arbitrary-code-execution-nullbyte-in-2f4351",
-  "content_hash": "ff88b8b3465b53d385c431b3bbe367bbb2bc99d3e3118d0e3ed9faba082ddd36",
+  "content_hash": "8b66d3c05da582ed63ec715908c49df05c26edf7b2b2265decf71ab2f7646825",
   "ids": {
     "product": [
       "PRODUCT--misc--nginx-x--nginx-0-6-x-arbitrary-code-execution-nullbyte-in-2f4351"
@@ -17,7 +17,7 @@
     "label_counts": {
       "exploit": 1
     },
-    "max_label_actionable": "",
+    "max_label_actionable": "exploit",
     "counts": {
       "exploit": 1
     },
@@ -52,7 +52,7 @@
     },
     "code_audited": false
   },
-  "other": [
+  "exploits": [
     {
       "aid": "edb:24967",
       "kind": "edb-entry",
