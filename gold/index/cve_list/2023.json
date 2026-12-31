@@ -1,6 +1,7 @@
 [
   {
     "cve": "CNNVD-202308-1943",
+    "desc": "WinRAR-6.22、CVE-2023-38831、CNNVD-202308-1943、DM-202307-003730、QVD-2023-19572漏洞复现",
     "poc": [
       "https://github.com/xk-mt/WinRAR-Vulnerability-recurrence-tutorial"
     ]
@@ -38428,7 +38429,7 @@
   },
   {
     "cve": "CVE-2023-26083",
-    "desc": "CVE-2023-26083-Mali-InfoLeak-PoC",
+    "desc": "CVE-2022-22706 CVE-2026-43499 CVE-2023-26083 Y70t Root SELinux Permissive",
     "poc": [
       "https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities",
       "https://github.com/0x36/Pixel_GPU_Exploit",
@@ -67882,7 +67883,7 @@
   },
   {
     "cve": "CVE-2023-33107",
-    "desc": "BYD DiLink 3.0 (15 controller) root research — KGSL CVE-2023-33107 on QCM6125 / Android 10 / kernel 4.14.117",
+    "desc": "A kernel exploit for Pico 4 devices based on cve-2023-33107. ",
     "poc": [
       "https://vulncheck.com/xdb/45be5e5c569d",
       "https://vulncheck.com/xdb/5ac130590717",
@@ -73884,6 +73885,7 @@
   },
   {
     "cve": "CVE-2023-34312",
+    "desc": "复现CVE-2023-34312所需的两个恶意dll文件",
     "poc": [
       "https://github.com/AO2233/awesome-stars",
       "https://github.com/b1ank1108/awesome-stars",
@@ -90420,6 +90422,7 @@
   },
   {
     "cve": "CVE-2023-3883",
+    "desc": "This is a POC for the CVE-2023-3883 exploit targeting WinRAR up to 6.22. Modified some existing internet-sourced POCs by introducing greater dynamism and incorporated additional try-except blocks within the code.",
     "poc": [
       "https://vuldb.com/?id.219935",
       "https://github.com/E1CHO/cve_hub/blob/main/clinics%20patient%20management%20system/clinics-patient-management-system%20vlun2.pdf",
@@ -110922,6 +110925,7 @@
   },
   {
     "cve": "CVE-2023-44228",
+    "desc": "Instructions for exploiting vulnerabilities CVE-2021-44228 and CVE-2023-46604",
     "poc": [
       "https://github.com/dcm2406/CVE-Lab",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
@@ -116832,6 +116836,7 @@
   },
   {
     "cve": "CVE-2023-45866",
+    "desc": "Exploits Tested in Mi A2 Lite and Realme 2 pro",
     "poc": [
       "http://seclists.org/fulldisclosure/2023/Dec/9",
       "http://seclists.org/fulldisclosure/2023/Dec/7",
@@ -118916,6 +118921,7 @@
   },
   {
     "cve": "CVE-2023-46298",
+    "desc": "x-middleware exploit for next.js CVE-2023–46298 cache poisoning and CVE-2025-29927 bypass",
     "poc": [
       "https://github.com/vercel/next.js/issues/45301",
       "https://github.com/vercel/next.js/pull/54732",
@@ -154797,10 +154803,11 @@
   },
   {
     "cve": "CVE-2023-6241",
-    "desc": "In-app CVE-2023-6241 root for Huawei nova 5 (SEA-AL00): KernelSU module loader, no PC, no bootloader unlock",
+    "desc": "Honor 8X (JSN-AL00, 4.14.116) temporary root via CVE-2023-6241 (modified from mali-root-termux)",
     "poc": [
       "https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities",
       "https://github.com/1337eng/arm_mali_open_source_drivers",
+      "https://github.com/benchu985/jsn-al00-temp-root",
       "https://github.com/CommandPrompt-Wang/JITBreak",
       "https://github.com/CommandPrompt-Wang/JITBreak-Huawei-Nova5",
       "https://github.com/DuncanParSky/awesome-android-root-exploits",
