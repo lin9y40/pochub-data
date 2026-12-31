@@ -75612,8 +75612,9 @@
   },
   {
     "cve": "CVE-2026-115422",
-    "desc": "CVE-2026-115422 (BDU:2026-02335) — 389 Directory Server VLV/SSS contentCount ACI bypass: research, Docker lab and PoC (authorized testing only)",
+    "desc": "Anonymous LDAP clients can't read userPassword directly, but the affected VLV configuration in the CVE leaks if a query matches the protected value. This PoC uses yes/no responses to reconstruct the complete 143-byte PBKDF2 password hash, then confirms exact matches.",
     "poc": [
+      "https://github.com/piratemoo/389-Directory-Server-CVE-2026-115422-nday",
       "https://github.com/sweetpotatohack/CVE-2026-115422"
     ]
   },
@@ -160847,12 +160848,14 @@
     "desc": "One-click CVE-2026-136270 (glibchit) LPE PoC for Ubuntu 22.04 arm64: glibc OUTPUT_CHARSET format string to root via util-linux su.",
     "poc": [
       "https://github.com/0xSalik/glibchit",
+      "https://github.com/AshGreen1/CVE-2026-136270-POC",
       "https://github.com/ashrafzaryouh/CVE-2026-136270",
       "https://github.com/CaptainAI-Labs/CVE-2026-136270",
       "https://github.com/dexteon/CVE-2026-136270-poc",
       "https://github.com/Faton6/CVE-2026-136270",
       "https://github.com/gewenbo01-debug/kernelguard-x402",
       "https://github.com/guanting112/check-cve-2026-136270",
+      "https://github.com/h1bomb/glibc-cve-2026-136270-check",
       "https://github.com/oz9un/CVE-2026-136270",
       "https://github.com/Ridter/CVE-2026-136270",
       "https://github.com/robertlane0/CVE-2026-136270-exploit",
@@ -226397,6 +226400,20 @@
     ],
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/6ff1d92f339e89d8e8d95b54fd5eb033f35c9aac/nuclei-templates/2026/CVE-2026-16274-classified_listing-e00672e0-ce3a-45ac-9901-7497eb1cc1a2.yaml"
+    ]
+  },
+  {
+    "cve": "CVE-2026-162745",
+    "desc": "Froala Editor iframe javascript: URL normalization bypass - public PoC, setup, report, evidence",
+    "poc": [
+      "https://github.com/Andoreatta/CVE-2026-162745-froala-iframe-javascript-url-bypass"
+    ]
+  },
+  {
+    "cve": "CVE-2026-162746",
+    "desc": "Froala Editor 5.6.1 encoded-colon iframe javascript URL bypass - PoC, setup, evidence",
+    "poc": [
+      "https://github.com/Andoreatta/CVE-2026-162746-froala-5.6.1-encoded-colon-bypass"
     ]
   },
   {
