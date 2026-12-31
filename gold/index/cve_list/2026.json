@@ -166417,7 +166417,8 @@
     "desc": "CVE-2026-137688 (QEMU vhost-net use-after-free) guest trigger + host observer harness",
     "poc": [
       "https://github.com/afdulfauzan/cve-2026-137688-poc",
-      "https://github.com/mijnhost/kvm-vhost-net-off"
+      "https://github.com/mijnhost/kvm-vhost-net-off",
+      "https://github.com/nsrg-fmlorg/qemu-livepatch-el"
     ]
   },
   {
@@ -251457,7 +251458,6 @@
   {
     "cve": "CVE-2026-21888",
     "poc": [
-      "https://github.com/nanomq/nanomq/issues/2192",
       "https://github.com/nanomq/nanomq"
     ]
   },
@@ -258726,7 +258726,6 @@
   {
     "cve": "CVE-2026-23838",
     "poc": [
-      "https://github.com/NixOS/nixpkgs/issues/338339",
       "https://github.com/NixOS/nixpkgs/pull/427845",
       "https://github.com/NixOS/nixpkgs/pull/481140",
       "https://github.com/NixOS/nixpkgs/security/advisories/GHSA-m7pq-h9p4-8rr4"
@@ -267173,8 +267172,6 @@
   {
     "cve": "CVE-2026-25536",
     "poc": [
-      "https://github.com/modelcontextprotocol/typescript-sdk/issues/204",
-      "https://github.com/modelcontextprotocol/typescript-sdk/issues/243",
       "https://github.com/modelcontextprotocol/typescript-sdk/security/advisories/GHSA-w48q-cv73-mx4w"
     ]
   },
@@ -284311,7 +284308,6 @@
   {
     "cve": "CVE-2026-29779",
     "poc": [
-      "https://github.com/lyc8503/UptimeFlare/issues/198",
       "https://github.com/lyc8503/UptimeFlare/security/advisories/GHSA-36q9-v7p3-vj6v"
     ]
   },
@@ -293271,7 +293267,6 @@
   {
     "cve": "CVE-2026-32134",
     "poc": [
-      "https://github.com/nanomq/nanomq/issues/2241",
       "https://github.com/nanomq/nanomq/releases/tag/0.24.11",
       "https://github.com/nanomq/nanomq"
     ]
@@ -293279,7 +293274,6 @@
   {
     "cve": "CVE-2026-32135",
     "poc": [
-      "https://github.com/nanomq/nanomq/issues/2247",
       "https://github.com/nanomq/nanomq"
     ]
   },
@@ -293581,8 +293575,6 @@
     "cve": "CVE-2026-32230",
     "desc": "Uptime-Kuma before v1.23.0 is vulnerable to an information disclosure issue due to missing authorization on the /api/badge/1/ping/24 endpoint. An unauthenticated attacker can access this endpoint to leak ping statistics, such as average ping and ping history, for existing monitors without needing access to the protected status page. This can lead to unintended exposure of internal monitoring data.",
     "poc": [
-      "https://github.com/louislam/uptime-kuma/issues/7038",
-      "https://github.com/louislam/uptime-kuma/issues/7135",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2026/CVE-2026-32230.yaml",
       "https://github.com/louislam/uptime-kuma/releases/tag/2.2.0",
       "https://github.com/louislam/uptime-kuma/security/advisories/GHSA-wh8j-xr66-f296"
@@ -335600,8 +335592,6 @@
   {
     "cve": "CVE-2026-42559",
     "poc": [
-      "https://github.com/modelcontextprotocol/rust-sdk/issues/815",
-      "https://github.com/modelcontextprotocol/rust-sdk/issues/822",
       "https://github.com/modelcontextprotocol/rust-sdk/pull/764",
       "https://github.com/joaovicdev/EXPLOIT-CVE-2026-42559",
       "https://github.com/modelcontextprotocol/rust-sdk/security/advisories/GHSA-89vp-x53w-74fx"
@@ -345542,7 +345532,6 @@
   {
     "cve": "CVE-2026-44967",
     "poc": [
-      "https://github.com/open-telemetry/opentelemetry-cpp/issues/3958",
       "https://github.com/open-telemetry/opentelemetry-cpp/pull/4078",
       "https://github.com/open-telemetry/opentelemetry-cpp/security/advisories/GHSA-5qhm-4rfp-qqvj",
       "https://github.com/open-telemetry/opentelemetry-go/blob/v1.12.0/semconv/internal/v2/http.go#L159"
@@ -347658,7 +347647,6 @@
   {
     "cve": "CVE-2026-45286",
     "poc": [
-      "https://github.com/nextcloud/calendar/issues/7971",
       "https://github.com/nextcloud/calendar/pull/8197",
       "https://github.com/nextcloud/security-advisories/security/advisories/GHSA-qpgp-vf4p-wcw5"
     ]
@@ -360062,7 +360050,6 @@
   {
     "cve": "CVE-2026-48027",
     "poc": [
-      "https://github.com/nrwl/nx-console/issues/3139",
       "https://github.com/nrwl/nx-console/security/advisories/GHSA-c9j4-9m59-847w"
     ]
   },
@@ -360461,23 +360448,18 @@
   {
     "cve": "CVE-2026-48064",
     "poc": [
-      "https://github.com/mcdope/pam_usb/issues/348",
       "https://github.com/mcdope/pam_usb/security/advisories/GHSA-jxrj-q67x-wr4c"
     ]
   },
   {
     "cve": "CVE-2026-48065",
     "poc": [
-      "https://github.com/mcdope/pam_usb/issues/352",
-      "https://github.com/mcdope/pam_usb/issues/55",
       "https://github.com/mcdope/pam_usb/security/advisories/GHSA-jxrj-q67x-wr4c"
     ]
   },
   {
     "cve": "CVE-2026-48066",
     "poc": [
-      "https://github.com/mcdope/pam_usb/issues/350",
-      "https://github.com/mcdope/pam_usb/issues/55",
       "https://github.com/mcdope/pam_usb/security/advisories/GHSA-jxrj-q67x-wr4c"
     ]
   },
@@ -364300,8 +364282,6 @@
   {
     "cve": "CVE-2026-48792",
     "poc": [
-      "https://github.com/mcdope/pam_usb/issues/351",
-      "https://github.com/mcdope/pam_usb/issues/55",
       "https://github.com/mcdope/pam_usb/security/advisories/GHSA-jxrj-q67x-wr4c"
     ]
   },
@@ -392373,8 +392353,7 @@
   {
     "cve": "CVE-2026-55392",
     "poc": [
-      "https://github.com/nilfs-dev/nilfs-utils/commit/26efb5daff0757365101035145331b0a5a85d9d9",
-      "https://github.com/nilfs-dev/nilfs-utils/issues/26"
+      "https://github.com/nilfs-dev/nilfs-utils/commit/26efb5daff0757365101035145331b0a5a85d9d9"
     ]
   },
   {
@@ -397679,7 +397658,6 @@
     "cve": "CVE-2026-56111",
     "poc": [
       "https://github.com/MarlinFirmware/Marlin/commit/1f255d16ec2d456454fd444494cfb338d62b0fa1",
-      "https://github.com/MarlinFirmware/Marlin/issues/28467",
       "https://github.com/MarlinFirmware/Marlin/pull/28468",
       "https://github.com/Christbowel/CVE-2026-56111"
     ]
@@ -406898,7 +406876,6 @@
     "cve": "CVE-2026-57942",
     "poc": [
       "https://github.com/LibreTranslate/LibreTranslate/commit/397fd224080515d4001a1bc60c8fed53e3c56b6f",
-      "https://github.com/LibreTranslate/LibreTranslate/issues/986",
       "https://github.com/LibreTranslate/LibreTranslate/pull/987"
     ]
   },
@@ -406906,7 +406883,6 @@
     "cve": "CVE-2026-57943",
     "poc": [
       "https://github.com/LibrePhotos/librephotos/commit/325bd1f5fda71c6d56737aa09cfce0cb8106675a",
-      "https://github.com/LibrePhotos/librephotos/issues/1860",
       "https://github.com/LibrePhotos/librephotos/pull/1866",
       "https://github.com/LibrePhotos/librephotos/releases/tag/1.0.0"
     ]
@@ -407791,7 +407767,6 @@
     "cve": "CVE-2026-58166",
     "poc": [
       "https://github.com/OpenBMB/ChatDev/commit/4fd4da603801766b14ad8788649cfc1ad21f99a6",
-      "https://github.com/OpenBMB/ChatDev/issues/638",
       "https://github.com/OpenBMB/ChatDev/pull/641"
     ]
   },
@@ -409212,9 +409187,7 @@
   {
     "cve": "CVE-2026-58449",
     "poc": [
-      "https://github.com/neuml/txtai/commit/11b32da720f03276199ebc5583c15fc5d1ccafd3",
-      "https://github.com/neuml/txtai/issues/1111",
-      "https://github.com/neuml/txtai/issues/1122"
+      "https://github.com/neuml/txtai/commit/11b32da720f03276199ebc5583c15fc5d1ccafd3"
     ]
   },
   {
@@ -409313,7 +409286,6 @@
   {
     "cve": "CVE-2026-58468",
     "poc": [
-      "https://github.com/nocobase/nocobase/issues/9962",
       "https://github.com/nocobase/nocobase/pull/9966"
     ]
   },
@@ -410311,7 +410283,6 @@
     "cve": "CVE-2026-58578",
     "poc": [
       "https://github.com/lobehub/lobehub/commit/349bbe326eb8635d6d9c6a96d12702681ae3a84a",
-      "https://github.com/lobehub/lobehub/issues/16494",
       "https://github.com/lobehub/lobehub/pull/16548",
       "https://github.com/lobehub/lobehub/releases/tag/v2.2.10-canary.15"
     ]
@@ -410328,12 +410299,6 @@
     "cve": "CVE-2026-5858",
     "poc": [
       "https://issues.chromium.org/issues/493319454"
-    ]
-  },
-  {
-    "cve": "CVE-2026-58580",
-    "poc": [
-      "https://github.com/lobehub/lobehub/issues/16534"
     ]
   },
   {
@@ -410907,7 +410872,6 @@
   {
     "cve": "CVE-2026-59095",
     "poc": [
-      "https://github.com/lobehub/lobehub/issues/16536",
       "https://github.com/lobehub/lobehub/pull/16601"
     ]
   },
@@ -410932,7 +410896,6 @@
     "cve": "CVE-2026-59098",
     "poc": [
       "https://github.com/lobehub/lobehub/commit/4a7931a4e66832947dba11afdffae2918a56b6a0",
-      "https://github.com/lobehub/lobehub/issues/16535",
       "https://github.com/lobehub/lobehub/pull/16594"
     ]
   },
@@ -410954,7 +410917,6 @@
     "cve": "CVE-2026-59100",
     "poc": [
       "https://github.com/lobehub/lobehub/commit/9ed5a7e20d8a67c431265f5a252e9559d9920907",
-      "https://github.com/lobehub/lobehub/issues/16537",
       "https://github.com/lobehub/lobehub/pull/16586"
     ]
   },
@@ -413719,7 +413681,6 @@
     "cve": "CVE-2026-59705",
     "poc": [
       "https://github.com/mem0ai/mem0/commit/a3154d59e52386d4e1189c1f5f44819868f76514",
-      "https://github.com/mem0ai/mem0/issues/6080",
       "https://github.com/mem0ai/mem0"
     ]
   },
@@ -413727,7 +413688,6 @@
     "cve": "CVE-2026-59706",
     "poc": [
       "https://github.com/mem0ai/mem0/commit/a3154d59e52386d4e1189c1f5f44819868f76514",
-      "https://github.com/mem0ai/mem0/issues/6081",
       "https://github.com/mem0ai/mem0"
     ]
   },
@@ -442201,7 +442161,6 @@
     "cve": "CVE-2026-65013",
     "poc": [
       "https://github.com/onlook-dev/onlook/commit/423e2e924366419e418ee049093872d535eea41a",
-      "https://github.com/onlook-dev/onlook/issues/3122",
       "https://github.com/onlook-dev/onlook/pull/3129",
       "https://github.com/isaca0315/CVE-2026-65013-BOLA-IDOR"
     ],
@@ -446036,7 +445995,6 @@
     "poc": [
       "https://github.com/meshery/meshery/commit/ea83a26cb090b13be36c07cf24a99f8c637cc765",
       "https://github.com/meshery/meshery/issues/18375",
-      "https://github.com/meshery/meshery/issues/20076",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2026/CVE-2026-65919.yaml",
       "https://github.com/meshery/meshery/pull/20133",
       "https://github.com/meshery/meshery/releases/tag/v1.0.57"
