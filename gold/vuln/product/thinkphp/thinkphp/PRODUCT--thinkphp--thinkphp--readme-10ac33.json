@@ -1,0 +1,103 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--thinkphp--thinkphp--readme-10ac33",
+  "content_hash": "12ecc9648149a671c77805dd88902eff3393fb88f2ecc6df1d80d0feba8109d2",
+  "ids": {
+    "product": [
+      "PRODUCT--thinkphp--thinkphp--readme-10ac33"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-29",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "writeup",
+    "label_counts": {
+      "writeup": 1
+    },
+    "max_label_actionable": "writeup",
+    "counts": {},
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "productlib"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-29"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "file:github.com/wukong-bin/PeiQi-0day@919a1ab174624f667cca558a2d7ba5f9b2a937ed/Thinkphp/Thinkphp 5.x 命令执行漏洞/Thinkphp- 5.0.16/readme.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "wukong-bin/PeiQi-0day",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/wukong-bin/PeiQi-0day/blob/90a84a0a5cc247549f98a70109a0821f41fa0b2e/Thinkphp/Thinkphp%205.x%20%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E/Thinkphp-%205.0.16/readme.md",
+      "title": "readme",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "产品词表命中 thinkphp/thinkphp: readme",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 thinkphp/thinkphp，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

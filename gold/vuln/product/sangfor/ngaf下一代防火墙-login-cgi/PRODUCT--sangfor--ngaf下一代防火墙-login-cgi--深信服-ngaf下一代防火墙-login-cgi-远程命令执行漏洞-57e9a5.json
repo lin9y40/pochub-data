@@ -1,0 +1,103 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--sangfor--ngaf下一代防火墙-login-cgi--深信服-ngaf下一代防火墙-login-cgi-远程命令执行漏洞-57e9a5",
+  "content_hash": "094107fd2318e34567e626acc14f6f9cf7a9cf949600987c6c0198eb41ee0c03",
+  "ids": {
+    "product": [
+      "PRODUCT--sangfor--ngaf下一代防火墙-login-cgi--深信服-ngaf下一代防火墙-login-cgi-远程命令执行漏洞-57e9a5"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-29",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "writeup",
+    "label_counts": {
+      "writeup": 1
+    },
+    "max_label_actionable": "writeup",
+    "counts": {},
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "productlib"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-29"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "file:github.com/Threekiii/Awesome-POC@bb904787fd68ecf9cd93faf9844950e6e5b9af88/网络设备漏洞/深信服 NGAF下一代防火墙 login.cgi 远程命令执行漏洞.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "Threekiii/Awesome-POC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/%E7%BD%91%E7%BB%9C%E8%AE%BE%E5%A4%87%E6%BC%8F%E6%B4%9E/%E6%B7%B1%E4%BF%A1%E6%9C%8D%20NGAF%E4%B8%8B%E4%B8%80%E4%BB%A3%E9%98%B2%E7%81%AB%E5%A2%99%20login.cgi%20%E8%BF%9C%E7%A8%8B%E5%91%BD%E4%BB%A4%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E.md",
+      "title": "深信服 NGAF下一代防火墙 login.cgi 远程命令执行漏洞",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "产品词表命中 sangfor/ngaf下一代防火墙-login-cgi: 深信服 NGAF下一代防火墙 login.cgi 远程命令执行漏洞",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 sangfor/ngaf下一代防火墙-login-cgi，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}

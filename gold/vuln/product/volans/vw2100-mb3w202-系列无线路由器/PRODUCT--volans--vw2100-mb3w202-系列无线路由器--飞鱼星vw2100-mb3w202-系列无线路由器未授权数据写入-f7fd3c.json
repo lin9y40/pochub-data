@@ -1,0 +1,103 @@
+{
+  "schema_version": "3.0.0",
+  "vuln_id": "PRODUCT--volans--vw2100-mb3w202-系列无线路由器--飞鱼星vw2100-mb3w202-系列无线路由器未授权数据写入-f7fd3c",
+  "content_hash": "39c42390ec6b49345634b861dc764969b71c09f99f13886f3fde3d2abf3005f6",
+  "ids": {
+    "product": [
+      "PRODUCT--volans--vw2100-mb3w202-系列无线路由器--飞鱼星vw2100-mb3w202-系列无线路由器未授权数据写入-f7fd3c"
+    ]
+  },
+  "published": null,
+  "poc_observed": "2026-12-30",
+  "newest_basis": "poc_observed",
+  "supply": {
+    "max_maturity": "unknown",
+    "maturity_level": -1,
+    "max_label": "writeup",
+    "label_counts": {
+      "writeup": 1
+    },
+    "max_label_actionable": "writeup",
+    "counts": {},
+    "buckets": {
+      "poc": 1
+    },
+    "flags": {
+      "has_detection": false,
+      "has_exploit": false,
+      "has_poc": false,
+      "has_repro_env": false,
+      "has_weaponized": false
+    },
+    "derived": {
+      "danger": false,
+      "detection_ready": false,
+      "exploit_ready": false,
+      "fix_available": false,
+      "repro_ready": false,
+      "scanner_rule": false,
+      "suspicious": false,
+      "weaponized_ready": false
+    },
+    "risk": {},
+    "sources": [
+      "productlib"
+    ],
+    "scanners": [],
+    "scanner_counts": {},
+    "timeline": {
+      "first_public_exploit_at": "2026-12-30"
+    },
+    "code_audited": false
+  },
+  "other": [
+    {
+      "aid": "file:github.com/SourByte05/Vulnerability-Wiki-PoC@789f9c71c2ab4a718316933a264d39e94dc685e7/2026/11/飞鱼星VW2100  MB3W202 系列无线路由器未授权数据写入/飞鱼星VW2100  MB3W202 系列无线路由器未授权数据写入.md",
+      "kind": "file",
+      "artifact_level": "file",
+      "shared_repository": true,
+      "collection": "SourByte05/Vulnerability-Wiki-PoC",
+      "maturity": "writeup",
+      "form": "snippet",
+      "native_url": "https://github.com/SourByte05/Vulnerability-Wiki-PoC/blob/7b9cd36c7a9b98a8e80338bd26ffc42da277eb38/2026/11/%E9%A3%9E%E9%B1%BC%E6%98%9FVW2100%20%20MB3W202%20%E7%B3%BB%E5%88%97%E6%97%A0%E7%BA%BF%E8%B7%AF%E7%94%B1%E5%99%A8%E6%9C%AA%E6%8E%88%E6%9D%83%E6%95%B0%E6%8D%AE%E5%86%99%E5%85%A5/%E9%A3%9E%E9%B1%BC%E6%98%9FVW2100%20%20MB3W202%20%E7%B3%BB%E5%88%97%E6%97%A0%E7%BA%BF%E8%B7%AF%E7%94%B1%E5%99%A8%E6%9C%AA%E6%8E%88%E6%9D%83%E6%95%B0%E6%8D%AE%E5%86%99%E5%85%A5.md",
+      "title": "飞鱼星VW2100  MB3W202 系列无线路由器未授权数据写入",
+      "source": "productlib",
+      "source_domain": "github.com",
+      "source_credibility": "community",
+      "tags": {
+        "maturity": "writeup",
+        "form": "snippet",
+        "relation": [
+          "references"
+        ],
+        "repro": {
+          "env_available": false,
+          "has_docker": false,
+          "has_usage_doc": false
+        }
+      },
+      "confidence": "unverified",
+      "evidence": "产品词表命中 volans/vw2100-mb3w202-系列无线路由器: 飞鱼星VW2100  MB3W202 系列无线路由器未授权数据写入",
+      "relation": "references",
+      "link_confidence": "unverified",
+      "warnings": [
+        "code_audited=false"
+      ],
+      "label": "writeup",
+      "label_basis": "产品词表命中 volans/vw2100-mb3w202-系列无线路由器，markdown 利用文档（非可执行 PoC）",
+      "label_rule": "R-PROD-DOC",
+      "evidence_level": "rule",
+      "scope": "vuln-specific"
+    }
+  ],
+  "repro": {
+    "env_available": false,
+    "artifacts_with_docker": 0,
+    "artifacts_with_usage_doc": 0
+  },
+  "notes": [
+    "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
+    "code_audited=false：本平台只存链接，未对产物代码做审计",
+    "fix 为空不代表无补丁：OSV 是包生态中心的，设备/闭源软件漏洞无记录"
+  ]
+}
