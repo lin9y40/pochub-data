@@ -188875,6 +188875,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-145538",
+    "desc": "Travelly \u003c 2.3.18 - Unauthenticated Booking Capacity Bypass via Departure Time Parameter",
+    "poc": [
+      "https://github.com/charithherath251/CVE-2026-145538"
+    ]
+  },
+  {
     "cve": "CVE-2026-14554",
     "desc": "The Check \u0026 Log Email WordPress plugin before 2.0.15 does not properly sanitize and escape parameters before using them in SQL queries, allowing users with administrator privileges to perform SQL injection attacks.",
     "poc": [
@@ -216751,7 +216758,7 @@
   },
   {
     "cve": "CVE-2026-158826",
-    "desc": "CVE-2026-158826 — Flextype CMS Entries REST API authorization bypass (CWE-863) — technical write-up",
+    "desc": "Flextype CMS: Entries REST API incorrect authorisation (CVE-2026-158826, CVSS v4.0 5.3) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/cve-2026-158826"
     ]
@@ -217954,14 +217961,14 @@
   },
   {
     "cve": "CVE-2026-159420",
-    "desc": "CVE-2026-159420 — Convex Auth before 0.0.100 Sign-in Rate Limit Bypass via Password Email Codes — technical write-up and reference PoC",
+    "desc": "Convex Auth: Sign-in rate-limit key bypass (CVE-2026-159420, CVSS v4.0 9.1) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-159420"
     ]
   },
   {
     "cve": "CVE-2026-159421",
-    "desc": "CVE-2026-159421 — Convex Auth 0.0.25 before 0.0.98 Account Takeover via Verification Code Brute Force — technical write-up and reference PoC",
+    "desc": "Convex Auth: Verification-code brute force (unbound lookup) (CVE-2026-159421, CVSS v4.0 9.1) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/convex/convex-auth/security/advisories/GHSA-hmvv-g278-4x95",
       "https://github.com/jennofrie/CVE-2026-159421"
@@ -220070,7 +220077,7 @@
   },
   {
     "cve": "CVE-2026-160219",
-    "desc": "CVE-2026-160219 — ScadaBR through 1.2.0 SSRF via DataSourceEditDwr HTTP Retriever Test Methods — technical write-up",
+    "desc": "ScadaBR: HTTP Retriever SSRF (CVE-2026-160219, CVSS v4.0 8.3) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-160219"
     ]
@@ -220161,7 +220168,7 @@
   },
   {
     "cve": "CVE-2026-160237",
-    "desc": "CVE-2026-160237 — PwnDrop through 1.0.1 Missing Authorization via WebDAV PUT File Truncation — technical write-up",
+    "desc": "PwnDrop: WebDAV PUT file truncation, missing authorisation (CVE-2026-160237, CVSS v4.0 8.8) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-160237"
     ],
@@ -220566,7 +220573,7 @@
   },
   {
     "cve": "CVE-2026-160445",
-    "desc": "CVE-2026-160445 — Mouthful 1.1.1 through 1.2.0 Authentication Bypass via Password Login on OAuth-Only Instances — technical write-up",
+    "desc": "Mouthful: Password login bypass on OAuth-only instances (CVE-2026-160445, CVSS v4.0 8.8) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-160445"
     ],
@@ -220585,7 +220592,7 @@
   },
   {
     "cve": "CVE-2026-160446",
-    "desc": "CVE-2026-160446 — L-Shop 1.0.0-beta2 Payment Callback Forgery via Disabled Robokassa Payer — technical write-up",
+    "desc": "L-Shop: Payment callback forgery (CVE-2026-160446, CVSS v4.0 8.7) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-160446"
     ]
@@ -220744,7 +220751,7 @@
   },
   {
     "cve": "CVE-2026-160551",
-    "desc": "CVE-2026-160551 — SadFile through 2.0 Authentication Bypass via islogin() Execution After Redirect — technical write-up",
+    "desc": "SadFile: islogin() execution-after-redirect auth bypass (CVE-2026-160551, CVSS v4.0 9.3) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-160551"
     ],
@@ -220763,14 +220770,14 @@
   },
   {
     "cve": "CVE-2026-160552",
-    "desc": "CVE-2026-160552 — canSnippet through 2.0.0 SQL Injection via tag Parameter in tags.php — technical write-up",
+    "desc": "canSnippet: Blind SQL injection via tags (CVE-2026-160552, CVSS v4.0 8.7) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-160552"
     ]
   },
   {
     "cve": "CVE-2026-160553",
-    "desc": "CVE-2026-160553 — Gossa through 1.1.2 Hidden File Protection Bypass via /rpc Path — technical write-up",
+    "desc": "Gossa: Hidden dotfile protection bypass via /rpc (CVE-2026-160553, CVSS v4.0 8.8) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-160553"
     ],
@@ -220789,14 +220796,14 @@
   },
   {
     "cve": "CVE-2026-160554",
-    "desc": "CVE-2026-160554 — ZanborPanel through 2.5 SQL Injection via code Parameter in callback_zarinpal.php — technical write-up",
+    "desc": "ZanborPanel: SQL injection in Zarinpal callback (CVE-2026-160554, CVSS v4.0 8.7) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-160554"
     ]
   },
   {
     "cve": "CVE-2026-160555",
-    "desc": "CVE-2026-160555 — brook-web through 1.1 Unauthenticated OS Command Injection via /api/addport — technical write-up",
+    "desc": "brook-web: Unauthenticated OS command injection (CVE-2026-160555, CVSS v4.0 9.3) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-160555"
     ],
@@ -220815,7 +220822,7 @@
   },
   {
     "cve": "CVE-2026-160556",
-    "desc": "CVE-2026-160556 — omxremote through 0.2.0 Path Traversal via file Parameter in /remove — technical write-up",
+    "desc": "omxremote: Path traversal file deletion (CVE-2026-160556, CVSS v4.0 8.8) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/sosedoff/omxremote/issues/23",
       "https://github.com/jennofrie/CVE-2026-160556"
@@ -220835,7 +220842,7 @@
   },
   {
     "cve": "CVE-2026-160557",
-    "desc": "CVE-2026-160557 — PyScada through 0.8.3 Missing Authorization via form/write_property2 — technical write-up",
+    "desc": "PyScada: Group-permission write bypass (CVE-2026-160557, CVSS v4.0 7.1) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/pyscada/PyScada/issues/222",
       "https://github.com/jennofrie/CVE-2026-160557"
@@ -220843,14 +220850,14 @@
   },
   {
     "cve": "CVE-2026-160558",
-    "desc": "CVE-2026-160558 — OSHMI through 6.32 Local File Read via file: Scheme Bypass in proxy.php — technical write-up",
+    "desc": "OSHMI: Local file read via file: scheme bypass (CVE-2026-160558, CVSS v4.0 8.7) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-160558"
     ]
   },
   {
     "cve": "CVE-2026-160559",
-    "desc": "CVE-2026-160559 — OSHMI through 6.32 SQL Injection via q Parameter in tagfind.php — technical write-up",
+    "desc": "OSHMI: Blind SQL injection in tagfind (CVE-2026-160559, CVSS v4.0 6.9) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-160559"
     ]
@@ -220863,7 +220870,7 @@
   },
   {
     "cve": "CVE-2026-160560",
-    "desc": "CVE-2026-160560 — iot-master 0.7.0 Missing Authorization via POST /api/password/:id — technical write-up",
+    "desc": "iot-master: Arbitrary account password reset (CVE-2026-160560, CVSS v4.0 8.7) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-160560"
     ],
@@ -220882,7 +220889,7 @@
   },
   {
     "cve": "CVE-2026-160561",
-    "desc": "CVE-2026-160561 — iot-master 0.7.0 Unauthenticated File Upload via POST /api/upload — technical write-up",
+    "desc": "iot-master: Unauthenticated file upload (CVE-2026-160561, CVSS v4.0 6.9) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-160561"
     ]
@@ -221793,7 +221800,7 @@
   },
   {
     "cve": "CVE-2026-160838",
-    "desc": "CVE-2026-160838 — madong-admin-saas through 5.2.1 Missing Authorization via DELETE /adminapi/system/menu/{id} — technical write-up",
+    "desc": "madong-admin-saas: Menu delete missing authorisation (CVE-2026-160838, CVSS v4.0 7.1) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/madong-code/madong-admin-saas/issues/6",
       "https://github.com/jennofrie/CVE-2026-160838"
@@ -221801,7 +221808,7 @@
   },
   {
     "cve": "CVE-2026-160839",
-    "desc": "CVE-2026-160839 — madong-admin through 5.1.6 Missing Authorization via /system/config/group/{group_code} — technical write-up",
+    "desc": "madong-admin: Unauthenticated config secret read (CVE-2026-160839, CVSS v4.0 8.7) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-160839"
     ]
@@ -221817,8 +221824,9 @@
   },
   {
     "cve": "CVE-2026-160840",
-    "desc": "CVE-2026-160840 FS PBX cross-tenant domain deletion PoC and technical write-up (CWE-862, fixed in v2.4.0)",
+    "desc": "FS PBX: Cross-tenant bulk domain deletion (CVE-2026-160840, CVSS v4.0 7.2) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
+      "https://github.com/jennofrie/CVE-2026-160840",
       "https://github.com/jennofrie/CVE-2026-160840-PoC"
     ],
     "collections": [
@@ -221836,14 +221844,14 @@
   },
   {
     "cve": "CVE-2026-160845",
-    "desc": "CVE-2026-160845 — kafe2 through 2.11.0 Code Execution via Unsafe YAML Loading of kafe2.yml — technical write-up",
+    "desc": "kafe2: Code execution via unsafe YAML config loading (CVE-2026-160845, CVSS v4.0 8.5) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-160845"
     ]
   },
   {
     "cve": "CVE-2026-160846",
-    "desc": "CVE-2026-160846 — CellProfiler through 4.2.9 Code Execution via FilterObjects Classifier Model File — technical write-up",
+    "desc": "CellProfiler: Code execution via classifier model file (CVE-2026-160846, CVSS v4.0 8.5) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
       "https://github.com/jennofrie/CVE-2026-160846"
     ]
@@ -223428,9 +223436,32 @@
     ]
   },
   {
-    "cve": "CVE-2026-161564",
+    "cve": "CVE-2026-161562",
+    "desc": "ModelScope: Unsafe deserialisation of MTCNN .npy weights (CVE-2026-161562, CVSS v4.0 8.5) — PoC-free write-up; PoC on profexer.cloud",
     "poc": [
-      "https://github.com/speechbrain/speechbrain/issues/3179"
+      "https://github.com/jennofrie/CVE-2026-161562"
+    ]
+  },
+  {
+    "cve": "CVE-2026-161563",
+    "desc": "MyBibliotheca: SSRF via redirect in cover replacement (CVE-2026-161563, CVSS v4.0 5.3) — PoC-free write-up; PoC on profexer.cloud",
+    "poc": [
+      "https://github.com/jennofrie/CVE-2026-161563"
+    ]
+  },
+  {
+    "cve": "CVE-2026-161564",
+    "desc": "SpeechBrain: Unsafe deserialisation in k-means checkpoint loader (CVE-2026-161564, CVSS v4.0 8.5) — PoC-free write-up; PoC on profexer.cloud",
+    "poc": [
+      "https://github.com/speechbrain/speechbrain/issues/3179",
+      "https://github.com/jennofrie/CVE-2026-161564"
+    ]
+  },
+  {
+    "cve": "CVE-2026-161565",
+    "desc": "OCELOT: Unsafe deserialisation of .npz field files (CVE-2026-161565, CVSS v4.0 8.5) — PoC-free write-up; PoC on profexer.cloud",
+    "poc": [
+      "https://github.com/jennofrie/CVE-2026-161565"
     ]
   },
   {
@@ -224985,6 +225016,20 @@
     ]
   },
   {
+    "cve": "CVE-2026-162534",
+    "desc": "piflow: Skill package path traversal write (CVE-2026-162534, CVSS v4.0 7.1) — PoC-free write-up; PoC on profexer.cloud",
+    "poc": [
+      "https://github.com/jennofrie/CVE-2026-162534"
+    ]
+  },
+  {
+    "cve": "CVE-2026-162535",
+    "desc": "piflow: Unauthenticated workspace file download (CVE-2026-162535, CVSS v4.0 8.7) — PoC-free write-up; PoC on profexer.cloud",
+    "poc": [
+      "https://github.com/jennofrie/CVE-2026-162535"
+    ]
+  },
+  {
     "cve": "CVE-2026-162538",
     "desc": "CVE-2026-162538 (CVSS 8.8, CWE-306) — Formbricks before 4.7.0 Missing Authentication in Google Sheets OAuth Callback",
     "poc": [
@@ -226164,6 +226209,12 @@
     ]
   },
   {
+    "cve": "CVE-2026-162918",
+    "poc": [
+      "https://github.com/carlosbudiman/CVE-2026-162918"
+    ]
+  },
+  {
     "cve": "CVE-2026-16292",
     "poc": [
       "https://wpscan.com/vulnerability/7c0a8f6e-c460-4157-9ed9-3c5e9b1f1591/"
@@ -226639,6 +226690,27 @@
       "https://github.com/fankh/vulnerability-poc/blob/329da283ce747577c009d2306526ae5a91936362/2026/CVE-2026-163513/vulnerable-app/Dockerfile",
       "https://github.com/fankh/vulnerability-poc/blob/329da283ce747577c009d2306526ae5a91936362/2026/CVE-2026-163513/docker-compose.yml",
       "https://github.com/fankh/vulnerability-poc/blob/329da283ce747577c009d2306526ae5a91936362/2026/CVE-2026-163513/vulnerable-app/app.py"
+    ]
+  },
+  {
+    "cve": "CVE-2026-163523",
+    "desc": "WebThings Gateway: OAuth scope prefix collision bypass (CVE-2026-163523, CVSS v4.0 2.3) — PoC-free write-up; PoC on profexer.cloud",
+    "poc": [
+      "https://github.com/jennofrie/CVE-2026-163523"
+    ]
+  },
+  {
+    "cve": "CVE-2026-163524",
+    "desc": "CloudPaste: Paste URL proxy SSRF (CVE-2026-163524, CVSS v4.0 5.3) — PoC-free write-up; PoC on profexer.cloud",
+    "poc": [
+      "https://github.com/jennofrie/CVE-2026-163524"
+    ]
+  },
+  {
+    "cve": "CVE-2026-163525",
+    "desc": "Anchr: Remote page metadata SSRF (CVE-2026-163525, CVSS v4.0 5.3) — PoC-free write-up; PoC on profexer.cloud",
+    "poc": [
+      "https://github.com/jennofrie/CVE-2026-163525"
     ]
   },
   {
