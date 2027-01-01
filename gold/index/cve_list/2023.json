@@ -14422,6 +14422,7 @@
   },
   {
     "cve": "CVE-2023-20598",
+    "desc": "CVE-2023-20598 Kernel Driver - Elevation of Privilege",
     "poc": [
       "https://www.amd.com/en/corporate/product-security/bulletin/AMD-SB-6009",
       "https://github.com/0xsyr0/OSCP",
@@ -15722,6 +15723,7 @@
   },
   {
     "cve": "CVE-2023-21098",
+    "desc": "Writeup and exploit for CVE-2024-34740, integer overflow in Android's BinaryXmlSerializer to system_server file write and then to system_server code execution from normal installed app",
     "poc": [
       "https://github.com/iveresk/cve-2023-20198",
       "https://github.com/michalbednarski/AbxOverflow",
@@ -21543,7 +21545,6 @@
   {
     "cve": "CVE-2023-22457",
     "poc": [
-      "https://github.com/xwiki-contrib/application-ckeditor/commit/6b1053164386aefc526df7512bc664918aa6849b",
       "https://github.com/xwiki-contrib/application-ckeditor/security/advisories/GHSA-6mjp-2rm6-9g85"
     ]
   },
@@ -21705,7 +21706,6 @@
   {
     "cve": "CVE-2023-22475",
     "poc": [
-      "https://github.com/thinkst/canarytokens/commit/fb612906f2217bbb8863199694891d16e20bad3e",
       "https://github.com/Live-Hack-CVE/CVE-2023-22475",
       "https://github.com/thinkst/canarytokens/security/advisories/GHSA-5675-3424-hpqr"
     ]
@@ -23228,7 +23228,6 @@
   {
     "cve": "CVE-2023-22730",
     "poc": [
-      "https://github.com/shopware/platform/commit/4fce12096e54b2033832d9104fa2e68888c2b4e9",
       "https://github.com/Live-Hack-CVE/CVE-2023-22730",
       "https://github.com/shopware/platform/security/advisories/GHSA-g7w8-pp9w-7p32"
     ]
@@ -23236,7 +23235,6 @@
   {
     "cve": "CVE-2023-22731",
     "poc": [
-      "https://github.com/shopware/platform/commit/89d1ea154689cb6202e0d3a0ceeae0febb0c09e1",
       "https://github.com/Live-Hack-CVE/CVE-2023-22731",
       "https://github.com/shopware/platform/security/advisories/GHSA-g7w8-pp9w-7p32"
     ]
@@ -23244,7 +23242,6 @@
   {
     "cve": "CVE-2023-22732",
     "poc": [
-      "https://github.com/shopware/platform/commit/cd7a89cbcd3a0428c6d1ef27b3aa15467a722ff6",
       "https://github.com/Live-Hack-CVE/CVE-2023-22732",
       "https://github.com/shopware/platform/security/advisories/GHSA-g7w8-pp9w-7p32"
     ]
@@ -23252,7 +23249,6 @@
   {
     "cve": "CVE-2023-22733",
     "poc": [
-      "https://github.com/shopware/platform/commit/407a83063d7141c1a626441799c3ebef79498c07",
       "https://github.com/Live-Hack-CVE/CVE-2023-22733",
       "https://github.com/shopware/platform/security/advisories/GHSA-g7w8-pp9w-7p32"
     ]
@@ -23260,7 +23256,6 @@
   {
     "cve": "CVE-2023-22734",
     "poc": [
-      "https://github.com/shopware/platform/commit/f5a95ee2bcf1e546878450963ef1d9886e59a620",
       "https://github.com/Live-Hack-CVE/CVE-2023-22734",
       "https://github.com/shopware/platform/security/advisories/GHSA-g7w8-pp9w-7p32"
     ]
@@ -23284,17 +23279,10 @@
   {
     "cve": "CVE-2023-22737",
     "poc": [
-      "https://github.com/wireapp/wire-server/commit/494a6881f5895d4ed9e5d011455242be0d5e6223",
       "https://github.com/wireapp/wire-server/pull/2870",
       "https://github.com/wireapp/wire-server/releases/tag/v2022-12-09",
       "https://github.com/Live-Hack-CVE/CVE-2023-22737",
       "https://github.com/wireapp/wire-server/security/advisories/GHSA-qx8q-rhq2-rg4j"
-    ]
-  },
-  {
-    "cve": "CVE-2023-22738",
-    "poc": [
-      "https://github.com/vantage6/vantage6/commit/798aca1de142a4eca175ef51112e2235642f4f24"
     ]
   },
   {
@@ -28638,15 +28626,8 @@
   {
     "cve": "CVE-2023-23928",
     "poc": [
-      "https://github.com/ulrikstrid/reason-jose/commit/36cd724db3cbec121757624da49072386bd869e5",
       "https://github.com/ulrikstrid/reason-jose/releases/tag/v0.8.2",
       "https://github.com/ulrikstrid/reason-jose/security/advisories/GHSA-7jj9-6qwv-wpm7"
-    ]
-  },
-  {
-    "cve": "CVE-2023-23929",
-    "poc": [
-      "https://github.com/vantage6/vantage6/commit/48ebfca42359e9a6743e9598684585e2522cdce8"
     ]
   },
   {
@@ -28659,7 +28640,6 @@
   {
     "cve": "CVE-2023-23930",
     "poc": [
-      "https://github.com/vantage6/vantage6/commit/e62f03bacf2247bd59eed217e2e7338c3a01a5f0",
       "https://github.com/vantage6/vantage6/blob/0682c4288f43fee5bcc72dc448cdd99bd7e57f76/docs/release_notes.rst#400",
       "https://medium.com/ochrona/python-pickle-is-notoriously-insecure-d6651f1974c9"
     ]
@@ -28745,7 +28725,6 @@
   {
     "cve": "CVE-2023-23941",
     "poc": [
-      "https://github.com/shopware/SwagPayPal/commit/57db5f4a57ef0a1646b509b415de9f03bf441b08",
       "https://github.com/shopware/SwagPayPal/security/advisories/GHSA-vxpm-8hcp-qh27"
     ]
   },
@@ -32761,14 +32740,12 @@
   {
     "cve": "CVE-2023-24814",
     "poc": [
-      "https://github.com/TYPO3/typo3/commit/0005a6fd86ab97eff8bf2e3a5828bf0e7cb6263a",
       "https://github.com/Live-Hack-CVE/CVE-2023-24814"
     ]
   },
   {
     "cve": "CVE-2023-24815",
     "poc": [
-      "https://github.com/vert-x3/vertx-web/commit/9e3a783b1d1a731055e9049078b1b1494ece9c15",
       "https://github.com/vert-x3/vertx-web/blob/62c0d66fa1c179ae6a4d57344631679a2b97e60f/vertx-web/src/main/java/io/vertx/ext/web/impl/Utils.java#L83",
       "https://github.com/Live-Hack-CVE/CVE-2023-24815",
       "https://github.com/vert-x3/vertx-web/security/advisories/GHSA-53jx-vvf9-4x38"
@@ -32861,7 +32838,6 @@
   {
     "cve": "CVE-2023-24828",
     "poc": [
-      "https://github.com/theonedev/onedev/commit/d67dd9686897fe5e4ab881d749464aa7c06a68e5",
       "https://github.com/Live-Hack-CVE/CVE-2023-24828",
       "https://github.com/theonedev/onedev/security/advisories/GHSA-5q3q-f373-2jv8"
     ]
@@ -35822,7 +35798,6 @@
   {
     "cve": "CVE-2023-25578",
     "poc": [
-      "https://github.com/starlite-api/starlite/commit/9674fe803628f986c03fe60769048cbc55b5bf83",
       "https://github.com/starlite-api/starlite/releases/tag/v1.51.2",
       "https://github.com/starlite-api/starlite/security/advisories/GHSA-p24m-863f-fm6q"
     ]
@@ -36048,14 +36023,12 @@
   {
     "cve": "CVE-2023-25658",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/ff459137c2716a2a60f7d441b855fcb466d778cb",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
   },
   {
     "cve": "CVE-2023-25659",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/ee004b18b976eeb5a758020af8880236cd707d05",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
   },
@@ -36069,14 +36042,12 @@
   {
     "cve": "CVE-2023-25660",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/6d423b8bcc9aa9f5554dc988c1c16d038b508df1",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
   },
   {
     "cve": "CVE-2023-25661",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/948fe6369a5711d4b4568ea9bbf6015c6dfb77e2",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md",
       "https://github.com/YoussefJeridi/vulTensorflow"
     ]
@@ -36084,21 +36055,18 @@
   {
     "cve": "CVE-2023-25662",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/08b8e18643d6dcde00890733b270ff8d9960c56c",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
   },
   {
     "cve": "CVE-2023-25663",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/239139d2ae6a81ae9ba499ad78b56d9b2931538a",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
   },
   {
     "cve": "CVE-2023-25664",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/ddaac2bdd099bec5d7923dea45276a7558217e5b",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md",
       "https://github.com/Tonaram/DSS-BufferOverflow",
       "https://github.com/YoussefJeridi/vulTensorflow"
@@ -36107,21 +36075,18 @@
   {
     "cve": "CVE-2023-25665",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/5e0ecfb42f5f65629fd7a4edd6c4afe7ff0feb04",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
   },
   {
     "cve": "CVE-2023-25666",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/d0d4e779da0d0f56499c6fa5ba09f0a576cc6b14",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
   },
   {
     "cve": "CVE-2023-25667",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/8dc723fcdd1a6127d6c970bd2ecb18b019a1a58d",
       "https://github.com/iotdscreator/iotdscreator-dataset",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
@@ -36129,7 +36094,6 @@
   {
     "cve": "CVE-2023-25668",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/7b174a0f2e40ff3f3aa957aecddfd5aaae35eccb",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md",
       "https://github.com/YoussefJeridi/vulTensorflow"
     ]
@@ -36137,43 +36101,36 @@
   {
     "cve": "CVE-2023-25669",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/1295ae4dbb52fe06b19733b0257e2340d7b63b8d",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
   },
   {
     "cve": "CVE-2023-25670",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/8a47a39d9697969206d23a523c977238717e8727",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
   },
   {
     "cve": "CVE-2023-25671",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/2eedc8f676d2c3b8be9492e547b2bc814c10b367",
-      "https://github.com/tensorflow/tensorflow/commit/760322a71ac9033e122ef1f4b1c62813021e5938",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
   },
   {
     "cve": "CVE-2023-25672",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/980b22536abcbbe1b4a5642fc940af33d8c19b69",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
   },
   {
     "cve": "CVE-2023-25673",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/728113a3be690facad6ce436660a0bc1858017fa",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
   },
   {
     "cve": "CVE-2023-25674",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/728113a3be690facad6ce436660a0bc1858017fa",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md",
       "https://github.com/YoussefJeridi/vulTensorflow"
     ]
@@ -36181,14 +36138,12 @@
   {
     "cve": "CVE-2023-25675",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/8ae76cf085f4be26295d2ecf2081e759e04b8acf",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
   },
   {
     "cve": "CVE-2023-25676",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/da66bc6d5ff466aee084f9e7397980a24890cd15",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
   },
@@ -36209,7 +36164,7 @@
   },
   {
     "cve": "CVE-2023-25690",
-    "desc": "Copy of giordy0424/CVE-2023-25690_lab: HTTP Request Smuggling lab: Apache 2.4.55 CRLF injection",
+    "desc": "A comprehensive collection of 12 containerized web exploitation challenges covering CVE-2023-25690, WebAuthn bypasses, HTTP/3 smuggling, and advanced XSS/RCE chains",
     "poc": [
       "http://packetstormsecurity.com/files/176334/Apache-2.4.55-mod_proxy-HTTP-Request-Smuggling.html",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/39214.txt",
@@ -36906,7 +36861,6 @@
   {
     "cve": "CVE-2023-25801",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/ee50d1e00f81f62a4517453f721c634bbb478307",
       "https://github.com/iotdscreator/iotdscreator-dataset",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md",
       "https://github.com/YoussefJeridi/vulTensorflow"
@@ -38158,7 +38112,6 @@
   {
     "cve": "CVE-2023-26056",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/4b75f212c2dd2dfc5fb5726c7830c6dbc9a425c6",
       "https://github.com/xwiki/xwiki-platform/commit/bd34ad6710ed72304304a3d5fec38b7cc050ef3b",
       "https://github.com/xwiki/xwiki-platform/commit/dd3f4735b41971b3afc3f3aedf6664b4e8be4894",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
@@ -38297,7 +38250,7 @@
   },
   {
     "cve": "CVE-2023-26083",
-    "desc": "CVE-2023-26083-Mali-InfoLeak-PoC",
+    "desc": "CVE-2022-22706 CVE-2026-43499 CVE-2023-26083 Y70t Root SELinux Permissive",
     "poc": [
       "https://developer.arm.com/Arm%20Security%20Center/Mali%20GPU%20Driver%20Vulnerabilities",
       "https://github.com/0x36/Pixel_GPU_Exploit",
@@ -39970,7 +39923,6 @@
   {
     "cve": "CVE-2023-26470",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/04e5a89d2879b160cdfaea846024d3d9c1a525e6",
       "https://github.com/xwiki/xwiki-platform/commit/db3d1c62fc5fb59fefcda3b86065d2d362f55164",
       "https://github.com/xwiki/xwiki-platform/commit/fdfce062642b0ac062da5cda033d25482f4600fa",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
@@ -39979,14 +39931,12 @@
   {
     "cve": "CVE-2023-26471",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/00532d9f1404287cf3ec3a05056640d809516006",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
   {
     "cve": "CVE-2023-26472",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/48caf7491595238af2b531026a614221d5d61f38#diff-2ec9d716673ee049937219cdb0a92e520f81da14ea84d144504b97ab2bdae243R45",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -40014,7 +39964,6 @@
     "cve": "CVE-2023-26476",
     "desc": "XWiki Platform is a generic wiki platform. The patch for GHSA-5cf8-vrr8-8hjm / CVE-2023-26476 was insufficient. Starting with version 6.2.1 and prior to 16.10.17, 17.4.9, 17.10.13, and 18.0.0RC1, slightly modified LiveTableResults parameters (for example password_class) still allow an unauthenticated attacker to discover password hashes one bit at a time. With about 768 requests, the full password salt and hash of a user can be retrieved. The check for password and email properties does not consider the class passed via the _class parameters.",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/7f8825537c9523ccb5051abd78014d156f9791c8",
       "https://github.com/cyb3r-w0lf/nuclei-template-collection",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ],
@@ -40034,7 +39983,6 @@
   {
     "cve": "CVE-2023-26478",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/3c73c59e39b6436b1074d8834cf276916010014d",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -40073,8 +40021,6 @@
   {
     "cve": "CVE-2023-26480",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/23d5ea9b23e84b5f3d1f1b2d5673fe8c774d0d79",
-      "https://github.com/xwiki/xwiki-platform/commit/556e7823260b826f344c1a6e95d935774587e028",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -40127,7 +40073,6 @@
   {
     "cve": "CVE-2023-26487",
     "poc": [
-      "https://github.com/vega/vega/commit/01adb034f24727d3bb321bbbb6696a7f4cd91689",
       "https://github.com/vega/vega/releases/tag/v5.23.0",
       "https://github.com/vega/vega/security/advisories/GHSA-r2qc-w64x-6j54"
     ]
@@ -40185,7 +40130,6 @@
   {
     "cve": "CVE-2023-26494",
     "poc": [
-      "https://github.com/TheThingsNetwork/lorawan-stack/commit/f06776028bdb3994847fc6067613dc61a2b3559e",
       "https://github.com/TheThingsNetwork/lorawan-stack/blob/ecdef730f176c02f7c9afce98b0457ae64de5bfc/pkg/webui/account/views/login/index.js#L90-L90",
       "https://github.com/TheThingsNetwork/lorawan-stack/blob/ecdef730f176c02f7c9afce98b0457ae64de5bfc/pkg/webui/account/views/token-login/index.js#L74-L74",
       "https://securitylab.github.com/advisories/GHSL-2022-138_lorawan-stack/",
@@ -44227,7 +44171,6 @@
   {
     "cve": "CVE-2023-27479",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/6de5442f3c91c3634a66c7b458d5b142e1c2a2dc",
       "https://github.com/karimhabush/cyberowl",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
@@ -44275,7 +44218,6 @@
   {
     "cve": "CVE-2023-27485",
     "poc": [
-      "https://github.com/thm-mni-ii/feedbacksystem/commit/f1ae67d8bb2286a8eb15949038473d41b1358493",
       "https://github.com/thm-mni-ii/feedbacksystem/releases/tag/v1.5.3",
       "https://github.com/thm-mni-ii/feedbacksystem/security/advisories/GHSA-fhq8-p3w6-mmgr"
     ]
@@ -44328,7 +44270,6 @@
   {
     "cve": "CVE-2023-27494",
     "poc": [
-      "https://github.com/streamlit/streamlit/commit/afcf880c60e5d7538936cc2d9721b9e1bc02b075",
       "https://github.com/streamlit/streamlit/security/advisories/GHSA-v4hr-4jpx-56gc"
     ]
   },
@@ -44763,7 +44704,6 @@
   {
     "cve": "CVE-2023-27579",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/34f8368c535253f5c9cb3a303297743b62442aaa",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
   },
@@ -46814,7 +46754,6 @@
   {
     "cve": "CVE-2023-28102",
     "poc": [
-      "https://github.com/shardlab/discordrb/commit/91e13043ffa89227c3fcdc3408f06da237d28c95",
       "https://securitylab.github.com/advisories/GHSL-2022-094_discordrb/"
     ]
   },
@@ -49050,7 +48989,6 @@
   {
     "cve": "CVE-2023-28436",
     "poc": [
-      "https://github.com/tailscale/tailscale/commit/d00c046b723dff6e3775d7d35f891403ac21a47d",
       "https://tailscale.com/security-bulletins/#ts-2023-003",
       "https://github.com/tailscale/tailscale/releases/tag/v1.38.2",
       "https://github.com/tailscale/tailscale/security/advisories/GHSA-vqp6-rc3h-83cp"
@@ -49127,7 +49065,6 @@
   {
     "cve": "CVE-2023-28447",
     "poc": [
-      "https://github.com/smarty-php/smarty/commit/685662466f653597428966d75a661073104d713d",
       "https://github.com/drkbcn/lblfixer_cve_2023_28447",
       "https://github.com/nomi-sec/PoC-in-GitHub",
       "https://github.com/smarty-php/smarty/blob/master/change_log.txt"
@@ -50767,10 +50704,6 @@
   {
     "cve": "CVE-2023-28837",
     "poc": [
-      "https://github.com/wagtail/wagtail/commit/3c0c64642b9e5b8d28b111263c7f4bddad6c3880",
-      "https://github.com/wagtail/wagtail/commit/c9d2fcd650a88d76ae122646142245e5927a9165",
-      "https://github.com/wagtail/wagtail/commit/cfa11bbe00dbe7ce8cd4c0bbfe2a898a690df2bf",
-      "https://github.com/wagtail/wagtail/commit/d4022310cbe497993459c3136311467c7ac6329a",
       "https://github.com/wagtail/wagtail/releases/tag/v4.1.4",
       "https://github.com/wagtail/wagtail/releases/tag/v4.2.2",
       "https://github.com/wagtail/wagtail/blob/master/docs/releases/2.9.3.rst"
@@ -50847,7 +50780,6 @@
   {
     "cve": "CVE-2023-28846",
     "poc": [
-      "https://github.com/unpoly/unpoly-rails/commit/cd9ad0007daceeb3b2354fdcab4f88350427bf16",
       "https://github.com/unpoly/unpoly-rails/"
     ]
   },
@@ -51435,7 +51367,6 @@
   {
     "cve": "CVE-2023-29003",
     "poc": [
-      "https://github.com/sveltejs/kit/commit/bb2253d51d00aba2e4353952d4fb0dcde6c77123",
       "https://github.com/sveltejs/kit/releases/tag/%40sveltejs%2Fkit%401.15.1",
       "https://github.com/Extiri/extiri-web",
       "https://github.com/sveltejs/kit/security/advisories/GHSA-5p75-vc5g-8rv2"
@@ -51486,7 +51417,6 @@
   {
     "cve": "CVE-2023-29008",
     "poc": [
-      "https://github.com/sveltejs/kit/commit/ba436c6685e751d968a960fbda65f24cf7a82e9f",
       "https://github.com/Extiri/extiri-web",
       "https://github.com/sveltejs/kit/security/advisories/GHSA-5p75-vc5g-8rv2"
     ]
@@ -51543,7 +51473,6 @@
   {
     "cve": "CVE-2023-29013",
     "poc": [
-      "https://github.com/traefik/traefik/commit/4ed3964b3586565519249bbdc55eb1b961c08c49",
       "https://github.com/traefik/traefik/releases/tag/v2.10.0-rc2",
       "https://github.com/traefik/traefik/releases/tag/v2.9.10",
       "https://github.com/traefik/traefik/security/advisories/GHSA-m697-4v8f-55qg"
@@ -52076,14 +52005,12 @@
   {
     "cve": "CVE-2023-29194",
     "poc": [
-      "https://github.com/vitessio/vitess/commit/adf10196760ad0b3991a7aa7a8580a544e6ddf88",
       "https://github.com/vitessio/vitess/commits/v0.16.1/"
     ]
   },
   {
     "cve": "CVE-2023-29195",
     "poc": [
-      "https://github.com/vitessio/vitess/commit/9dcbd7de3180f47e94f54989fb5c66daea00c920",
       "https://github.com/vitessio/vitess/issues/12842",
       "https://github.com/vitessio/vitess/pull/12843",
       "https://github.com/vitessio/vitess/releases/tag/v16.0.2",
@@ -52133,8 +52060,6 @@
   {
     "cve": "CVE-2023-29201",
     "poc": [
-      "https://github.com/xwiki/xwiki-commons/commit/4a185e0594d90cd4916d60aa60bb4333dc5623b2",
-      "https://github.com/xwiki/xwiki-commons/commit/b11eae9d82cb53f32962056b5faa73f3720c6182",
       "https://github.com/shoucheng3/xwiki__xwiki-commons_CVE-2023-29201_14-5",
       "https://github.com/xwiki/xwiki-commons/security/advisories/GHSA-cvx5-m8vg-vxgc"
     ]
@@ -52142,7 +52067,6 @@
   {
     "cve": "CVE-2023-29202",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/5c7ebe47c2897e92d8f04fe2e15027e84dc3ec03",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -52183,7 +52107,6 @@
   {
     "cve": "CVE-2023-29207",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/65ca06c51e7a1d5a579344c7272b2cc9a9a21126",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -52198,7 +52121,6 @@
   {
     "cve": "CVE-2023-29209",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/94392490884635c028199275db059a4f471e57bc",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -52228,21 +52150,18 @@
   {
     "cve": "CVE-2023-29212",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/22f249a0eb9f2a64214628217e812a994419b69f#diff-a51a252f0190274464027342b4e3eafc4ae32de4d9c17ef166e54fc5454c5689R214-R217",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
   {
     "cve": "CVE-2023-29213",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/49fdfd633ddfa346c522d2fe71754dc72c9496ca",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
   {
     "cve": "CVE-2023-29214",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/50b4d91418b4150933f0317eb4a94ceaf5b69f67",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -53349,7 +53268,6 @@
     "cve": "CVE-2023-29506",
     "desc": "Reflected XSS vulnerability in XWiki authenticate endpoints allows execution of arbitrary JavaScript.",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/1943ea26c967ef868fb5f67c487d98d97cba0380",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-29506.yaml",
       "https://jira.xwiki.org/browse/XWIKI-20335",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
@@ -53361,7 +53279,6 @@
   {
     "cve": "CVE-2023-29507",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/905cdd7c421dbf8c565557cdc773ab1aa9028f83",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -53374,7 +53291,6 @@
   {
     "cve": "CVE-2023-29509",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/80d5be36f700adcd56b6c8eb3ed8b973f62ec0ae",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -53417,7 +53333,6 @@
   {
     "cve": "CVE-2023-29514",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/7bf7094f8ffac095f5d66809af7554c9cc44de09",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -53446,14 +53361,12 @@
   {
     "cve": "CVE-2023-29518",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/3d055a0a5ec42fdebce4d71ee98f94553fdbfebf",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
   {
     "cve": "CVE-2023-29519",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/5e8725b4272cd3e5be09d3ca84273be2da6869c1",
       "https://jira.xwiki.org/browse/XWIKI-20364",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
@@ -53481,7 +53394,6 @@
   {
     "cve": "CVE-2023-29523",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/0d547181389f7941e53291af940966413823f61c",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -53494,8 +53406,6 @@
   {
     "cve": "CVE-2023-29525",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/6d74e2e4aa03d19f0be385ab63ae9e0f0e90a766",
-      "https://github.com/xwiki/xwiki-platform/commit/8e7c7f90f2ddaf067cb5b83b181af41513028754#diff-4e13f4ee4a42938bf1201b7ee71ca32edeacba22559daf0bcb89d534e0225949R70",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -53514,7 +53424,6 @@
   {
     "cve": "CVE-2023-29528",
     "poc": [
-      "https://github.com/xwiki/xwiki-commons/commit/8ff1a9d7e5d7b45b690134a537d53dc05cae04ab",
       "https://jira.xwiki.org/browse/XWIKI-20348",
       "https://github.com/shoucheng3/xwiki__xwiki-commons_CVE-2023-29528_14-9-rc-1",
       "https://github.com/xwiki/xwiki-commons/security/advisories/GHSA-cvx5-m8vg-vxgc"
@@ -57001,7 +56910,6 @@
   {
     "cve": "CVE-2023-30536",
     "poc": [
-      "https://github.com/slimphp/Slim-Psr7/commit/ed1d553225dd190875d8814c47460daed4b550bb",
       "https://github.com/slimphp/Slim-Psr7/security/advisories/GHSA-q2qj-628g-vhfw"
     ]
   },
@@ -57103,8 +57011,6 @@
   {
     "cve": "CVE-2023-30549",
     "poc": [
-      "https://github.com/torvalds/linux/commit/2220eaf90992c11d888fe771055d4de3303",
-      "https://github.com/torvalds/linux/commit/4f04351888a83e595571de672e0a4a8b74f",
       "https://github.com/apptainer/apptainer/releases/tag/v1.1.8",
       "https://github.com/apptainer/apptainer/security/advisories/GHSA-j4rf-7357-f4cg",
       "https://github.com/EGI-Federation/SVG-advisories",
@@ -57506,7 +57412,6 @@
   {
     "cve": "CVE-2023-30629",
     "poc": [
-      "https://github.com/vyperlang/vyper/commit/851f7a1b3aa2a36fd041e3d0ed38f9355a58c8ae",
       "https://github.com/lidofinance/gate-seals/blob/051593e74df01a4131c485b4fda52e691cd4b7d8/contracts/GateSeal.vy#L164",
       "https://github.com/lidofinance/gate-seals/pull/5/files",
       "https://github.com/vyperlang/vyper/security/advisories/GHSA-2r3x-4mrv-mcxf"
@@ -58667,7 +58572,6 @@
   {
     "cve": "CVE-2023-30837",
     "poc": [
-      "https://github.com/vyperlang/vyper/commit/0bb7203b584e771b23536ba065a6efda457161bb",
       "https://github.com/vyperlang/vyper/security/advisories/GHSA-2r3x-4mrv-mcxf"
     ]
   },
@@ -59800,7 +59704,6 @@
   {
     "cve": "CVE-2023-31125",
     "poc": [
-      "https://github.com/socketio/engine.io/commit/fc480b4f305e16fe5972cf337d055e598372dc44",
       "https://github.com/socketio/engine.io/releases/tag/6.4.2",
       "https://github.com/socketio/engine.io/security/advisories/GHSA-273r-mgr4-v34f"
     ]
@@ -59808,7 +59711,6 @@
   {
     "cve": "CVE-2023-31126",
     "poc": [
-      "https://github.com/xwiki/xwiki-commons/commit/0b8e9c45b7e7457043938f35265b2aa5adc76a68",
       "https://github.com/shoucheng3/cov-int",
       "https://github.com/shoucheng3/xwiki__xwiki-commons_CVE-2023-31126_14-10-3",
       "https://github.com/xwiki/xwiki-commons/security/advisories/GHSA-cvx5-m8vg-vxgc"
@@ -59861,7 +59763,6 @@
   {
     "cve": "CVE-2023-31133",
     "poc": [
-      "https://github.com/TryGhost/Ghost/commit/b3caf16005289cc9909488391b4a26f3f4a66a90",
       "https://github.com/TryGhost/Ghost/releases/tag/v5.46.1",
       "https://github.com/TryGhost/Ghost/security/advisories/GHSA-9fgx-q25h-jxrg"
     ]
@@ -59888,7 +59789,6 @@
   {
     "cve": "CVE-2023-31136",
     "poc": [
-      "https://github.com/vapor/postgres-nio/commit/2df54bc94607f44584ae6ffa74e3cd754fffafc7",
       "https://github.com/apple/swift-nio/pull/2419",
       "https://github.com/vapor/postgres-nio/releases/tag/1.14.2",
       "https://github.com/advisories/GHSA-467w-rrqc-395f",
@@ -59900,7 +59800,6 @@
     "cve": "CVE-2023-31137",
     "desc": "MaraDNS: A small open-source DNS server",
     "poc": [
-      "https://github.com/samboy/MaraDNS/commit/bab062bde40b2ae8a91eecd522e84d8b993bab58",
       "https://github.com/samboy/MaraDNS/blob/08b21ea20d80cedcb74aa8f14979ec7c61846663/dns/Decompress.c#L886",
       "https://github.com/samboy/MaraDNS"
     ]
@@ -59947,7 +59846,6 @@
   {
     "cve": "CVE-2023-31146",
     "poc": [
-      "https://github.com/vyperlang/vyper/commit/4f8289a81206f767df1900ac48f485d90fc87edb",
       "https://github.com/vyperlang/vyper/security/advisories/GHSA-2r3x-4mrv-mcxf"
     ]
   },
@@ -63428,7 +63326,6 @@
   {
     "cve": "CVE-2023-32059",
     "poc": [
-      "https://github.com/vyperlang/vyper/commit/c3e68c302aa6e1429946473769dd1232145822ac",
       "https://github.com/vyperlang/vyper/security/advisories/GHSA-2r3x-4mrv-mcxf"
     ]
   },
@@ -63507,7 +63404,6 @@
   {
     "cve": "CVE-2023-32071",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/28905f7f518cc6f21ea61fe37e9e1ed97ef36f01",
       "https://jira.xwiki.org/browse/XWIKI-20340",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
@@ -63521,7 +63417,6 @@
   {
     "cve": "CVE-2023-32073",
     "poc": [
-      "https://github.com/WWBN/AVideo/commit/1df4af01f80d56ff2c4c43b89d0bac151e7fb6e3",
       "https://github.com/jmrcsnchz/CVE-2023-32073",
       "https://github.com/nomi-sec/PoC-in-GitHub",
       "https://github.com/WWBN/AVideo"
@@ -63595,7 +63490,6 @@
   {
     "cve": "CVE-2023-32081",
     "poc": [
-      "https://github.com/vert-x3/vertx-stomp/commit/0de4bc5a44ddb57e74d92c445f16456fa03f265b",
       "https://github.com/vert-x3/vertx-stomp/security/advisories/GHSA-gvrq-cg5r-7chp"
     ]
   },
@@ -64685,7 +64579,6 @@
   {
     "cve": "CVE-2023-32312",
     "poc": [
-      "https://github.com/umbraco/UmbracoIdentityExtensions/commit/e792429f9d1fa25c1ba4f7a61d23ee02fedd6dc9",
       "https://github.com/umbraco/UmbracoIdentityExtensions/pull/53",
       "https://github.com/umbraco/UmbracoIdentityExtensions/security/advisories/GHSA-f2rf-8mwf-6jfh"
     ]
@@ -66114,7 +66007,6 @@
   {
     "cve": "CVE-2023-32675",
     "poc": [
-      "https://github.com/vyperlang/vyper/commit/02339dfda0f3caabad142060d511d10bfe93c520",
       "https://github.com/vyperlang/vyper/security/advisories/GHSA-2r3x-4mrv-mcxf"
     ]
   },
@@ -66296,8 +66188,6 @@
   {
     "cve": "CVE-2023-32695",
     "poc": [
-      "https://github.com/socketio/socket.io-parser/commit/2dc3c92622dad113b8676be06f23b1ed46b02ced",
-      "https://github.com/socketio/socket.io-parser/commit/3b78117bf6ba7e99d7a5cfc1ba54d0477554a7f3",
       "https://github.com/socketio/socket.io-parser/releases/tag/4.2.3",
       "https://github.com/ahmedaadel/ANB_Portal",
       "https://github.com/OneIdentity/IdentityManager.Imx",
@@ -67804,8 +67694,6 @@
   {
     "cve": "CVE-2023-33177",
     "poc": [
-      "https://github.com/xibosignage/xibo-cms/commit/1cbba380fa751a00756e70d7b08b5c6646092658",
-      "https://github.com/xibosignage/xibo-cms/commit/45c6b53c3978639db03b63270a56f4397f49b2c9",
       "https://www.exploit-db.com/exploits/52500",
       "https://github.com/complexusprada/Xibo-CMS-Zip-Slip-RCE-Exploit-CVE-2023-33177",
       "https://github.com/kaxm23/-CVE-2023-33177-",
@@ -70988,7 +70876,6 @@
   {
     "cve": "CVE-2023-33965",
     "poc": [
-      "https://github.com/txthinking/brook/commit/314d7070c37babf6c38a0fe1eada872bb74bf03e",
       "https://github.com/txthinking/brook/security/advisories/GHSA-vfrj-fv6p-3cpf"
     ]
   },
@@ -71050,8 +70937,6 @@
   {
     "cve": "CVE-2023-33976",
     "poc": [
-      "https://github.com/tensorflow/tensorflow/commit/6fa05df43b00038b048f4f0e51ef522da6532fec",
-      "https://github.com/tensorflow/tensorflow/commit/915884fdf5df34aaedd00fc6ace33a2cfdefa586",
       "https://github.com/tensorflow/tensorflow/blob/master/tensorflow/security/advisory/tfsa-2018-006.md"
     ]
   },
@@ -72564,7 +72449,6 @@
     "cve": "CVE-2023-34092",
     "desc": "Vite dev server could allow reading files from the Vite project root by bypassing server.fs.deny with double forward-slash paths (//). This affects exposed dev servers only.",
     "poc": [
-      "https://github.com/vitejs/vite/commit/813ddd6155c3d54801e264ba832d8347f6f66b32",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-34092.yaml",
       "https://github.com/vitejs/vite/pull/13348",
       "https://github.com/dhushyanth-h-m/PetFinder",
@@ -72579,7 +72463,6 @@
   {
     "cve": "CVE-2023-34093",
     "poc": [
-      "https://github.com/strapi/strapi/commit/2fa8f30371bfd1db44c15e5747860ee5789096de",
       "https://github.com/strapi/strapi/releases/tag/v4.10.8",
       "https://github.com/strapi/strapi/releases"
     ]
@@ -72602,8 +72485,6 @@
   {
     "cve": "CVE-2023-34096",
     "poc": [
-      "https://github.com/sni/Thruk/commit/26de047275c355c5ae2bbbc51b164f0f8bef5c5b",
-      "https://github.com/sni/Thruk/commit/cf03f67621b7bb20e2c768bc62b30e976206aa17",
       "https://github.com/sni/Thruk/blob/1bc5a5804bf9fc22e82a4eadb21a1795954f0867/plugins/plugins-available/panorama/lib/Thruk/Controller/panorama.pm#L690",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/38774.txt",
       "http://packetstormsecurity.com/files/172822/Thruk-Monitoring-Web-Interface-3.06-Path-Traversal.html",
@@ -72622,7 +72503,6 @@
   {
     "cve": "CVE-2023-34098",
     "poc": [
-      "https://github.com/shopware5/shopware/commit/b3518c8d9562a38615d638f31f79829f6e2f4b6a",
       "https://www.shopware.com/en/changelog-sw5/#5-7-18",
       "https://github.com/shopware/shopware/security/advisories/GHSA-9vxv-wpv4-f52p"
     ]
@@ -72630,7 +72510,6 @@
   {
     "cve": "CVE-2023-34099",
     "poc": [
-      "https://github.com/shopware5/shopware/commit/39cc714d9a0be33b43877044d0b88ea3c6b43f3d",
       "https://www.shopware.com/en/changelog-sw5/#5-7-18",
       "https://github.com/shopware/shopware/security/advisories/GHSA-9vxv-wpv4-f52p"
     ]
@@ -73237,7 +73116,6 @@
   {
     "cve": "CVE-2023-34231",
     "poc": [
-      "https://github.com/snowflakedb/gosnowflake/commit/e11a2a555f1b9f7adc1f01fb7b5e7f38fbbb2a1c",
       "https://github.com/snowflakedb/gosnowflake/pull/757",
       "https://github.com/endortraininglm/go-vuln-sample",
       "https://github.com/snowflakedb/gosnowflake/security/advisories/GHSA-fwv2-65wh-2w8c"
@@ -73246,7 +73124,6 @@
   {
     "cve": "CVE-2023-34232",
     "poc": [
-      "https://github.com/snowflakedb/snowflake-connector-nodejs/commit/0c9622ae12cd7d627df404b73a783b4a5f60728a",
       "https://github.com/snowflakedb/snowflake-connector-nodejs/pull/465",
       "https://github.com/snowflakedb/snowflake-connector-nodejs/security/advisories/GHSA-h53w-7qw7-vh5c"
     ]
@@ -73254,7 +73131,6 @@
   {
     "cve": "CVE-2023-34233",
     "poc": [
-      "https://github.com/snowflakedb/snowflake-connector-python/commit/1cdbd3b1403c5ef520d7f4d9614fe35165e101ac",
       "https://github.com/snowflakedb/snowflake-connector-python/pull/1480",
       "https://github.com/nayankadamm/CVE-2023-34233_Proof_OF_Concept",
       "https://github.com/snowflakedb/snowflake-connector-python/security/advisories/GHSA-5w5m-pfw9-c8fp"
@@ -73278,10 +73154,6 @@
   {
     "cve": "CVE-2023-34236",
     "poc": [
-      "https://github.com/weaveworks/tf-controller/commit/28282bc644054e157c3b9a3d38f1f9551ce09074",
-      "https://github.com/weaveworks/tf-controller/commit/6323b355bd7f5d2ce85d0244fe0883af3881df4e",
-      "https://github.com/weaveworks/tf-controller/commit/9708fda28ccd0466cb0a8fd409854ab4d92f7dca",
-      "https://github.com/weaveworks/tf-controller/commit/98a0688036e9dbcf43fa84960d9a1ef3e09a69cf",
       "https://github.com/weaveworks/tf-controller/issues/637",
       "https://github.com/weaveworks/tf-controller/issues/649",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
@@ -73340,7 +73212,6 @@
   {
     "cve": "CVE-2023-34245",
     "poc": [
-      "https://github.com/udecode/plate/commit/93dd5712854660874900ae12e4d8e6ff28089eb7",
       "https://github.com/udecode/plate/security/advisories/GHSA-4882-hxpr-hrvm"
     ]
   },
@@ -74129,21 +74000,18 @@
   {
     "cve": "CVE-2023-34453",
     "poc": [
-      "https://github.com/xerial/snappy-java/commit/820e2e074c58748b41dbd547f4edba9e108ad905",
       "https://github.com/xerial/snappy-java/blob/05c39b2ca9b5b7b39611529cc302d3d796329611/src/main/java/org/xerial/snappy/BitShuffle.java#L107"
     ]
   },
   {
     "cve": "CVE-2023-34454",
     "poc": [
-      "https://github.com/xerial/snappy-java/commit/d0042551e4a3509a725038eb9b2ad1f683674d94",
       "https://github.com/xerial/snappy-java/blob/05c39b2ca9b5b7b39611529cc302d3d796329611/src/main/java/org/xerial/snappy/Snappy.java#L169"
     ]
   },
   {
     "cve": "CVE-2023-34455",
     "poc": [
-      "https://github.com/xerial/snappy-java/commit/3bf67857fcf70d9eea56eed4af7c925671e8eaea",
       "https://github.com/xerial/snappy-java/blob/05c39b2ca9b5b7b39611529cc302d3d796329611/src/main/java/org/xerial/snappy/SnappyInputStream.java#L388",
       "https://github.com/nikita15p/nikita15p",
       "https://github.com/vex-generation-toolset/root-cause-service"
@@ -74191,7 +74059,6 @@
   {
     "cve": "CVE-2023-34460",
     "poc": [
-      "https://github.com/tauri-apps/tauri/commit/066c09a6ea06f42f550d090715e06beb65cd5564",
       "https://github.com/tauri-apps/tauri/pull/6969#discussion_r1232018347",
       "https://github.com/tauri-apps/tauri/pull/7227",
       "https://github.com/tauri-apps/tauri/security/advisories/GHSA-28m8-9j7v-x499"
@@ -74213,14 +74080,12 @@
   {
     "cve": "CVE-2023-34464",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/53e8292a31ec70fba5e1d705a4ac443658b9e6df",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
   {
     "cve": "CVE-2023-34465",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/8910b8857d3442d2e8142f655fdc0512930354d1",
       "https://github.com/xwiki/xwiki-platform/commit/d28d7739089e1ae8961257d9da7135d1a01cb7d4",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
@@ -74234,7 +74099,6 @@
   {
     "cve": "CVE-2023-34467",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/71f889db9962df2d385f4298e29cfbc9050b828a#diff-5a739e5865b1f1ad9d79b724791be51b0095a0170cc078911c940478b13b949a",
       "https://jira.xwiki.org/browse/XWIKI-20333",
       "https://github.com/cyb3r-w0lf/nuclei-template-collection",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
@@ -76456,22 +76320,18 @@
   {
     "cve": "CVE-2023-35151",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/824cd742ecf5439971247da11bfe7e0ad2b10ede",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
   {
     "cve": "CVE-2023-35152",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/0993a7ab3c102f9ac37ffe361a83a3dc302c0e45#diff-0b51114cb27f7a5c599cf40c59d658eae6ddc5c0836532c3b35e163f40a4854fR39",
-      "https://github.com/xwiki/xwiki-platform/commit/6ce2d04a5779e07f6d3ed3f37d4761049b4fc3ac#diff-ef7f8b911bb8e584fda22aac5876a329add35ca0d1d32e0fdb62a439b78cfa49",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
   {
     "cve": "CVE-2023-35153",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/1b87fec1e5b5ec00b7a8c3c3f94f6c5e22547392#diff-79e725ec7125cced7d302e1a1f955a76745af26ef28a148981b810e85335d302",
       "https://jira.xwiki.org/browse/XWIKI-20365",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
@@ -76499,8 +76359,6 @@
     "cve": "CVE-2023-35156",
     "desc": "XWiki Platform is a generic wiki platform offering runtime services for applications built on top of it. Users are able to forge an URL with a payload allowing to inject Javascript in the page (XSS). It's possible to exploit the delete template to perform a XSS, e.g. by using URL such as: \u003e xwiki/bin/get/FlamingoThemes/Cerulean?xpage=xpart\u0026vm=delete.vm\u0026xredirect=javascript:alert(document.domain). This vulnerability exists since XWiki 6.0-rc-1.",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/13875a6437d4525ac4aeea25918f2d2dffac9ee1",
-      "https://github.com/xwiki/xwiki-platform/commit/24ec12890ac7fa6daec8d0b3435cfcba11362fd5",
       "https://github.com/xwiki/xwiki-platform/commit/e80d22d193df364b07bab7925572720f91a8984a",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-35156.yaml",
       "https://jira.xwiki.org/browse/XWIKI-20341",
@@ -76513,7 +76371,6 @@
   {
     "cve": "CVE-2023-35157",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/35e9073ffec567861e0abeea072bd97921a3decf",
       "https://jira.xwiki.org/browse/XWIKI-20339",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
@@ -76535,7 +76392,6 @@
     "cve": "CVE-2023-35159",
     "desc": "XWiki Platform is a generic wiki platform offering runtime services for applications built on top of it. Users are able to forge an URL with a payload allowing to inject Javascript in the page (XSS). It's possible to exploit the deletespace template to perform a XSS, e.g. by using URL such as: \u003e xwiki/bin/deletespace/Sandbox/?xredirect=javascript:alert(document.domain).",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/5c20ff5e3bdea50f1053fe99a27e011b8d0e4b34",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-35159.yaml",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ],
@@ -76560,7 +76416,6 @@
     "cve": "CVE-2023-35161",
     "desc": "XWiki Platform is a generic wiki platform offering runtime services for applications built on top of it. Users are able to forge an URL with a payload allowing to inject Javascript in the page (XSS). It's possible to exploit the DeleteApplication page to perform a XSS, e.g. by using URL such as: \u003e xwiki/bin/view/AppWithinMinutes/DeleteApplication?appName=Menu\u0026resolve=true\u0026xredirect=javascript:alert(document.domain). This vulnerability exists since XWiki 6.2-milestone-1. The vulnerability has been patched in XWiki 14.10.5 and 15.1-rc-1.",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/8f5a889b7cd140770e54f5b4195d88058790e305",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-35161.yaml",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ],
@@ -76572,7 +76427,6 @@
     "cve": "CVE-2023-35162",
     "desc": "XWiki Platform is vulnerable to reflected XSS via the previewactions template. An attacker can inject JavaScript through the xcontinue parameter.",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/9f01166b1a8ee9639666099eb5040302df067e4d",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-35162.yaml",
       "https://jira.xwiki.org/browse/XWIKI-20342",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
@@ -76584,7 +76438,6 @@
   {
     "cve": "CVE-2023-35163",
     "poc": [
-      "https://github.com/vegaprotocol/vega/commit/56b09bf57af8cd9eca5996252d86f469a3e34c68",
       "https://github.com/vegaprotocol/vega/releases/tag/v0.71.6",
       "https://github.com/vegaprotocol/vega/security/advisories/GHSA-8rc9-vxjh-qjf2"
     ]
@@ -76599,7 +76452,6 @@
   {
     "cve": "CVE-2023-35166",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/98208c5bb1e8cdf3ff1ac35d8b3d1cb3c28b3263#diff-4e3467d2ef3871a68b2f910e67cf84531751b32e0126321be83c0f1ed5d90b29L176-R178",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -80364,14 +80216,12 @@
   {
     "cve": "CVE-2023-36468",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/15a6f845d8206b0ae97f37aa092ca43d4f9d6e59",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
   {
     "cve": "CVE-2023-36469",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/217e5bb7a657f2991b154a16ef4d5ae9c29ad39c",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -80387,8 +80237,6 @@
   {
     "cve": "CVE-2023-36470",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/46b542854978e9caa687a5c2b8817b8b17877d94",
-      "https://github.com/xwiki/xwiki-platform/commit/79418dd92ca11941b46987ef881bf50424898ff4",
       "https://github.com/xwiki/xwiki-platform/commit/b0cdfd893912baaa053d106a92e39fa1858843c7",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
@@ -80396,7 +80244,6 @@
   {
     "cve": "CVE-2023-36471",
     "poc": [
-      "https://github.com/xwiki/xwiki-commons/commit/99484d48e899a68a1b6e33d457825b776c6fe8c3",
       "https://github.com/shoucheng3/xwiki__xwiki-commons_CVE-2023-36471_14-10-5",
       "https://github.com/xwiki/xwiki-commons/security/advisories/GHSA-cvx5-m8vg-vxgc"
     ]
@@ -80436,7 +80283,6 @@
   {
     "cve": "CVE-2023-36476",
     "poc": [
-      "https://github.com/vlinkz/calamares-nixos-extensions/commit/837ca4da5521a74d3b5ca6f7b88890a6713faa22",
       "https://github.com/osresearch/heads/issues/1348",
       "https://github.com/NixOS/calamares-nixos-extensions/security/advisories/GHSA-3rvf-24q2-24ww"
     ]
@@ -80444,7 +80290,6 @@
   {
     "cve": "CVE-2023-36477",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/9d9d86179457cb8dc48b4491510537878800be4f",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -81736,7 +81581,6 @@
   {
     "cve": "CVE-2023-36828",
     "poc": [
-      "https://github.com/statamic/cms/commit/c714893ad92de6e5ede17b501003441af505b30d",
       "https://github.com/statamic/cms/blob/f806b6b007ddcf066082eef175653c5beaa96d60/src/Http/Controllers/CP/Fieldtypes/FilesFieldtypeController.php#L15",
       "https://github.com/statamic/cms/blob/f806b6b007ddcf066082eef175653c5beaa96d60/src/Tags/Svg.php#L36-L40",
       "https://github.com/statamic/cms/pull/8408",
@@ -83435,16 +83279,12 @@
   {
     "cve": "CVE-2023-37267",
     "poc": [
-      "https://github.com/umbraco/Umbraco-CMS/commit/1f26f2c6f3428833892cde5c6d8441fb041e410e",
-      "https://github.com/umbraco/Umbraco-CMS/commit/20a4e475c8d7b91d263e4e103ef19f3644e7b569",
-      "https://github.com/umbraco/Umbraco-CMS/commit/82eae48d098b9deecbdf86cf288b2b18020e1fed",
       "https://github.com/umbraco/Umbraco-CMS"
     ]
   },
   {
     "cve": "CVE-2023-37268",
     "poc": [
-      "https://github.com/warp-tech/warpgate/commit/8173f6512ab6183fa5edc5c9a5f3760b8979271e",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/warp-tech/warpgate/security/advisories/GHSA-868r-97g5-r9g4"
     ]
@@ -83452,8 +83292,6 @@
   {
     "cve": "CVE-2023-37269",
     "poc": [
-      "https://github.com/wintercms/storm/commit/186d85d8fea2cae43afc807d39f68553c24e56be",
-      "https://github.com/wintercms/winter/commit/fa50b4c7489b67ea80072f8ac9fe5294fce1df1c",
       "https://www.exploit-db.com/exploits/51591",
       "http://packetstormsecurity.com/files/173520/WinterCMS-1.2.2-Cross-Site-Scripting.html",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/38872.txt",
@@ -83535,7 +83373,6 @@
   {
     "cve": "CVE-2023-37277",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/4c175405faa0e62437df397811c7526dfc0fbae7",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -84222,7 +84059,6 @@
   {
     "cve": "CVE-2023-37468",
     "poc": [
-      "https://github.com/thm-mni-ii/feedbacksystem/commit/8d896125263e1efb1b70990987c7704426325bcf",
       "https://github.com/thm-mni-ii/feedbacksystem/releases/tag/v1.9.2",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/thm-mni-ii/feedbacksystem/security/advisories/GHSA-fhq8-p3w6-mmgr"
@@ -85938,7 +85774,6 @@
   {
     "cve": "CVE-2023-37902",
     "poc": [
-      "https://github.com/vyperlang/vyper/commit/019a37ab98ff53f04fecfadf602b6cd5ac748f7f",
       "https://github.com/vyperlang/vyper/security/advisories/GHSA-2r3x-4mrv-mcxf"
     ]
   },
@@ -85954,8 +85789,6 @@
   {
     "cve": "CVE-2023-37905",
     "poc": [
-      "https://github.com/w8tcha/CKEditor-WordCount-Plugin/commit/0f03b3e5b7c1409998a13aba3a95396e6fa349d8",
-      "https://github.com/w8tcha/CKEditor-WordCount-Plugin/commit/a4b154bdf35b3465320136fcb078f196b437c2f1",
       "https://github.com/w8tcha/CKEditor-WordCount-Plugin/security/advisories/GHSA-q9w4-w667-qqj4"
     ]
   },
@@ -85978,7 +85811,6 @@
   {
     "cve": "CVE-2023-37909",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/9e8f080094333dec63a8583229a3799208d773be",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -86013,7 +85845,6 @@
   {
     "cve": "CVE-2023-37913",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/45d182a4141ff22f3ff289cf71e4669bdc714544",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -88639,7 +88470,6 @@
   {
     "cve": "CVE-2023-38499",
     "poc": [
-      "https://github.com/TYPO3/typo3/commit/702e2debd4b28f9cdb540544565fe6a8627ccb6a",
       "https://github.com/miguelc49/CVE-2023-38499-1",
       "https://github.com/miguelc49/CVE-2023-38499-2",
       "https://github.com/miguelc49/CVE-2023-38499-3",
@@ -88726,8 +88556,6 @@
   {
     "cve": "CVE-2023-38509",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/1dfb6804d4d412794cbe0098d4972b8ac263df0",
-      "https://github.com/xwiki/xwiki-platform/commit/1dfb6804d4d412794cbe0098d4972b8ac263df0c",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
@@ -88735,7 +88563,6 @@
   {
     "cve": "CVE-2023-38510",
     "poc": [
-      "https://github.com/tolgee/tolgee-platform/commit/4776cba67e7bb8c1b0259376e3e5fa3bb46e45c7",
       "https://github.com/tolgee/tolgee-platform/pull/1818",
       "https://github.com/tolgee/tolgee-platform/releases/tag/v3.23.1",
       "https://github.com/tolgee/tolgee-platform/security/advisories/GHSA-4f9j-4vh4-p85v"
@@ -89435,7 +89262,6 @@
   {
     "cve": "CVE-2023-38688",
     "poc": [
-      "https://github.com/Xithrius/twitch-tui/commit/74d13ddca35f8f0816f4933c229da1fd95c0350a",
       "https://github.com/Xithrius/twitch-tui/blob/340afc3c8c07a83289fe6ef614aa7563c8b70756/src/twitch/connection.rs#L23",
       "https://github.com/Xithrius/twitch-tui/security/advisories/GHSA-779w-xvpm-78jx"
     ]
@@ -89491,7 +89317,6 @@
   {
     "cve": "CVE-2023-38695",
     "poc": [
-      "https://github.com/simonsmith/cypress-image-snapshot/commit/ef49519795daf5183f4fac6f3136e194f20f39f4",
       "https://github.com/simonsmith/cypress-image-snapshot/issues/15",
       "https://github.com/simonsmith/cypress-image-snapshot/releases/tag/8.0.2",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
@@ -89501,7 +89326,6 @@
   {
     "cve": "CVE-2023-38697",
     "poc": [
-      "https://github.com/socketry/protocol-http1/commit/e11fc164fd2b36f7b7e785e69fa8859eb06bcedd",
       "https://github.com/socketry/protocol-http1/pull/20",
       "https://github.com/socketry/protocol-http1/security/advisories/GHSA-6jwc-qr2q-7xwj"
     ]
@@ -92373,7 +92197,6 @@
   {
     "cve": "CVE-2023-39343",
     "poc": [
-      "https://github.com/sulu/sulu/commit/5f6c98ba030b2005793e2dc647cc938937ea889b",
       "https://github.com/sulu/sulu/releases/tag/2.5.10"
     ]
   },
@@ -94770,7 +94593,6 @@
   {
     "cve": "CVE-2023-39969",
     "poc": [
-      "https://github.com/trailofbits/uthenticode/commit/8670b7bb9154d79c276483dcb7c9e9fd5e66455b",
       "https://github.com/trailofbits/uthenticode/pull/84",
       "https://github.com/trailofbits/uthenticode/security/advisories/GHSA-rc7g-99x7-4p9g"
     ]
@@ -95064,7 +94886,6 @@
   {
     "cve": "CVE-2023-40012",
     "poc": [
-      "https://github.com/trailofbits/uthenticode/commit/caeb1eb62412605f71bd96ce9bb9420644b6db53",
       "https://github.com/trailofbits/uthenticode/pull/78",
       "https://github.com/trailofbits/uthenticode/security/advisories/GHSA-rc7g-99x7-4p9g"
     ]
@@ -95072,7 +94893,6 @@
   {
     "cve": "CVE-2023-40013",
     "poc": [
-      "https://github.com/shubhamjain/svg-loader/commit/d3562fc08497aec5f33eb82017fa1417b3319e2c",
       "https://github.com/shubhamjain/svg-loader/blob/main/svg-loader.js#L125-L128"
     ]
   },
@@ -95253,7 +95073,6 @@
   {
     "cve": "CVE-2023-40034",
     "poc": [
-      "https://github.com/woodpecker-ci/woodpecker/commit/6e4c2f84cc84661d58cf1c0e5c421a46070bb105",
       "https://github.com/woodpecker-ci/woodpecker/pull/2221",
       "https://github.com/woodpecker-ci/woodpecker/pull/2222",
       "https://github.com/woodpecker-ci/woodpecker/security/advisories/GHSA-4gcf-5m39-98mc"
@@ -95643,9 +95462,6 @@
   {
     "cve": "CVE-2023-40168",
     "poc": [
-      "https://github.com/TurboWarp/desktop/commit/55e07e99b59db334d75e8f46792a1569ab0884a6",
-      "https://github.com/TurboWarp/desktop/commit/a62dbd7a28b41857e3b6f32443fda0527d493267",
-      "https://github.com/TurboWarp/desktop/commit/f0f82aaf6cc8170e9da8b36953c98bfe533c019f",
       "https://github.com/TurboWarp/desktop/security/advisories/GHSA-wg4p-vj7h-q82q"
     ]
   },
@@ -95728,7 +95544,6 @@
   {
     "cve": "CVE-2023-40180",
     "poc": [
-      "https://github.com/silverstripe/silverstripe-graphql/commit/f6d5976ec4608e51184b0db1ee5b9e9a99d2501c",
       "https://github.com/silverstripe/silverstripe-graphql/releases"
     ]
   },
@@ -97015,7 +96830,6 @@
   {
     "cve": "CVE-2023-40570",
     "poc": [
-      "https://github.com/simonw/datasette/commit/01e0558825b8f7ec17d3b691aa072daf122fcc74",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/simonw/datasette/security/advisories/GHSA-xw7c-jx9m-xh5g"
     ]
@@ -97031,7 +96845,6 @@
   {
     "cve": "CVE-2023-40572",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/4b20528808d0c311290b0d9ab2cfc44063380ef7",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
@@ -97086,7 +96899,6 @@
   {
     "cve": "CVE-2023-40580",
     "poc": [
-      "https://github.com/stellar/freighter/commit/81f78ba008c41ce631a3d0f9e4449f4bbd90baee",
       "https://github.com/stellar/freighter/pull/948",
       "https://github.com/stellar/freighter/security/advisories/GHSA-vqr6-hwg2-775w"
     ]
@@ -97103,7 +96915,6 @@
   {
     "cve": "CVE-2023-40582",
     "poc": [
-      "https://github.com/shime/find-exec/commit/74fb108097c229b03d6dba4cce81e36aa364b51c",
       "https://github.com/pika5164/Offsec_Proving_Grounds",
       "https://github.com/shime/find-exec/security/advisories/GHSA-95rp-6gqp-6622"
     ]
@@ -99824,7 +99635,6 @@
   {
     "cve": "CVE-2023-41316",
     "poc": [
-      "https://github.com/tolgee/tolgee-platform/commit/bab718b1c9b3e90327bfb10d27b9799996e5c35b",
       "https://github.com/mbiesiad/security-hall-of-fame-mb",
       "https://github.com/tolgee/tolgee-platform/security/advisories/GHSA-4f9j-4vh4-p85v"
     ]
@@ -99839,8 +99649,6 @@
   {
     "cve": "CVE-2023-41318",
     "poc": [
-      "https://github.com/turt2live/matrix-media-repo/commit/77ec2354e8f46d5ef149d1dcaf25f51c04149137",
-      "https://github.com/turt2live/matrix-media-repo/commit/bf8abdd7a5371118e280c65a8e0ec2b2e9bdaf59",
       "https://github.com/turt2live/matrix-media-repo/security/advisories/GHSA-j889-h476-hh9h"
     ]
   },
@@ -99987,7 +99795,6 @@
   {
     "cve": "CVE-2023-41336",
     "poc": [
-      "https://github.com/symfony/ux-autocomplete/commit/fabcb2eee14b9e84a45b276711853a560b5d770c",
       "https://symfony.com/bundles/ux-autocomplete/current/index.html#usage-in-a-form-with-ajax",
       "https://github.com/FriendsOfPHP/security-advisories/blob/master/yiisoft/yii2-dev/CVE-2015-5467.yaml",
       "https://github.com/symfony/ux-autocomplete/security/advisories/GHSA-4cpv-669c-r79x"
@@ -104101,7 +103908,6 @@
   {
     "cve": "CVE-2023-42441",
     "poc": [
-      "https://github.com/vyperlang/vyper/commit/0b740280c1e3c5528a20d47b29831948ddcc6d83",
       "https://github.com/vyperlang/vyper/pull/3605",
       "https://github.com/vyperlang/vyper/security/advisories/GHSA-2r3x-4mrv-mcxf"
     ]
@@ -104169,8 +103975,6 @@
   {
     "cve": "CVE-2023-42444",
     "poc": [
-      "https://github.com/whisperfish/rust-phonenumber/commit/2dd44be94539c051b4dee55d1d9d349bd7bedde6",
-      "https://github.com/whisperfish/rust-phonenumber/commit/bea8e732b9cada617ede5cf51663dba183747f71",
       "https://github.com/whisperfish/rust-phonenumber/security/advisories/GHSA-whhr-7f2w-qqj2"
     ]
   },
@@ -105625,7 +105429,6 @@
   {
     "cve": "CVE-2023-42810",
     "poc": [
-      "https://github.com/sebhildebrandt/systeminformation/commit/7972565812ccb2a610a22911c54c3446f4171392",
       "https://github.com/sebhildebrandt/systeminformation/blob/master/lib/internet.js"
     ]
   },
@@ -107963,7 +107766,6 @@
   {
     "cve": "CVE-2023-43640",
     "poc": [
-      "https://github.com/SpeciesFileGroup/taxonworks/commit/a98f2dc610a541678e1e51af47659cd8b30179ae",
       "https://github.com/SpeciesFileGroup/taxonworks/security/advisories/GHSA-m9p2-jxr6-4p6c"
     ]
   },
@@ -107982,12 +107784,6 @@
       "https://github.com/lipnitsk/libcue/security/advisories/GHSA-5982-x7hv-r9cj",
       "https://github.com/mshick/mshick",
       "https://github.com/Raltvein/memory-corruption-examples"
-    ]
-  },
-  {
-    "cve": "CVE-2023-43642",
-    "poc": [
-      "https://github.com/xerial/snappy-java/commit/9f8c3cf74223ed0a8a834134be9c917b9f10ceb5"
     ]
   },
   {
@@ -108106,7 +107902,6 @@
   {
     "cve": "CVE-2023-43660",
     "poc": [
-      "https://github.com/warp-tech/warpgate/commit/a4df7f7a21395cfaee7a9789d1e3846290caeb63",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/warp-tech/warpgate/security/advisories/GHSA-868r-97g5-r9g4"
     ]
@@ -108121,7 +107916,6 @@
     "cve": "CVE-2023-43662",
     "desc": "ShokoServer is a media server which specializes in organizing anime. In affected versions the `/api/Image/WithPath` endpoint is accessible without authentication and is supposed to return default server images. The endpoint accepts the parameter `serverImagePath`, which is not sanitized in any way before being passed to `System.IO.File.OpenRead`, which results in an arbitrary file read.",
     "poc": [
-      "https://github.com/ShokoAnime/ShokoServer/commit/6c57ba0f073d6be5a4f508c46c2ce36727cbce80",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-43662.yaml",
       "https://github.com/0day404/HV-2024-POC",
       "https://github.com/12442RF/POC",
@@ -108828,8 +108622,6 @@
   {
     "cve": "CVE-2023-43804",
     "poc": [
-      "https://github.com/urllib3/urllib3/commit/01220354d389cd05474713f8c982d05c9b17aafb",
-      "https://github.com/urllib3/urllib3/commit/644124ecd0b6e417c527191f866daa05a5a2056d",
       "https://www.vicarius.io/vsociety/posts/cve-2023-43804-urllib3-vulnerability-3",
       "https://github.com/aquia-inc/base-docker-images",
       "https://github.com/deepanshu-khurana/CVE-2023-43804",
@@ -110975,7 +110767,6 @@
   {
     "cve": "CVE-2023-44386",
     "poc": [
-      "https://github.com/vapor/vapor/commit/090464a654b03148b139a81f8f5ac63b0856f6f3",
       "https://github.com/vapor/vapor/releases/tag/4.84.2",
       "https://github.com/vapor/vapor/security/advisories/GHSA-vcvg-xgr8-p5gq"
     ]
@@ -113144,7 +112935,6 @@
   {
     "cve": "CVE-2023-45135",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/199e27ce7016757e66fa7cea99e718044a1b639b",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -113170,7 +112960,6 @@
   {
     "cve": "CVE-2023-45138",
     "poc": [
-      "https://github.com/xwiki-contrib/application-changerequest/commit/7565e720117f73102f5a276239eabfe85e15cff4",
       "https://github.com/xwiki-contrib/application-changerequest/security/advisories/GHSA-f776-w9v2-7vfj"
     ]
   },
@@ -115114,7 +114903,6 @@
   {
     "cve": "CVE-2023-45669",
     "poc": [
-      "https://github.com/webauthn4j/webauthn4j-spring-security/commit/129700d74d83f9b9a82bf88ebc63707e3cb0a725",
       "https://github.com/webauthn4j/webauthn4j-spring-security/security/advisories/GHSA-v9hx-v6vf-g36j"
     ]
   },
@@ -115628,7 +115416,6 @@
   {
     "cve": "CVE-2023-45803",
     "poc": [
-      "https://github.com/urllib3/urllib3/commit/4e98d57809dacab1cbe625fddeec1a290c478ea9",
       "https://github.com/gael-legoff/matrix-commander-gael",
       "https://github.com/mmbazm/device_api",
       "https://github.com/urllib3/urllib3/blob/master/CHANGES.rst"
@@ -115664,7 +115451,6 @@
   {
     "cve": "CVE-2023-45809",
     "poc": [
-      "https://github.com/wagtail/wagtail/commit/bc96aed6ac53f998b2f4c4bf97e2d4f5fe337e5b",
       "https://github.com/wagtail/wagtail/blob/master/docs/releases/2.9.3.rst"
     ]
   },
@@ -117317,7 +117103,6 @@
   {
     "cve": "CVE-2023-46122",
     "poc": [
-      "https://github.com/sbt/io/commit/124538348db0713c80793cb57b915f97ec13188a",
       "https://github.com/sbt/io/issues/358",
       "https://github.com/sbt/io/pull/360",
       "https://github.com/mmvpm/app-sec-course",
@@ -117428,7 +117213,6 @@
   {
     "cve": "CVE-2023-46139",
     "poc": [
-      "https://github.com/tiann/KernelSU/commit/d24813b2c3738f2f9bd762932141cadd948c354f",
       "https://github.com/tiann/KernelSU/blob/344c08bb79ba12b692016750cda363f9f3500182/kernel/apk_sign.c#L179C32-L179C32",
       "https://github.com/tiann/KernelSU/security/advisories/GHSA-86cp-3prf-pwqq"
     ]
@@ -117986,8 +117770,6 @@
   {
     "cve": "CVE-2023-46244",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/11a9170dfe63e59f4066db67f84dbfce4ed619c6",
-      "https://github.com/xwiki/xwiki-platform/commit/41d7dca2d30084966ca6a7ee537f39ee8354a7e3",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
@@ -118000,14 +117782,12 @@
   {
     "cve": "CVE-2023-46246",
     "poc": [
-      "https://github.com/vim/vim/commit/9198c1f2b1ddecde22af918541e0de2a32f0f45a",
       "https://github.com/vim/vim/compare/v8.1.2135...v8.1.2136"
     ]
   },
   {
     "cve": "CVE-2023-46247",
     "poc": [
-      "https://github.com/vyperlang/vyper/commit/0bb7203b584e771b23536ba065a6efda457161bb",
       "https://github.com/vyperlang/vyper/blob/6020b8bbf66b062d299d87bc7e4eddc4c9d1c157/vyper/semantics/validation/data_positions.py#L197",
       "https://github.com/vyperlang/vyper/security/advisories/GHSA-2r3x-4mrv-mcxf"
     ]
@@ -120458,7 +120238,6 @@
     "cve": "CVE-2023-46732",
     "desc": "XWiki is vulnerable to reflected cross-site scripting (RXSS) via the rev parameter that is used in the content of the content menu without escaping. If an attacker can convince a user to visit a link with a crafted parameter, this allows the attacker to execute arbitrary actions in the name of the user, including remote code (Groovy) execution in the case of a user with programming right, compromising the confidentiality, integrity and availability of the whole XWiki installation.",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/04e325d57d4bcb6ab79bddcafbb19032474c2a55",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-46732.yaml",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ],
@@ -120469,23 +120248,18 @@
   {
     "cve": "CVE-2023-46733",
     "poc": [
-      "https://github.com/symfony/symfony/commit/7467bd7e3f888b333102bc664b5e02ef1e7f88b9",
-      "https://github.com/symfony/symfony/commit/dc356499d5ceb86f7cf2b4c7f032eca97061ed74",
       "https://github.com/symfony/symfony/blob/v7.0.7/src/Symfony/Component/Security/Http/Authenticator/FormLoginAuthenticator.php#L132"
     ]
   },
   {
     "cve": "CVE-2023-46734",
     "poc": [
-      "https://github.com/symfony/symfony/commit/5d095d5feb1322b16450284a04d6bb48d1198f54",
-      "https://github.com/symfony/symfony/commit/9da9a145ce57e4585031ad4bee37c497353eec7c",
       "https://github.com/symfony/symfony/blob/v7.0.7/src/Symfony/Component/Security/Http/Authenticator/FormLoginAuthenticator.php#L132"
     ]
   },
   {
     "cve": "CVE-2023-46735",
     "poc": [
-      "https://github.com/symfony/symfony/commit/8128c302430394f639e818a7103b3f6815d8d962",
       "https://github.com/symfony/symfony/blob/v7.0.7/src/Symfony/Component/Security/Http/Authenticator/FormLoginAuthenticator.php#L132"
     ]
   },
@@ -120499,7 +120273,6 @@
   {
     "cve": "CVE-2023-46737",
     "poc": [
-      "https://github.com/sigstore/cosign/commit/8ac891ff0e29ddc67965423bee8f826219c6eb0f",
       "https://github.com/sigstore/cosign/security/advisories/GHSA-ccxc-vr6p-4858"
     ]
   },
@@ -122419,7 +122192,6 @@
   {
     "cve": "CVE-2023-47122",
     "poc": [
-      "https://github.com/sigstore/gitsign/commit/cd66ccb03c86a3600955f0c15f6bfeb75f697236",
       "https://github.com/sigstore/gitsign/pull/399",
       "https://github.com/sigstore/gitsign/security/advisories/GHSA-xvrc-2wvh-49vc"
     ]
@@ -122447,18 +122219,6 @@
     ]
   },
   {
-    "cve": "CVE-2023-47126",
-    "poc": [
-      "https://github.com/TYPO3/typo3/commit/1a735dac01ec7b337ed0d80c738caa8967dea423"
-    ]
-  },
-  {
-    "cve": "CVE-2023-47127",
-    "poc": [
-      "https://github.com/TYPO3/typo3/commit/535dfbdc54fd5362e0bc08d911db44eac7f64019"
-    ]
-  },
-  {
     "cve": "CVE-2023-47128",
     "poc": [
       "https://github.com/piccolo-orm/piccolo/security/advisories/GHSA-h7cm-mrvq-wcfr"
@@ -122467,8 +122227,6 @@
   {
     "cve": "CVE-2023-47129",
     "poc": [
-      "https://github.com/statamic/cms/commit/098ef8024d97286ca501273c18ae75b646262d75",
-      "https://github.com/statamic/cms/commit/f6c688154f6bdbd0b67039f8f11dcd98ba061e77",
       "https://github.com/Cyber-Wo0dy/CVE-2023-47129",
       "https://github.com/nomi-sec/PoC-in-GitHub",
       "https://github.com/statamic/cms/security/advisories/GHSA-qcgx-7p5f-hxvr"
@@ -124421,12 +124179,6 @@
     "cve": "CVE-2023-47630",
     "poc": [
       "https://github.com/kyverno/kyverno/compare/v1.8.4...v1.8.5"
-    ]
-  },
-  {
-    "cve": "CVE-2023-47631",
-    "poc": [
-      "https://github.com/vantage6/vantage6/commit/bf83521eb12fa80aa5fc92ef1692010a9a7f8243"
     ]
   },
   {
@@ -126527,14 +126279,12 @@
   {
     "cve": "CVE-2023-48217",
     "poc": [
-      "https://github.com/statamic/cms/commit/4c6fe041e2203a8033e5949ce4a5d9d6c0ad2411",
       "https://github.com/statamic/cms/security/advisories/GHSA-qcgx-7p5f-hxvr"
     ]
   },
   {
     "cve": "CVE-2023-48218",
     "poc": [
-      "https://github.com/strapi-community/strapi-plugin-protected-populate/commit/05441066d64e09dd55937d9f089962e9ebe2fb39",
       "https://github.com/strapi-community/strapi-plugin-protected-populate/releases/tag/v1.3.4",
       "https://github.com/strapi-community/strapi-plugin-protected-populate/security/advisories/GHSA-6h67-934r-82g7"
     ]
@@ -126556,7 +126306,6 @@
   {
     "cve": "CVE-2023-48220",
     "poc": [
-      "https://github.com/scambra/devise_invitable/commit/94d859c7de0829bf63f679ae5dd3cab2b866a098",
       "https://github.com/decidim/decidim/blob/d2d390578050772d1bdb6d731395f1afc39dcbfc/decidim-core/config/initializers/devise.rb#L134",
       "https://github.com/scambra/devise_invitable/blob/41f58970ff76fb64382a9b9ea1bd530f7c3adab2/lib/devise_invitable/models.rb#L198",
       "https://github.com/decidim/decidim/releases/tag/v0.26.9",
@@ -126568,7 +126317,6 @@
   {
     "cve": "CVE-2023-48221",
     "poc": [
-      "https://github.com/wireapp/wire-avs/commit/364c3326a1331a84607bce2e17126306d39150cd",
       "https://github.com/wireapp/wire-avs/security/advisories/GHSA-2j6v-xpf3-xvrv"
     ]
   },
@@ -126738,7 +126486,6 @@
     "cve": "CVE-2023-48241",
     "desc": "The Solr-based search suggestion provider that also duplicates as generic JavaScript API for search results in XWiki exposes the content of all documents of all wikis to anybody who has access to it, by default it is public. This exposes all information stored in the wiki (but not some protected information like password hashes). While there is a right check normally, the right check can be circumvented by explicitly requesting fields from Solr that don't include the data for the right check. This can be reproduced by opening \u003cxwiki-server\u003e/xwiki/bin/get/XWiki/SuggestSolrService?outputSyntax=plain\u0026media=json\u0026nb=1000\u0026query=q%3D*%3A*%0Aq.op%3DAND%0Afq%3Dtype%3ADOCUMENT%0Afl%3Dtitle_%2C+reference%2C+links%2C+doccontentraw_%2C+objcontent__\u0026input=+ where \u003cxwiki-server\u003e is the URL of the XWiki installation. If this displays any results, the wiki is vulnerable.",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/93b8ec702d7075f0f5794bb05dfb651382596764",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-48241.yaml",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ],
@@ -127047,7 +126794,6 @@
   {
     "cve": "CVE-2023-48293",
     "poc": [
-      "https://github.com/xwiki-contrib/application-admintools/commit/45298b4fbcafba6914537dcdd798a1e1385f9e46",
       "https://github.com/xwiki-contrib/application-admintools/security/advisories/GHSA-8jpr-ff92-hpf9"
     ]
   },
@@ -127969,7 +127715,6 @@
   {
     "cve": "CVE-2023-48699",
     "poc": [
-      "https://github.com/ubertidavide/fastbots/commit/73eb03bd75365e112b39877e26ef52853f5e9f57",
       "https://github.com/ubertidavide/fastbots/pull/3#issue-2003080806",
       "https://github.com/ubertidavide/fastbots/security/advisories/GHSA-vccg-f4gp-45x9"
     ]
@@ -128066,7 +127811,6 @@
   {
     "cve": "CVE-2023-48712",
     "poc": [
-      "https://github.com/warp-tech/warpgate/commit/e3b26b2699257b9482dce2e9157bd9b5e05d9c76",
       "https://github.com/warp-tech/warpgate/security/advisories/GHSA-868r-97g5-r9g4"
     ]
   },
@@ -129897,7 +129641,6 @@
   {
     "cve": "CVE-2023-49087",
     "poc": [
-      "https://github.com/simplesamlphp/xml-security/commit/f509e3083dd7870cce5880c804b5122317287581",
       "https://github.com/simplesamlphp/xml-security/security/advisories/GHSA-ww7x-3gxh-qm6r"
     ]
   },
@@ -131162,7 +130905,6 @@
   {
     "cve": "CVE-2023-49280",
     "poc": [
-      "https://github.com/xwiki-contrib/application-changerequest/commit/ff0f5368ea04f0e4aa7b33821c707dc68a8c5ca8",
       "https://github.com/xwiki-contrib/application-changerequest/security/advisories/GHSA-f776-w9v2-7vfj"
     ]
   },
@@ -131200,8 +130942,6 @@
   {
     "cve": "CVE-2023-49285",
     "poc": [
-      "https://github.com/squid-cache/squid/commit/77b3fb4df0f126784d5fd4967c28ed40eb8d521b",
-      "https://github.com/squid-cache/squid/commit/deee944f9a12c9fd399ce52f3e2526bb573a9470",
       "https://github.com/MegaManSec/Squid-Security-Audit",
       "https://github.com/squid-cache/squid/commits/v4"
     ]
@@ -131327,9 +131067,6 @@
   {
     "cve": "CVE-2023-49291",
     "poc": [
-      "https://github.com/tj-actions/branch-names/commit/4923d1ca41f928c24f1c1b3af9daaadfb71e6337",
-      "https://github.com/tj-actions/branch-names/commit/6c999acf206f5561e19f46301bb310e9e70d8815",
-      "https://github.com/tj-actions/branch-names/commit/726fe9ba5e9da4fcc716223b7994ffd0358af060",
       "https://securitylab.github.com/research/github-actions-untrusted-input/",
       "https://github.com/aegis-forge/cage",
       "https://github.com/tj-actions/branch-names/security/advisories/GHSA-8v8w-v8xg-79rf"
@@ -136522,7 +136259,6 @@
   {
     "cve": "CVE-2023-50713",
     "poc": [
-      "https://github.com/specklesystems/speckle-server/commit/3689e1cd58ec4f06abee836af34889d6ce474571",
       "https://github.com/specklesystems/speckle-server/releases/tag/2.17.6",
       "https://github.com/specklesystems/speckle-server/security/advisories/GHSA-xpf3-5q5x-3qwh"
     ]
@@ -136566,7 +136302,6 @@
     "cve": "CVE-2023-50719",
     "desc": "XWiki Platform is a generic wiki platform. Starting in 7.2-milestone-2 and prior to versions 14.10.15, 15.5.2, and 15.7-rc-1, the Solr-based search in XWiki discloses the password hashes of all users to anyone with view right on the respective user profiles. By default, all user profiles are public. This vulnerability also affects any configurations used by extensions that contain passwords like API keys that are viewable for the attacker. Normally, such passwords aren't accessible but this vulnerability would disclose them as plain text. This has been patched in XWiki 14.10.15, 15.5.2 and 15.7RC1. There are no known workarounds for this vulnerability.",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/3e5272f2ef0dff06a8f4db10afd1949b2f9e6eea",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-50719.yaml",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ],
@@ -136602,7 +136337,6 @@
     "cve": "CVE-2023-50720",
     "desc": "The Solr-based search in XWiki discloses the email addresses of users even when obfuscation of email addresses is enabled. To demonstrate the vulnerability, search for objcontent:email* using XWiki's regular search interface.",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/3e5272f2ef0dff06a8f4db10afd1949b2f9e6eea",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-50720.yaml",
       "https://jira.xwiki.org/browse/XWIKI-20371",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
@@ -136614,23 +136348,18 @@
   {
     "cve": "CVE-2023-50721",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/62863736d78ffd60d822279c5fb7fb9593042766",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
   {
     "cve": "CVE-2023-50722",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/5e14c8d08fd0c5b619833d35090b470aa4cb52b0",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
   },
   {
     "cve": "CVE-2023-50723",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/0f367aaae4e0696f61cf5a67a75edd27d1d16db6",
-      "https://github.com/xwiki/xwiki-platform/commit/1157c1ecea395aac7f64cd8a6f484b1225416dc7",
-      "https://github.com/xwiki/xwiki-platform/commit/749f6aee1bfbcf191c3734ea0aa9eba3aa63240e",
       "https://github.com/xwiki/xwiki-platform/commit/bd82be936c21b65dee367d558e3050b9b6995713",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
@@ -136690,7 +136419,6 @@
   {
     "cve": "CVE-2023-50730",
     "poc": [
-      "https://github.com/typelevel/grackle/commit/56e244b91659cf385df590fc6c46695b6f36cbfd",
       "https://github.com/typelevel/grackle/releases/tag/v0.18.0",
       "https://github.com/typelevel/grackle/security/advisories/GHSA-g56x-7j6w-g8r8"
     ]
@@ -136706,7 +136434,6 @@
   {
     "cve": "CVE-2023-50732",
     "poc": [
-      "https://github.com/xwiki/xwiki-platform/commit/41d7dca2d30084966ca6a7ee537f39ee8354a7e3",
       "https://github.com/cyb3r-w0lf/nuclei-template-collection",
       "https://github.com/xwiki/xwiki-platform/security/advisories/GHSA-rmp6-jjg8-9424"
     ]
@@ -139405,7 +139132,6 @@
   {
     "cve": "CVE-2023-51443",
     "poc": [
-      "https://github.com/signalwire/freeswitch/commit/86cbda90b84ba186e508fbc7bfae469270a97d11",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/dos-poc/39205.txt",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/dos-poc/39226.txt",
       "http://seclists.org/fulldisclosure/2023/Dec/29",
@@ -140656,8 +140382,6 @@
   {
     "cve": "CVE-2023-51652",
     "poc": [
-      "https://github.com/spassarop/antisamy-dotnet/commit/7e500daef6ad9c10e97c68feab78f4cb6e3083c6",
-      "https://github.com/spassarop/antisamy-dotnet/commit/8117911933e75a25cd0054ef017577486338444a",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/spassarop/antisamy-dotnet/security/advisories/GHSA-8x6f-956f-q43w"
     ]
@@ -140685,7 +140409,6 @@
   {
     "cve": "CVE-2023-51661",
     "poc": [
-      "https://github.com/wasmerio/wasmer/commit/4d63febf9d8b257b0531963b85df48d45d0dbf3c",
       "https://github.com/wasmerio/wasmer/issues/4267",
       "https://github.com/wasmerio/wasmer/security/advisories/GHSA-4mq4-7rw3-vm5j"
     ]
@@ -140706,9 +140429,6 @@
   {
     "cve": "CVE-2023-51664",
     "poc": [
-      "https://github.com/tj-actions/changed-files/commit/0102c07446a3cad972f4afcbd0ee4dbc4b6d2d1b",
-      "https://github.com/tj-actions/changed-files/commit/716b1e13042866565e00e85fd4ec490e186c4a2f",
-      "https://github.com/tj-actions/changed-files/commit/ff2f6e6b91913a7be42be1b5917330fe442f2ede",
       "https://github.com/dhawaldesai/tj-actions-scanner",
       "https://github.com/tj-actions/changed-files/security/advisories/GHSA-mcph-m25j-8j63"
     ]
@@ -142304,14 +142024,12 @@
   {
     "cve": "CVE-2023-52083",
     "poc": [
-      "https://github.com/wintercms/winter/commit/2969daeea8dee64d292dbaa3778ea251e2a7e491",
       "https://github.com/wintercms/winter/security/advisories/GHSA-3fh5-q6fg-w28q"
     ]
   },
   {
     "cve": "CVE-2023-52084",
     "poc": [
-      "https://github.com/wintercms/winter/commit/517f65dfae679b57575b047de13c5af48915a5ba",
       "https://github.com/wintercms/winter/security/advisories/GHSA-3fh5-q6fg-w28q"
     ]
   },
@@ -142319,7 +142037,6 @@
     "cve": "CVE-2023-52085",
     "desc": "Winter is a free, open-source content management system. Users with access to backend forms that include a ColorPicker FormWidget can provide a value that would then be included without further processing in the compilation of custom stylesheets via LESS. This had the potential to lead to a Local File Inclusion vulnerability. This issue has been patched in v1.2.4.",
     "poc": [
-      "https://github.com/wintercms/winter/commit/5bc9257fe2bc47d8b786a1b1bf96bafad23d8ddd",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2023/CVE-2023-52085.yaml",
       "https://github.com/wintercms/winter/security/advisories/GHSA-3fh5-q6fg-w28q"
     ],
@@ -142529,8 +142246,6 @@
   {
     "cve": "CVE-2023-52137",
     "poc": [
-      "https://github.com/tj-actions/verify-changed-files/commit/498d3f316f501aa72485060e8c96fde7b2014f12",
-      "https://github.com/tj-actions/verify-changed-files/commit/592e305da041c09a009afa4a43c97d889bed65c3",
       "https://github.com/tj-actions/verify-changed-files/security/advisories/GHSA-ghm2-rq8q-wrhc"
     ]
   },
