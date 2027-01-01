@@ -46724,8 +46724,6 @@
   {
     "cve": "CVE-2024-21622",
     "poc": [
-      "https://github.com/craftcms/cms/commit/76caf9af07d9964be0fd362772223be6a5f5b6aa",
-      "https://github.com/craftcms/cms/commit/be81eb653d633833f2ab22510794abb6bb9c0843",
       "https://github.com/craftcms/cms/pull/13931",
       "https://github.com/craftcms/cms/pull/13932",
       "https://github.com/craftcms/cms/blob/master/CHANGELOG-v3.md"
@@ -46971,14 +46969,12 @@
   {
     "cve": "CVE-2024-21639",
     "poc": [
-      "https://github.com/chromiumembedded/cef/commit/1f55d2e12f62cfdfbf9da6968fde2f928982670b",
       "https://github.com/chromiumembedded/cef/security/advisories/GHSA-m375-jw5x-x8mg"
     ]
   },
   {
     "cve": "CVE-2024-21640",
     "poc": [
-      "https://github.com/chromiumembedded/cef/commit/1f55d2e12f62cfdfbf9da6968fde2f928982670b",
       "https://github.com/chromiumembedded/cef/security/advisories/GHSA-m375-jw5x-x8mg"
     ]
   },
@@ -46986,7 +46982,6 @@
     "cve": "CVE-2024-21641",
     "desc": "Flarum is open source discussion platform software. Prior to version 1.8.5, the Flarum `/logout` route includes a redirect parameter that allows any third party to redirect users from a (trusted) domain of the Flarum installation to redirect to any link. For logged-in users, the logout must be confirmed. Guests are immediately redirected. This could be used by spammers to redirect to a web address using a trusted domain of a running Flarum installation.",
     "poc": [
-      "https://github.com/flarum/flarum-core/commit/ee8b3b4ad1413a2b0971fdd9e40f812d2a3a9d3a",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2024/CVE-2024-21641.yaml"
     ],
     "nuclei": [
@@ -47139,7 +47134,6 @@
   {
     "cve": "CVE-2024-21663",
     "poc": [
-      "https://github.com/DEMON1A/Discord-Recon/commit/f9cb0f67177f5e2f1022295ca8e641e47837ec7a",
       "https://github.com/DEMON1A/Discord-Recon/issues/23",
       "https://github.com/DEMON1A/Discord-Recon/security/advisories/GHSA-65fm-5x64-gv9x",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
@@ -49502,7 +49496,6 @@
   {
     "cve": "CVE-2024-22190",
     "poc": [
-      "https://github.com/gitpython-developers/GitPython/commit/ef3192cc414f2fd9978908454f6fd95243784c7f",
       "https://github.com/gitpython-developers/GitPython/pull/1792",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/gitpython-developers/GitPython/security/advisories/GHSA-wfm5-v35h-vwf4",
@@ -49530,17 +49523,6 @@
   {
     "cve": "CVE-2024-22194",
     "poc": [
-      "https://github.com/casework/CASE-Utilities-Python/commit/00864cd12de7c50d882dd1a74915d32e939c25f9",
-      "https://github.com/casework/CASE-Utilities-Python/commit/1cccae8eb3cf94b3a28f6490efa0fbf5c82ebd6b",
-      "https://github.com/casework/CASE-Utilities-Python/commit/5acb929dfb599709d1c8c90d1824dd79e0fd9e10",
-      "https://github.com/casework/CASE-Utilities-Python/commit/7e02d18383eabbeb9fb4ec97d81438c9980a4790",
-      "https://github.com/casework/CASE-Utilities-Python/commit/80551f49241c874c7c50e14abe05c5017630dad2",
-      "https://github.com/casework/CASE-Utilities-Python/commit/939775f956796d0432ecabbf62782ed7ad1007b5",
-      "https://github.com/casework/CASE-Utilities-Python/commit/db428a0745dac4fdd888ced9c52f617695519f9d",
-      "https://github.com/casework/CASE-Utilities-Python/commit/e4ffadc3d56fd303b8f465d727c4a58213d311a1",
-      "https://github.com/casework/CASE-Utilities-Python/commit/fca7388f09feccd3b9ea88e6df9c7a43a5349452",
-      "https://github.com/casework/CASE-Utilities-Python/commit/fdc32414eccfcbde6be0fd91b7f491cc0779b02d#diff-e60b9cb8fb480ed27283a030a0898be3475992d78228f4045b12ce5cbb2f0509",
-      "https://github.com/Cyber-Domain-Ontology/CDO-Utility-Local-UUID/commit/9e78f7cb1075728d0aafc918514f32a1392cd235",
       "https://github.com/Cyber-Domain-Ontology/CDO-Utility-Local-UUID/pull/3",
       "https://github.com/Cyber-Domain-Ontology/CDO-Utility-Local-UUID/pull/4",
       "https://github.com/Cyber-Domain-Ontology/CDO-Utility-Local-UUID/security/advisories/GHSA-rgrf-6mf5-m882"
@@ -49595,7 +49577,6 @@
   {
     "cve": "CVE-2024-22199",
     "poc": [
-      "https://github.com/gofiber/template/commit/28cff3ac4d4c117ab25b5396954676d624b6cb46",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/gofiber/template/security/advisories/GHSA-4mq2-gc4j-cmw6"
     ]
@@ -49672,7 +49653,6 @@
     "cve": "CVE-2024-22207",
     "desc": "fastify-swagger-ui is a Fastify plugin for serving Swagger UI.  Prior to 2.1.0, the default configuration of `@fastify/swagger-ui` without `baseDir` set will lead to all files in the module's directory being exposed via http routes served by the module.  The vulnerability is fixed in v2.1.0. Setting the `baseDir` option can also work around this vulnerability.",
     "poc": [
-      "https://github.com/fastify/fastify-swagger-ui/commit/13d799a2c5f14d3dd5b15892e03bbcbae63ee6f7",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2024/CVE-2024-22207.yaml",
       "https://github.com/cyb3r-w0lf/nuclei-template-collection",
       "https://github.com/fastify/fastify-swagger-ui/security/advisories/GHSA-62jr-84gf-wmg4"
@@ -49707,8 +49687,6 @@
   {
     "cve": "CVE-2024-22211",
     "poc": [
-      "https://github.com/FreeRDP/FreeRDP/commit/939e922936e9c3ae8fc204968645e5e7563a2fff",
-      "https://github.com/FreeRDP/FreeRDP/commit/aeac3040cc99eeaff1e1171a822114c857b9dca9",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/FreeRDP/FreeRDP/blob/master/client/SDL/SDL2/sdl_pointer.cpp#L63-L64"
     ]
@@ -54008,7 +53986,6 @@
   {
     "cve": "CVE-2024-23322",
     "poc": [
-      "https://github.com/envoyproxy/envoy/commit/843f9e6a123ed47ce139b421c14e7126f2ac685e",
       "https://github.com/envoyproxy/envoy/commits/master",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -54016,7 +53993,6 @@
   {
     "cve": "CVE-2024-23323",
     "poc": [
-      "https://github.com/envoyproxy/envoy/commit/71eeee8f0f0132f39e402b0ee23b361ee2f4e645",
       "https://github.com/envoyproxy/envoy/commits/master",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -54024,7 +54000,6 @@
   {
     "cve": "CVE-2024-23324",
     "poc": [
-      "https://github.com/envoyproxy/envoy/commit/29989f6cc8bfd8cd2ffcb7c42711eb02c7a5168a",
       "https://github.com/envoyproxy/envoy/commits/master",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -54032,7 +54007,6 @@
   {
     "cve": "CVE-2024-23325",
     "poc": [
-      "https://github.com/envoyproxy/envoy/commit/bacd3107455b8d387889467725eb72aa0d5b5237",
       "https://github.com/envoyproxy/envoy/commits/master",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -54046,16 +54020,8 @@
   {
     "cve": "CVE-2024-23327",
     "poc": [
-      "https://github.com/envoyproxy/envoy/commit/63895ea8e3cca9c5d3ab4c5c128ed1369969d54a",
       "https://github.com/envoyproxy/envoy/commits/master",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
-    ]
-  },
-  {
-    "cve": "CVE-2024-23328",
-    "poc": [
-      "https://github.com/dataease/dataease/commit/4128adf5fc4592b55fa1722a53b178967545d46a",
-      "https://github.com/dataease/dataease/commit/bb540e6dc83df106ac3253f331066129a7487d1a"
     ]
   },
   {
@@ -54209,7 +54175,6 @@
   {
     "cve": "CVE-2024-23339",
     "poc": [
-      "https://github.com/elijahharry/hoolock/commit/97ae80e856774335d92743c635ffeae2f652b982",
       "https://github.com/200101WhoAmI/CVE-2024-23339",
       "https://github.com/d3ng03/PP-Auto-Detector",
       "https://github.com/elijahharry/hoolock/security/advisories/GHSA-4c2g-hx49-7h25",
@@ -54250,7 +54215,6 @@
   {
     "cve": "CVE-2024-23344",
     "poc": [
-      "https://github.com/Enalean/tuleap/commit/0329e21d268510bc00fed707406103edabf10e42",
       "https://tuleap.net/plugins/git/tuleap/tuleap/stable?a=commit\u0026h=0329e21d268510bc00fed707406103edabf10e42",
       "https://github.com/Enalean/tuleap/security/advisories/GHSA-p3j6-6h9h-34r5"
     ]
@@ -55049,8 +55013,6 @@
   {
     "cve": "CVE-2024-23634",
     "poc": [
-      "https://github.com/geoserver/geoserver/commit/5d6af2f8ba9ad7dffae59575504a867159698772",
-      "https://github.com/geoserver/geoserver/commit/c37f58fbacdfa0d581a6f99195585f70b1201f0a",
       "https://osgeo-org.atlassian.net/browse/GEOS-11213",
       "https://github.com/geoserver/geoserver/pull/7289",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
@@ -55124,8 +55086,6 @@
   {
     "cve": "CVE-2024-23642",
     "poc": [
-      "https://github.com/geoserver/geoserver/commit/1b1835afbb9c282d1840786259aeda81c1d22b00",
-      "https://github.com/geoserver/geoserver/commit/9f40265febb5939f23e2c53930c9c35e93970afe",
       "https://osgeo-org.atlassian.net/browse/GEOS-11152",
       "https://github.com/geoserver/geoserver/pull/7173",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
@@ -55136,7 +55096,6 @@
   {
     "cve": "CVE-2024-23643",
     "poc": [
-      "https://github.com/GeoWebCache/geowebcache/commit/9d010e09c784690ada8af43f594461a2553a62f0",
       "https://github.com/GeoWebCache/geowebcache/issues/1172",
       "https://github.com/GeoWebCache/geowebcache/pull/1174",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
@@ -55155,8 +55114,6 @@
   {
     "cve": "CVE-2024-23645",
     "poc": [
-      "https://github.com/glpi-project/glpi/commit/6cf265936c4f6edf7dea7c78b12e46d75b94d9b0",
-      "https://github.com/glpi-project/glpi/commit/fc1f6da9d158933b870ff374ed3a50ae98dcef4a",
       "https://github.com/glpi-project/glpi/releases/tag/10.0.12",
       "https://github.com/glpi-project/glpi/blob/9.4/bugfixes/ajax/getDropdownValue.php"
     ]
@@ -55300,7 +55257,6 @@
   {
     "cve": "CVE-2024-23656",
     "poc": [
-      "https://github.com/dexidp/dex/commit/5bbdb4420254ba73b9c4df4775fe7bdacf233b17",
       "https://github.com/dexidp/dex/blob/70d7a2c7c1bb2646b1a540e49616cbc39622fb83/cmd/dex/serve.go#L425",
       "https://github.com/dexidp/dex/issues/2848",
       "https://github.com/dexidp/dex/pull/2964",
@@ -56251,8 +56207,6 @@
   {
     "cve": "CVE-2024-23818",
     "poc": [
-      "https://github.com/geoserver/geoserver/commit/4557a832eed19ec18b9753cb97e8aa85269741d2",
-      "https://github.com/geoserver/geoserver/commit/a26c32a469ee4c599236380452ffb4260361bd6f",
       "https://osgeo-org.atlassian.net/browse/GEOS-11153",
       "https://github.com/geoserver/geoserver/pull/7174",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
@@ -56263,8 +56217,6 @@
   {
     "cve": "CVE-2024-23819",
     "poc": [
-      "https://github.com/geoserver/geoserver/commit/6f04adbdc6c289f5cb815b1462a6bd790e3fb6ef",
-      "https://github.com/geoserver/geoserver/commit/df65ff05250cbb498c78af906d66e0c084ace8a1",
       "https://osgeo-org.atlassian.net/browse/GEOS-11154",
       "https://github.com/geoserver/geoserver/pull/7175",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
@@ -59405,7 +59357,6 @@
     "cve": "CVE-2024-24565",
     "desc": "CrateDB is a distributed SQL database that makes it simple to store and analyze massive amounts of data in real-time. There is a COPY FROM function in the CrateDB database that is used to import file data into database tables. This function has a flaw, and authenticated attackers can use the COPY FROM function to import arbitrary file content into database tables, resulting in information leakage.",
     "poc": [
-      "https://github.com/crate/crate/commit/4e857d675683095945dd524d6ba03e692c70ecd6",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2024/CVE-2024-24565.yaml",
       "https://github.com/crate/crate/security/advisories/GHSA-475g-vj6c-xf96"
     ],
@@ -60135,7 +60086,6 @@
   {
     "cve": "CVE-2024-24749",
     "poc": [
-      "https://github.com/GeoWebCache/geowebcache/commit/c7f76bd8a1d67c3b986146e7a5e0b14dd64a8fef",
       "https://github.com/GeoWebCache/geowebcache/pull/1211",
       "https://github.com/geoserver/geoserver/compare/2.19.2...2.19.3"
     ]
@@ -60156,7 +60106,6 @@
   {
     "cve": "CVE-2024-24751",
     "poc": [
-      "https://github.com/derhansen/sf_event_mgt/commit/a08c2cd48695c07e462d15eeb70434ddc0206e4c",
       "https://github.com/derhansen/sf_event_mgt/security/advisories/GHSA-4576-pgh2-g34j",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -60182,7 +60131,6 @@
   {
     "cve": "CVE-2024-24756",
     "poc": [
-      "https://github.com/crafatar/crafatar/commit/bba004acc725b362a5d2d5dfe30cf60e7365a373",
       "https://github.com/crafatar/crafatar/blob/e0233f2899a3206a817d2dd3b80da83d51c7a726/lib/server.js#L64-L67",
       "https://github.com/crafatar/crafatar/security/advisories/GHSA-5cxq-25mp-q5f2"
     ]
@@ -60239,7 +60187,6 @@
   {
     "cve": "CVE-2024-24761",
     "poc": [
-      "https://github.com/galette/galette/commit/a5c18bb9819b8da1b3ef58f3e79577083c657fbb",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/galette/galette/security/advisories/GHSA-vjc9-mj44-x59q"
     ]
@@ -60247,7 +60194,6 @@
   {
     "cve": "CVE-2024-24762",
     "poc": [
-      "https://github.com/encode/starlette/commit/13e5c26a27f4903924624736abd6131b2da80cc5",
       "https://github.com/Kludex/python-multipart/commit/20f0ef6b4e4caf7d69a667c54dff57fe467109a4",
       "https://github.com/tiangolo/fastapi/commit/9d34ad0ee8a0dfbbcce06f76c2d5d851085024fc",
       "https://github.com/andrew-d/python-multipart/blob/d3d16dae4b061c34fe9d3c9081d9800c49fc1f7a/multipart/multipart.py#L72-L74",
@@ -60796,14 +60742,12 @@
   {
     "cve": "CVE-2024-24815",
     "poc": [
-      "https://github.com/ckeditor/ckeditor4/commit/8ed1a3c93d0ae5f49f4ecff5738ab8a2972194cb",
       "https://github.com/ckeditor/ckeditor4/blob/major/CHANGES.md#ckeditor-416"
     ]
   },
   {
     "cve": "CVE-2024-24816",
     "poc": [
-      "https://github.com/ckeditor/ckeditor4/commit/8ed1a3c93d0ae5f49f4ecff5738ab8a2972194cb",
       "https://github.com/afine-com/CVE-2024-24816",
       "https://github.com/afine-com/research",
       "https://github.com/ckeditor/ckeditor4/blob/major/CHANGES.md#ckeditor-416",
@@ -60888,7 +60832,6 @@
   {
     "cve": "CVE-2024-24825",
     "poc": [
-      "https://github.com/DIRACGrid/DIRAC/commit/f9ddab755b9a69acb85e14d2db851d8ac0c9648c",
       "https://github.com/DIRACGrid/DIRAC/security/advisories/GHSA-59qj-jcjv-662j"
     ]
   },
@@ -62508,8 +62451,6 @@
   {
     "cve": "CVE-2024-25117",
     "poc": [
-      "https://github.com/dompdf/php-svg-lib/commit/732faa9fb4309221e2bd9b2fda5de44f947133aa",
-      "https://github.com/dompdf/php-svg-lib/commit/8ffcc41bbde39f09f94b9760768086f12bbdce42",
       "https://github.com/dompdf/php-svg-lib/security/advisories/GHSA-ff5x-7qg5-vwf2"
     ]
   },
@@ -62555,7 +62496,6 @@
   {
     "cve": "CVE-2024-25124",
     "poc": [
-      "https://github.com/gofiber/fiber/commit/f0cd3b44b086544a37886232d0530601f2406c23",
       "https://saturncloud.io/blog/cors-cannot-use-wildcard-in-accesscontrolalloworigin-when-credentials-flag-is-true",
       "http://blog.portswigger.net/2016/10/exploiting-cors-misconfigurations-for.html",
       "https://github.com/gofiber/fiber/releases/tag/v2.52.1"
@@ -62598,7 +62538,6 @@
   {
     "cve": "CVE-2024-25128",
     "poc": [
-      "https://github.com/dpgaspar/Flask-AppBuilder/commit/6336456d83f8f111c842b2b53d1e89627f2502c8",
       "https://github.com/dpgaspar/Flask-AppBuilder/security/advisories/GHSA-434h-p4gx-jm89",
       "https://github.com/securitycipher/daily-bugbounty-writeups"
     ]
@@ -62621,7 +62560,6 @@
   {
     "cve": "CVE-2024-25130",
     "poc": [
-      "https://github.com/Enalean/tuleap/commit/57978a32508f5c6d0365419b6eaeb368aee20667",
       "https://github.com/Enalean/tuleap/security/advisories/GHSA-p3j6-6h9h-34r5",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -64890,7 +64828,6 @@
   {
     "cve": "CVE-2024-25621",
     "poc": [
-      "https://github.com/containerd/containerd/commit/7c59e8e9e970d38061a77b586b23655c352bfec5",
       "https://github.com/containerd/containerd/blob/main/docs/rootless.md"
     ]
   },
@@ -65019,7 +64956,6 @@
   {
     "cve": "CVE-2024-25638",
     "poc": [
-      "https://github.com/dnsjava/dnsjava/commit/2073a0cdea2c560465f7ac0cc56f202e6fc39705",
       "https://github.com/dnsjava/dnsjava/commit/bc51df1c455e6c9fb7cbd42fcb6d62d16047818d",
       "https://github.com/dnsjava/dnsjava/security/advisories/GHSA-cfxw-4h78-h7fw",
       "https://github.com/phax/peppol-commons",
@@ -67246,7 +67182,6 @@
   {
     "cve": "CVE-2024-26131",
     "poc": [
-      "https://github.com/element-hq/element-android/commit/53734255ec270b0814946350787393dfcaa2a5a9",
       "https://github.com/element-hq/element-android/security/advisories/GHSA-j6pr-fpc8-q9vm",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -67254,7 +67189,6 @@
   {
     "cve": "CVE-2024-26132",
     "poc": [
-      "https://github.com/element-hq/element-android/commit/8f9695a9a8d944cb9b92568cbd76578c51d32e07",
       "https://github.com/element-hq/element-android/security/advisories/GHSA-j6pr-fpc8-q9vm",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -67262,7 +67196,6 @@
   {
     "cve": "CVE-2024-26133",
     "poc": [
-      "https://github.com/EventStore/EventStore/commit/6d4edee18c7fe886abffe58fa1f97d72681b24bf",
       "https://developers.eventstore.com/server/v22.10/upgrade-guide.html#upgrade-guide-for-eventstoredb-22-10",
       "https://github.com/EventStore/EventStore/security/advisories/GHSA-6r53-v8hj-x684"
     ]
@@ -67414,8 +67347,6 @@
   {
     "cve": "CVE-2024-26151",
     "poc": [
-      "https://github.com/FelixSchwarz/mjml-python/commit/84c495da20a91640a1ca551ace17df7f3be644aa",
-      "https://github.com/FelixSchwarz/mjml-python/commit/8d410b7a500703080bb14ed7e3d2663fe16767e6",
       "https://github.com/FelixSchwarz/mjml-python/issues/52",
       "https://www.vicarius.io/vsociety/posts/cve-2024-26151-mjml-python-vulnerability-1",
       "https://github.com/FelixSchwarz/mjml-python/releases/tag/v0.11.0",
@@ -70783,7 +70714,6 @@
   {
     "cve": "CVE-2024-27081",
     "poc": [
-      "https://github.com/esphome/esphome/commit/d814ed1d4adc71fde47c4df41215bee449884513",
       "https://github.com/esphome/esphome/security/advisories/GHSA-48mj-p7x2-5jfm",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -70798,7 +70728,6 @@
   {
     "cve": "CVE-2024-27083",
     "poc": [
-      "https://github.com/dpgaspar/Flask-AppBuilder/commit/3d17741886e4b3c384d0570de69689e4117aa812",
       "https://github.com/dpgaspar/Flask-AppBuilder/security/advisories/GHSA-434h-p4gx-jm89",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -70825,7 +70754,6 @@
   {
     "cve": "CVE-2024-27087",
     "poc": [
-      "https://github.com/getkirby/kirby/commit/cda3dd9a15228d35e62ff86cfa87a67e7c687437",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/getkirby/kirby/security/advisories/GHSA-2ccx-2gf3-8xvv"
     ]
@@ -70857,7 +70785,6 @@
   {
     "cve": "CVE-2024-27090",
     "poc": [
-      "https://github.com/decidim/decidim/commit/1756fa639ef393ca8e8bb16221cab2e2e7875705",
       "https://github.com/decidim/decidim/pull/12528",
       "https://github.com/decidim/decidim/releases/tag/v0.27.6",
       "https://github.com/decidim/decidim/security/advisories/GHSA-469h-mqg8-535r"
@@ -70866,7 +70793,6 @@
   {
     "cve": "CVE-2024-27091",
     "poc": [
-      "https://github.com/GeoNode/geonode/commit/e53bdeff331f4b577918927d60477d4b50cca02f",
       "https://github.com/GeoNode/geonode/security/advisories/GHSA-mcmc-c59m-pqq8"
     ]
   },
@@ -70907,7 +70833,6 @@
   {
     "cve": "CVE-2024-27096",
     "poc": [
-      "https://github.com/glpi-project/glpi/commit/61a0c2302b4f633f5065358adc36058e1abc37f9",
       "https://github.com/glpi-project/glpi/releases/tag/10.0.13",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/glpi-project/glpi/blob/9.4/bugfixes/ajax/getDropdownValue.php"
@@ -70916,7 +70841,6 @@
   {
     "cve": "CVE-2024-27097",
     "poc": [
-      "https://github.com/ckan/ckan/commit/81b56c55e5e3651d7fcf9642cd5a489a9b62212c",
       "https://github.com/ckan/ckan/security/advisories/GHSA-pr8j-v4c8-h62x",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -70924,7 +70848,6 @@
   {
     "cve": "CVE-2024-27098",
     "poc": [
-      "https://github.com/glpi-project/glpi/commit/3b6bc1b4aa1f3693b20ada3425d2de5108522484",
       "https://github.com/glpi-project/glpi/releases/tag/10.0.13",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/glpi-project/glpi/blob/9.4/bugfixes/ajax/getDropdownValue.php"
@@ -70979,7 +70902,6 @@
   {
     "cve": "CVE-2024-27104",
     "poc": [
-      "https://github.com/glpi-project/glpi/commit/b409ca437864607b03c2014b9e3293b7f141af65",
       "https://github.com/glpi-project/glpi/releases/tag/10.0.13",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/glpi-project/glpi/blob/9.4/bugfixes/ajax/getDropdownValue.php"
@@ -72214,7 +72136,6 @@
   {
     "cve": "CVE-2024-27287",
     "poc": [
-      "https://github.com/esphome/esphome/commit/37d2b3c7977a4ccbec59726ca7549cb776661455",
       "https://github.com/esphome/esphome/security/advisories/GHSA-48mj-p7x2-5jfm"
     ]
   },
@@ -72298,8 +72219,6 @@
   {
     "cve": "CVE-2024-27294",
     "poc": [
-      "https://github.com/danielparks/puppet-golang/commit/1d0865b24071cb1c00d2fd8cb755d444e6e8f888",
-      "https://github.com/danielparks/puppet-golang/commit/870724a7fef50208515da7bbfa9dfd5d6950e7f5",
       "https://github.com/danielparks/puppet-golang/security/advisories/GHSA-8h8m-h98f-vv84",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -72313,7 +72232,6 @@
   {
     "cve": "CVE-2024-27296",
     "poc": [
-      "https://github.com/directus/directus/commit/a5a1c26ac48795ed3212a4c51b9523588aff4fa0",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
@@ -72378,7 +72296,6 @@
   {
     "cve": "CVE-2024-27303",
     "poc": [
-      "https://github.com/electron-userland/electron-builder/commit/8f4acff3c2d45c1cb07779bb3fe79644408ee387",
       "https://github.com/electron-userland/electron-builder/pull/8059",
       "https://github.com/electron-userland/electron-builder/security/advisories/GHSA-r4pf-3v7r-hh55"
     ]
@@ -75021,7 +74938,6 @@
   {
     "cve": "CVE-2024-27914",
     "poc": [
-      "https://github.com/glpi-project/glpi/commit/69e0dee8de0c0df139b42dbfa1a8997888c2af95",
       "https://github.com/glpi-project/glpi/releases/tag/10.0.13",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/glpi-project/glpi/blob/9.4/bugfixes/ajax/getDropdownValue.php",
@@ -75055,17 +74971,12 @@
   {
     "cve": "CVE-2024-27918",
     "poc": [
-      "https://github.com/coder/coder/commit/1171ce7add017481d28441575024209ac160ecb0",
-      "https://github.com/coder/coder/commit/2ba84911f8b02605e5958d5e4a2fe3979ec50b31",
-      "https://github.com/coder/coder/commit/2d37eb42e7db656e343fe1f36de5ab1a1a62f4fb",
-      "https://github.com/coder/coder/commit/4439a920e454a82565e445e4376c669e3b89591c",
       "https://github.com/coder/coder/security/advisories/GHSA-7cc2-r658-7xpf"
     ]
   },
   {
     "cve": "CVE-2024-27919",
     "poc": [
-      "https://github.com/envoyproxy/envoy/commit/57a02565532c18eb9df972a3e8974be3ae59f2d5",
       "https://github.com/Ampferl/poc_http2-continuation-flood",
       "https://github.com/envoyproxy/envoy/commits/master",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
@@ -75093,7 +75004,6 @@
   {
     "cve": "CVE-2024-27921",
     "poc": [
-      "https://github.com/getgrav/grav/commit/5928411b86bab05afca2b33db4e7386a44858e99",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
@@ -75107,7 +75017,6 @@
   {
     "cve": "CVE-2024-27923",
     "poc": [
-      "https://github.com/getgrav/grav/commit/e3b0aa0c502aad251c1b79d1ee973dcd93711f07",
       "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174",
       "https://github.com/Universe1122/Universe1122"
     ]
@@ -75115,14 +75024,12 @@
   {
     "cve": "CVE-2024-27926",
     "poc": [
-      "https://github.com/DIYgod/RSSHub/commit/4d3e5d79c1c17837e931b4cd253d2013b487aa87",
       "https://github.com/DIYgod/RSSHub/security/advisories/GHSA-pgjj-866w-fc5c"
     ]
   },
   {
     "cve": "CVE-2024-27927",
     "poc": [
-      "https://github.com/DIYgod/RSSHub/commit/a42947231104a9ec3436fc52cedb31740c9a7069",
       "https://github.com/DIYgod/RSSHub/blob/172f6cfd2b69ea6affdbdedf61e6dde1671f3796/lib/routes/m4/index.js#L10-L14",
       "https://github.com/DIYgod/RSSHub/blob/172f6cfd2b69ea6affdbdedf61e6dde1671f3796/lib/routes/zjol/paper.js#L7-L13",
       "https://github.com/DIYgod/RSSHub/blob/5928c5db2472e101c2f5c3bafed77a2f72edd40a/lib/routes/mastodon/acct.js#L4-L7",
@@ -75145,7 +75052,6 @@
   {
     "cve": "CVE-2024-27930",
     "poc": [
-      "https://github.com/glpi-project/glpi/commit/1942b70b2422fff51822f6eb3af500c94760871e",
       "https://github.com/glpi-project/glpi/releases/tag/10.0.13",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
@@ -75161,15 +75067,12 @@
   {
     "cve": "CVE-2024-27932",
     "poc": [
-      "https://github.com/denoland/deno/commit/de23e3b60b066481cc390f459497d5bef42a899b",
       "https://github.com/denoland/deno/blob/3f4639c330a31741b0efda2f93ebbb833f4f95bc/cli/auth_tokens.rs#L89"
     ]
   },
   {
     "cve": "CVE-2024-27933",
     "poc": [
-      "https://github.com/denoland/deno/commit/55fac9f5ead6d30996400e8597c969b675c5a22b",
-      "https://github.com/denoland/deno/commit/5a91a065b882215dde209baf626247e54c21a392",
       "https://github.com/leesh3288/leesh3288"
     ]
   },
@@ -75182,21 +75085,12 @@
   {
     "cve": "CVE-2024-27935",
     "poc": [
-      "https://github.com/denoland/deno/commit/3e9fb8aafd9834ebacd27734cea4310caaf794c6",
       "https://github.com/denoland/deno/issues/20188"
-    ]
-  },
-  {
-    "cve": "CVE-2024-27936",
-    "poc": [
-      "https://github.com/denoland/deno/commit/78d430103a8f6931154ddbbe19d36f3b8630286d",
-      "https://github.com/denoland/deno/commit/7e6b94231290020b55f1d08fb03ea8132781abc5"
     ]
   },
   {
     "cve": "CVE-2024-27937",
     "poc": [
-      "https://github.com/glpi-project/glpi/commit/d02c537d23cbb729fe18b87f71b3c6e84e9892da",
       "https://github.com/glpi-project/glpi/releases/tag/10.0.13",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
@@ -76451,7 +76345,6 @@
   {
     "cve": "CVE-2024-28110",
     "poc": [
-      "https://github.com/cloudevents/sdk-go/commit/de2f28370b0d2a0f64f92c0c6139fa4b8a7c3851",
       "https://github.com/cloudevents/sdk-go/blob/67e389964131d55d65cd14b4eb32d57a47312695/v2/protocol/http/protocol.go#L104-L110",
       "https://github.com/cloudevents/sdk-go/security/advisories/GHSA-5pf6-2qwx-pxm2",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
@@ -76498,7 +76391,6 @@
   {
     "cve": "CVE-2024-28116",
     "poc": [
-      "https://github.com/getgrav/grav/commit/4149c81339274130742831422de2685f298f3a6e",
       "https://github.com/akabe1/Graver",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/bebarossi/grav-cve-2024-28116",
@@ -76516,7 +76408,6 @@
   {
     "cve": "CVE-2024-28117",
     "poc": [
-      "https://github.com/getgrav/grav/commit/de1ccfa12dbcbf526104d68c1a6bc202a98698fe",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
@@ -76524,7 +76415,6 @@
   {
     "cve": "CVE-2024-28118",
     "poc": [
-      "https://github.com/getgrav/grav/commit/de1ccfa12dbcbf526104d68c1a6bc202a98698fe",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
@@ -76532,7 +76422,6 @@
   {
     "cve": "CVE-2024-28119",
     "poc": [
-      "https://github.com/getgrav/grav/commit/de1ccfa12dbcbf526104d68c1a6bc202a98698fe",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174",
       "https://github.com/twigphp/Twig/blob/2.x/CHANGELOG"
@@ -76967,13 +76856,6 @@
   {
     "cve": "CVE-2024-28183",
     "poc": [
-      "https://github.com/espressif/esp-idf/commit/3305cb4d235182067936f8e940e6db174e25b4b2",
-      "https://github.com/espressif/esp-idf/commit/4c95aa445d4e84f01f86b6f3a552aa299276abf3",
-      "https://github.com/espressif/esp-idf/commit/534e3ad1fa68526a5f989fb2163856d6b7cd2c87",
-      "https://github.com/espressif/esp-idf/commit/7003f1ef0dffc73c34eb153d1b0710babb078149",
-      "https://github.com/espressif/esp-idf/commit/b2cdc0678965790f49afeb6e6b0737cd24433a05",
-      "https://github.com/espressif/esp-idf/commit/c33b9e1426121ce8cccf1a94241740be9cff68de",
-      "https://github.com/espressif/esp-idf/commit/f327ddf6adab0c28d395975785727b2feef57803",
       "https://github.com/elttam/publications",
       "https://github.com/espressif/esp-idf/releases",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
@@ -77004,7 +76886,6 @@
   {
     "cve": "CVE-2024-28186",
     "poc": [
-      "https://github.com/freescout-helpdesk/freescout/commit/33639a89554998dcac645613130a27ac7872605e",
       "https://github.com/freescout-helpdesk/freescout/security/advisories/GHSA-7wcq-2qmv-mvcm"
     ]
   },
@@ -77045,16 +76926,12 @@
   {
     "cve": "CVE-2024-28190",
     "poc": [
-      "https://github.com/contao/contao/commit/878d28dbe0f408740555d6fc8b634bd3f8febfce",
-      "https://github.com/contao/contao/commit/b794e14fff070101bf6a885da9b1a83395093b4d",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
   {
     "cve": "CVE-2024-28191",
     "poc": [
-      "https://github.com/contao/contao/commit/388859dcf110ca70e0fae68a2a5579ab6a702919",
-      "https://github.com/contao/contao/commit/474a2fc25f1d84d786aba8c6d234af99e64d016b",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
@@ -77242,7 +77119,6 @@
   {
     "cve": "CVE-2024-28231",
     "poc": [
-      "https://github.com/eProsima/Fast-DDS/commit/355706386f4af9ce74125eeec3c449b06113112b",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/eProsima/Fast-DDS/blob/v2.9.1/include/fastdds/rtps/common/SequenceNumber.h#L238-L252",
       "https://github.com/grimmmbo/ros2_CVE-2024-28231"
@@ -77266,23 +77142,18 @@
   {
     "cve": "CVE-2024-28234",
     "poc": [
-      "https://github.com/contao/contao/commit/55b995d8d35da0d36bc6a22c53fe6423ab0c4ae2",
-      "https://github.com/contao/contao/commit/6d42e667177c972ae7c219645593c262d7764ce2",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
   {
     "cve": "CVE-2024-28235",
     "poc": [
-      "https://github.com/contao/contao/commit/73a2770e2d3535ec9f1b03d54be00e56ebb8ff16",
-      "https://github.com/contao/contao/commit/79b7620d01ce8f46ce2b331455e0d95e5208de3d",
       "https://github.com/contao/contao/blob/14e9ef4bc8b82936ba2d0e04164581145a075e2a/core-bundle/src/Resources/contao/classes/Crawl.php#L129"
     ]
   },
   {
     "cve": "CVE-2024-28236",
     "poc": [
-      "https://github.com/go-vela/worker/commit/e1572743b008e4fbce31ebb1dcd23bf6a1a30297",
       "https://github.com/go-vela/worker/security/advisories/GHSA-2w78-ffv6-p46w"
     ]
   },
@@ -77296,12 +77167,6 @@
     ]
   },
   {
-    "cve": "CVE-2024-28239",
-    "poc": [
-      "https://github.com/directus/directus/commit/5477d7d61babd7ffc2f835d399bf79611b15b203"
-    ]
-  },
-  {
     "cve": "CVE-2024-2824",
     "poc": [
       "https://github.com/Matthias-Wandel/jhead/issues/84",
@@ -77312,7 +77177,6 @@
   {
     "cve": "CVE-2024-28240",
     "poc": [
-      "https://github.com/glpi-project/glpi-agent/commit/41bbb1169e899bd15350a9e2fdbf9269a3b7a14f",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/glpi-project/glpi-agent/security/advisories/GHSA-39vc-hxgm-j465"
     ]
@@ -77320,7 +77184,6 @@
   {
     "cve": "CVE-2024-28241",
     "poc": [
-      "https://github.com/glpi-project/glpi-agent/commit/9a97114f595562c91b0833b4a800dd51e9df65e9",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/glpi-project/glpi-agent/security/advisories/GHSA-39vc-hxgm-j465"
     ]
@@ -79554,7 +79417,6 @@
   {
     "cve": "CVE-2024-28849",
     "poc": [
-      "https://github.com/follow-redirects/follow-redirects/commit/c4f847f85176991f95ab9c88af63b1294de8649b",
       "https://github.com/psf/requests/issues/1885",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
@@ -79630,7 +79492,6 @@
   {
     "cve": "CVE-2024-28859",
     "poc": [
-      "https://github.com/FriendsOfSymfony1/symfony1/commit/edb850f94fb4de18ca53d0d1824910d6e8130166",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/FriendsOfSymfony1/symfony1/security/advisories/GHSA-wjv8-pxr6-5f4r"
     ]
@@ -79655,7 +79516,6 @@
   {
     "cve": "CVE-2024-28861",
     "poc": [
-      "https://github.com/FriendsOfSymfony1/symfony1/commit/0bd9d59c69221f49bfc8be8b871b79e12d7d171a",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/FriendsOfSymfony1/symfony1/security/advisories/GHSA-wjv8-pxr6-5f4r"
     ]
@@ -79697,7 +79557,6 @@
   {
     "cve": "CVE-2024-28865",
     "poc": [
-      "https://github.com/django-wiki/django-wiki/commit/8e280fd6c0bd27ce847c67b2d216c6cbf920f88c",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/django-wiki/django-wiki/security/advisories/GHSA-wj85-w4f4-xh8h",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
@@ -79706,7 +79565,6 @@
   {
     "cve": "CVE-2024-28866",
     "poc": [
-      "https://github.com/gocd/gocd/commit/388d8893ec4cac51d2b76e923cc9b55c7703e402",
       "https://github.com/gocd/gocd/releases/tag/24.1.0",
       "https://github.com/gocd/gocd"
     ]
@@ -80425,7 +80283,6 @@
   {
     "cve": "CVE-2024-29022",
     "poc": [
-      "https://github.com/dasgarner/xibo-cms/commit/a81044e6ccdd92cc967e34c125bd8162432e51bc.diff",
       "https://github.com/xibosignage/xibo-cms/commit/ebeccd000b51f00b9a25f56a2f252d6812ebf850.diff",
       "https://github.com/Saadet-T/Saadet-T",
       "https://github.com/xibosignage/xibo-cms/security/advisories/GHSA-jj27-x85q-crqv"
@@ -80434,7 +80291,6 @@
   {
     "cve": "CVE-2024-29023",
     "poc": [
-      "https://github.com/dasgarner/xibo-cms/commit/a81044e6ccdd92cc967e34c125bd8162432e51bc.diff",
       "https://github.com/xibosignage/xibo-cms/commit/3b93636aa7aea07d1f7dfa36b63b773ac16d7cde",
       "https://github.com/xibosignage/xibo-cms/commit/49f018fd9fe64fcd417d7c2ef96078bd7b2b88b7",
       "https://github.com/xibosignage/xibo-cms/commit/ebeccd000b51f00b9a25f56a2f252d6812ebf850.diff",
@@ -80551,7 +80407,6 @@
   {
     "cve": "CVE-2024-29034",
     "poc": [
-      "https://github.com/carrierwaveuploader/carrierwave/commit/25b1c800d45ef8e78dc445ebe3bd8a6e3f0a3477",
       "https://github.com/a-zara-n/a-zara-n",
       "https://github.com/carrierwaveuploader/carrierwave",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
@@ -80612,8 +80467,6 @@
   {
     "cve": "CVE-2024-29041",
     "poc": [
-      "https://github.com/expressjs/express/commit/0867302ddbde0e9463d0564fea5861feb708c2dd",
-      "https://github.com/expressjs/express/commit/0b746953c4bd8e377123527db11f9cd866e39f94",
       "https://github.com/koajs/koa/issues/1800",
       "https://github.com/expressjs/express/pull/5539",
       "https://github.com/andrewbearsley/lacework-sca-scan-example",
@@ -80635,8 +80488,6 @@
   {
     "cve": "CVE-2024-29042",
     "poc": [
-      "https://github.com/franciscop/translate/commit/7a2bf8b9f05f7c45c09683973ef4d8e995804aa4",
-      "https://github.com/franciscop/translate/commit/cc1ba03078102f83e0503a96f1a081489bb865d3",
       "https://github.com/andraxsnakesecurity/CVE-LIST",
       "https://github.com/Cr3upsy/PoC_CVE-2024-29042",
       "https://github.com/franciscop/translate/security/advisories/GHSA-882j-4vj5-7vmj"
@@ -84244,7 +84095,6 @@
     "cve": "CVE-2024-29889",
     "desc": "GLPI is a Free Asset and IT Management Software package. Prior to 10.0.15, an authenticated user can exploit a SQL injection vulnerability in the saved searches feature to alter another user account data take control of it.",
     "poc": [
-      "https://github.com/glpi-project/glpi/commit/0a6b28be4c0f848106c60b554c703ec2e178d6c7",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2024/CVE-2024-29889.yaml",
       "https://github.com/cyb3r-w0lf/nuclei-template-collection",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
@@ -84370,7 +84220,6 @@
   {
     "cve": "CVE-2024-29900",
     "poc": [
-      "https://github.com/electron/packager/commit/d421d4bd3ced889a4143c5c3ab6d95e3be249eee",
       "https://github.com/electron/packager/security/advisories/GHSA-34h3-8mw4-qw57",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -84407,7 +84256,6 @@
   {
     "cve": "CVE-2024-29904",
     "poc": [
-      "https://github.com/codeigniter4/CodeIgniter4/commit/fa851acbae7ae4c5a97f8f38ae87aa0822a334c0",
       "https://github.com/codeigniter4/CodeIgniter4/blob/develop/CHANGELOG.md",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -84415,7 +84263,6 @@
   {
     "cve": "CVE-2024-29905",
     "poc": [
-      "https://github.com/DIRACGrid/DIRAC/commit/1faa709341969a6321e29c843ca94039d33b2c3d",
       "https://github.com/DIRACGrid/DIRAC/security/advisories/GHSA-59qj-jcjv-662j",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -86380,7 +86227,6 @@
   {
     "cve": "CVE-2024-30246",
     "poc": [
-      "https://github.com/Enalean/tuleap/commit/a0ba0ae82a29eb8bfacef286778e5e49954f5316",
       "https://github.com/Enalean/tuleap/security/advisories/GHSA-p3j6-6h9h-34r5",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -86478,7 +86324,6 @@
   {
     "cve": "CVE-2024-30258",
     "poc": [
-      "https://github.com/eProsima/Fast-DDS/commit/65236f93e9c4ea3ff9a49fba4dfd9e43eb94037b",
       "https://drive.google.com/file/d/19W5UC52hPnAqVq_boZWO45d1TJ4WoCSh/view?usp=sharing",
       "https://github.com/eProsima/Fast-DDS/blob/v2.9.1/include/fastdds/rtps/common/SequenceNumber.h#L238-L252"
     ]
@@ -86530,7 +86375,6 @@
   {
     "cve": "CVE-2024-30262",
     "poc": [
-      "https://github.com/contao/contao/commit/3032baa456f607169ffae82a8920354adb338fe9",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
@@ -86562,7 +86406,6 @@
   {
     "cve": "CVE-2024-30268",
     "poc": [
-      "https://github.com/Cacti/cacti/commit/a38b9046e9772612fda847b46308f9391a49891e",
       "https://github.com/Cacti/cacti/blob/08497b8bcc6a6037f7b1aae303ad8f7dfaf7364e/settings.php#L66",
       "https://github.com/Cacti/cacti/blob/develop/docs/CHANGELOG"
     ]
@@ -91004,7 +90847,6 @@
   {
     "cve": "CVE-2024-31208",
     "poc": [
-      "https://github.com/element-hq/synapse/commit/55b0aa847a61774b6a3acdc4b177a20dc019f01a",
       "https://github.com/element-hq/synapse/releases/tag/v1.105.1",
       "https://github.com/element-hq/synapse/security/advisories/GHSA-3h7q-rfh9-xm4v",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
@@ -91013,9 +90855,6 @@
   {
     "cve": "CVE-2024-31209",
     "poc": [
-      "https://github.com/erlef/oidcc/commit/2f304d877c7e0613d6fd952d7feacbf40dbc355c",
-      "https://github.com/erlef/oidcc/commit/48171fb62688fb4eec1ead0884aa501e0aa68649",
-      "https://github.com/erlef/oidcc/commit/ac458ed88dc292aad6fa7343f6a53e73c560fb1a",
       "https://github.com/erlef/oidcc/blob/018dbb53dd752cb1e331637d8e0e6a489ba1fae9/src/oidcc_provider_configuration_worker.erl#L385-L388",
       "https://github.com/erlef/oidcc/security/advisories/GHSA-mj35-2rgf-cv8p",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
@@ -91149,7 +90988,6 @@
     "cve": "CVE-2024-31223",
     "desc": "Fides versions 2.19.0 to before 2.39.2rc0 contain an information disclosure caused by unauthenticated HTTP GET request to the Privacy Center, letting attackers access the SERVER_SIDE_FIDES_API_URL, which may reveal server configuration details, exploit requires no authentication.",
     "poc": [
-      "https://github.com/ethyca/fides/commit/0555080541f18a5aacff452c590ac9a1b56d7097",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2024/CVE-2024-31223.yaml",
       "https://github.com/ethyca/fides/security/advisories/GHSA-r25m-cr6v-p9hq"
     ],
@@ -92443,7 +92281,6 @@
   {
     "cve": "CVE-2024-31443",
     "poc": [
-      "https://github.com/Cacti/cacti/commit/f946fa537d19678f938ddbd784a10e3290d275cf",
       "https://github.com/Cacti/cacti/blob/develop/docs/CHANGELOG"
     ]
   },
@@ -92456,7 +92293,6 @@
   {
     "cve": "CVE-2024-31445",
     "poc": [
-      "https://github.com/Cacti/cacti/commit/fd93c6e47651958b77c3bbe6a01fff695f81e886",
       "https://github.com/Cacti/cacti/blob/501712998589763d411a68d35e3cda98fd9cfd18/lib/api_automation.php#L717",
       "https://github.com/Cacti/cacti/blob/develop/docs/CHANGELOG"
     ]
@@ -92561,7 +92397,6 @@
   {
     "cve": "CVE-2024-31456",
     "poc": [
-      "https://github.com/glpi-project/glpi/commit/730c3db29a1edc32f9b9d1e2a940e90a0211ab26",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/glpi-project/glpi/blob/9.4/bugfixes/ajax/getDropdownValue.php",
       "https://github.com/PhDLeToanThang/itil-helpdesk"
@@ -92570,7 +92405,6 @@
   {
     "cve": "CVE-2024-31457",
     "poc": [
-      "https://github.com/flipped-aurora/gin-vue-admin/commit/b1b7427c6ea6c7a027fa188c6be557f3795e732b",
       "https://github.com/flipped-aurora/gin-vue-admin/blob/v2.5.3beta/web/src/components/upload/image.vue#L43-L49"
     ]
   },
@@ -94696,8 +94530,6 @@
   {
     "cve": "CVE-2024-31995",
     "poc": [
-      "https://github.com/digitalbazaar/zcap/commit/261eea040109b6e25159c88d8ed49d3c37f8fcfe",
-      "https://github.com/digitalbazaar/zcap/commit/55f8549c80124b85dfb0f3dcf83f2c63f42532e5",
       "https://github.com/digitalbazaar/zcap/pull/82",
       "https://github.com/digitalbazaar/zcap/security/advisories/GHSA-hp8h-7x69-4wmv"
     ]
@@ -94730,7 +94562,6 @@
   {
     "cve": "CVE-2024-31999",
     "poc": [
-      "https://github.com/fastify/fastify-secure-session/commit/56d66642ecc633cff0606927601e81cdac361370",
       "https://github.com/fastify/fastify-secure-session/security/advisories/GHSA-9wwp-q7wq-jx35"
     ]
   },
@@ -95233,10 +95064,6 @@
   {
     "cve": "CVE-2024-32034",
     "poc": [
-      "https://github.com/decidim/decidim/commit/23fc8d702a4976727f78617f5e42353d67931645",
-      "https://github.com/decidim/decidim/commit/9d79f09a2d38c87feb28725670d6cc1f55c22072",
-      "https://github.com/decidim/decidim/commit/e494235d559be13dd1f8694345e6f6bba762d1c0",
-      "https://github.com/decidim/decidim/commit/ff755e23814aeb56e9089fc08006a5d3faee47b6",
       "https://github.com/decidim/decidim/security/advisories/GHSA-469h-mqg8-535r"
     ]
   },
@@ -97012,10 +96839,6 @@
   {
     "cve": "CVE-2024-32462",
     "poc": [
-      "https://github.com/flatpak/flatpak/commit/72016e3fce8fcbeab707daf4f1a02b931fcc004d",
-      "https://github.com/flatpak/flatpak/commit/81abe2a37d363f5099c3d0bdcd0caad6efc5bf97",
-      "https://github.com/flatpak/flatpak/commit/b7c1a558e58aaeb1d007d29529bbb270dc4ff11e",
-      "https://github.com/flatpak/flatpak/commit/bbab7ed1e672356d1a78b422462b210e8e875931",
       "https://github.com/flatpak/flatpak/security/advisories/GHSA-4ppf-fxf6-vxg2",
       "https://github.com/SpiralBL0CK/CVE-2024-32462"
     ],
@@ -97102,8 +96925,6 @@
   {
     "cve": "CVE-2024-32472",
     "poc": [
-      "https://github.com/excalidraw/excalidraw/commit/6be752e1b6d776ccfbd3bb9eea17463cb264121d",
-      "https://github.com/excalidraw/excalidraw/commit/988f81911ca58e3ca2583e0dd44a954dd00e09d0",
       "https://github.com/excalidraw/excalidraw/security/advisories/GHSA-m64q-4jqh-f72f"
     ]
   },
@@ -97117,7 +96938,6 @@
   {
     "cve": "CVE-2024-32474",
     "poc": [
-      "https://github.com/getsentry/sentry/commit/d5b34568d9f1c41362ccb62141532a0a2169512f",
       "https://github.com/getsentry/sentry/pull/66393",
       "https://github.com/getsentry/sentry/pull/69148",
       "https://github.com/getsentry/sentry/security/advisories/GHSA-jv85-mqxj-3f9j"
@@ -97126,7 +96946,6 @@
   {
     "cve": "CVE-2024-32475",
     "poc": [
-      "https://github.com/envoyproxy/envoy/commit/b47fc6648d7c2dfe0093a601d44cb704b7bad382",
       "https://github.com/envoyproxy/envoy/commits/master"
     ]
   },
@@ -97139,7 +96958,6 @@
   {
     "cve": "CVE-2024-32478",
     "poc": [
-      "https://github.com/git-ecosystem/git-credential-manager/commit/d9ac33c5b1478383672b4425f5ecf875a62efba9",
       "https://github.com/git-ecosystem/git-credential-manager/security/advisories/GHSA-3c3g-h9rx-f7vq"
     ]
   },
@@ -98014,7 +97832,6 @@
   {
     "cve": "CVE-2024-32644",
     "poc": [
-      "https://github.com/evmos/evmos/commit/08982b5ee726b97bc50eaf58d1914829648b6a5f",
       "https://github.com/evmos/evmos/blob/b196a522ba4951890b40992e9f97aa610f8b5f9c/x/evm/statedb/statedb.go#L460-L465",
       "https://github.com/evmos/evmos/security/advisories/GHSA-3fp5-2xwh-fxm6"
     ]
@@ -98155,14 +97972,12 @@
   {
     "cve": "CVE-2024-32658",
     "poc": [
-      "https://github.com/FreeRDP/FreeRDP/commit/1a755d898ddc028cc818d0dd9d49d5acff4c44bf",
       "https://github.com/FreeRDP/FreeRDP/blob/master/client/SDL/SDL2/sdl_pointer.cpp#L63-L64"
     ]
   },
   {
     "cve": "CVE-2024-32659",
     "poc": [
-      "https://github.com/FreeRDP/FreeRDP/commit/6430945ce003a5e24d454d8566f54aae1b6b617b",
       "https://github.com/FreeRDP/FreeRDP/blob/master/client/SDL/SDL2/sdl_pointer.cpp#L63-L64"
     ]
   },
@@ -98178,21 +97993,18 @@
   {
     "cve": "CVE-2024-32660",
     "poc": [
-      "https://github.com/FreeRDP/FreeRDP/commit/5e5d27cf310e4c10b854be7667bfb7a5d774eb47",
       "https://github.com/FreeRDP/FreeRDP/blob/master/client/SDL/SDL2/sdl_pointer.cpp#L63-L64"
     ]
   },
   {
     "cve": "CVE-2024-32661",
     "poc": [
-      "https://github.com/FreeRDP/FreeRDP/commit/71e463e31b4d69f4022d36bfc814592f56600793",
       "https://github.com/FreeRDP/FreeRDP/blob/master/client/SDL/SDL2/sdl_pointer.cpp#L63-L64"
     ]
   },
   {
     "cve": "CVE-2024-32662",
     "poc": [
-      "https://github.com/FreeRDP/FreeRDP/commit/626d10a94a88565d957ddc30768ed08b320049a7",
       "https://github.com/FreeRDP/FreeRDP/blob/master/client/SDL/SDL2/sdl_pointer.cpp#L63-L64"
     ]
   },
@@ -99554,7 +99366,6 @@
   {
     "cve": "CVE-2024-32866",
     "poc": [
-      "https://github.com/edmundhung/conform/commit/4819d51b5a53fd5486fc85c17cdc148eb160e3de",
       "https://github.com/edmundhung/conform/blob/59156d7115a7207fa3b6f8a70a4342a9b24c2501/packages/conform-dom/formdata.ts#L117",
       "https://github.com/edmundhung/conform/security/advisories/GHSA-624g-8qjg-8qxf"
     ]
@@ -99622,7 +99433,6 @@
   {
     "cve": "CVE-2024-32873",
     "poc": [
-      "https://github.com/evmos/evmos/commit/b2a09ca66613d8b04decd3f2dcba8e1e77709dcb",
       "https://github.com/evmos/evmos/security/advisories/GHSA-3fp5-2xwh-fxm6"
     ]
   },
@@ -99695,8 +99505,6 @@
   {
     "cve": "CVE-2024-32881",
     "poc": [
-      "https://github.com/danswer-ai/danswer/commit/89ff07a96b41be9e05256bd252105be233f4d28a",
-      "https://github.com/danswer-ai/danswer/commit/bd7e21a6388775e850d6f716675a893c72881e56",
       "https://github.com/danswer-ai/danswer/security/advisories/GHSA-xr9w-3ggr-hr6j"
     ]
   },
@@ -100138,7 +99946,6 @@
   {
     "cve": "CVE-2024-32980",
     "poc": [
-      "https://github.com/fermyon/spin/commit/b3db535c9edb72278d4db3a201f0ed214e561354",
       "https://github.com/fermyon/spin/security/advisories/GHSA-f3h7-gpjj-wcvh",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -100176,7 +99983,6 @@
   {
     "cve": "CVE-2024-32986",
     "poc": [
-      "https://github.com/filips123/PWAsForFirefox/commit/9932d4b289631d447f88ace09a2fabafe4cd5bd5",
       "https://github.com/filips123/PWAsForFirefox/releases/tag/v2.12.0",
       "https://github.com/filips123/PWAsForFirefox/security/advisories/GHSA-jmhv-m7v5-g5jq"
     ]
@@ -104260,7 +104066,6 @@
   {
     "cve": "CVE-2024-34060",
     "poc": [
-      "https://github.com/dfir-iris/iris-evtx-module/commit/4e45fc94a31e1ee4641d608a387dfd9f9e68dbca",
       "https://github.com/dfir-iris/iris-evtx-module/security/advisories/GHSA-9rw6-5q9j-82fm"
     ]
   },
@@ -104388,7 +104193,6 @@
   {
     "cve": "CVE-2024-34070",
     "poc": [
-      "https://github.com/froxlor/Froxlor/commit/a862307bce5cdfb1c208b835f3e8faddd23046e6",
       "https://github.com/Akira07210/Exploit-CVE-2024-34070",
       "https://github.com/Froxlor/Froxlor/compare/0.10.13...0.10.14",
       "https://github.com/Okymi-X/CVE-2024-34070"
@@ -104491,7 +104295,6 @@
   {
     "cve": "CVE-2024-34082",
     "poc": [
-      "https://github.com/getgrav/grav/commit/b6bba9eb99bf8cb55b8fa8d23f18873ca594e348",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/getgrav/grav/blob/develop/system/src/Grav/Common/Twig/Extension/GravExtension.php#L174"
     ]
@@ -105473,7 +105276,6 @@
   {
     "cve": "CVE-2024-34345",
     "poc": [
-      "https://github.com/CycloneDX/cyclonedx-javascript-library/commit/5e5e1e0b9422f47d2de81c7c4064b803a01e7203",
       "https://github.com/CycloneDX/cyclonedx-javascript-library/pull/1063",
       "https://github.com/CycloneDX/cyclonedx-javascript-library/security/advisories/GHSA-38gf-rh2w-gmj7"
     ]
@@ -105556,7 +105358,6 @@
   {
     "cve": "CVE-2024-34354",
     "poc": [
-      "https://github.com/CriticalMoments/CMSaasStarter/commit/7904d416d2c72ec75f42fbf51e9e64fa74062ee6",
       "https://github.com/CriticalMoments/CMSaasStarter/pull/65",
       "https://github.com/CriticalMoments/CMSaasStarter/security/advisories/GHSA-qgcj-9rxf-rw7q"
     ]
@@ -107649,14 +107450,12 @@
   {
     "cve": "CVE-2024-34697",
     "poc": [
-      "https://github.com/freescout-helpdesk/freescout/commit/99a4b4b4e153c82e273e549b9efbf6db4a2d8328",
       "https://github.com/freescout-helpdesk/freescout/security/advisories/GHSA-7wcq-2qmv-mvcm"
     ]
   },
   {
     "cve": "CVE-2024-34698",
     "poc": [
-      "https://github.com/freescout-helpdesk/freescout/commit/2614514bc6d6c4ad563202a1c9cae5a97b195cc5",
       "https://github.com/freescout-helpdesk/freescout/security/advisories/GHSA-7wcq-2qmv-mvcm"
     ]
   },
@@ -107729,18 +107528,6 @@
     ]
   },
   {
-    "cve": "CVE-2024-34708",
-    "poc": [
-      "https://github.com/directus/directus/commit/e70a90c267bea695afce6545174c2b77517d617b"
-    ]
-  },
-  {
-    "cve": "CVE-2024-34709",
-    "poc": [
-      "https://github.com/directus/directus/commit/a6172f8a6a0f31a6bf4305a090de172ebfb63bcf"
-    ]
-  },
-  {
     "cve": "CVE-2024-3471",
     "poc": [
       "https://wpscan.com/vulnerability/a3c282fb-81b8-48bf-8c18-8366ea8ad9af/"
@@ -107772,7 +107559,6 @@
   {
     "cve": "CVE-2024-34713",
     "poc": [
-      "https://github.com/cea-hpc/sshproxy/commit/f7eabd05d5f0f951e160293692327cad9a7d9580",
       "https://github.com/cea-hpc/sshproxy/security/advisories/GHSA-jmqp-37m5-49wh"
     ]
   },
@@ -107787,7 +107573,6 @@
   {
     "cve": "CVE-2024-34715",
     "poc": [
-      "https://github.com/ethyca/fides/commit/6ab37b1ffe2b1a3bd35b706a82f78e061086141c",
       "https://github.com/ethyca/fides/security/advisories/GHSA-r25m-cr6v-p9hq",
       "https://github.com/sqlalchemy/sqlalchemy/discussions/6615"
     ]
@@ -109699,7 +109484,6 @@
   {
     "cve": "CVE-2024-35220",
     "poc": [
-      "https://github.com/fastify/session/commit/0495ce5b534c4550f25228821db8098293439f2f",
       "https://github.com/fastify/session/issues/251",
       "https://github.com/fastify/session/security/advisories/GHSA-pj27-2xvp-4qxg"
     ]
@@ -109721,7 +109505,6 @@
   {
     "cve": "CVE-2024-35223",
     "poc": [
-      "https://github.com/dapr/dapr/commit/e0591e43d0cdfd30a2f2960dce5d9892dc98bc2c",
       "https://github.com/dapr/dapr/issues/7344",
       "https://github.com/dapr/dapr/pull/7404",
       "https://github.com/dapr/dapr/releases/tag/v1.13.3",
@@ -109775,8 +109558,6 @@
   {
     "cve": "CVE-2024-35230",
     "poc": [
-      "https://github.com/geoserver/geoserver/commit/74fdab745a5deff20ac99abca24d8695fe1a52f8",
-      "https://github.com/geoserver/geoserver/commit/8cd1590a604a10875de67b04995f1952f631f920",
       "https://github.com/geoserver/geoserver/compare/2.19.2...2.19.3"
     ]
   },
@@ -109866,8 +109647,6 @@
   {
     "cve": "CVE-2024-35241",
     "poc": [
-      "https://github.com/composer/composer/commit/b93fc6ca437da35ae73d667d0618749c763b67d4",
-      "https://github.com/composer/composer/commit/ee28354ca8d33c15949ad7de2ce6656ba3f68704",
       "https://www.vicarius.io/vsociety/posts/cve-2024-35241-mitigate-vulnerable-composer",
       "https://www.vicarius.io/vsociety/posts/cve-2024-35241-detect-composer-vulnerability",
       "https://github.com/composer/composer"
@@ -109876,8 +109655,6 @@
   {
     "cve": "CVE-2024-35242",
     "poc": [
-      "https://github.com/composer/composer/commit/6bd43dff859c597c09bd03a7e7d6443822d0a396",
-      "https://github.com/composer/composer/commit/fc57b93603d7d90b71ca8ec77b1c8a9171fdb467",
       "https://github.com/composer/composer",
       "https://github.com/KKkai0315/CVE-2024-35242",
       "https://github.com/nomi-sec/PoC-in-GitHub"
@@ -114002,7 +113779,6 @@
   {
     "cve": "CVE-2024-36105",
     "poc": [
-      "https://github.com/dbt-labs/dbt-core/commit/0c08d7a19ad1740be3cb0b2e6d9d64f6537176f7",
       "https://github.com/dbt-labs/dbt-core/issues/10209",
       "https://github.com/dbt-labs/dbt-core/pull/10208",
       "https://github.com/dbt-labs/dbt-core/releases/tag/v1.6.15",
@@ -114094,8 +113870,6 @@
   {
     "cve": "CVE-2024-36115",
     "poc": [
-      "https://github.com/dzikoysk/reposilite/commit/279a472015ec675c1da449d902dc82e4dd578484",
-      "https://github.com/dzikoysk/reposilite/commit/d11609f427aba255e0f6f54b1105d5d20ab043cf",
       "https://github.com/dzikoysk/reposilite/releases/tag/3.5.12",
       "https://github.com/dzikoysk/reposilite/security/advisories/GHSA-9w8w-34vr-65j2"
     ]
@@ -114103,7 +113877,6 @@
   {
     "cve": "CVE-2024-36116",
     "poc": [
-      "https://github.com/dzikoysk/reposilite/commit/848173738e4375482c70365db5cebae29f125eaa",
       "https://github.com/dzikoysk/reposilite/releases/tag/3.5.12",
       "https://github.com/dzikoysk/reposilite/security/advisories/GHSA-9w8w-34vr-65j2"
     ]
@@ -114112,7 +113885,6 @@
     "cve": "CVE-2024-36117",
     "desc": "Reposilite is an open source, lightweight and easy-to-use repository manager for Maven based artifacts in JVM ecosystem. Reposilite v3.5.10 is affected by an Arbitrary File Read vulnerability via path traversal while serving expanded javadoc files. Reposilite has addressed this issue in version 3.5.12. There are no known workarounds for this vulnerability. This issue was discovered and reported by the GitHub Security lab and is also tracked as GHSL-2024-074.",
     "poc": [
-      "https://github.com/dzikoysk/reposilite/commit/e172ae4b539c822d0d6e04cf090713c7202a79d6",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2024/CVE-2024-36117.yaml",
       "https://github.com/dzikoysk/reposilite/releases/tag/3.5.12",
       "https://github.com/dzikoysk/reposilite/security/advisories/GHSA-9w8w-34vr-65j2",
@@ -114173,14 +113945,7 @@
   {
     "cve": "CVE-2024-36127",
     "poc": [
-      "https://github.com/chainguard-dev/apko/commit/2c0533e4d52e83031a04f6a83ec63fc2a11eff01",
       "https://github.com/chainguard-dev/apko/security/advisories/GHSA-v6mg-7f7p-qmqp"
-    ]
-  },
-  {
-    "cve": "CVE-2024-36128",
-    "poc": [
-      "https://github.com/directus/directus/commit/7d2a1392f43613094de700062aba168a9400dd3b"
     ]
   },
   {
@@ -117955,7 +117720,6 @@
   {
     "cve": "CVE-2024-37150",
     "poc": [
-      "https://github.com/denoland/deno/commit/566adb7c0a0c0845e90a6e867a2c0ef5d2ada575",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/npm/cli/security/advisories/GHSA-m6cx-g6qm-p2cx"
     ]
@@ -117985,7 +117749,6 @@
   {
     "cve": "CVE-2024-37153",
     "poc": [
-      "https://github.com/evmos/evmos/commit/478b7a62e7af57a70cf3a01126c7f5a89bee69d7",
       "https://github.com/evmos/evmos/security/advisories/GHSA-3fp5-2xwh-fxm6"
     ]
   },
@@ -118013,22 +117776,18 @@
   {
     "cve": "CVE-2024-37158",
     "poc": [
-      "https://github.com/evmos/evmos/commit/b2a09ca66613d8b04decd3f2dcba8e1e77709dcb",
       "https://github.com/evmos/evmos/security/advisories/GHSA-3fp5-2xwh-fxm6"
     ]
   },
   {
     "cve": "CVE-2024-37159",
     "poc": [
-      "https://github.com/evmos/evmos/commit/b2a09ca66613d8b04decd3f2dcba8e1e77709dcb",
       "https://github.com/evmos/evmos/security/advisories/GHSA-3fp5-2xwh-fxm6"
     ]
   },
   {
     "cve": "CVE-2024-37160",
     "poc": [
-      "https://github.com/getformwork/formwork/commit/9d471204f7ebb51c3c27131581c2b834315b5e0b",
-      "https://github.com/getformwork/formwork/commit/f5312015a5a5e89b95ef2bd07e496f8474d579c5",
       "https://github.com/getformwork/formwork/security/advisories/GHSA-gx8m-f3mp-fg99"
     ]
   },
@@ -118048,7 +117807,6 @@
   {
     "cve": "CVE-2024-37164",
     "poc": [
-      "https://github.com/cvat-ai/cvat/commit/f2346934c80bd91740f55c2788ef7d535a291d4c",
       "https://github.com/cvat-ai/cvat/security/advisories/GHSA-7vpj-j5xv-29pr"
     ]
   },
@@ -118062,7 +117820,6 @@
   {
     "cve": "CVE-2024-37167",
     "poc": [
-      "https://github.com/Enalean/tuleap/commit/13eec93a353d2daf47bb8b9c548cc02f78b93a5e",
       "https://github.com/Enalean/tuleap/security/advisories/GHSA-p3j6-6h9h-34r5"
     ]
   },
@@ -118976,7 +118733,6 @@
   {
     "cve": "CVE-2024-37306",
     "poc": [
-      "https://github.com/cvat-ai/cvat/commit/5d36d10e493d92e893d7eae595544bcbe9cce1ce",
       "https://github.com/cvat-ai/cvat/security/advisories/GHSA-7vpj-j5xv-29pr"
     ]
   },
@@ -119005,7 +118761,6 @@
   {
     "cve": "CVE-2024-37309",
     "poc": [
-      "https://github.com/crate/crate/commit/1dde03bdf031a20886065195527e368e4a3218b3",
       "https://github.com/chnzzh/OpenSSL-CVE-lib",
       "https://github.com/crate/crate/security/advisories/GHSA-475g-vj6c-xf96"
     ]
@@ -119019,7 +118774,6 @@
   {
     "cve": "CVE-2024-37310",
     "poc": [
-      "https://github.com/EVerest/everest-core/commit/f73620c4c0f626e1097068a47e10cc27b369ad8e",
       "https://plaxidityx.com/blog/automotive-cyber-security/ev-cyber-security-plaxidityx-discovers-critical-vulnerability-in-everest-open-source-ev-charging-firmware-stack-cve-2024-37310/",
       "https://github.com/EVerest/everest-core/releases/tag/2024.3.1",
       "https://github.com/EVerest/everest-core/releases/tag/2024.6.0"
@@ -121711,14 +121465,12 @@
   {
     "cve": "CVE-2024-37896",
     "poc": [
-      "https://github.com/flipped-aurora/gin-vue-admin/commit/53d03382188868464ade489ab0713b54392d227f",
       "https://github.com/flipped-aurora/gin-vue-admin/blob/v2.5.3beta/web/src/components/upload/image.vue#L43-L49"
     ]
   },
   {
     "cve": "CVE-2024-37897",
     "poc": [
-      "https://github.com/drakkan/sftpgo/commit/1f8ac8bfe16100b0484d6c91e1e8361687324423",
       "https://github.com/drakkan/sftpgo/security/advisories/GHSA-54qx-8p8w-xhg8"
     ]
   },
@@ -123671,7 +123423,6 @@
   {
     "cve": "CVE-2024-38364",
     "poc": [
-      "https://github.com/DSpace/DSpace/commit/f1059b4340857cca3dc4c45b1ebbadce6bb61c0b",
       "https://github.com/DSpace/DSpace/pull/8891",
       "https://github.com/DSpace/DSpace/pull/9638",
       "https://github.com/DSpace/DSpace/security/advisories/GHSA-cf2j-vf36-c6w8"
@@ -123699,7 +123450,6 @@
   {
     "cve": "CVE-2024-38367",
     "poc": [
-      "https://github.com/CocoaPods/trunk.cocoapods.org/commit/d4fa66f49cedab449af9a56a21ab40697b9f7b97",
       "https://github.com/CocoaPods/CocoaPods/security/advisories/GHSA-x2x4-g675-qg7c",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -123707,7 +123457,6 @@
   {
     "cve": "CVE-2024-38368",
     "poc": [
-      "https://github.com/CocoaPods/trunk.cocoapods.org/commit/71be5440906b6bdfbc0bcc7f8a9fec33367ea0f4",
       "https://github.com/CocoaPods/CocoaPods/security/advisories/GHSA-x2x4-g675-qg7c",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -123768,7 +123517,6 @@
   {
     "cve": "CVE-2024-38375",
     "poc": [
-      "https://github.com/fastly/js-compute-runtime/commit/4e16641ef4e159c4a11b500ac861b8fa8d9ff5d3",
       "https://github.com/fastly/js-compute-runtime/security/advisories/GHSA-cmr8-5w4c-44v8"
     ]
   },
@@ -124426,16 +124174,9 @@
     ]
   },
   {
-    "cve": "CVE-2024-38513",
-    "poc": [
-      "https://github.com/gofiber/fiber/commit/66a881441b27322a331f1b526cf1eb6b3358a4d8"
-    ]
-  },
-  {
     "cve": "CVE-2024-38514",
     "desc": "NextChat v2.12.3 suffers from a Server-Side Request Forgery (SSRF) and Cross-Site Scripting vulnerability due to a lack of validation of the GET parameter on the WebDav API endpoint.",
     "poc": [
-      "https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web/commit/dad122199a85c2f12277593973e1784b212adf5e",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2024/CVE-2024-38514.yaml",
       "https://github.com/ChatGPTNextWeb/ChatGPT-Next-Web"
     ],
@@ -124452,7 +124193,6 @@
   {
     "cve": "CVE-2024-38517",
     "poc": [
-      "https://github.com/fmalita/rapidjson/commit/8269bc2bc289e9d343bae51cdf6d23ef0950e001",
       "https://github.com/Tencent/rapidjson/pull/1261/commits/8269bc2bc289e9d343bae51cdf6d23ef0950e001"
     ]
   },
@@ -124624,7 +124364,6 @@
   {
     "cve": "CVE-2024-38537",
     "poc": [
-      "https://github.com/ethyca/fides/commit/868c4d629760572192bd61db34f5a4458ed12005",
       "https://github.com/ethyca/fides/pull/5026",
       "https://github.com/ethyca/fides/security/advisories/GHSA-r25m-cr6v-p9hq",
       "https://github.com/Havoc10-sw/Detect_polyfill_CVE-2024-38537-",
@@ -127895,7 +127634,6 @@
   {
     "cve": "CVE-2024-39304",
     "poc": [
-      "https://github.com/ChurchCRM/CRM/commit/e3bd7bfbf33f01148df0ef1acdb0cf2c2b878b08",
       "https://www.exploit-db.com/exploits/52152",
       "https://github.com/apena-ba/CVE-2024-39304",
       "https://github.com/ChurchCRM/CRM",
@@ -127911,10 +127649,6 @@
   {
     "cve": "CVE-2024-39305",
     "poc": [
-      "https://github.com/envoyproxy/envoy/commit/02a06681fbe0e039b1c7a9215257a7537eddb518",
-      "https://github.com/envoyproxy/envoy/commit/50b384cb203a1f2894324cbae64b6d9bc44cce45",
-      "https://github.com/envoyproxy/envoy/commit/99b6e525fb9f6f6f19a0425f779bc776f121c7e5",
-      "https://github.com/envoyproxy/envoy/commit/b7f509607ad860fd6a63cde4f7d6f0197f9f63bb",
       "https://github.com/envoyproxy/envoy/commits/master"
     ]
   },
@@ -128029,7 +127763,6 @@
   {
     "cve": "CVE-2024-39318",
     "poc": [
-      "https://github.com/ezsystems/ezplatform-admin-ui/commit/7a9f991b200fa5a03d49cd07f50577c8bc90a30b",
       "https://github.com/ibexa/admin-ui/commit/8dc413fad1045fcfbe65dbcb0bea8516accc4c3e",
       "https://github.com/ezsystems/ezplatform-admin-ui/security/advisories/GHSA-gc5h-6jx9-q2qh",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
@@ -129589,8 +129322,6 @@
   {
     "cve": "CVE-2024-39687",
     "poc": [
-      "https://github.com/dahlia/fedify/commit/30f9cf4a175704a04c874f3ea88414c5f1e00b28",
-      "https://github.com/dahlia/fedify/commit/c641e976089dd913f649889c1bfb016df04e86ba",
       "https://github.com/dahlia/fedify/security/advisories/GHSA-p9cg-vqcc-grcx",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -129606,7 +129337,6 @@
   {
     "cve": "CVE-2024-39689",
     "poc": [
-      "https://github.com/certifi/python-certifi/commit/bd8153872e9c6fc98f4023df9c2deaffea2fa463",
       "https://github.com/certifi/python-certifi/security/advisories/GHSA-43fp-rhv2-5gv8",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/h4ckm1n-dev/report-test",
@@ -129669,7 +129399,6 @@
   {
     "cve": "CVE-2024-39695",
     "poc": [
-      "https://github.com/Exiv2/exiv2/commit/3a28346db5ae1735a8728fe3491b0aecc1dbf387",
       "https://github.com/Exiv2/exiv2/pull/3006",
       "https://github.com/Exiv2/exiv2/compare/v0.27.2-RC2...v0.27.2",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
@@ -129678,7 +129407,6 @@
   {
     "cve": "CVE-2024-39696",
     "poc": [
-      "https://github.com/evmos/evmos/commit/0a620e176617a835ac697eea494afea09185dfaf",
       "https://github.com/evmos/evmos/security/advisories/GHSA-3fp5-2xwh-fxm6",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -129697,7 +129425,6 @@
   {
     "cve": "CVE-2024-39698",
     "poc": [
-      "https://github.com/electron-userland/electron-builder/commit/ac2e6a25aa491c1ef5167a552c19fc2085cd427f",
       "https://github.com/electron-userland/electron-builder/blob/140e2f0eb0df79c2a46e35024e96d0563355fc89/packages/electron-updater/src/windowsExecutableCodeSignatureVerifier.ts#L35-L41",
       "https://github.com/electron-userland/electron-builder/pull/8295",
       "https://github.com/DutchErwin/electron-channel-doctor",
@@ -129707,7 +129434,6 @@
   {
     "cve": "CVE-2024-39699",
     "poc": [
-      "https://github.com/directus/directus/commit/d577b44231c0923aca99cac5770fd853801caee1",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
@@ -130483,14 +130209,7 @@
   {
     "cve": "CVE-2024-39895",
     "poc": [
-      "https://github.com/directus/directus/commit/543b345695071c1de61a35004bd063fe59dba0c8",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
-    ]
-  },
-  {
-    "cve": "CVE-2024-39896",
-    "poc": [
-      "https://github.com/directus/directus/commit/454cb534d6ffa547feb11f4d74b932ae7368dae2"
     ]
   },
   {
@@ -130534,7 +130253,6 @@
   {
     "cve": "CVE-2024-39902",
     "poc": [
-      "https://github.com/Enalean/tuleap/commit/580161e8a065fba30ca5ca1f6f1bdb4f4b1424bb",
       "https://github.com/Enalean/tuleap/security/advisories/GHSA-p3j6-6h9h-34r5"
     ]
   },
@@ -130564,7 +130282,6 @@
   {
     "cve": "CVE-2024-39905",
     "poc": [
-      "https://github.com/Cog-Creators/Red-DiscordBot/commit/0b0b23b9717b40ed4f8715720b199417c8e89750",
       "https://github.com/Cog-Creators/Red-DiscordBot/pull/6398",
       "https://github.com/Cog-Creators/Red-DiscordBot/security/advisories/GHSA-55j9-849x-26h4",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
@@ -130621,7 +130338,6 @@
   {
     "cve": "CVE-2024-39910",
     "poc": [
-      "https://github.com/decidim/decidim/commit/47adca81cabea898005ec07b130b008f2a2be99f",
       "https://github.com/decidim/decidim/security/advisories/GHSA-469h-mqg8-535r"
     ]
   },
@@ -130659,7 +130375,6 @@
     "cve": "CVE-2024-39914",
     "desc": "FOG is a cloning/imaging/rescue suite/inventory management system. Prior to 1.5.10.34, packages/web/lib/fog/reportmaker.class.php in FOG was affected by a command injection via the filename parameter to /fog/management/export.php.",
     "poc": [
-      "https://github.com/FOGProject/fogproject/commit/2413bc034753c32799785e9bf08164ccd0a2759f",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2024/CVE-2024-39914.yaml",
       "https://github.com/0day404/HV-2024-POC",
       "https://github.com/12442RF/POC",
@@ -130701,7 +130416,6 @@
   {
     "cve": "CVE-2024-39916",
     "poc": [
-      "https://github.com/FOGProject/fogproject/commit/2de209bc57a177a052b4a877f000c591740b2f88",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/FOGProject/fogproject/security/advisories/GHSA-cvf7-7mvq-5694"
     ]
@@ -132667,9 +132381,6 @@
   {
     "cve": "CVE-2024-40635",
     "poc": [
-      "https://github.com/containerd/containerd/commit/05044ec0a9a75232cad458027ca83437aae3f4da",
-      "https://github.com/containerd/containerd/commit/1a43cb6a1035441f9aca8f5666a9b3ef9e70ab20",
-      "https://github.com/containerd/containerd/commit/cf158e884cfe4812a6c371b59e4ea9bc4c46e51a",
       "https://github.com/8-cm/kube-dump",
       "https://github.com/containerd/containerd/blob/main/docs/rootless.md",
       "https://github.com/Eleson-Souza/security-scan-pipeline",
@@ -132686,13 +132397,6 @@
     "cve": "CVE-2024-40636",
     "poc": [
       "https://github.com/SteeltoeOSS/security-advisories/security/advisories/GHSA-vmcp-66r5-3pcp"
-    ]
-  },
-  {
-    "cve": "CVE-2024-40637",
-    "poc": [
-      "https://github.com/dbt-labs/dbt-core/commit/3c82a0296d227cb1be295356df314c11716f4ff6",
-      "https://github.com/dbt-labs/dbt-core/commit/87ac4deb00cc9fe334706e42a365903a1d581624"
     ]
   },
   {
@@ -132751,7 +132455,6 @@
   {
     "cve": "CVE-2024-40645",
     "poc": [
-      "https://github.com/FOGProject/fogproject/commit/9469606a18bf8887740cceed6593a2e0380b5e0c",
       "https://github.com/FOGProject/fogproject/blob/a4bb1bf39ac53c3cbe623576915fbc3b5c80a00f/packages/web/lib/pages/fogconfigurationpage.class.php#L2860-L2896",
       "https://github.com/FOGProject/fogproject/security/advisories/GHSA-cvf7-7mvq-5694"
     ]
@@ -132767,7 +132470,6 @@
   {
     "cve": "CVE-2024-40647",
     "poc": [
-      "https://github.com/getsentry/sentry-python/commit/763e40aa4cb57ecced467f48f78f335c87e9bdff",
       "https://github.com/getsentry/sentry-python/pull/3251",
       "https://github.com/getsentry/sentry-python/releases/tag/2.8.0",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
@@ -135108,7 +134810,6 @@
   {
     "cve": "CVE-2024-41129",
     "poc": [
-      "https://github.com/canonical/operator/commit/fea6d2072435a62170d4c01272572f1a7e916e61",
       "https://github.com/canonical/operator/security/advisories/GHSA-hcmv-jmqh-fjgm",
       "https://github.com/haiyen11231/automation-tool-for-patch-backporting"
     ]
@@ -135125,7 +134826,6 @@
   {
     "cve": "CVE-2024-41130",
     "poc": [
-      "https://github.com/ggerganov/llama.cpp/commit/07283b1a90e1320aae4762c7e03c879043910252",
       "https://github.com/ggerganov/llama.cpp/security/advisories/GHSA-p5mv-gjc5-mwqv"
     ]
   },
@@ -136926,7 +136626,6 @@
   {
     "cve": "CVE-2024-41655",
     "poc": [
-      "https://github.com/danocmx/node-tf2-item-format/commit/5cffcc16a9261d6a937bda72bfe6830e02e31eec",
       "https://github.com/danocmx/node-tf2-item-format/releases/tag/v5.9.14",
       "https://github.com/danocmx/node-tf2-item-format/security/advisories/GHSA-8h55-q5qq-p685",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
@@ -136935,7 +136634,6 @@
   {
     "cve": "CVE-2024-41656",
     "poc": [
-      "https://github.com/getsentry/sentry/commit/5c679521f1539eabfb81287bfc30f34dbecd373e",
       "https://github.com/getsentry/sentry/pull/74648",
       "https://github.com/getsentry/self-hosted/releases/tag/24.7.1",
       "https://github.com/getsentry/sentry/security/advisories/GHSA-jv85-mqxj-3f9j"
@@ -137041,7 +136739,6 @@
   {
     "cve": "CVE-2024-41668",
     "poc": [
-      "https://github.com/cBioPortal/cbioportal/commit/ea8642fdbda2d61d2ab34b9da7a1594680bbbcd5",
       "https://www.wizlynxgroup.com/security-research-advisories/vuln/WLX-2024-004",
       "https://github.com/cBioPortal/cbioportal/pull/10884",
       "https://github.com/cBioPortal/cbioportal/releases/tag/v6.0.12",
@@ -137075,7 +136772,6 @@
   {
     "cve": "CVE-2024-41672",
     "poc": [
-      "https://github.com/duckdb/duckdb/commit/c9b7c98aa0e1cd7363fe8bb8543a95f38e980d8a",
       "https://github.com/duckdb/duckdb/pull/13133",
       "https://github.com/duckdb/duckdb/security/advisories/GHSA-w2gf-jxc9-pf2q"
     ]
@@ -137083,7 +136779,6 @@
   {
     "cve": "CVE-2024-41673",
     "poc": [
-      "https://github.com/decidim/decidim/commit/8a18c8b1ee85a1b35ee0d8d5893f218695d15637",
       "https://github.com/decidim/decidim/security/advisories/GHSA-469h-mqg8-535r",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -137091,15 +136786,12 @@
   {
     "cve": "CVE-2024-41674",
     "poc": [
-      "https://github.com/ckan/ckan/commit/f6b032cd7082d784938165bbd113557639002ca7",
       "https://github.com/ckan/ckan/security/advisories/GHSA-pr8j-v4c8-h62x"
     ]
   },
   {
     "cve": "CVE-2024-41675",
     "poc": [
-      "https://github.com/ckan/ckan/commit/9e89ce8220ab1445e0bd85a67994a51d9d3d2688",
-      "https://github.com/ckan/ckan/commit/d7dfe8c427b1c63c75d788a609f3b7d7620a25a1",
       "https://github.com/ckan/ckan/security/advisories/GHSA-pr8j-v4c8-h62x"
     ]
   },
@@ -137515,7 +137207,6 @@
   {
     "cve": "CVE-2024-41800",
     "poc": [
-      "https://github.com/craftcms/cms/commit/7c790fa5ad5a8cb8016cb6793ec3554c4c079e38",
       "https://github.com/craftcms/cms/releases/tag/5.2.3",
       "https://github.com/craftcms/cms/blob/master/CHANGELOG-v3.md",
       "https://github.com/ericyoc/prob_vuln_assess_space_iot_sys_poc",
@@ -137674,7 +137365,6 @@
   {
     "cve": "CVE-2024-41819",
     "poc": [
-      "https://github.com/enchant97/note-mark/commit/a0997facb82f85bfb8c0d497606d89e7d150e182",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/web-applications/39738.txt",
       "https://github.com/alessio-romano/alessio-romano",
       "https://github.com/alessio-romano/Sfoffo-Pentesting-Notes",
@@ -138105,8 +137795,6 @@
   {
     "cve": "CVE-2024-41950",
     "poc": [
-      "https://github.com/deepset-ai/haystack/commit/3fed1366c448b02189851bf08166c1f6477a02b0",
-      "https://github.com/deepset-ai/haystack/commit/6c25a5c73e83aa32c3241ba84a5cbb3ac0e8a89e",
       "https://github.com/deepset-ai/haystack/pull/8095",
       "https://github.com/deepset-ai/haystack/pull/8096",
       "https://github.com/deepset-ai/haystack/releases/tag/v2.3.1",
@@ -138163,7 +137851,6 @@
   {
     "cve": "CVE-2024-41954",
     "poc": [
-      "https://github.com/FOGProject/fogproject/commit/97ed6d51608e52fc087ca1d2f03d6b8df612fc90",
       "https://github.com/FOGProject/fogproject/security/advisories/GHSA-cvf7-7mvq-5694"
     ]
   },
@@ -138183,7 +137870,6 @@
   {
     "cve": "CVE-2024-41956",
     "poc": [
-      "https://github.com/charmbracelet/soft-serve/commit/4daebdd422a6ba8c04162d023f8be355a8fe3184",
       "https://github.com/charmbracelet/soft-serve/security/advisories/GHSA-mc97-99j4-vm2v"
     ]
   },
@@ -138249,7 +137935,6 @@
   {
     "cve": "CVE-2024-41964",
     "poc": [
-      "https://github.com/getkirby/kirby/commit/ab95d172667c3cd529917c2bc94d3c7969706d23",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/getkirby/kirby/security/advisories/GHSA-2ccx-2gf3-8xvv"
     ]
@@ -140412,7 +140097,6 @@
   {
     "cve": "CVE-2024-42477",
     "poc": [
-      "https://github.com/ggerganov/llama.cpp/commit/b72942fac998672a79a1ae3c03b340f7e629980b",
       "https://github.com/7resp4ss/7resp4ss",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/ggerganov/llama.cpp/security/advisories/GHSA-p5mv-gjc5-mwqv",
@@ -140422,7 +140106,6 @@
   {
     "cve": "CVE-2024-42478",
     "poc": [
-      "https://github.com/ggerganov/llama.cpp/commit/b72942fac998672a79a1ae3c03b340f7e629980b",
       "https://github.com/7resp4ss/7resp4ss",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/ggerganov/llama.cpp/security/advisories/GHSA-p5mv-gjc5-mwqv",
@@ -140432,7 +140115,6 @@
   {
     "cve": "CVE-2024-42479",
     "poc": [
-      "https://github.com/ggerganov/llama.cpp/commit/b72942fac998672a79a1ae3c03b340f7e629980b",
       "https://github.com/7resp4ss/7resp4ss",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/ggerganov/llama.cpp/security/advisories/GHSA-p5mv-gjc5-mwqv",
@@ -140450,7 +140132,6 @@
   {
     "cve": "CVE-2024-42480",
     "poc": [
-      "https://github.com/clastix/kamaji/commit/1731e8c2ed5148b125ecfbdf091ee177bd44f3db",
       "https://github.com/clastix/kamaji/blob/8cdc6191242f80d120c46b166e2102d27568225a/internal/datastore/etcd.go#L19-L24",
       "https://github.com/clastix/kamaji/security/advisories/GHSA-6r4j-4rjc-8vw5",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
@@ -140466,8 +140147,6 @@
   {
     "cve": "CVE-2024-42482",
     "poc": [
-      "https://github.com/fish-shop/syntax-check/commit/91e6817c48ad475542fe4e78139029b036a53b03",
-      "https://github.com/fish-shop/syntax-check/commit/c2cb11395e21119ff8d6e7ea050430ee7d6f49ca",
       "https://github.com/fish-shop/syntax-check/security/advisories/GHSA-xj87-mqvh-88w2",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -140476,7 +140155,6 @@
     "cve": "CVE-2024-42483",
     "desc": "Exploiting ESP-NOW Cache Flood and Replay attack bug and mitigating it through a 8086 assembly defensive mechanism engine. (cve-2024-42483)",
     "poc": [
-      "https://github.com/espressif/esp-now/commit/4e30db50d541b2909d278ef0db05de1a3d7190ef",
       "https://github.com/espressif/esp-now/security/advisories/GHSA-wf6q-c2xr-77xj",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/KLOIDx0/ESP-NOW-Cache-Flood-Attack-and-Defense-"
@@ -140485,7 +140163,6 @@
   {
     "cve": "CVE-2024-42484",
     "poc": [
-      "https://github.com/espressif/esp-now/commit/b03a1b4593713fa4bf0038a87edca01f10114a7a",
       "https://github.com/espressif/esp-now/security/advisories/GHSA-wf6q-c2xr-77xj"
     ]
   },
@@ -155001,7 +154678,6 @@
   {
     "cve": "CVE-2024-43380",
     "poc": [
-      "https://github.com/floraison/fugit/commit/ad2c1c9c737213d585fff0b51c927d178b2c05a5",
       "https://github.com/floraison/fugit/issues/104",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/floraison/fugit/security/advisories/GHSA-2m96-52r3-2f3g"
@@ -155171,8 +154847,6 @@
   {
     "cve": "CVE-2024-43407",
     "poc": [
-      "https://github.com/ckeditor/ckeditor4/commit/71072c9f7f263329841bd38e7e5309074c82ef94",
-      "https://github.com/ckeditor/ckeditor4/commit/951e7d75fcbcaa2590b0719fb0bb0dd0539ca6fa",
       "https://github.com/ckeditor/ckeditor4/blob/major/CHANGES.md#ckeditor-416"
     ]
   },
@@ -155198,14 +154872,12 @@
   {
     "cve": "CVE-2024-43410",
     "poc": [
-      "https://github.com/Eugeny/russh/commit/f660ea3f64b86d11d19e33076012069f02431e55",
       "https://github.com/Eugeny/russh/security/advisories/GHSA-vgvv-x7xg-6cqg"
     ]
   },
   {
     "cve": "CVE-2024-43411",
     "poc": [
-      "https://github.com/ckeditor/ckeditor4/commit/b5069c9cb769ea22eae1cbd7200f22b1cf2e3a7f",
       "https://github.com/ckeditor/ckeditor4/blob/major/CHANGES.md#ckeditor-416"
     ]
   },
@@ -155232,7 +154904,6 @@
   {
     "cve": "CVE-2024-43415",
     "poc": [
-      "https://github.com/decidim-ice/decidim-module-decidim_awesome/commit/84374037d34a3ac80dc18406834169c65869f11b",
       "https://pentest.ait.ac.at/security-advisory/decidim-awesome-sql-injection-in-adminaccountability",
       "https://github.com/decidim-ice/decidim-module-decidim_awesome/security/advisories/GHSA-cxwf-qc32-375f"
     ]
@@ -155240,7 +154911,6 @@
   {
     "cve": "CVE-2024-43416",
     "poc": [
-      "https://github.com/glpi-project/glpi/commit/9be1466053f829680db318f7e7e5880d2d789c6d",
       "https://github.com/0xmupa/CVE-2024-43416-PoC",
       "https://github.com/glpi-project/glpi/blob/9.4/bugfixes/ajax/getDropdownValue.php",
       "https://github.com/nomi-sec/PoC-in-GitHub"
@@ -164900,7 +164570,6 @@
   {
     "cve": "CVE-2024-43796",
     "poc": [
-      "https://github.com/expressjs/express/commit/54271f69b511fea198471e6ff3400ab805d6b553",
       "https://github.com/andrewbearsley/lacework-sca-scan-example",
       "https://github.com/expressjs/express/security/advisories/GHSA-rv95-896h-c2vc",
       "https://github.com/felipecruz91/biznagafest24",
@@ -164935,8 +164604,6 @@
   {
     "cve": "CVE-2024-43800",
     "poc": [
-      "https://github.com/expressjs/serve-static/commit/0c11fad159898cdc69fd9ab63269b72468ecaf6b",
-      "https://github.com/expressjs/serve-static/commit/ce730896fddce1588111d9ef6fdf20896de5c6fa",
       "https://github.com/andrewbearsley/lacework-sca-scan-example",
       "https://github.com/expressjs/serve-static/security/advisories/GHSA-cm22-4g7w-348p",
       "https://github.com/felipecruz91/biznagafest24",
@@ -169609,7 +169276,6 @@
   {
     "cve": "CVE-2024-45039",
     "poc": [
-      "https://github.com/Consensys/gnark/commit/e7c66b000454f4d2a4ae48c005c34154d4cfc2a2",
       "https://github.com/Consensys/gnark/security/advisories/GHSA-498w-5j49-vqjg"
     ]
   },
@@ -169622,7 +169288,6 @@
   {
     "cve": "CVE-2024-45040",
     "poc": [
-      "https://github.com/Consensys/gnark/commit/afda68a38acca37becb8ba6d8982d03fee9559a0",
       "https://github.com/Consensys/gnark/pull/1245",
       "https://github.com/Consensys/gnark/security/advisories/GHSA-498w-5j49-vqjg"
     ]
@@ -169630,7 +169295,6 @@
   {
     "cve": "CVE-2024-45041",
     "poc": [
-      "https://github.com/external-secrets/external-secrets/commit/428a452fd2ad45935312f2c2c0d40bc37ce6e67c",
       "https://github.com/external-secrets/external-secrets/security/advisories/GHSA-qwgc-rr35-h4x9",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -169710,7 +169374,6 @@
   {
     "cve": "CVE-2024-45052",
     "poc": [
-      "https://github.com/ethyca/fides/commit/457b0e9df9f0d337133d6078bca6ed88bbc745f4",
       "https://github.com/ethyca/fides/security/advisories/GHSA-r25m-cr6v-p9hq",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -169718,7 +169381,6 @@
   {
     "cve": "CVE-2024-45053",
     "poc": [
-      "https://github.com/ethyca/fides/commit/829cbd9cb5ef9c814fbac1ed6800e8d939d359c5",
       "https://github.com/ethyca/fides/security/advisories/GHSA-r25m-cr6v-p9hq",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -171045,7 +170707,6 @@
   {
     "cve": "CVE-2024-45314",
     "poc": [
-      "https://github.com/dpgaspar/Flask-AppBuilder/commit/3030e881d2e44f4021764e18e489fe940a9b3636",
       "https://github.com/dpgaspar/Flask-AppBuilder/security/advisories/GHSA-434h-p4gx-jm89",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -171359,7 +171020,6 @@
   {
     "cve": "CVE-2024-45389",
     "poc": [
-      "https://github.com/CloudCannon/pagefind/commit/14ec96864eabaf1d7d809d5da0186a8856261eeb",
       "https://github.com/CloudCannon/pagefind/security/advisories/GHSA-gprj-6m2f-j9hx",
       "https://github.com/jackfromeast/dom-clobbering-collection",
       "https://github.com/webpack/webpack/compare/v5.75.0...v5.76.0"
@@ -171394,7 +171054,6 @@
   {
     "cve": "CVE-2024-45393",
     "poc": [
-      "https://github.com/cvat-ai/cvat/commit/0fafb797fdf022fb83ce81c6405ba19b583a236f",
       "https://github.com/cvat-ai/cvat/security/advisories/GHSA-7vpj-j5xv-29pr"
     ]
   },
@@ -171495,7 +171154,6 @@
   {
     "cve": "CVE-2024-45406",
     "poc": [
-      "https://github.com/craftcms/cms/commit/b7348942f8131b3868ec6f46d615baae50151bb8",
       "https://github.com/craftcms/cms/blob/master/CHANGELOG-v3.md",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -172370,7 +172028,6 @@
   {
     "cve": "CVE-2024-45590",
     "poc": [
-      "https://github.com/expressjs/body-parser/commit/b2695c4450f06ba3b0ccf48d872a229bb41c9bce",
       "https://github.com/AliMilani/CVE-2024-45590",
       "https://github.com/andrewbearsley/lacework-sca-scan-example",
       "https://github.com/dhruvik-git/CVE-2024-45590",
@@ -172409,8 +172066,6 @@
   {
     "cve": "CVE-2024-45592",
     "poc": [
-      "https://github.com/DamienHarper/auditor-bundle/commit/42ba2940d8b99467de0c806ea5655cc1c6882cd1",
-      "https://github.com/DamienHarper/auditor-bundle/commit/e7deb377fa89677d44973b486d26d6a7374233ae",
       "https://github.com/DamienHarper/auditor-bundle/security/advisories/GHSA-78vg-7v27-hj67",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -172438,13 +172093,6 @@
     ]
   },
   {
-    "cve": "CVE-2024-45596",
-    "poc": [
-      "https://github.com/directus/directus/commit/4aace0bbe57232e38cd6a287ee475293e46dc91b",
-      "https://github.com/directus/directus/commit/769fa22797bff5a9231599883b391e013f122e52"
-    ]
-  },
-  {
     "cve": "CVE-2024-45597",
     "poc": [
       "https://github.com/PlutoLang/Pluto/pull/945",
@@ -172454,7 +172102,6 @@
   {
     "cve": "CVE-2024-45598",
     "poc": [
-      "https://github.com/Cacti/cacti/commit/eca52c6bb3e76c55d66b1040baa6dbf37471a0ae",
       "https://github.com/Cacti/cacti/blob/develop/docs/CHANGELOG",
       "https://github.com/w4zu/Debian_security"
     ]
@@ -173442,7 +173089,6 @@
   {
     "cve": "CVE-2024-45813",
     "poc": [
-      "https://github.com/delvedor/find-my-way/commit/5e9e0eb5d8d438e06a185d5e536a896572dd0440",
       "https://github.com/delvedor/find-my-way/security/advisories/GHSA-rrr8-f88r-h8q6",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -176848,7 +176494,6 @@
   {
     "cve": "CVE-2024-46980",
     "poc": [
-      "https://github.com/Enalean/tuleap/commit/dd94a799982cd78ab06142008d745edf9e8fd494",
       "https://github.com/Enalean/tuleap/security/advisories/GHSA-p3j6-6h9h-34r5",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -176994,10 +176639,6 @@
   {
     "cve": "CVE-2024-46990",
     "poc": [
-      "https://github.com/directus/directus/commit/4aace0bbe57232e38cd6a287ee475293e46dc91b",
-      "https://github.com/directus/directus/commit/769fa22797bff5a9231599883b391e013f122e52",
-      "https://github.com/directus/directus/commit/8cbf943b65fd4a763d09a5fdbba8996b1e7797ff",
-      "https://github.com/directus/directus/commit/c1f3ccc681595038d094ce110ddeee38cb38f431",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
@@ -177343,7 +176984,6 @@
   {
     "cve": "CVE-2024-47063",
     "poc": [
-      "https://github.com/cvat-ai/cvat/commit/75c3d573bc9468b718f53b442c2ef69ad1d5de12",
       "https://github.com/cvat-ai/cvat/security/advisories/GHSA-7vpj-j5xv-29pr",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -177351,7 +176991,6 @@
   {
     "cve": "CVE-2024-47064",
     "poc": [
-      "https://github.com/cvat-ai/cvat/commit/0bf45fd5de08a652dffbfb517318a64c2fdbc5cf",
       "https://github.com/cvat-ai/cvat/security/advisories/GHSA-7vpj-j5xv-29pr",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -177427,7 +177066,6 @@
   {
     "cve": "CVE-2024-47071",
     "poc": [
-      "https://github.com/FreePBX-ContributedModules/endpointman/commit/bad70ca3de2166bbd24f273f7f212a8b2c92a719",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/FreePBX/security-reporting/security/advisories/GHSA-x9wc-qjrc-j7ww"
     ]
@@ -177453,7 +177091,6 @@
   {
     "cve": "CVE-2024-47074",
     "poc": [
-      "https://github.com/dataease/dataease/commit/86eafc4d77f0bbc0eaa7fc58e5076a085257f259",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
@@ -177885,7 +177522,6 @@
   {
     "cve": "CVE-2024-47172",
     "poc": [
-      "https://github.com/cvat-ai/cvat/commit/59ce6ca784a0d426b2cfb8cf2850ba1d520c03f5",
       "https://github.com/cvat-ai/cvat/security/advisories/GHSA-7vpj-j5xv-29pr",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -178069,7 +177705,6 @@
   {
     "cve": "CVE-2024-47178",
     "poc": [
-      "https://github.com/expressjs/basic-auth-connect/commit/bac1e6a8530e1efd0028800b9b588a37adb0d203",
       "https://github.com/expressjs/basic-auth-connect/security/advisories/GHSA-7p89-p6hx-q4fw",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -178077,7 +177712,6 @@
   {
     "cve": "CVE-2024-47179",
     "poc": [
-      "https://github.com/DIYgod/RSSHub/commit/64e00e743aba2a239508fea97825994e3d687ecc",
       "https://github.com/DIYgod/RSSHub/blob/e08733f94c81440d19ee6a5fd5e915e9a65395f5/.github/workflows/docker-test-cont.yml",
       "https://securitylab.github.com/advisories/GHSL-2024-178_RSSHub",
       "https://github.com/DIYgod/RSSHub/security/advisories/GHSA-pgjj-866w-fc5c",
@@ -178131,7 +177765,6 @@
   {
     "cve": "CVE-2024-47186",
     "poc": [
-      "https://github.com/filamentphp/filament/commit/df7989352464d08eda5837ef50f9997fad902316",
       "https://github.com/filamentphp/filament/releases/tag/v3.2.115",
       "https://github.com/filamentphp/filament/security/advisories/GHSA-9h9q-qhxg-89xr"
     ]
@@ -179714,7 +179347,6 @@
   {
     "cve": "CVE-2024-47530",
     "poc": [
-      "https://github.com/Clinical-Genomics/scout/commit/50055edfca9a7183b248019af97e1fb0b0065a02",
       "https://github.com/Clinical-Genomics/scout/security/advisories/GHSA-3x45-2m34-x95v",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -179722,7 +179354,6 @@
   {
     "cve": "CVE-2024-47531",
     "poc": [
-      "https://github.com/Clinical-Genomics/scout/commit/f59e50f8ea596e641da8a0e9c7a33c0696bcbea5",
       "https://github.com/Clinical-Genomics/scout/security/advisories/GHSA-3x45-2m34-x95v",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -179740,8 +179371,6 @@
     "cve": "CVE-2024-47533",
     "desc": "Cobbler, a Linux installation server that allows for rapid setup of network installation environments, has an improper authentication vulnerability starting in version 3.0.0 and prior to versions 3.2.3 and 3.3.7. `utils.get_shared_secret()` always returns `-1`, which allows anyone to connect to cobbler XML-RPC as user `''` password `-1` and make any changes. This gives anyone with network access to a cobbler server full control of the server. Versions 3.2.3 and 3.3.7 fix the issue.",
     "poc": [
-      "https://github.com/cobbler/cobbler/commit/32c5cada013dc8daa7320a8eda9932c2814742b0",
-      "https://github.com/cobbler/cobbler/commit/e19717623c10b29e7466ed4ab23515a94beb2dda",
       "https://raw.githubusercontent.com/projectdiscovery/nuclei-templates/main/http/cves/2024/CVE-2024-47533.yaml",
       "https://github.com/00xCanelo/CVE-2024-47533-PoC",
       "https://github.com/baph00met/CVE-2024-47533",
@@ -180925,7 +180554,6 @@
   {
     "cve": "CVE-2024-47766",
     "poc": [
-      "https://github.com/Enalean/tuleap/commit/529d11b70796589767dd27a40ebadf3eaf8f5674",
       "https://github.com/Enalean/tuleap/security/advisories/GHSA-p3j6-6h9h-34r5",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -180933,9 +180561,6 @@
   {
     "cve": "CVE-2024-47767",
     "poc": [
-      "https://github.com/Enalean/tuleap/commit/16d9efccb2fad8e10343be2604e94c9058ef2c89",
-      "https://github.com/Enalean/tuleap/commit/e5ce81279766115dc0f126a11d6b5065b5db7eec",
-      "https://github.com/Enalean/tuleap/commit/f89d7093d2c576ad5e2b35a6a096fcdaf563d1df",
       "https://github.com/Enalean/tuleap/security/advisories/GHSA-p3j6-6h9h-34r5",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -180967,8 +180592,6 @@
   {
     "cve": "CVE-2024-47771",
     "poc": [
-      "https://github.com/element-hq/element-desktop/commit/6c78684e84ba7f460aedba6f017760e2323fdf4b",
-      "https://github.com/element-hq/element-web/commit/63c8550791a0221189f495d6458fee7db601c789",
       "https://github.com/element-hq/element-desktop/security/advisories/GHSA-963w-49j9-gxj6",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -181021,7 +180644,6 @@
   {
     "cve": "CVE-2024-47779",
     "poc": [
-      "https://github.com/element-hq/element-web/commit/8d7f2b5c1301129a488d3597f3839bd74203ee62",
       "https://github.com/element-hq/element-web/security/advisories/GHSA-3jm3-x98c-r34x",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -181197,7 +180819,6 @@
   {
     "cve": "CVE-2024-47822",
     "poc": [
-      "https://github.com/directus/directus/commit/2e893f9c576d5a02506272fe2c0bcc12e6c58768",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
   },
@@ -181415,7 +181036,6 @@
   {
     "cve": "CVE-2024-47874",
     "poc": [
-      "https://github.com/encode/starlette/commit/fd038f3070c302bff17ef7d173dbb0b007617733",
       "https://github.com/cellsignal/kedro-graphql",
       "https://github.com/encode/starlette/security/advisories/GHSA-v5gw-mw7f-84px",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
@@ -181461,7 +181081,6 @@
   {
     "cve": "CVE-2024-47877",
     "poc": [
-      "https://github.com/codeclysm/extract/commit/4a98568021b8e289345c7f526ccbd7ed732cf286",
       "https://github.com/codeclysm/extract/security/advisories/GHSA-8rm2-93mq-jqhc",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
     ]
@@ -185245,9 +184864,6 @@
   {
     "cve": "CVE-2024-48930",
     "poc": [
-      "https://github.com/cryptocoinjs/secp256k1-node/commit/8bd6446e000fa59df3cda0ae3e424300747ea5ed",
-      "https://github.com/cryptocoinjs/secp256k1-node/commit/9a15fff274f83a6ec7f675f1121babcc0c42292f",
-      "https://github.com/cryptocoinjs/secp256k1-node/commit/e256905ee649a7caacc251f7c964667195a52221",
       "https://github.com/cryptocoinjs/secp256k1-node/blob/6d3474b81d073cc9c8cc8cfadb580c84f8df5248/lib/elliptic.js#L17-L19",
       "https://github.com/cryptocoinjs/secp256k1-node/security/advisories/GHSA-584q-6j8j-r5pm",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
@@ -187680,7 +187296,6 @@
   {
     "cve": "CVE-2024-49379",
     "poc": [
-      "https://github.com/getumbrel/umbrel/commit/b83e3542650880bf1439419d00bf82285a7d2b22",
       "https://securitylab.github.com/advisories/GHSL-2024-164_Umbrel/",
       "https://github.com/getumbrel/umbrel/releases/tag/1.2.2",
       "https://github.com/nomi-sec/PoC-in-GitHub",
@@ -189319,7 +188934,6 @@
   {
     "cve": "CVE-2024-49751",
     "poc": [
-      "https://github.com/frappe/press/commit/5d118a902872d7941f099ad1fb918e2421e79ccd",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/frappe/press/security/advisories/GHSA-rf69-h96f-rf2j"
     ]
@@ -191648,7 +191262,6 @@
   {
     "cve": "CVE-2024-50337",
     "poc": [
-      "https://github.com/chamilo/chamilo-lms/commit/43a9bd1fb8b3f57e7935a6a6bc48975e2063b01b",
       "https://github.com/chamilo/chamilo-lms/releases/tag/v1.11.28"
     ]
   },
@@ -191779,8 +191392,6 @@
   {
     "cve": "CVE-2024-50349",
     "poc": [
-      "https://github.com/git/git/commit/7725b8100ffbbff2750ee4d61a0fcc1f53a086e8",
-      "https://github.com/git/git/commit/c903985bf7e772e2d08275c1a95c8a55ab011577",
       "https://github.com/743859910/GitHub_Desktop_Simplified_Chinese",
       "https://github.com/abdulrahmanasdfghj/brubru",
       "https://github.com/BahrainMobilityInternational/BMI-02",
@@ -191821,7 +191432,6 @@
   {
     "cve": "CVE-2024-50354",
     "poc": [
-      "https://github.com/Consensys/gnark/commit/47ae846339add2bdf9983e499342bfdfe195191d",
       "https://github.com/Consensys/gnark/pull/1307",
       "https://github.com/Consensys/gnark/security/advisories/GHSA-498w-5j49-vqjg",
       "https://github.com/fkie-cad/nvd-json-data-feeds"
@@ -191837,7 +191447,6 @@
   {
     "cve": "CVE-2024-50356",
     "poc": [
-      "https://github.com/frappe/press/commit/ba0007c28ac814260f836849bc07d29beea7deb6",
       "https://github.com/fkie-cad/nvd-json-data-feeds",
       "https://github.com/frappe/press/security/advisories/GHSA-rf69-h96f-rf2j"
     ]
@@ -198159,14 +197768,12 @@
   {
     "cve": "CVE-2024-51749",
     "poc": [
-      "https://github.com/element-hq/element-web/commit/a00c343435d633e64de2c0548217aa611c7bbef5",
       "https://github.com/element-hq/element-web/security/advisories/GHSA-3jm3-x98c-r34x"
     ]
   },
   {
     "cve": "CVE-2024-51750",
     "poc": [
-      "https://github.com/element-hq/element-web/commit/231073c578d5f92b33cde7aa2b0b9c5836b2dc48",
       "https://github.com/element-hq/element-web/security/advisories/GHSA-3jm3-x98c-r34x"
     ]
   },
@@ -198221,8 +197828,6 @@
   {
     "cve": "CVE-2024-51757",
     "poc": [
-      "https://github.com/capricorn86/happy-dom/commit/5ee0b1676d4ce20cc2a70d1c9c8d6f1e3f57efac",
-      "https://github.com/capricorn86/happy-dom/commit/d23834c232f1cf5519c9418b073f1dcec6b2f0fd",
       "https://github.com/capricorn86/happy-dom/issues/1585",
       "https://github.com/capricorn86/happy-dom/pull/1586",
       "https://github.com/capricorn86/happy-dom/releases/tag/v15.10.2",
@@ -199685,7 +199290,6 @@
   {
     "cve": "CVE-2024-52006",
     "poc": [
-      "https://github.com/git/git/commit/b01b9b81d36759cdcd07305e78765199e1bc2060",
       "https://github.com/743859910/GitHub_Desktop_Simplified_Chinese",
       "https://github.com/abdulrahmanasdfghj/brubru",
       "https://github.com/BahrainMobilityInternational/BMI-02",
@@ -200269,7 +199873,6 @@
   {
     "cve": "CVE-2024-52293",
     "poc": [
-      "https://github.com/craftcms/cms/commit/123e48a696de1e2f63ab519d4730eb3b87beaa58",
       "https://github.com/craftcms/cms/blob/master/CHANGELOG-v3.md"
     ]
   },
@@ -200278,12 +199881,6 @@
     "poc": [
       "https://github.com/khoj-ai/khoj/commit/47d3c8c23597900af708bdc60aced3ae5d2064c1",
       "https://github.com/khoj-ai/khoj/security/advisories/GHSA-h2q2-vch3-72qm"
-    ]
-  },
-  {
-    "cve": "CVE-2024-52295",
-    "poc": [
-      "https://github.com/dataease/dataease/commit/e755248d59543bcd668ace495f293ff735fa82e9"
     ]
   },
   {
@@ -200428,8 +200025,6 @@
   {
     "cve": "CVE-2024-52309",
     "poc": [
-      "https://github.com/drakkan/sftpgo/commit/88b1850b5806eee81150873d4e565144b21021fb",
-      "https://github.com/drakkan/sftpgo/commit/b524da11e9466d05fe03304713ee1c61bb276ec4",
       "https://github.com/drakkan/sftpgo/security/advisories/GHSA-54qx-8p8w-xhg8"
     ]
   },
@@ -201880,7 +201475,6 @@
   {
     "cve": "CVE-2024-52524",
     "poc": [
-      "https://github.com/Giskard-AI/giskard/commit/48ce81f5c626171767188d6f0669498fb613b4d3",
       "https://github.com/Giskard-AI/giskard/security/advisories/GHSA-pjwm-cr36-mwv3"
     ]
   },
@@ -202120,15 +201714,12 @@
   {
     "cve": "CVE-2024-52582",
     "poc": [
-      "https://github.com/containerbuildsystem/cachi2/commit/d6638e5e14474061a1ab1ba5d0ee72f58b9a11a9",
       "https://github.com/containerbuildsystem/cachi2/security/advisories/GHSA-w9qc-9m5h-qqmh"
     ]
   },
   {
     "cve": "CVE-2024-52583",
     "poc": [
-      "https://github.com/DefinetlyNotAI/WesHacks/commit/93dfb83cb23a8d44e81dc12424ad8a5ea05e8f96",
-      "https://github.com/DefinetlyNotAI/WesHacks/commit/ea5a4112d94bfe47beb74b8a1ba9b631d10f64f0",
       "https://github.com/DefinetlyNotAI/WesHacks/security/advisories/GHSA-462m-5c66-4pmh"
     ]
   },
@@ -202205,7 +201796,6 @@
   {
     "cve": "CVE-2024-52595",
     "poc": [
-      "https://github.com/fedora-python/lxml_html_clean/commit/c5d816f86eb3707d72a8ecf5f3823e0daa1b3808",
       "https://github.com/fedora-python/lxml_html_clean/pull/19",
       "https://github.com/fedora-python/lxml_html_clean/security/advisories/GHSA-5jfw-gq64-q45f"
     ]
@@ -202233,7 +201823,6 @@
   {
     "cve": "CVE-2024-52599",
     "poc": [
-      "https://github.com/Enalean/tuleap/commit/d3686ab152b6f64ff835e7dd3c99d97b36a9d4d5",
       "https://github.com/Enalean/tuleap/security/advisories/GHSA-p3j6-6h9h-34r5"
     ]
   },
@@ -202708,7 +202297,6 @@
   {
     "cve": "CVE-2024-52801",
     "poc": [
-      "https://github.com/drakkan/sftpgo/commit/f30a9a2095bf90c0661b04fe038e3b7efc788bc6",
       "https://github.com/drakkan/sftpgo/security/advisories/GHSA-54qx-8p8w-xhg8",
       "https://github.com/rs/xid"
     ]
@@ -204377,7 +203965,6 @@
   {
     "cve": "CVE-2024-53263",
     "poc": [
-      "https://github.com/git-lfs/git-lfs/commit/0345b6f816e611d050c0df67b61f0022916a1c90",
       "https://github.com/git-lfs/git-lfs/releases/tag/v3.6.1",
       "https://github.com/743859910/GitHub_Desktop_Simplified_Chinese",
       "https://github.com/abdulrahmanasdfghj/brubru",
@@ -204439,7 +204026,6 @@
   {
     "cve": "CVE-2024-53271",
     "poc": [
-      "https://github.com/envoyproxy/envoy/commit/da56f6da63079baecef9183436ee5f4141a59af8",
       "https://github.com/envoyproxy/envoy/commits/master"
     ]
   },
@@ -206760,11 +206346,6 @@
   {
     "cve": "CVE-2024-53845",
     "poc": [
-      "https://github.com/espressif/esp-idf/commit/4f85a2726e04b737c8646d865b44ddd837b703db",
-      "https://github.com/espressif/esp-idf/commit/8fb28dcedcc49916a5206456a3a61022d4302cd8",
-      "https://github.com/espressif/esp-idf/commit/d47ed7d6f814e21c5bc8997ab0bc68e2360e5cb2",
-      "https://github.com/espressif/esp-idf/commit/de69895f38d563e22228f5ba23fffa02feabc3a9",
-      "https://github.com/espressif/esp-idf/commit/fd224e83bbf133833638b277c767be7f7cdd97c7",
       "https://github.com/espressif/esp-idf/releases",
       "https://github.com/EspressifApp/EsptouchForAndroid/tree/master/esptouch-v2",
       "https://github.com/EspressifApp/EsptouchForIOS/tree/master/EspTouchDemo/ESPTouchV2"
@@ -206792,8 +206373,6 @@
   {
     "cve": "CVE-2024-53849",
     "poc": [
-      "https://github.com/editorconfig/editorconfig-core-c/commit/4d5518a0a4e4910c37281ab13a048d0d86999782",
-      "https://github.com/editorconfig/editorconfig-core-c/commit/a8dd5312e08abeab95ff5656d32ed3cb85fba70b",
       "https://github.com/editorconfig/editorconfig-core-c/pull/103",
       "https://github.com/editorconfig/editorconfig-core-c/security/advisories/GHSA-475j-wc37-6274"
     ]
@@ -207296,7 +206875,6 @@
   {
     "cve": "CVE-2024-53992",
     "poc": [
-      "https://github.com/EDM115/unzip-bot/commit/5213b693eabb562842cdbf21c1074e91bfa00274",
       "https://github.com/EDM115/unzip-bot/security/advisories/GHSA-34cg-7f8c-fm5h"
     ]
   },
@@ -207633,7 +207211,6 @@
   {
     "cve": "CVE-2024-54132",
     "poc": [
-      "https://github.com/cli/cli/commit/1136764c369aaf0cae4ec2ee09dc35d871076932",
       "https://github.com/cli/cli/security/advisories/GHSA-p2h2-3vg9-4p87"
     ]
   },
@@ -207764,12 +207341,6 @@
       "https://github.com/bavamont/jwt-security-analyzer",
       "https://github.com/tylzars/awesome-vrre-writeups",
       "https://github.com/xmidt-org/cjwt/security/advisories/GHSA-9h24-7qp5-gp82"
-    ]
-  },
-  {
-    "cve": "CVE-2024-54151",
-    "poc": [
-      "https://github.com/directus/directus/commit/ce0397d16cf767b5293cd57f626c5349b5732a21"
     ]
   },
   {
@@ -213354,7 +212925,6 @@
   {
     "cve": "CVE-2024-55950",
     "poc": [
-      "https://github.com/Eugeny/tabby/commit/e1e6e1cdab0310a881e36afd7c2744e5f905518b",
       "https://github.com/Eugeny/tabby/security/advisories/GHSA-jx33-9jc7-24gc",
       "https://github.com/seyrenus/trace-release"
     ]
@@ -213363,18 +212933,6 @@
     "cve": "CVE-2024-55951",
     "poc": [
       "https://github.com/metabase/metabase/security/advisories/GHSA-w73v-6p7p-fpfr"
-    ]
-  },
-  {
-    "cve": "CVE-2024-55952",
-    "poc": [
-      "https://github.com/dataease/dataease/commit/0db4872a52eccf6e83dd9359aa05db52dd580ec1"
-    ]
-  },
-  {
-    "cve": "CVE-2024-55953",
-    "poc": [
-      "https://github.com/dataease/dataease/commit/0db4872a52eccf6e83dd9359aa05db52dd580ec1"
     ]
   },
   {
@@ -214703,7 +214261,6 @@
     "cve": "CVE-2024-56145",
     "desc": "CraftCMS register_argc_argv 远程代码执行漏洞 CVE-2024-56145",
     "poc": [
-      "https://github.com/craftcms/cms/commit/82e893fb794d30563da296bca31379c0df0079b3",
       "https://github.com/Threekiii/Awesome-POC/blob/0f9e22b660cb1ea12c1c3668f9128d93e08da412/CMS%E6%BC%8F%E6%B4%9E/CraftCMS%20register_argc_argv%20%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E%20CVE-2024-56145.md",
       "https://github.com/Threekiii/Vulnerability-Wiki/blob/b32b83c01eabac4d6b4b334852be9cff76ba67ee/docs-base/docs/cms/CraftCMS-register_argc_argv-%E8%BF%9C%E7%A8%8B%E4%BB%A3%E7%A0%81%E6%89%A7%E8%A1%8C%E6%BC%8F%E6%B4%9E-CVE-2024-56145.md",
       "https://raw.githubusercontent.com/vulncheck-oss/0day.today.archive/main/remote-exploits/39882.txt",
@@ -216109,7 +215666,6 @@
   {
     "cve": "CVE-2024-56320",
     "poc": [
-      "https://github.com/gocd/gocd/commit/68b598b97bd283a5a85e20d018d69fe86acf4165",
       "https://github.com/gocd/gocd/releases/tag/24.5.0",
       "https://github.com/gocd/gocd"
     ]
@@ -216117,7 +215673,6 @@
   {
     "cve": "CVE-2024-56321",
     "poc": [
-      "https://github.com/gocd/gocd/commit/631f315d17fcb73f310eee6c881974c9b55ca9f0",
       "https://github.com/gocd/gocd/releases/tag/24.5.0",
       "https://github.com/gocd/gocd"
     ]
@@ -216125,7 +215680,6 @@
   {
     "cve": "CVE-2024-56322",
     "poc": [
-      "https://github.com/gocd/gocd/commit/410331a97eb2935e04c1372f50658e05c533f733",
       "https://github.com/gocd/gocd/releases/tag/24.5.0",
       "https://github.com/gocd/gocd"
     ]
@@ -216139,7 +215693,6 @@
   {
     "cve": "CVE-2024-56324",
     "poc": [
-      "https://github.com/gocd/gocd/commit/410331a97eb2935e04c1372f50658e05c533f733",
       "https://github.com/gocd/gocd/releases/tag/24.5.0",
       "https://github.com/gocd/gocd"
     ]
