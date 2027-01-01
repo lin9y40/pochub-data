@@ -22392,7 +22392,7 @@
   },
   {
     "cve": "CVE-2026-104007",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500, CVE-2026-134401, CVE-2026-132825, CVE-2026-114938, CVE-2026-104007",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-160795, CVE-2026-139968, CVE-2026-142621, CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097",
     "poc": [
       "https://github.com/al4n4n/achilles-heel"
     ]
@@ -47491,6 +47491,7 @@
   },
   {
     "cve": "CVE-2026-10961",
+    "desc": "PHP2Shell (CVE-2026-109618 / CVE-2026-109619) Docker lab and PoC. Use-After-Free in PHP's session.upload_progress.",
     "poc": [
       "https://issues.chromium.org/issues/508281950",
       "https://github.com/0k1dok1/CVE-2026-109618-CHECK",
@@ -48326,6 +48327,7 @@
       "https://github.com/meta-l/WordPress-PHPVuln-Triage",
       "https://github.com/meuhland/php-legacy-windows-builds",
       "https://github.com/mikensec/php2shell-lab",
+      "https://github.com/minasemengesha/php2shell-analysis",
       "https://github.com/mirrored-projects/PHP74-Windows-CVE2026",
       "https://github.com/MKA930/php2shell-remediation-guide",
       "https://github.com/mnk-works/php2shell-verify",
@@ -48515,7 +48517,7 @@
       "https://github.com/segfo/php2shell-poc",
       "https://github.com/seguridadentrerios/CVE-2026-109618-CVE-2026-109619",
       "https://github.com/semihyesilyurt/CVE-2026-109618-PoC",
-      "https://github.com/Senturkselim/am-i-infected",
+      "https://github.com/Senturkselim/Am-I-Infected",
       "https://github.com/seppegadeyne/php2shell-runcloud-builds",
       "https://github.com/serkanburat/php74-patched-windows",
       "https://github.com/Shadow-Pixxxel/php-advanced-hunting",
@@ -48574,7 +48576,7 @@
       "https://github.com/swap18plus/php2shell_CVE-2026-109618-and-CVE-2026-109619",
       "https://github.com/sweetpotatohack/CVE-2026-109618",
       "https://github.com/swguan325/php80-scl-el7-rebuild",
-      "https://github.com/Swordsec/php2shell-guard",
+      "https://github.com/SwordSec/php2shell-guard",
       "https://github.com/sxyrxyy/php2shell-cve-2026-109618-check",
       "https://github.com/syhunt/php2shell-protection",
       "https://github.com/syrex1013/CVE-2026-109618",
@@ -49253,6 +49255,7 @@
       "https://github.com/meowmeow34spec/php2shell-namu-kr",
       "https://github.com/meta-l/WordPress-PHPVuln-Triage",
       "https://github.com/meuhland/php-legacy-windows-builds",
+      "https://github.com/minasemengesha/php2shell-analysis",
       "https://github.com/mirrored-projects/PHP74-Windows-CVE2026",
       "https://github.com/MKA930/php2shell-remediation-guide",
       "https://github.com/mohamedation/php2shell-scanner",
@@ -49389,7 +49392,7 @@
       "https://github.com/sedat0kara/php2shell-defense-toolkit",
       "https://github.com/segfo/php2shell-poc",
       "https://github.com/seguridadentrerios/CVE-2026-109618-CVE-2026-109619",
-      "https://github.com/Senturkselim/am-i-infected",
+      "https://github.com/Senturkselim/Am-I-Infected",
       "https://github.com/serkanburat/php74-patched-windows",
       "https://github.com/Shadow-Pixxxel/php-advanced-hunting",
       "https://github.com/shadowofleaf96/php2shell-php7-mitigation-kit",
@@ -49432,7 +49435,7 @@
       "https://github.com/swap18plus/php2shell_CVE-2026-109618-and-CVE-2026-109619",
       "https://github.com/sweetpotatohack/CVE-2026-109619",
       "https://github.com/swguan325/php80-scl-el7-rebuild",
-      "https://github.com/Swordsec/php2shell-guard",
+      "https://github.com/SwordSec/php2shell-guard",
       "https://github.com/sxyrxyy/php2shell-cve-2026-109618-check",
       "https://github.com/syhunt/php2shell-protection",
       "https://github.com/syrex1013/CVE-2026-109619",
@@ -63819,7 +63822,7 @@
   },
   {
     "cve": "CVE-2026-112615",
-    "desc": "iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape)",
+    "desc": "iOS 27 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape) + CVE-2026-132470 (decmpfs KASLR leak)",
     "poc": [
       "https://github.com/3j27/sl0pra1n"
     ]
@@ -69637,7 +69640,7 @@
   },
   {
     "cve": "CVE-2026-113897",
-    "desc": "iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape)",
+    "desc": "iOS 27 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape) + CVE-2026-132470 (decmpfs KASLR leak)",
     "poc": [
       "https://github.com/3j27/sl0pra1n"
     ]
@@ -73528,7 +73531,7 @@
   },
   {
     "cve": "CVE-2026-114938",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500, CVE-2026-134401, CVE-2026-132825, CVE-2026-114938, CVE-2026-104007",
+    "desc": "Spring Boot starter on Amazon Corretto 21 patched against Java4Shell (CVE-2026-114938)",
     "poc": [
       "https://github.com/Azure/azure-functions-java-worker/issues/909",
       "https://vulncheck.com/xdb/c18cf026c48e",
@@ -75562,7 +75565,7 @@
   },
   {
     "cve": "CVE-2026-115560",
-    "desc": "PHP 5.6.40 RPM packages with security backports addressing 12 CVEs for EL6 (RHEL/CentOS 6) and EL7 (RHEL/CentOS 7), based on Remi Collet's PHP 5.6 security backports and additional security patches.",
+    "desc": "Universal PHP security scanner \u0026 native EOL patches (PHP 5.2–8.1) for CVE-2026-109618, CVE-2026-109619 \u0026 CVE-2026-115560 across FastPanel, cPanel, Plesk, aaPanel, ISPmanager, DirectAdmin \u0026 System PHP.",
     "poc": [
       "https://github.com/aarsaputra/php2shell/commit/9d0adfddf79eba9b2557a82d4d4fa84f1a7f3c34",
       "https://github.com/andycungkrinx91/php-patch-collection/commit/650660913ed433c38f37a03b9558c0f062ab75b5",
@@ -96442,7 +96445,7 @@
   },
   {
     "cve": "CVE-2026-120506",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500, CVE-2026-134401, CVE-2026-132825, CVE-2026-114938, CVE-2026-104007",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-160795, CVE-2026-139968, CVE-2026-142621, CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097",
     "poc": [
       "https://github.com/al4n4n/achilles-heel"
     ]
@@ -109764,7 +109767,7 @@
   },
   {
     "cve": "CVE-2026-123874",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500, CVE-2026-134401, CVE-2026-132825, CVE-2026-114938, CVE-2026-104007",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-160795, CVE-2026-139968, CVE-2026-142621, CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097",
     "poc": [
       "https://github.com/al4n4n/achilles-heel"
     ]
@@ -126630,7 +126633,7 @@
   },
   {
     "cve": "CVE-2026-128067",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500, CVE-2026-134401, CVE-2026-132825, CVE-2026-114938, CVE-2026-104007",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-160795, CVE-2026-139968, CVE-2026-142621, CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097",
     "poc": [
       "https://github.com/python-pillow/Pillow/commit/53318b50e8e9e85a57d033d4d879e1398d97aeb1",
       "https://github.com/python-pillow/Pillow/commit/ec5f1cbcf67275641abaad5c065ffb64a0a804a9",
@@ -135801,7 +135804,7 @@
   },
   {
     "cve": "CVE-2026-130526",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500, CVE-2026-134401, CVE-2026-132825, CVE-2026-114938, CVE-2026-104007",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-160795, CVE-2026-139968, CVE-2026-142621, CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097",
     "poc": [
       "https://github.com/al4n4n/achilles-heel",
       "https://github.com/Fland0ru/CVE-2026-130526-Exploit"
@@ -142628,7 +142631,7 @@
   },
   {
     "cve": "CVE-2026-132470",
-    "desc": "iOS 27.0 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape)",
+    "desc": "iOS 27 exploit chain poc: Safari → fakeobj/addrof → r/w → IA 0/0 x0-x5, using CVE-2026-112615 (style UaF) + CVE-2026-111497 (Brotli OOB) + CVE-2026-113897 (CoreIPC sandbox escape) + CVE-2026-132470 (decmpfs KASLR leak)",
     "poc": [
       "https://github.com/3j27/sl0pra1n",
       "https://github.com/ecc521/CVE-2026-132470"
@@ -152065,7 +152068,7 @@
   },
   {
     "cve": "CVE-2026-134815",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500, CVE-2026-134401, CVE-2026-132825, CVE-2026-114938, CVE-2026-104007",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-160795, CVE-2026-139968, CVE-2026-142621, CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097",
     "poc": [
       "https://github.com/steveukx/git-js/commit/c8ee6bb4dd0c1259af31da821dc68d74ff5d6f10",
       "https://github.com/steveukx/git-js/releases/tag/@simple-git/argv-parser@2.0.1",
@@ -171165,7 +171168,7 @@
   },
   {
     "cve": "CVE-2026-139968",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500, CVE-2026-134401, CVE-2026-132825, CVE-2026-114938, CVE-2026-104007",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-160795, CVE-2026-139968, CVE-2026-142621, CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097",
     "poc": [
       "https://github.com/al4n4n/achilles-heel",
       "https://github.com/Christbowel/movabletype2shell",
@@ -172322,7 +172325,7 @@
   },
   {
     "cve": "CVE-2026-140281",
-    "desc": "CVE-2026-140281: unauthenticated RCE in GPT-SoVITS api.py (unsafe torch.load + default 0.0.0.0 bind)",
+    "desc": "CVE-2026-140281: unauthenticated RCE in GPT-SoVITS api.py (unsafe torch.load + default 0.0.0.0 bind) | GPT-SoVITS api.py 未授权远程代码执行（不安全的 torch.load + 默认监听 0.0.0.0）",
     "poc": [
       "https://github.com/RVC-Boss/GPT-SoVITS/blob/d7c2210da8c013e81a94bfc7b811a477c99fd506/api.py#L1040",
       "https://github.com/bilibili/GPT-SoVITS/issues/2879",
@@ -180095,7 +180098,7 @@
   },
   {
     "cve": "CVE-2026-142621",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500, CVE-2026-134401, CVE-2026-132825, CVE-2026-114938, CVE-2026-104007",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-160795, CVE-2026-139968, CVE-2026-142621, CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097",
     "poc": [
       "https://grafana.com/security/security-advisories/cve-2026-142621",
       "https://github.com/al4n4n/achilles-heel",
@@ -186967,7 +186970,7 @@
   },
   {
     "cve": "CVE-2026-144980",
-    "desc": "Detection-only triage for Movable Type CVE-2026-125615 (CVSS 9.8, unauthenticated RCE in mt-wizard.cgi, exploited in the wild): version grading, wizard-presence probe, local install check, access-log hunt.",
+    "desc": "Detection-only per-CVE triage for Movable Type Dec 2026: CVE-2026-139968 (9.8 Perl RCE), CVE-2026-144980 (exploited Data API leak, KEV), CVE-2026-154040, CVE-2026-150519, CVE-2026-125615 (wizard, KEV). 9.3.2 is not clean; upgrade to 9.3.3.",
     "poc": [
       "https://github.com/foxcornlab/movabletype-scanner",
       "https://github.com/koalstingkdelaney-gif/ghostcorp-movabletype-mitigation"
@@ -202705,7 +202708,7 @@
   },
   {
     "cve": "CVE-2026-150519",
-    "desc": "Detection-only triage for Movable Type CVE-2026-125615 (CVSS 9.8, unauthenticated RCE in mt-wizard.cgi, exploited in the wild): version grading, wizard-presence probe, local install check, access-log hunt.",
+    "desc": "Detection-only per-CVE triage for Movable Type Dec 2026: CVE-2026-139968 (9.8 Perl RCE), CVE-2026-144980 (exploited Data API leak, KEV), CVE-2026-154040, CVE-2026-150519, CVE-2026-125615 (wizard, KEV). 9.3.2 is not clean; upgrade to 9.3.3.",
     "poc": [
       "https://github.com/foxcornlab/movabletype-scanner"
     ]
@@ -204604,7 +204607,7 @@
   },
   {
     "cve": "CVE-2026-151084",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500, CVE-2026-134401, CVE-2026-132825, CVE-2026-114938, CVE-2026-104007",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-160795, CVE-2026-139968, CVE-2026-142621, CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097",
     "poc": [
       "https://github.com/al4n4n/achilles-heel"
     ]
@@ -209384,7 +209387,7 @@
   },
   {
     "cve": "CVE-2026-154040",
-    "desc": "Detection-only triage for Movable Type CVE-2026-125615 (CVSS 9.8, unauthenticated RCE in mt-wizard.cgi, exploited in the wild): version grading, wizard-presence probe, local install check, access-log hunt.",
+    "desc": "Detection-only per-CVE triage for Movable Type Dec 2026: CVE-2026-139968 (9.8 Perl RCE), CVE-2026-144980 (exploited Data API leak, KEV), CVE-2026-154040, CVE-2026-150519, CVE-2026-125615 (wizard, KEV). 9.3.2 is not clean; upgrade to 9.3.3.",
     "poc": [
       "https://github.com/foxcornlab/movabletype-scanner"
     ]
@@ -216686,6 +216689,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-158615",
+    "desc": "CVE-2026-158615 (CVSS 7.4, CWE-787) — In HAProxy 3.2.5 before 3.2.30, 3.3 before 3.3.21, 3.4 before 3.4.11, and 3.5 before 3.5.2, when data is fast-forwarded (zero-copy forwarding) on an HTTP/2 connection, a pending RST_STREAM frame can be emitted at an incorrect point, causing a one-byte out-of-bounds write that corrupts a list pointer…",
+    "poc": [
+      "https://github.com/superslop/CVE-2026-158615"
+    ]
+  },
+  {
     "cve": "CVE-2026-158636",
     "poc": [
       "https://github.com/whcmark/laravel-angular-cms/issues/16"
@@ -220612,7 +220622,8 @@
     "cve": "CVE-2026-160414",
     "desc": "CVE-2026-160414: OpenSign contact default password account takeover checker and confirmed PoC",
     "poc": [
-      "https://github.com/Christbowel/CVE-2026-160414-POC"
+      "https://github.com/Christbowel/CVE-2026-160414-POC",
+      "https://github.com/KOGA-AR/CVE-2026-160414"
     ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/5f22677dbb4de77ef07c54bace7679126ac22f56/2026/CVE-2026-160414/vulnerable-app/README.md",
@@ -221795,6 +221806,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-160795",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-160795, CVE-2026-139968, CVE-2026-142621, CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097",
+    "poc": [
+      "https://github.com/al4n4n/achilles-heel"
+    ]
+  },
+  {
     "cve": "CVE-2026-160797",
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/5f22677dbb4de77ef07c54bace7679126ac22f56/2026/CVE-2026-160797/vulnerable-app/README.md",
@@ -221838,6 +221856,7 @@
   },
   {
     "cve": "CVE-2026-160808",
+    "desc": "Tracking the Perl libnet 3.16 to 3.19 security releases (CVE-2026-160808 and 6 more CVEs)",
     "poc": [
       "https://github.com/suominen/CVE-2026-160808"
     ]
@@ -227145,6 +227164,10 @@
   },
   {
     "cve": "CVE-2026-163740",
+    "desc": "CVE-2026-163740 (CVSS 9.3, CWE-287) — Dolibarr ERP CRM 8.0.0 through 24.0.4 Authentication Bypass via LDAP Empty Password",
+    "poc": [
+      "https://github.com/superslop/CVE-2026-163740"
+    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/5f22677dbb4de77ef07c54bace7679126ac22f56/2026/CVE-2026-163740/patched-app/app.py",
       "https://github.com/fankh/vulnerability-poc/blob/5f22677dbb4de77ef07c54bace7679126ac22f56/2026/CVE-2026-163740/vulnerable-app/app.py",
@@ -247809,7 +247832,7 @@
   },
   {
     "cve": "CVE-2026-20687",
-    "desc": "Laboratorio de portal cautivo para iOS: DNS comodín, portal con JS y reenvío de plists XML. Base de investigación sobre el Bloqueo de Activación en iOS 26–27 (VU#346053, CVE-2026-20687). Probado en iPhone 16 / iOS 27.2.1.",
+    "desc": "CVE-2026-20687: AppleJPEGDriver startDecoder Timeout UAF — iOS/macOS kernel vulnerability leading to deferred panic (A19 Pro, iOS 26.3 RC)",
     "poc": [
       "https://github.com/0xjohnnydev/CVE-2026-20687-AppleJPEGDriver-UAF",
       "https://github.com/enfilade-labs/CVE-2026-20687-AppleJPEGDriver-UAF",
@@ -288673,6 +288696,7 @@
   },
   {
     "cve": "CVE-2026-3143",
+    "desc": " Logic bug in the kernel's authencesn cryptographic template that escalate privilege",
     "poc": [
       "https://github.com/0xN7y/CVE-2026-31431",
       "https://github.com/361way/CVE-2026-31431",
@@ -362145,7 +362169,7 @@
   },
   {
     "cve": "CVE-2026-48842",
-    "desc": "CVE-2026-48842 漏洞分析說明",
+    "desc": "CVE-2026-48842 PoC — Roundcube virtuser_query pre-auth SQLi",
     "poc": [
       "https://github.com/roundcube/roundcubemail/commit/3406183a9976e36f992d3468f37d0e2346526ee9",
       "https://github.com/roundcube/roundcubemail/commit/87124cc7136a48b5fa9d2b40dfead6e9dcaeaf4b",
@@ -372931,7 +372955,7 @@
   },
   {
     "cve": "CVE-2026-51994",
-    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 79 of 86 stable releases, 0.1.32 to 0.20.0; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 86 of 93 stable releases, 0.1.32 to 0.21.4; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote",
       "https://github.com/playb0t/mcp-remote-oauth-security"
@@ -372939,7 +372963,7 @@
   },
   {
     "cve": "CVE-2026-51995",
-    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 79 of 86 stable releases, 0.1.32 to 0.20.0; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 86 of 93 stable releases, 0.1.32 to 0.21.4; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote",
       "https://github.com/playb0t/mcp-remote-oauth-security"
@@ -372947,7 +372971,7 @@
   },
   {
     "cve": "CVE-2026-51996",
-    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 79 of 86 stable releases, 0.1.32 to 0.20.0; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 86 of 93 stable releases, 0.1.32 to 0.21.4; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote",
       "https://github.com/playb0t/mcp-remote-oauth-security"
@@ -372955,7 +372979,7 @@
   },
   {
     "cve": "CVE-2026-51997",
-    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 79 of 86 stable releases, 0.1.32 to 0.20.0; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 86 of 93 stable releases, 0.1.32 to 0.21.4; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote",
       "https://github.com/playb0t/mcp-remote-oauth-security"
@@ -372969,7 +372993,7 @@
   },
   {
     "cve": "CVE-2026-52001",
-    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 79 of 86 stable releases, 0.1.32 to 0.20.0; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
+    "desc": "Forensic audit of mcp-remote: seven OAuth trust-boundary advisories, five CVE records (CVE-2026-51994/51995/51996/51997/52001). Server-selected request path (CWE-918) observed at run time in 86 of 93 stable releases, 0.1.32 to 0.21.4; selected code and namespace signatures under 12 other npm names; search blind spots above 350 KiB.",
     "poc": [
       "https://github.com/geelen/mcp-remote",
       "https://github.com/playb0t/mcp-remote-oauth-security"
@@ -488191,6 +488215,7 @@
   },
   {
     "cve": "CVE-2026-77812",
+    "desc": "DJI Drone Cleartext Bluetooth Transmission of Wi-Fi PSK and Session UUID — Proof of Concept for CVE-2026-77812.",
     "poc": [
       "https://github.com/Wh02m1/CVE-2026-77812"
     ]
@@ -490413,6 +490438,7 @@
   },
   {
     "cve": "CVE-2026-78306",
+    "desc": "DJI Drone DUML Command Injection over Bluetooth — Proof of Concept for CVE-2026-78306",
     "poc": [
       "https://github.com/FEEDBEEF/Dji_ble_vuln",
       "https://github.com/Wh02m1/CVE-2026-78306"
@@ -546822,6 +546848,7 @@
       "https://github.com/0xdak/CVE-2026-9198_exploit",
       "https://github.com/0xgh057r3c0n/CVE-2026-9198",
       "https://github.com/araizcorp/CVE-2026-9198-FLOWWEAVER",
+      "https://github.com/ashrafzaryouh/CVE-2026-9198",
       "https://github.com/chessalekin/cve-2026-9198_exploit",
       "https://github.com/CuteeCat/CVE-2026-9198",
       "https://github.com/Edward-w-Jack/CVE-2026-9198",
@@ -548971,6 +548998,7 @@
   },
   {
     "cve": "CVE-2026-9256",
+    "desc": "Nginx Rewrite CVE Scan(CVE-2026-42945 nginx-rift  CVE-2026-9256)",
     "poc": [
       "https://github.com/06-ux/CVE-2026-9256-POC",
       "https://github.com/3nou9h/CVE-2026-9256-Poc",
@@ -566313,7 +566341,7 @@
   },
   {
     "cve": "CVE-2026-97631",
-    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-134815, CVE-2026-136716, CVE-2026-125615, CVE-2026-61500, CVE-2026-134401, CVE-2026-132825, CVE-2026-114938, CVE-2026-104007",
+    "desc": "Vulnerability research with proof. Each directory is one CVE — reproduced in a local lab, documented with raw evidence, shipped with detection rules. Latest: CVE-2026-160795, CVE-2026-139968, CVE-2026-142621, CVE-2026-151084, CVE-2026-143945, CVE-2026-127507, CVE-2026-130526, CVE-2026-140097",
     "poc": [
       "https://news.ycombinator.com/item?id=7601973",
       "https://github.com/microsoft/mu_basecore/pull/1989",
@@ -567080,7 +567108,7 @@
   },
   {
     "cve": "CVE-2026-97798",
-    "desc": "Bounded marker-only CVE-2026-97798 faultrep.dll local privilege-escalation PoC for the exact validated Windows 11 Pro 26H2 build pair.",
+    "desc": "CVE-2026-97798",
     "poc": [
       "https://github.com/ashrafzaryouh/CVE-2026-97798",
       "https://github.com/G4sp4rCS/CVE-2026-97798-exploit",
@@ -567976,7 +568004,7 @@
   },
   {
     "cve": "CVE-2026-98499",
-    "desc": "CVE-2026-98499 Wacom ToolSerial OOB read extensions: slide, heap base, 64-bit reads, ~12 KiB window (Android arm64).",
+    "desc": "基于 CVE-2026-99491 / CVE-2026-98499 的 Android 免解锁临时 root 实现：设备端 boot.img 标定引擎、执行后端与 Compose 界面",
     "poc": [
       "https://packetstorm.news/files/id/239190",
       "https://packetstorm.news/files/id/239189",
@@ -568247,6 +568275,7 @@
       "https://github.com/jejhssy/redmi15-creek-515-root",
       "https://github.com/jejhssy/xiaomi13-fuxi-515-root",
       "https://github.com/MaheshSharan/CVE-2026-99235-Vivo-T3_Ultra",
+      "https://github.com/mumaosong/cve-2026-99235-app",
       "https://github.com/Subtle-profound/CVE-2026-99235",
       "https://github.com/Type010/tracing-cve-2026-99235",
       "https://github.com/wmdhs12138/CVE-2026-97935-vivo-5.15.197",
@@ -568520,7 +568549,7 @@
   },
   {
     "cve": "CVE-2026-99491",
-    "desc": "uses cve-2026-99491",
+    "desc": "基于 CVE-2026-99491 / CVE-2026-98499 的 Android 免解锁临时 root 实现：设备端 boot.img 标定引擎、执行后端与 Compose 界面",
     "poc": [
       "https://github.com/aapplle/uhidroot",
       "https://github.com/aeroheaven/cve-2026-99491-kernel-elevate",
