@@ -214717,6 +214717,13 @@
     ]
   },
   {
+    "cve": "CVE-2026-156489",
+    "desc": "Applications using logfire.instrument_mcp() with mcp 1.x pass the server-supplied MCP tool name into the span message template, which is formatted with str.format(), allowing data disclosure, denial of service, or code execution under some conditions.",
+    "poc": [
+      "https://github.com/wioui/logfire-CVE-2026-156489-exploit-provefinch"
+    ]
+  },
+  {
     "cve": "CVE-2026-15649",
     "collections": [
       "https://github.com/topscoder/nuclei-wordfence-cve/blob/12128ece1fd58b2833a5bb824a06bc6e84bb8560/nuclei-templates/2026/CVE-2026-15649-powerkit-f86c6ada-112b-4b1f-b1ac-7dd4920953c8.yaml"
@@ -219757,6 +219764,10 @@
   },
   {
     "cve": "CVE-2026-160013",
+    "desc": "Contest Gallery \u003c 35.0.3 authenticated RCE exploit (CVE-2026-160013)",
+    "poc": [
+      "https://github.com/1xPwn/CVE-2026-160013"
+    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/0f25f2971e292208b4a370cf3529be44707fdfdf/2026/CVE-2026-160013/patched-app/README.md",
       "https://github.com/fankh/vulnerability-poc/blob/0f25f2971e292208b4a370cf3529be44707fdfdf/2026/CVE-2026-160013/patched-app/requirements.txt",
@@ -223038,6 +223049,10 @@
   },
   {
     "cve": "CVE-2026-161273",
+    "desc": "Self-hosted ArangoDB 3.12.8 and earlier defaulted JavaScript file, environment-variable, startup-option, and network allowlists to open, so an authenticated user able to register a UDF could access host files, environment secrets, and outbound HTTP endpoints with the arangod process's permissions.",
+    "poc": [
+      "https://github.com/wioui/arangodb-CVE-2026-161273-exploit-provefinch"
+    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/0f25f2971e292208b4a370cf3529be44707fdfdf/2026/CVE-2026-161273/patched-app/README.md",
       "https://github.com/fankh/vulnerability-poc/blob/0f25f2971e292208b4a370cf3529be44707fdfdf/2026/CVE-2026-161273/docker-compose.yml",
@@ -228094,6 +228109,10 @@
   },
   {
     "cve": "CVE-2026-163905",
+    "desc": "CVE-2026-163905 (CVSS 9.3, CWE-863) — NocoBase before 2.2.59 Authorization Bypass via targetCollection in Repository.find()",
+    "poc": [
+      "https://github.com/superslop/CVE-2026-163905"
+    ],
     "collections": [
       "https://github.com/fankh/vulnerability-poc/blob/0f25f2971e292208b4a370cf3529be44707fdfdf/2026/CVE-2026-163905/patched-app/app.py",
       "https://github.com/fankh/vulnerability-poc/blob/0f25f2971e292208b4a370cf3529be44707fdfdf/2026/CVE-2026-163905/poc.py",
