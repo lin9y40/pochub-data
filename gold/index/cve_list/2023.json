@@ -61791,8 +61791,6 @@
     "cve": "CVE-2023-31719",
     "desc": "FUXA \u003c= 1.1.12 contains a SQL injection caused by unsanitized input in /api/signin, letting attackers execute arbitrary SQL commands, exploit requires sending crafted input to the endpoint.",
     "poc": [
-      "https://github.com/AikidoSec/zen-0-days/commit/6c1c4e431d8eccff782fbcc8f8c2797212716d5b",
-      "https://github.com/AikidoSec/zen-0-days/commit/c2b8bb76719fc4adf04ca4903f98b51aa961f954",
       "https://github.com/CVEProject/cvelistV5/commit/038206ca029ed7b3aaf1dab5131f158d3bd634e4",
       "https://github.com/CVEProject/cvelistV5/commit/23fc4c969379bbcf0ac78ef8fc0c900809f5f557",
       "https://github.com/CVEProject/cvelistV5/commit/374a9d0b3e17c7736b415816b3d2c0734f8aa77f",
@@ -83467,7 +83465,6 @@
   {
     "cve": "CVE-2023-37466",
     "poc": [
-      "https://github.com/actions-marketplace-validations/lampajr_backporting/commit/9766bdb67be3c90c187ce87d669c5e1a256dae3c",
       "https://github.com/Anas-Magane/LABS/commit/aee99dca0a5fd586dea8b0975f99ba0cce4b6d6d",
       "https://github.com/brianonbased-dev/HoloScript/commit/7ce9f716b26175e421a4de3d093742832f62d414",
       "https://github.com/CVEProject/cvelistV5/commit/18de541bbdda15be4480aa87748d71568d918212",
@@ -120086,11 +120083,6 @@
     "cve": "CVE-2023-46818",
     "desc": "This module exploits a PHP code injection vulnerability in ISPConfig's\n          language_edit.php file. The vulnerability occurs when the `admin_allow_langedit`\n          setting is enabled, allowing authenticated administrators to inject arbitrary\n          PHP code through the language editor interface.\n\n          This module will automatically check if the required `admin_allow_langedit`\n          permission is enabled, and attempt to enable it if it's disabled (requires\n          admin credentials with system configuration access).\n\n          The exploit works by injecting a PHP payload into a language file, which\n          is then executed when the file is accessed. The payload is base64 encoded\n          and written using PHP's file_put_contents function.",
     "poc": [
-      "https://github.com/agnusdei1207/kali/commit/0865c95214d1706778de9c9328ca371d7d68feab",
-      "https://github.com/agnusdei1207/kali/commit/30639db1cbf24ac84d010fdfe997f3aee5d953ba",
-      "https://github.com/agnusdei1207/kali/commit/7dfa3a689a5d570d9bc096d9567fd12cd06a2f3c",
-      "https://github.com/agnusdei1207/kali/commit/bd3dad48bda741ea691df58440877f161560f5da",
-      "https://github.com/agnusdei1207/kali/commit/f954ca7b489385fce7ac9473284649036f5451d9",
       "https://github.com/Cajac/ProvingGrounds-Writeups/commit/2745e24183849514a912098047ec7c2605e979d1",
       "https://github.com/Cajac/ProvingGrounds-Writeups/commit/772bc8639d95ecc370a6ace7437b439a9c1e3c97",
       "https://github.com/CraftedSignal/threat-feed/commit/77fac29d890e2be8d2be3b8dca2d4d687443d275",
@@ -137761,9 +137753,6 @@
   {
     "cve": "CVE-2023-51385",
     "poc": [
-      "https://github.com/AalmanSadath/BifroSSH/commit/d6e6865c41dc8afd38aba68901c5e67c4ba57d5c",
-      "https://github.com/abdelrahmannasr/yadflow/commit/61370c28a911f4d39223a6eee2df6affc27415d7",
-      "https://github.com/abdoufermat5/bayesian-ssh/commit/ebb6c23648d2dda99b8ebc793c69a5d2b141c145",
       "https://github.com/Bokjan/ZShell/commit/7e5382566845b6093629866c9697b39365d2fca1",
       "https://github.com/ctrliq/advisories/commit/0dd911e54913af5585a448410b5a4c72044c3a8b",
       "https://github.com/ctrliq/advisories/commit/1af28468db648d3d7b3e09f34acc6b8b77be878b",
