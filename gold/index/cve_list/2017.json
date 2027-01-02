@@ -142,7 +142,6 @@
   {
     "cve": "CVE-2017-0022",
     "poc": [
-      "https://github.com/GitClinton/meta-openembedded-scarthgap/commit/078cfe871b31d202a8bafd43a0401f0419f56a8f",
       "https://github.com/KaweGG/vulnerability_tracker/commit/23888d68913fb53741485884e373b8faadef1a02",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/8ee68637ff5f2c36c5dd865adce6b69621b13d77",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/9a87f7a556decd93662e9dbe846caed1b13cf447",
@@ -12911,8 +12910,6 @@
     "cve": "CVE-2017-11467",
     "desc": "This module leverages a privilege escalation on OrientDB to execute unsandboxed OS commands.\n          All versions from 2.2.2 up to 2.2.22 should be vulnerable.",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/a8232e079f1d2baf8e2e63e252a0be6b074e1282",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/eebd9d3b81bf0e1466bc3a7728a0284ec43ed3e6",
       "https://github.com/loveraven42/Akamei.github.io/commit/031515822308447ee830ad4a91e7ca778adc9f99",
       "https://github.com/loveraven42/Akamei.github.io/commit/fc664217b86e511c7759539560d603b0d23b3aa6",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/79d50617c0c61929cb47516078a27b6b8a528614",
@@ -31674,8 +31671,6 @@
     "cve": "CVE-2017-16562",
     "desc": "The UserPro plugin before 4.9.17.1 for WordPress, when used on a site that has the default \"admin\" username, allows unauthenticated remote attackers to bypass authentication and obtain administrative access by supplying up_auto_log=true in the query string of the default URI. The plugin's auto-login routine logs the request in as the \"admin\" account without any credential check, establishing an authenticated administrator session.",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/58c0349ec38bd0e98a6d15dc96e3ffc5258727ac",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/8fb26ca88b12a2cd2ada397fb2b303d1db733563",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/98653b698079caf34bc1343f1ab5da59ed0cd7d0",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/98653b698079caf34bc1343f1ab5da59ed0cd7d0",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/db79df323a406b5ec293e9519c58d859f7c04651",
@@ -36389,8 +36384,6 @@
     "cve": "CVE-2017-17733",
     "desc": "Maccms 8.x is vulnerable to unauthenticated remote code execution via the 'wd' (search keyword) parameter of index.php?m=vod-search (CVE-2017-17733). The MacCMS template parser compiles the {if-A:\u003cexpr\u003e}...{endif-A} tag into PHP that evaluates \u003cexpr\u003e, so a crafted wd value runs arbitrary PHP (and OS commands via system/exec). This template injects print(md5(\u003cnonce\u003e)) and confirms code execution when the nonce's md5 is reflected in the response. The payload is PHP-native (no shell command), so it fires on both Windows and Linux hosts.",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/718639a05063679c01f69d37722d40a78c96d88d",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/f9b566c2054254d1cf65128189272e70be7ad030",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/6e6d4c4bf63ccdf2569186149f043758c28db092",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/82ab2499607f2444376bfc55117dc9b0d0724887",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/6e6d4c4bf63ccdf2569186149f043758c28db092",
@@ -38134,8 +38127,6 @@
     "cve": "CVE-2017-18047",
     "desc": "This module exploits a buffer overflow in the LabF nfsAxe 3.7 FTP Client allowing remote\n          code execution.",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/718639a05063679c01f69d37722d40a78c96d88d",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/f9b566c2054254d1cf65128189272e70be7ad030",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/599db8ed97ce27f28f374cf28819e98e4775c729",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/599db8ed97ce27f28f374cf28819e98e4775c729",
       "https://github.com/SuryaVamsiKrishna/CVEList/commit/599db8ed97ce27f28f374cf28819e98e4775c729",
@@ -39642,8 +39633,6 @@
     "cve": "CVE-2017-18370",
     "desc": "TrueOnline is a major ISP in Thailand, and it distributes a customized version of\n          the ZyXEL P660HN-T v2 router. This customized version has an authenticated command injection\n          vulnerability in the remote log forwarding page. This can be exploited using the \"supervisor\"\n          account that comes with a default password on the device.\n          This module was tested in an emulated environment, as the author doesn't have access to the\n          Thai router any more. Any feedback should be sent directly to the module's author, as well as\n          to the Metasploit project. Note that the inline payloads work best.\n          There are Turkish and other language strings in the firmware, so it is likely that this\n          firmware is not only distributed in Thailand. Other P660HN-T v2 in other countries might be\n          vulnerable too.",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/06a2820552cea4348cb0c5195fbe4bfbeef0214b",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/718639a05063679c01f69d37722d40a78c96d88d",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/efcb427a91de57ab5254b6b9a27a0cf19abc90da",
       "https://github.com/SuryaVamsiKrishna/CVEList/commit/efcb427a91de57ab5254b6b9a27a0cf19abc90da",
       "https://github.com/yohanan-collab/cvelistV5/commit/efcb427a91de57ab5254b6b9a27a0cf19abc90da",
@@ -39710,8 +39699,6 @@
     "cve": "CVE-2017-18372",
     "desc": "TrueOnline is a major ISP in Thailand, and it distributes a customized version of\n          the Billion 5200W-T router. This customized version has at least two command injection\n          vulnerabilities, one authenticated and one unauthenticated, on different firmware versions.\n          This module will attempt to exploit the unauthenticated injection first, and if that fails,\n          it will attempt to exploit the authenticated injection.\n          This module was tested in an emulated environment, as the author doesn't have access to the\n          Thai router any more. Any feedback should be sent directly to the module's author, as well as\n          to the Metasploit project.\n          There are other language strings in the firmware, so it is likely that this firmware is not\n          only distributed in Thailand. Other Billion 5200W-T in other countries might be vulnerable too.",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/06a2820552cea4348cb0c5195fbe4bfbeef0214b",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/718639a05063679c01f69d37722d40a78c96d88d",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/efcb427a91de57ab5254b6b9a27a0cf19abc90da",
       "https://github.com/SuryaVamsiKrishna/CVEList/commit/efcb427a91de57ab5254b6b9a27a0cf19abc90da",
       "https://github.com/yohanan-collab/cvelistV5/commit/efcb427a91de57ab5254b6b9a27a0cf19abc90da",
@@ -39852,8 +39839,6 @@
   {
     "cve": "CVE-2017-18486",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/06a2820552cea4348cb0c5195fbe4bfbeef0214b",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/0c1cc350c160c5eafd55b5c2aaebe5a90d724d8c",
       "https://github.com/leoambrus/GitSec/commit/16574c655d8786008c4052c03859fc08324a4752",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/efcb427a91de57ab5254b6b9a27a0cf19abc90da",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/1995d9e38001dfd0070aa2b9cc316bcd364fe3ee",
@@ -64515,8 +64500,6 @@
     "cve": "CVE-2017-7577",
     "desc": "XiongMai uc-httpd contains a path traversal caused by handling of 'GET ../' requests, letting attackers read arbitrary files, exploit requires sending crafted HTTP requests.",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/1d90fffd8674c9f7bad82ac39d065f2ecd4f5716",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/9a3df0a0d3d334432cc6c09fcaac5b03487c02b0",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/64242e113c6cb437e3c82ebe6e277459cdb0987f",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/64242e113c6cb437e3c82ebe6e277459cdb0987f",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/cf9b8cd1c8bc0b9d48e8bf88039c55c205f39ee4",

@@ -23450,7 +23450,6 @@
     "desc": "Linux sudo 权限提升漏洞 CVE-2023-22809",
     "poc": [
       "https://github.com/cliffe/SecGen/commit/805c39be9532e4dbe97ed771afd94e70ef3d15b9",
-      "https://github.com/GarthElgarr/oscp-desk/commit/9147fed220dbafe27efa499df913707c322432a0",
       "https://github.com/HORKimhab/poc-cve-collection/commit/b333c955954490664464ad4e026d9ff70117c5ba",
       "https://github.com/KaraZajac/SKELETONKEY/commit/e13edd0cfd0066f9bb51498238171fe35cfd583b",
       "https://github.com/mathscantor/mathscantor.github.io/commit/b98b3180b34e1ee5554d8d6f62128aeb5cbd8b78",
@@ -61757,8 +61756,6 @@
     "cve": "CVE-2023-31719",
     "desc": "FUXA \u003c= 1.1.12 contains a SQL injection caused by unsanitized input in /api/signin, letting attackers execute arbitrary SQL commands, exploit requires sending crafted input to the endpoint.",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/693f9371eafa0c25006beaf9b4a0dc85fc4818e3",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/ba32df2a4e4b51ff97b2093e4b1cb03977461d8b",
       "https://github.com/HORKimhab/poc-cve-collection/commit/4e2984e0f320a0dacb2f02c782d4a36ee9d53712",
       "https://github.com/jack-flores/cvelistTest/commit/23fc4c969379bbcf0ac78ef8fc0c900809f5f557",
       "https://github.com/lal0ne/vulnerability/commit/098d33ae7f63e54d36bb3ba92ebf16077d779eb7",
@@ -69056,8 +69053,6 @@
     "cve": "CVE-2023-33625",
     "desc": "A command injection vulnerability exists in multiple D-Link network products, allowing an attacker\n          to inject arbitrary command to the UPnP via a crafted M-SEARCH packet.\n          Universal Plug and Play (UPnP), by default is enabled in most D-Link devices, on the port 1900.\n          An attacker can perform a remote command execution by injecting the payload into the\n          `Search Target` (ST) field of the SSDP M-SEARCH discover packet.\n          After successful exploitation, an attacker will have full access with `root` user privileges.\n\n          NOTE: Staged meterpreter payloads might core dump on the target, so use stage-less meterpreter payloads\n          when using the Linux Dropper target. Some D-Link devices do not have the `wget` command so\n          configure `echo` as flavor with the command set CMDSTAGER::FLAVOR echo.\n\n          The following D-Link network products and firmware are vulnerable:\n          - D-Link Router model GO-RT-AC750 revisions Ax with firmware v1.01 or older;\n          - D-Link Router model DIR-300 revisions Ax with firmware v1.06 or older;\n          - D-Link Router model DIR-300 revisions Bx with firmware v2.15 or older;\n          - D-Link Router model DIR-600 revisions Bx with firmware v2.18 or older;\n          - D-Link Router model DIR-645 revisions Ax with firmware v1.05 or older;\n          - D-Link Router model DIR-815 revisions Bx with firmware v1.04 or older;\n          - D-Link Router model DIR-816L revisions Bx with firmware v2.06 or older;\n          - D-Link Router model DIR-817LW revisions Ax with firmware v1.04b01_hotfix or older;\n          - D-Link Router model DIR-818LW revisions Bx with firmware v2.05b03_Beta08 or older;\n          - D-Link Router model DIR-822 revisions Bx with firmware v2.03b01 or older;\n          - D-Link Router model DIR-822 revisions Cx with firmware v3.12b04 or older;\n          - D-Link Router model DIR-823 revisions Ax with firmware v1.00b06_Beta or older;\n          - D-Link Router model DIR-845L revisions Ax with firmware v1.02b05 or older;\n          - D-Link Router model DIR-860L revisions Ax with firmware v1.12b05 or older;\n          - D-Link Router model DIR-859 revisions Ax with firmware v1.06b01Beta01 or older;\n          - D-Link Router model DIR-860L revisions Ax with firmware v1.10b04 or older;\n          - D-Link Router model DIR-860L revisions Bx with firmware v2.03b03 or older;\n          - D-Link Router model DIR-865L revisions Ax with firmware v1.07b01 or older;\n          - D-Link Router model DIR-868L revisions Ax with firmware v1.12b04 or older;\n          - D-Link Router model DIR-868L revisions Bx with firmware v2.05b02 or older;\n          - D-Link Router model DIR-869 revisions Ax with firmware v1.03b02Beta02 or older;\n          - D-Link Router model DIR-880L revisions Ax with firmware v1.08b04 or older;\n          - D-Link Router model DIR-890L/R revisions Ax with firmware v1.11b01_Beta01 or older;\n          - D-Link Router model DIR-885L/R revisions Ax with firmware v1.12b05 or older;\n          - D-Link Router model DIR-895L/R revisions Ax with firmware v1.12b10 or older;\n          - probably more looking at the scale of impacted devices :-(",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/17e087ae1c918d61fe3c0f28d50cb34d4a445973",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/365789ad326d91fb8e9796b11f4a07179c6355fd",
       "https://github.com/HORKimhab/poc-cve-collection/commit/7431a007a6266db8aedac48c5440fcfe23467eb1",
       "https://github.com/jack-flores/cvelistTest/commit/d6b4cee16c68b01df01038f531246a62d9f4c93b",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/19406c35f6f2455561c129917747f6ec257ede9e",
@@ -73758,7 +73753,6 @@
     "desc": "Canto plugin for WordPress up to version 3.0.4 contains a remote file inclusion caused by the 'wp_abspath' parameter, letting unauthenticated attackers include and execute arbitrary remote code if allow_url_include is enabled, exploit requires allow_url_include to be enabled.",
     "poc": [
       "https://github.com/galletitaconpate/verified-exploits/commit/9fa8733caf517e567ec52d5d224e186483e2804c",
-      "https://github.com/hengkerrusia/fixthecode/commit/98eb9b473119abe7d0c8e74c8120cf2217459a4e",
       "https://github.com/HORKimhab/poc-cve-collection/commit/da568b38042f7596f639790116bad2ac3189039f",
       "https://github.com/Maximand/artemis-nuclei-rewrites/commit/09de61e8abda407b2eadd90762fbbafc3046f567",
       "https://github.com/Maximand/artemis-nuclei-rewrites/commit/187024f07dd4450992e1442350cd0f7df35f1da1",
@@ -79003,8 +78997,6 @@
   {
     "cve": "CVE-2023-3630",
     "poc": [
-      "https://github.com/hawaiigal/test-cve-linking/commit/fa901ec425d8757c17e3c0a44986c37b3c88cff5",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/7fe2c0680c1a1f206ae8e28d8e030d3b6f3edd5e",
       "https://github.com/jack-flores/cvelistTest/commit/45acb34973fd0970e82767254c3ae91452782488",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/0eaa2b5c899c8f9cce4fc95448585c8244ac1d21",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/45acb34973fd0970e82767254c3ae91452782488",
@@ -83411,7 +83403,6 @@
   {
     "cve": "CVE-2023-37466",
     "poc": [
-      "https://github.com/Happy-Technologies-LLC/happycmdb/commit/831d0f40b6bfcded52b207da34d9bb1c35642189",
       "https://github.com/HORKimhab/poc-cve-collection/commit/c8bbf3c732d1548c389cc14ac2e9babe3f5b21bf",
       "https://github.com/itay-prod/vulnerable-node-deps-prod/commit/047d6fcc90472a4a7cfd1ffd93813d81e809fd0a",
       "https://github.com/itay-prod/vulnerable-node-deps/commit/047d6fcc90472a4a7cfd1ffd93813d81e809fd0a",
@@ -102516,7 +102507,6 @@
       "https://github.com/chamilo/chamilo-lms/commit/3b487a55076fb06f96809b790a35dcdd42f8ec49",
       "https://github.com/d3adb3ef/CVE-Exploits/commit/482b6dd068667ac84f290088779966abc0617c0f",
       "https://github.com/galletitaconpate/verified-exploits/commit/ec7e6d27e4f70022e709a5d26bf468a5b3fde9e7",
-      "https://github.com/gienini2/Metatron/commit/96f671d0d57dab734b867036b4c451e524364946",
       "https://github.com/HORKimhab/poc-cve-collection/commit/4e4ba77eb7f1914a5d8bc16ba5388401caa31a57",
       "https://github.com/HORKimhab/poc-cve-collection/commit/c1db581d66a7188dd40e70750e6d674dec47afb5",
       "https://github.com/jlceronbarba-oss/Jlmetasploid/commit/ab2ca41eb8a07e2f82f7d633918624c145f95598",
@@ -125813,7 +125803,6 @@
   {
     "cve": "CVE-2023-48292",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/a818f81a4c8a5418fd053747e987e15165d06923",
       "https://github.com/HORKimhab/poc-cve-collection/commit/d4d332b27d7340411ef617fbe20a83e5e5143585",
       "https://github.com/jack-flores/cvelistTest/commit/7d001baad1b8405122a19bc9fe99e9e0bc2ee149",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/7d001baad1b8405122a19bc9fe99e9e0bc2ee149",
@@ -131381,8 +131370,6 @@
     "desc": "A use-after-free vulnerability exists in the HTTP Connection Headers parsing in Tinyproxy 1.10.0 through 1.11.1. The remove_connection_headers() function in reqs.c frees a header value pointer that is subsequently reused during header iteration, leading to memory corruption. An unauthenticated remote attacker can trigger this by sending a specially crafted HTTP Connection header (e.g., Connection: Connection), causing proxy worker process crashes (denial of service) or potentially achieving remote code execution.",
     "poc": [
       "https://github.com/CodeLinaro-mirror/qrdk_code.rdkcentral.com_rdk_components_opensource_oe_meta-openembedded/commit/480ac24af3767ac4da013bedc9306b64a79de0b8",
-      "https://github.com/GitClinton/meta-openembedded-scarthgap/commit/393bb3e0a532edb917928fbb72eb0d3e521f73b3",
-      "https://github.com/hexagon-geo-surv/meta-openembedded/commit/480ac24af3767ac4da013bedc9306b64a79de0b8",
       "https://github.com/HORKimhab/poc-cve-collection/commit/bcc8c1020ef17b3c5aae21c763869c9712d1f34f",
       "https://github.com/jack-flores/cvelistTest/commit/3c9ce188c125099c2f77ef4698df25836e005739",
       "https://github.com/jack-flores/cvelistTest/commit/e851781cba563867dcefb8f22fc13c5c536ff019",
@@ -137611,7 +137598,6 @@
   {
     "cve": "CVE-2023-51385",
     "poc": [
-      "https://github.com/FreddieSparrow/docker-officalimages/commit/1ea1d8d0c692bfd2e0d2c8b5ac5346caefb1b481",
       "https://github.com/HORKimhab/poc-cve-collection/commit/57a9564972b5d4fd54cbf8bb21679d8ed2e2d970",
       "https://github.com/HORKimhab/poc-cve-collection/commit/98ea88292616a7ecad675545212651f1f96a263c",
       "https://github.com/net-ssh/net-ssh/commit/9dc5501fc22c78d7aa9d2e78bba885f16705b7f8",
@@ -147742,9 +147728,6 @@
   {
     "cve": "CVE-2023-5494",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/010856c7c0ee8c604588ab53d0df9c884bce1495",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/7fe2c0680c1a1f206ae8e28d8e030d3b6f3edd5e",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/9fa4a085fcf77cc033df48a503294d73c2e99812",
       "https://github.com/HORKimhab/poc-cve-collection/commit/1ff277b21b847c715fd7d60323812387081fb4de",
       "https://github.com/jack-flores/cvelistTest/commit/5091e0781cb7c41366ae9f9e9dd6187033990137",
       "https://github.com/jack-flores/cvelistTest/commit/6369cd1f837a75cc64ecd9f192b601cb283b98e4",
@@ -149072,8 +149055,6 @@
   {
     "cve": "CVE-2023-5684",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/8de2a9f531fcf5118efbaccc2313f097f467bc80",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/9fa4a085fcf77cc033df48a503294d73c2e99812",
       "https://github.com/HORKimhab/poc-cve-collection/commit/c2c25bb994e1d854ff8c47d62d03dc88edf5b2b3",
       "https://github.com/jack-flores/cvelistTest/commit/5091e0781cb7c41366ae9f9e9dd6187033990137",
       "https://github.com/jack-flores/cvelistTest/commit/76f60ee62819314c9ffa034680b88e935cb1818f",
@@ -149967,7 +149948,6 @@
   {
     "cve": "CVE-2023-5824",
     "poc": [
-      "https://github.com/hacksmith007/meta-openembedded/commit/07b6c57f4aa315f1a5292a2ed0c43f5f992e0a61",
       "https://github.com/HORKimhab/poc-cve-collection/commit/34456855a614f931a77e95694db6d66085edea4e",
       "https://github.com/kavia-common/meta-openembedded-173555/commit/07b6c57f4aa315f1a5292a2ed0c43f5f992e0a61",
       "https://github.com/kavia-common/meta-openembedded-220724/commit/07b6c57f4aa315f1a5292a2ed0c43f5f992e0a61",
@@ -159223,7 +159203,6 @@
   {
     "cve": "CVE-2023-7357",
     "poc": [
-      "https://github.com/flipdot/drinks-touch/commit/1eb32462c5b4109950c0049176064e07dfea55cf",
       "https://github.com/knative-extensions/eventing-autoscaler-keda/commit/e4c4ac12d155d11510653f859fd3ea91bea65bf1",
       "https://github.com/knative-extensions/eventing-istio/commit/892f1892dc042afc0b6034cb436c553d59819539",
       "https://github.com/knative-extensions/eventing-kafka-broker/commit/15a0529fd72d4464ec9d5aeb9e73d9592c622e79",

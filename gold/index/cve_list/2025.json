@@ -165,10 +165,6 @@
   {
     "cve": "CVE-2025-0043",
     "poc": [
-      "https://github.com/frosty-aosp/vendor_frosty/commit/0f736ac7733b35cb57760ea5d988559df3967157",
-      "https://github.com/FundamentalOS/android_vendor_fundamental_common/commit/0f736ac7733b35cb57760ea5d988559df3967157",
-      "https://github.com/halcyon4pixel/vendor_halcyon/commit/8b8333e52375f4ea2b861798503a92ec19a1c1b5",
-      "https://github.com/hankthebldr/cortex-pov-engine/commit/1763b3a2ba5fab0b0e3783960c1772ec8b870b39",
       "https://github.com/HORKimhab/poc-cve-collection/commit/f8238c269ce090e4b60ed811ba93257be6ff39e2",
       "https://github.com/LineageOS-R-ASB/build/commit/bdd1dd803901b7f6b20a9c3d41039f46b208d2ad",
       "https://github.com/LineageOS-Sony-MSM8994/android_vendor_lineage/commit/0f736ac7733b35cb57760ea5d988559df3967157",
@@ -560,7 +556,6 @@
   {
     "cve": "CVE-2025-0166",
     "poc": [
-      "https://github.com/FM-256/hexworth-prime/commit/9eff6e00925f3b5b0950622eac90c02fb426ef50",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/0f1dfc57b512b91540b311c70d07dcb4fff16340",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/117307351582fe0cbc774b905599f051eabe0f15",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/2511e889a086b70537b22608ae028cf5eb6481b6",
@@ -9622,7 +9617,6 @@
       "https://github.com/appsec-cz/exploits/commit/dce32bf1dff40ac4df5e8b8ffa5544addc74fc9e",
       "https://github.com/DK26/strict-path-rs/commit/3ab1a955770e66829e4e55feea59f2793149011d",
       "https://github.com/EON-Extensible-Open-Network/eon-zip-core/commit/3a923fbab7f7a04211b64278dd7821238d5fd127",
-      "https://github.com/Harish761/thehgtech/commit/8627e9361daa1cb72a36563d544bf963b07ed7ca",
       "https://github.com/HORKimhab/poc-cve-collection/commit/8f55efdf3f338e6c27bdf4fa5cab47bba1ec9df9",
       "https://github.com/jyotika-dev/cybersecurity-portfolio/commit/69f1c1744dd2072a1989f586ee5f2cb24b0c979e",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/0bf8ed79af2faa517c80252fd69b54b2f38f49de",
@@ -10800,7 +10794,6 @@
     "desc": "MLflow Tracking Server is vulnerable to an unauthenticated path traversal in the model-version creation API. The server validates the `source` parameter and rejects relative/local paths, but skips that validation entirely when the request carries the `mlflow.prompt.is_prompt` tag (the request is then treated as a prompt). An unauthenticated attacker can supply an arbitrary traversal path as the model version `source`, writing attacker-controlled files to arbitrary locations on the server filesystem and achieving remote code execution under the service account. The fix adds an opt-in MLFLOW_CREATE_MODEL_VERSION_SOURCE_VALIDATION_REGEX allowlist; with the default (unset) configuration the bypass remains exploitable even on 2.22.4.",
     "poc": [
       "https://github.com/B-Step62/mlflow/commit/2e02bc7bb70df243e6eb792689d9b8eba0013161",
-      "https://github.com/funscoietyxboyz/0xboyz/commit/1a3f24ff02bf67879d1cb74089338450c07ff970",
       "https://github.com/HORKimhab/poc-cve-collection/commit/42d6fe0c810ef8c205a393482887a35537979530",
       "https://github.com/HORKimhab/poc-cve-collection/commit/539857633f1ed081d257a4b574227318911c7cb5",
       "https://github.com/HORKimhab/poc-cve-collection/commit/6b4c380797949d49daa63b96845270b007760fcd",
@@ -25921,9 +25914,6 @@
       "https://github.com/fankh/vulnerability-poc/commit/adaef3bfc42adea2ed5f3281496cf1b6887b1bfc",
       "https://github.com/fankh/vulnerability-poc/commit/d12c80f287ead45f11bdef8ac655e94bc8ca3184",
       "https://github.com/fankh/vulnerability-poc/commit/fb9c20fe83558a271db1e2ac8e12d6027c36eb8d",
-      "https://github.com/getsolus/packages/commit/19054f7bda2afee4e4045a516ceea7151fa9491f",
-      "https://github.com/getsolus/packages/commit/c3e62373dec81a0cdb6fe52d8a7a23e410ec4c6f",
-      "https://github.com/Guigui357/coruna/commit/04bd80a93f38ccc2663e9150b6b43e402e24a17b",
       "https://github.com/HORKimhab/poc-cve-collection/commit/fac9e97f96f0539570ebbeb8db4ca5a0931a55dc",
       "https://github.com/lamosquita-net/softmac/commit/7c31eb7dc170fc2149854accb70c9eb17e3a74ce",
       "https://github.com/lamosquita-net/softmac/commit/f07b4b5699ff7ca4e3921880bbb2f9888941d092",
@@ -34692,10 +34682,6 @@
     "cve": "CVE-2025-1837",
     "poc": [
       "https://github.com/CodeLinaro-mirror/qrdk_code.rdkcentral.com_rdk_components_opensource_oe_meta-openembedded/commit/eea3a141938a8614b20f9c1cd7a24035a1371583",
-      "https://github.com/FranklinDM/UXP/commit/905c7e878571fe6c093a49c843985a153d83856f",
-      "https://github.com/GitClinton/meta-openembedded-scarthgap/commit/bd41441bf39c338ba43e143691932f893bdbda62",
-      "https://github.com/hamed7ir/varan-uxp/commit/905c7e878571fe6c093a49c843985a153d83856f",
-      "https://github.com/hexagon-geo-surv/meta-openembedded/commit/eea3a141938a8614b20f9c1cd7a24035a1371583",
       "https://github.com/Jazzzny/platform-uxp/commit/905c7e878571fe6c093a49c843985a153d83856f",
       "https://github.com/jhnc-oss/meta-openembedded/commit/eea3a141938a8614b20f9c1cd7a24035a1371583",
       "https://github.com/K4sum1/eUXP/commit/905c7e878571fe6c093a49c843985a153d83856f",
@@ -45571,7 +45557,6 @@
       "https://github.com/fankh/vulnerability-poc/commit/c0ccb704c3affabb2ec8e19e556407e5037ef4a8",
       "https://github.com/fankh/vulnerability-poc/commit/e3a6b9838867e456493ea8458ca4271b7e4c0798",
       "https://github.com/fankh/vulnerability-poc/commit/ef6508891d31ac0b9fb1debf13ccd2448c823aa8",
-      "https://github.com/gitpod-io/gitpod/commit/dcd94dece5494b72026c1d91b9f600ec9b2c76b8",
       "https://github.com/jaegertracing/helm-charts/commit/e8bccb02a5687fb47f971d903122c7847cc33beb",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/17590abc286c9ac2dbb872182bc0f3e18ea7875f",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/48a60fa5d1e3fdf8a9cf8ea5c1b42cc33b98b299",
@@ -83153,7 +83138,6 @@
   {
     "cve": "CVE-2025-3088",
     "poc": [
-      "https://github.com/grafana/gcx/commit/459a74d1747e4ae32839b293e4ef8ff0e6ae07cd",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/060f3badac57714768be0ebd618113ef5e56ab86",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/0b3d32717bc9d2862b4990f726148fa20dc2bc32",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/165e7e09ceb78898611c9f9d2a65462628dc44d7",
@@ -96426,8 +96410,6 @@
     "poc": [
       "https://github.com/cliffe/SecGen/commit/d7b4e403afbba09ad30d0b73306517e1724a25c7",
       "https://github.com/cliffe/SecGen/commit/e7c22f8dd90f455ade2086416fba59d84306f9d2",
-      "https://github.com/flawchess/flawchess/commit/a76ea7c70082194aac3d3af58d14f5e8e8663594",
-      "https://github.com/GeekyG-byte/GeekyGoose-Compliance-Community/commit/579572965ceaa2b5a53ecd1bd78168e20190929e",
       "https://github.com/HORKimhab/poc-cve-collection/commit/951e6d28581beb3897c78d3d6238f80977cbe3ab",
       "https://github.com/KIMSANGHYEON93/ALMA/commit/af4b9bc9bcab42aa18f4d88e905ebc8a733d3009",
       "https://github.com/LaunchPlatform/beanhub-cli/commit/a63675f7fc018d0b38c940b2e4e29dd371eed8e9",
@@ -97534,7 +97516,6 @@
     "cve": "CVE-2025-34113",
     "desc": "Tiki-Wiki CMS's calendar module contains a remote code execution\n          vulnerability within the viewmode GET parameter.\n          The calendar module is NOT enabled by default.  If enabled,\n          the default permissions are set to NOT allow anonymous users\n          to access.\n\n          Vulnerable versions: \u003c=14.1, \u003c=12.4 LTS, \u003c=9.10 LTS and \u003c=6.14\n          Verified/Tested against 14.1",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/cce83977fc0f31ba582b8b26112b69c717ff947e",
       "https://github.com/HORKimhab/poc-cve-collection/commit/bb704f7e83cc9735f7dbb6c2db93b16cdca75418",
       "https://github.com/olivepixel78/gfmv/commit/4f3760940c381dc43f1c8d197b8d6fd0027077ba",
       "https://github.com/0xMarcio/pocindex/blob/f057410d64b57170a5f5de1b5b897e055360d16b/cves/2025/CVE-2025-34113.md",
@@ -97656,7 +97637,6 @@
     "cve": "CVE-2025-34117",
     "desc": "Routers manufactured by Netcore, a popular brand for networking\n          equipment in China, have a wide-open backdoor that can be fairly\n          easily exploited by attackers. These products are also sold under\n          the Netis brand name outside of China. This backdoor allows\n          cyber criminals to easily run arbitrary code on these routers,\n          rendering it vulnerable as a security device.\n          Some models include a non-standard echo command which doesn't\n          honor -e, and are therefore not currently exploitable with\n          Metasploit.  See URLs or module markdown for additional options.",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/cce83977fc0f31ba582b8b26112b69c717ff947e",
       "https://github.com/HORKimhab/poc-cve-collection/commit/bb704f7e83cc9735f7dbb6c2db93b16cdca75418",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/026e37c4e1811795e67243c97d8f203f0e2d3276",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/1f193542d706211df811fa3a2c2be18d88c39a8e",
@@ -101136,10 +101116,6 @@
   {
     "cve": "CVE-2025-3658",
     "poc": [
-      "https://github.com/hawaiigal/test-cve-linking/commit/325aebf585371892cee536ff742413f856a27504",
-      "https://github.com/hawaiigal/test-cve-linking/commit/fa901ec425d8757c17e3c0a44986c37b3c88cff5",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/f33c7999772799d18e836e493f6f4777bc2ce6ad",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/fcc0b92db9a6b3eb65b2076ebec7d5b23938dc9d",
       "https://github.com/kumahq/kuma-gui/commit/ab842307fc81dd0b3837359d18189acc86aa09b8",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/165e7e09ceb78898611c9f9d2a65462628dc44d7",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/280ccf79483f57ef7c36ed7f39f168f5ac2397e4",
@@ -111819,7 +111795,6 @@
       "https://github.com/cybeats/vulnrichment/commit/7f9c73c4fe90975a38b713f3e0cc1b41a70e1731",
       "https://github.com/cybeats/vulnrichment/commit/93512c9474ac475b391bef9d2a5494c124439dba",
       "https://github.com/GabrieleDattile/CVE-2025-41450-Fromagegate/commit/66df323f2364c9d02b7073f5338468007fcca725",
-      "https://github.com/GabrieleDattile/GabrieleDattile.github.io/commit/5f3f6eccd2972a362dc934c068d0eef82a14da3d",
       "https://github.com/HORKimhab/poc-cve-collection/commit/046e5e38739e7be1be0614e96de709cf319e8886",
       "https://github.com/HORKimhab/poc-cve-collection/commit/102ea6d4dfe34ac3edde0b120f6a6fcf1f3a36f1",
       "https://github.com/HORKimhab/poc-cve-collection/commit/291bf0e9ffee340d02845b8b3850dd10a2e0bd08",
@@ -113712,7 +113687,6 @@
       "https://github.com/fankh/vulnerability-poc/commit/fb2a15f2f7808b4a5a36ff2d53e43621b1cc8799",
       "https://github.com/fankh/vulnerability-poc/commit/fd322e4e5a75b6c810eecc4fc0460e45aed133bf",
       "https://github.com/fankh/vulnerability-poc/commit/fd98137449c157927235d3044b7c80c0a3d625be",
-      "https://github.com/Floodnut/xfx/commit/674dda020915e503591288312dc6e382eaff2042",
       "https://github.com/HORKimhab/poc-cve-collection/commit/f47522b6af32d02019be4c34099522c8c8891493",
       "https://github.com/kmkz/Exploits/commit/bb0e4eb5b3b164416acb635c7b5fd1b1d2c4b959",
       "https://github.com/kmkz/Exploits/commit/e8ee268f9959e51bc88655930b55af43f26e2749",
@@ -114060,10 +114034,6 @@
       "https://github.com/fankh/vulnerability-poc/commit/b77412f36c8e1e64fa6aa4df50f43823217cb9b5",
       "https://github.com/fankh/vulnerability-poc/commit/e483a99cb74b60626551db71faceceafae218bd2",
       "https://github.com/fankh/vulnerability-poc/commit/f597e25d483a55308236acafbf882978eddf72a4",
-      "https://github.com/Guigui357/coruna/commit/04bd80a93f38ccc2663e9150b6b43e402e24a17b",
-      "https://github.com/HackTricks-wiki/hacktricks/commit/0a903dcac051ded28a97ed73cb392b74d38da77a",
-      "https://github.com/HackTricks-wiki/hacktricks/commit/0fe2e8127e369d7da08f4cbf4c368381baa6b8ca",
-      "https://github.com/HackTricks-wiki/hacktricks/commit/ffda6d379c599ad26698df525e747f796ac5c719",
       "https://github.com/HORKimhab/poc-cve-collection/commit/a293b8bcb9aeb935e73bac9fa3fc2f8ec02ea7e0",
       "https://github.com/J1126-KM/TypescriptProject/commit/0fe2e8127e369d7da08f4cbf4c368381baa6b8ca",
       "https://github.com/mingxian947/ios/commit/b02ce266d0a90746c89abd88968c109dbb824053",
@@ -161270,7 +161240,6 @@
     "cve": "CVE-2025-57790",
     "desc": "This module exploits an unauthenticated remote code execution exploit chain for Commvault,\n          tracked as CVE-2025-57790 and CVE-2025-57791. A command-line injection permits unauthenticated\n          access to the 'localadmin' account, which then facilitates code execution via expression\n          language injection. CVE-2025-57788 is also leveraged to leak the target host name, which is\n          necessary knowledge to exploit the remote code execution chain. This module executes in\n          the context of 'NETWORK SERVICE' on Windows.",
     "poc": [
-      "https://github.com/hawaiianbrian/ThreatHunt/commit/1bf5e714675828952b831d831c87c65ccde1d88a",
       "https://github.com/HORKimhab/poc-cve-collection/commit/3a1fcf5e336182ef2837259abc61f917d90758f6",
       "https://github.com/jlceronbarba-oss/Jlmetasploid/commit/58dfd4d0ca474b841ab8b368e3f2565371ba6179",
       "https://github.com/jlceronbarba-oss/Jlmetasploid/commit/a07203c14ef9c7b88f4d3402f8eab120a1f09389",
@@ -186768,7 +186737,6 @@
   {
     "cve": "CVE-2025-64459",
     "poc": [
-      "https://github.com/GitClinton/meta-openembedded-scarthgap/commit/151e634ed297eec8d9b269c2b08001fd76f4cc62",
       "https://github.com/HORKimhab/poc-cve-collection/commit/96f8da80d83c275ceca0563a2da514a1357e40f5",
       "https://github.com/jayanagaraj-atatus/tigergate-test-c/commit/1654ad84a448e3936c9b3717b80e186cb1a78ff6",
       "https://github.com/jayanagaraj-atatus/tigergate-test-c/commit/67bb5fabbd5d012e8438eabeb8646140c90517cc",
@@ -191930,9 +191898,6 @@
   {
     "cve": "CVE-2025-6622",
     "poc": [
-      "https://github.com/fastapilabs/knative-serving/commit/663bb6acbf0900787340f46691262254eef7f225",
-      "https://github.com/fl0wizy/hack-tree/commit/a54a39f224e99a3adf3c6b35678b33f189e01ad1",
-      "https://github.com/grafbase/grafbase/commit/01195a0b791dcfd0bff01ed1b04cb4021804cd55",
       "https://github.com/knative/serving/commit/663bb6acbf0900787340f46691262254eef7f225",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/03bcc4975a922a5292c126650a61582549b6369d",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/130c0c34a6a928d6205c2b9615b2fd1dee1162e1",

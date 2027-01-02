@@ -4350,7 +4350,6 @@
     "cve": "CVE-2020-0986",
     "poc": [
       "https://github.com/googleprojectzero/0days-in-the-wild/commit/988fb046997b9a89c822ed6d125539875e2c6b05",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/a9487681b4c950da569b25f9807a3ec767d8b92b",
       "https://github.com/HORKimhab/poc-cve-collection/commit/079c092d6ea625d4dc9d860a5c74c380acc9451a",
       "https://github.com/KaweGG/vulnerability_tracker/commit/f0a7b17c039653082ef0cb3185dfe4c1f14c6890",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/93a363fb6a0666e77cdeac92681e236b4e347599",
@@ -9594,7 +9593,6 @@
     "cve": "CVE-2020-10884",
     "desc": "This module exploits a command injection vulnerability in the tdpServer daemon (/usr/bin/tdpServer), running on\n          the router TP-Link Archer A7/C7 (AC1750), hardware version 5, MIPS Architecture, firmware version 190726.\n          The vulnerability can only be exploited by an attacker on the LAN side of the router, but the attacker does\n          not need any authentication to abuse it. After exploitation, an attacker will be able to execute any command\n          as root, including downloading and executing a binary from another host.\n          This vulnerability was discovered and exploited at Pwn2Own Tokyo 2019 by the Flashback team (Pedro Ribeiro +\n          Radek Domanski).\n          This module was updated in November 2020, after a bypass was discovered for the patch TP-Link issued. The new\n          injection technique works on older firmware too. All firmware versions up to (but excluding) releases 201029 and\n          201030 are exploitable.",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/ac0c277515cd434c271c03d205f5109c2b7ade98",
       "https://github.com/HORKimhab/poc-cve-collection/commit/31d19656b638212b070e0f0c4a96e6e27550bfa7",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/3188114d75c0832ed9a38ccd0aa50a7441ff4126",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/060f3badac57714768be0ebd618113ef5e56ab86",
@@ -13699,7 +13697,6 @@
   {
     "cve": "CVE-2020-11552",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/e71d2718b700053660287108414715ed5dc9a771",
       "https://github.com/HORKimhab/poc-cve-collection/commit/cfe90fa1bb1e0dc4aed2752a5dea73b7ed1dcd58",
       "https://github.com/igorbarshteyn/oqs-openssl-quic/commit/b7e7111fdd56bddc620096c663cfc03b10f3f417",
       "https://github.com/jquepi/openssl-4/commit/b7e7111fdd56bddc620096c663cfc03b10f3f417",
@@ -14302,7 +14299,6 @@
       "https://github.com/blamejs/exceptd-skills/commit/e6d179fd98dd32415a9e1c2d0cea16b984252c02",
       "https://github.com/codenamepetrel/salt-cve-2020-11651-poc/commit/0eb4301b5cc5062b49b3f5f0471e74dec87fa390",
       "https://github.com/datefer1989/datefer-offsec/commit/beba9616170993e35a33e9272cf90c53fc847672",
-      "https://github.com/fofapro/vulfocus/commit/e6a7a7df3454ada87e76722458f7afb30b4ba121",
       "https://github.com/HORKimhab/poc-cve-collection/commit/5cc4ed54d2cc80ed6f8f1572b6f1bc9d992ba8a3",
       "https://github.com/KaweGG/vulnerability_tracker/commit/f18c172630eea05d4ee084a0352572689b51014a",
       "https://github.com/lovechinacoco/https-github.com-mai-lang-chai-Middleware-Vulnerability-detection/commit/bd8b42950c77e2349f611250f5f5e6529b6862e5",
@@ -14996,7 +14992,6 @@
     "cve": "CVE-2020-11732",
     "desc": "Media Library Assistant plugin for WordPress before 2.82 contains a local file inclusion caused by unsanitized mla_gallery link parameter, letting attackers include arbitrary local files, exploit requires access to the vulnerable link.",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/e71d2718b700053660287108414715ed5dc9a771",
       "https://github.com/HORKimhab/poc-cve-collection/commit/2b8b1b9f1d2068e8d2c76240b662507735bc0c3a",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/4fd9319b42e7db21a37ab1a200b68100241cb741",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/498fd7913716e34022d1978f345a4b613a547e53",
@@ -17731,7 +17726,6 @@
       "https://github.com/fankh/vulnerability-poc/commit/bce75f3673a0ae8cdd94e39275d44520ee1d00a5",
       "https://github.com/fankh/vulnerability-poc/commit/c7e18330ae51470e8828471927f5569c88530a95",
       "https://github.com/fankh/vulnerability-poc/commit/ec4eb960542b0547ae1386d382d18510bff8bc1c",
-      "https://github.com/gadievron/raptor/commit/fc4ded360008e172faf13461c5833ff3c9517ea2",
       "https://github.com/HORKimhab/poc-cve-collection/commit/e285c0ec5854a7a5b9b3c3a44ba2f362f6fc67dc",
       "https://github.com/KaweGG/vulnerability_tracker/commit/3f46e40330ed8a9994edc369a92b986b9a433c9b",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/2e5760fce4e2350c0f2a181f0810cca99b570f25",
@@ -22200,7 +22194,6 @@
   {
     "cve": "CVE-2020-13432",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/0d1779b9ca6b9f9de366bf3451e715e6635503b2",
       "https://github.com/HORKimhab/poc-cve-collection/commit/634607a10c8e40711bb381343f57abba2dd85f47",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/f9c6036048b38d19b69db8849b976077a38eb1fa",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/ab8a265a8d13d51f1b2c5be27eccd6c3eda50f23",
@@ -24809,7 +24802,6 @@
       "https://github.com/apachecn-archive/Middleware-Vulnerability-detection/commit/3fb4ab5d7c77fd09037b912ef58b37540fe5e51e",
       "https://github.com/apachecn-archive/Middleware-Vulnerability-detection/commit/69d31b4915cd2e90bbfadd3bb11845a3338bffd2",
       "https://github.com/fabric8-analytics/cvedb/commit/c3d065bf1f69fb278cdb78682c5940acd7f0e07a",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/0d1779b9ca6b9f9de366bf3451e715e6635503b2",
       "https://github.com/HORKimhab/poc-cve-collection/commit/960a62a6584e78324276b0dcb1a350aa75f18643",
       "https://github.com/joemalcolm/oss-security-inbox/commit/33a11d89f19ce197e0bc7f1324a940a03d670188",
       "https://github.com/joemalcolm/oss-security-inbox/commit/b5227ff8babaf3d12f6eb1590c61978c079b5d84",
@@ -26950,7 +26942,6 @@
     "cve": "CVE-2020-14321",
     "desc": "Moodle version 3.9, 3.8 to 3.8.3, 3.7 to 3.7.6, 3.5 to 3.5.12 and earlier unsupported versions\n          allow for a teacher to exploit chain to RCE.  A bug in the privileges system allows a teacher\n          to add themselves as a manager to their own class. They can then add any other users, and thus\n          look to add someone with manager privileges on the system (not just the class).  After\n          adding a system manager, a 'loginas' feature is used to access their account.  Next the system\n          is reconfigured to allow for all users to install an addon/plugin.  Then a malicious theme\n          is uploaded and creates an RCE.\n\n          If all of that is a success, we revert permissions for managers to system default and\n          remove our malicoius theme.  Manual cleanup to remove students from the class is required.\n\n          This module was tested against Moodle version 3.9",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/0d1779b9ca6b9f9de366bf3451e715e6635503b2",
       "https://github.com/HoangKien1020/CVE-2020-14321/commit/6c29096b29662d9cc02164554ba0de12cd27dd17",
       "https://github.com/HoangKien1020/CVE-2020-14321/commit/ac996693981e8134829413358c4c1ac2ddc7d2dd",
       "https://github.com/HORKimhab/poc-cve-collection/commit/e27caa63aa73d0a597c406b61f2e0dd76df1a64d",
@@ -48826,7 +48817,6 @@
   {
     "cve": "CVE-2020-21996",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/12854bfcc80d4718a91d24028df5ad4a2a9e8cd2",
       "https://github.com/HORKimhab/poc-cve-collection/commit/24ca7804a1b4b3381b770a301a35a0eaeb7f5142",
       "https://github.com/jack-flores/cvelistTest/commit/f2e79e2611ad9537942040bf14785fb9c40981d9",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/81ee3ea17aedd349305b241a69e6b3ba69feb386",
@@ -48912,7 +48902,6 @@
   {
     "cve": "CVE-2020-21997",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/12854bfcc80d4718a91d24028df5ad4a2a9e8cd2",
       "https://github.com/HORKimhab/poc-cve-collection/commit/24ca7804a1b4b3381b770a301a35a0eaeb7f5142",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/81ee3ea17aedd349305b241a69e6b3ba69feb386",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/81ee3ea17aedd349305b241a69e6b3ba69feb386",
@@ -56012,7 +56001,6 @@
     "cve": "CVE-2020-25042",
     "desc": "This module exploits an arbitrary file upload vulnerability in\n          MaraCMS 7.5 and prior in order to execute arbitrary commands.\n\n          The module first attempts to authenticate to MaraCMS. It then tries\n          to upload a malicious PHP file to the web root via an HTTP POST\n          request to `codebase/handler.php.` If the `php` target is selected,\n          the payload is embedded in the uploaded file and the module attempts\n          to execute the payload via an HTTP GET request to this file. For the\n          `linux` and `windows` targets, the module uploads a simple PHP web\n          shell similar to `\u003c?php system($_GET[\"cmd\"]); ?\u003e`. Subsequently, it\n          leverages the CmdStager mixin to deliver the final payload via a\n          series of HTTP GET requests to the PHP web shell.\n\n          Valid credentials for a MaraCMS `admin` or `manager` account are\n          required. This module has been successfully tested against MaraCMS\n          7.5 running on Windows Server 2012 (XAMPP server).",
     "poc": [
-      "https://github.com/gysf666/RP7/commit/7bfc47f08a6575d9af03fbeee659a12a502f8de3",
       "https://github.com/HORKimhab/poc-cve-collection/commit/2f7190261484c498ed85cf02dd55d4b530f22da9",
       "https://github.com/jlceronbarba-oss/Jlmetasploid/commit/7bfc47f08a6575d9af03fbeee659a12a502f8de3",
       "https://github.com/KiLLbILLeveryDm/Metasploit-hacking/commit/7bfc47f08a6575d9af03fbeee659a12a502f8de3",
@@ -63914,8 +63902,6 @@
   {
     "cve": "CVE-2020-26878",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/4541f8351c02d00b25585b20529d11d1c1c086ff",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/7f0154f5d0abfe0e29a8880250571087bdf00e67",
       "https://github.com/HORKimhab/poc-cve-collection/commit/70bb0590549588a37fbab52b85d05d4b5e6a5298",
       "https://github.com/jack-flores/cvelistTest/commit/79de09ddb57d93615381e3b6a5e3e063bddccd72",
       "https://github.com/leoambrus/GitSec/commit/36c4c18d76926bb97e256bc704c6184a2c915da5",
@@ -72103,8 +72089,6 @@
   {
     "cve": "CVE-2020-28872",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/16c96d320af3d75488664fcf327bf0bb15de85d6",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/2ae6c9cc851968c43d682113eb45dfbcfd0b7c21",
       "https://github.com/HORKimhab/poc-cve-collection/commit/ede34f692a02f4604599a44ccbdb6cca8374ee31",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/3297d45023035df310320fe4328f6da9a26c52fe",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/3297d45023035df310320fe4328f6da9a26c52fe",
@@ -73174,11 +73158,6 @@
     "cve": "CVE-2020-29134",
     "desc": "TOTVS Fluig platform contains a path traversal caused by base64-encoded manipulation of the 'file' parameter, letting attackers access arbitrary files, exploit requires attacker to control the 'file' parameter.",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/06da21c494ba61c7e4b83c84b54993a55328b130",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/16c96d320af3d75488664fcf327bf0bb15de85d6",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/17e087ae1c918d61fe3c0f28d50cb34d4a445973",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/2ae6c9cc851968c43d682113eb45dfbcfd0b7c21",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/c1318cbc15791a59e88fd34eb0c634a28fb440c4",
       "https://github.com/HORKimhab/poc-cve-collection/commit/e77b8381773a924049fdfdc6ae521e05ad2f96de",
       "https://github.com/jack-flores/cvelistTest/commit/1a4521ce3d01fa372a4bb8a7f6b488d5579862b3",
       "https://github.com/leoambrus/GitSec/commit/d06c96eb2ddf842694e7a7dd124d656c73a6a1e4",
@@ -75084,11 +75063,6 @@
   {
     "cve": "CVE-2020-29659",
     "poc": [
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/16c96d320af3d75488664fcf327bf0bb15de85d6",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/2ae6c9cc851968c43d682113eb45dfbcfd0b7c21",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/4930e9553f3f145f70bf1fadb7b926060900a36c",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/7f0154f5d0abfe0e29a8880250571087bdf00e67",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/c1318cbc15791a59e88fd34eb0c634a28fb440c4",
       "https://github.com/HORKimhab/poc-cve-collection/commit/5250917fbde28fdbd80dec183db1f03b5553ce24",
       "https://github.com/kevinhous30/Vaultiris/commit/dd21ac868008391cc97d8a0ac3be482d441dbc1e",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/22fbd2ceb9c043a0e1bf2af41247e2b476661f7c",
@@ -103062,8 +103036,6 @@
   {
     "cve": "CVE-2020-8196",
     "poc": [
-      "https://github.com/fastfire/deepdarkCTI/commit/a726622a76acc706b66fc693237a4db225f89d91",
-      "https://github.com/fastfire/deepdarkCTI/commit/e3fa049c27e08340ba53858d62a109494f99a3cf",
       "https://github.com/HORKimhab/poc-cve-collection/commit/b56449cf5a3dff8fa4f10c17a3062f9466c6c8d9",
       "https://github.com/KaweGG/vulnerability_tracker/commit/87e89b07ae984b9f4402cbe1ff5e714e84275b8f",
       "https://github.com/konstantinosA/deepdarkCTI/commit/a726622a76acc706b66fc693237a4db225f89d91",
@@ -106110,12 +106082,6 @@
   {
     "cve": "CVE-2020-8818",
     "poc": [
-      "https://github.com/googleapis/api-linter/commit/1a5df18e7a6ffcbf6c6c8bf620db7f296ace3e10",
-      "https://github.com/googleapis/api-linter/commit/2c8f81a6b6bbb8a7449a23d6219034d4439b987e",
-      "https://github.com/googleapis/api-linter/commit/67f901b632c65cd573debaff8b1e0f15f3772e96",
-      "https://github.com/googleapis/api-linter/commit/9aadf9880d3a1b80d610df92c7059045e9a23579",
-      "https://github.com/googleapis/api-linter/commit/9b9ef68eb32b354a176ddbbbb111cb9767cefa7d",
-      "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/459708f7df3e43669201450aad39018e2dbf418d",
       "https://github.com/HORKimhab/poc-cve-collection/commit/261aa278ee58ce06ea2191659250db41ace09288",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/4397aeabeac042150bf1a4f9c1ccb5d9edd5c99e",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/4397aeabeac042150bf1a4f9c1ccb5d9edd5c99e",
@@ -110327,7 +110293,6 @@
   {
     "cve": "CVE-2020-9619",
     "poc": [
-      "https://github.com/grahamj80/qqgct/commit/99129c58ca5c7f13825953fba4391d3511fd00da",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/92ca58f790098eb3932a260b36c3a1e7219089aa",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/f523575363d646546900f8c6762d041b6ef02c90",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/f726e933092e2ea674f9261db7c2f85e7fa2e9b2",
