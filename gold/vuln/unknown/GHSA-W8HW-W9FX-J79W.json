@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-W8HW-W9FX-J79W",
-  "content_hash": "8fdab624194ee8cc02c774ebb65e85aeb30a720c7515ed631f118f4d7fcec370",
+  "content_hash": "d46936fda18abd401c05fb037affb2cb209a1338cd95f870fc4d0a54d5b911c6",
   "ids": {
     "ghsa": [
       "GHSA-W8HW-W9FX-J79W"
@@ -199,7 +199,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/fmdiscioglu/php-cve-2026-109618-checker",
-      "title": "fmdiscioglu/php-cve-2026-109618-checker exploit repository",
+      "title": "php-cve-2026-109618-checker",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -215,11 +215,12 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2026-10-21T00:00:00Z",
+      "released": "2026-10-21T14:24:08Z",
+      "pushed": "2026-10-21T14:32:25Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -242,7 +243,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/googlesky/GHSA-w8hw-w9fx-j79w",
-      "title": "googlesky/GHSA-w8hw-w9fx-j79w exploit repository",
+      "title": "GHSA-w8hw-w9fx-j79w",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -258,11 +259,12 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2026-10-24T00:00:00Z",
+      "released": "2026-10-24T07:11:15Z",
+      "pushed": "2026-10-24T07:12:02Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -326,7 +328,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 3
+    "artifacts_with_usage_doc": 5
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",

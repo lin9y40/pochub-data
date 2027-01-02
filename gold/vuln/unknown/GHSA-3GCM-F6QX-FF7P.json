@@ -1,7 +1,7 @@
 {
   "schema_version": "3.0.0",
   "vuln_id": "GHSA-3GCM-F6QX-FF7P",
-  "content_hash": "d0ff8ce4315390ea36208dc7602e3b3d3cb47d9247540cef788e84515246fa22",
+  "content_hash": "ac4146b53f0e5f82a49907db6089bfc2ef883db08cb4fe1b375caad6551ee963",
   "ids": {
     "ghsa": [
       "GHSA-3GCM-F6QX-FF7P"
@@ -157,7 +157,7 @@
       "maturity": "poc",
       "form": "repo",
       "native_url": "https://github.com/maradonam18/-CVE-2025-59528-PoC",
-      "title": "maradonam18/-CVE-2025-59528-PoC exploit repository",
+      "title": "-CVE-2025-59528-PoC",
       "source": "poc-in-github",
       "source_domain": "github.com",
       "source_credibility": "community",
@@ -170,11 +170,12 @@
         "repro": {
           "env_available": false,
           "has_docker": false,
-          "has_usage_doc": false
+          "has_usage_doc": true
         }
       },
       "confidence": "unverified",
-      "released": "2026-04-15T00:00:00Z",
+      "released": "2026-04-15T06:28:59Z",
+      "pushed": "2026-04-15T06:47:09Z",
       "evidence": "PoC-in-GitHub: name / description 正则命中",
       "relation": "exploits",
       "link_confidence": "unverified",
@@ -192,7 +193,7 @@
   "repro": {
     "env_available": false,
     "artifacts_with_docker": 0,
-    "artifacts_with_usage_doc": 1
+    "artifacts_with_usage_doc": 2
   },
   "notes": [
     "exploits / detections / discussion 三组结构分离，消费方无需按 relation 过滤",
