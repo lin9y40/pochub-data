@@ -1,5 +1,5 @@
 {
-  "build_id": "20270102-0457",
+  "build_id": "20270102-0519",
   "changed": [
     {
       "path": "vuln/1999/CVE-1999-0199.json",
@@ -44,6 +44,13 @@
       "vuln_id": "CVE-2006-2277"
     },
     {
+      "path": "vuln/2006/CVE-2006-2492.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2006-2492"
+    },
+    {
       "path": "vuln/2006/CVE-2006-3360.json",
       "reason": [
         "updated"
@@ -65,6 +72,13 @@
       "vuln_id": "CVE-2006-5331"
     },
     {
+      "path": "vuln/2007/CVE-2007-0671.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2007-0671"
+    },
+    {
       "path": "vuln/2007/CVE-2007-6761.json",
       "reason": [
         "updated"
@@ -77,6 +91,13 @@
         "updated"
       ],
       "vuln_id": "CVE-2007-6762"
+    },
+    {
+      "path": "vuln/2008/CVE-2008-0655.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2008-0655"
     },
     {
       "path": "vuln/2008/CVE-2008-1897.json",
@@ -121,11 +142,11 @@
       "vuln_id": "CVE-2009-1722"
     },
     {
-      "path": "vuln/2009/CVE-2009-3111.json",
+      "path": "vuln/2009/CVE-2009-1862.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2009-3111"
+      "vuln_id": "CVE-2009-1862"
     },
     {
       "path": "vuln/2009/CVE-2009-4123.json",
@@ -147,6 +168,14 @@
         "updated"
       ],
       "vuln_id": "CVE-2009-5147"
+    },
+    {
+      "path": "vuln/2010/CVE-2010-20121.json",
+      "reason": [
+        "has_weaponized",
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2010-20121"
     },
     {
       "path": "vuln/2010/CVE-2010-2447.json",
@@ -175,20 +204,6 @@
         "updated"
       ],
       "vuln_id": "CVE-2010-3260"
-    },
-    {
-      "path": "vuln/2010/CVE-2010-3696.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2010-3696"
-    },
-    {
-      "path": "vuln/2010/CVE-2010-3697.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2010-3697"
     },
     {
       "path": "vuln/2010/CVE-2010-3844.json",
@@ -288,6 +303,13 @@
         "updated"
       ],
       "vuln_id": "CVE-2010-5313"
+    },
+    {
+      "path": "vuln/2010/CVE-2010-5326.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2010-5326"
     },
     {
       "path": "vuln/2010/CVE-2010-5327.json",
@@ -598,11 +620,25 @@
       "vuln_id": "CVE-2011-1768"
     },
     {
+      "path": "vuln/2011/CVE-2011-1823.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2011-1823"
+    },
+    {
       "path": "vuln/2011/CVE-2011-1833.json",
       "reason": [
         "updated"
       ],
       "vuln_id": "CVE-2011-1833"
+    },
+    {
+      "path": "vuln/2011/CVE-2011-1889.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2011-1889"
     },
     {
       "path": "vuln/2011/CVE-2011-1927.json",
@@ -1340,39 +1376,11 @@
       "vuln_id": "CVE-2011-5327"
     },
     {
-      "path": "vuln/2012/CVE-2012-0028.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-0028"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-0030.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-0030"
-    },
-    {
       "path": "vuln/2012/CVE-2012-0033.json",
       "reason": [
         "updated"
       ],
       "vuln_id": "CVE-2012-0033"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-0036.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-0036"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-0037.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-0037"
     },
     {
       "path": "vuln/2012/CVE-2012-0038.json",
@@ -1382,13 +1390,6 @@
       "vuln_id": "CVE-2012-0038"
     },
     {
-      "path": "vuln/2012/CVE-2012-0044.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-0044"
-    },
-    {
       "path": "vuln/2012/CVE-2012-0045.json",
       "reason": [
         "updated"
@@ -1396,46 +1397,11 @@
       "vuln_id": "CVE-2012-0045"
     },
     {
-      "path": "vuln/2012/CVE-2012-0058.json",
+      "path": "vuln/2012/CVE-2012-0151.json",
       "reason": [
-        "updated"
+        "has_exploit"
       ],
-      "vuln_id": "CVE-2012-0058"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-0207.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-0207"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-0786.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-0786"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-0787.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-0787"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-0807.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-0807"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-0863.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-0863"
+      "vuln_id": "CVE-2012-0151"
     },
     {
       "path": "vuln/2012/CVE-2012-0879.json",
@@ -1445,67 +1411,11 @@
       "vuln_id": "CVE-2012-0879"
     },
     {
-      "path": "vuln/2012/CVE-2012-0957.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2012-0957"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-0973.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2012-0973"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-0974.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2012-0974"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-0976.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-0976"
-    },
-    {
       "path": "vuln/2012/CVE-2012-1001.json",
       "reason": [
         "has_exploit"
       ],
       "vuln_id": "CVE-2012-1001"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1013.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1013"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1016.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1016"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1059.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2012-1059"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1090.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1090"
     },
     {
       "path": "vuln/2012/CVE-2012-1097.json",
@@ -1515,138 +1425,11 @@
       "vuln_id": "CVE-2012-1097"
     },
     {
-      "path": "vuln/2012/CVE-2012-1107.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1107"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1108.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1108"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1118.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1118"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1119.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1119"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1120.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1120"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1121.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1121"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1122.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1122"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1123.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1123"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1146.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1146"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1176.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1176"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1179.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1179"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1188.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2012-1188"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1190.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1190"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1207.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1207"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1208.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1208"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1209.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1209"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1226.json",
-      "reason": [
-        "has_exploit",
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2012-1226"
-    },
-    {
       "path": "vuln/2012/CVE-2012-1567.json",
       "reason": [
         "updated"
       ],
       "vuln_id": "CVE-2012-1567"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1571.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1571"
     },
     {
       "path": "vuln/2012/CVE-2012-1577.json",
@@ -1663,41 +1446,6 @@
       "vuln_id": "CVE-2012-1583"
     },
     {
-      "path": "vuln/2012/CVE-2012-1584.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1584"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1597.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2012-1597"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1600.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1600"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1601.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1601"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1617.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2012-1617"
-    },
-    {
       "path": "vuln/2012/CVE-2012-1826.json",
       "reason": [
         "updated"
@@ -1705,39 +1453,11 @@
       "vuln_id": "CVE-2012-1826"
     },
     {
-      "path": "vuln/2012/CVE-2012-1836.json",
+      "path": "vuln/2012/CVE-2012-1856.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2012-1836"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1902.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1902"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1909.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1909"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-1910.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-1910"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2094.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2094"
+      "vuln_id": "CVE-2012-1856"
     },
     {
       "path": "vuln/2012/CVE-2012-2100.json",
@@ -1747,25 +1467,11 @@
       "vuln_id": "CVE-2012-2100"
     },
     {
-      "path": "vuln/2012/CVE-2012-2101.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2101"
-    },
-    {
       "path": "vuln/2012/CVE-2012-2119.json",
       "reason": [
         "updated"
       ],
       "vuln_id": "CVE-2012-2119"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2121.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2121"
     },
     {
       "path": "vuln/2012/CVE-2012-2123.json",
@@ -1775,39 +1481,11 @@
       "vuln_id": "CVE-2012-2123"
     },
     {
-      "path": "vuln/2012/CVE-2012-2127.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2127"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2129.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2012-2129"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2133.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2133"
-    },
-    {
       "path": "vuln/2012/CVE-2012-2136.json",
       "reason": [
         "updated"
       ],
       "vuln_id": "CVE-2012-2136"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2139.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2139"
     },
     {
       "path": "vuln/2012/CVE-2012-2140.json",
@@ -1817,67 +1495,11 @@
       "vuln_id": "CVE-2012-2140"
     },
     {
-      "path": "vuln/2012/CVE-2012-2144.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2144"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2313.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2313"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2319.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2319"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2330.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2330"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2331.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2012-2331"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2373.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2373"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2375.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2375"
-    },
-    {
       "path": "vuln/2012/CVE-2012-2383.json",
       "reason": [
         "updated"
       ],
       "vuln_id": "CVE-2012-2383"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2384.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2384"
     },
     {
       "path": "vuln/2012/CVE-2012-2385.json",
@@ -1908,20 +1530,6 @@
       "vuln_id": "CVE-2012-2417"
     },
     {
-      "path": "vuln/2012/CVE-2012-2654.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2654"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2666.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2666"
-    },
-    {
       "path": "vuln/2012/CVE-2012-2669.json",
       "reason": [
         "updated"
@@ -1943,13 +1551,6 @@
       "vuln_id": "CVE-2012-2673"
     },
     {
-      "path": "vuln/2012/CVE-2012-2674.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2674"
-    },
-    {
       "path": "vuln/2012/CVE-2012-2675.json",
       "reason": [
         "updated"
@@ -1964,53 +1565,11 @@
       "vuln_id": "CVE-2012-2676"
     },
     {
-      "path": "vuln/2012/CVE-2012-2691.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2691"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2692.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2692"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2744.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2744"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2745.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2745"
-    },
-    {
       "path": "vuln/2012/CVE-2012-2760.json",
       "reason": [
         "has_exploit"
       ],
       "vuln_id": "CVE-2012-2760"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2762.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2762"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-2935.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-2935"
     },
     {
       "path": "vuln/2012/CVE-2012-2981.json",
@@ -2025,97 +1584,6 @@
         "updated"
       ],
       "vuln_id": "CVE-2012-2983"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3360.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3360"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3361.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3361"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3364.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3364"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3366.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3366"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3371.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3371"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3375.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3375"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3382.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3382"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3400.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3400"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3408.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3408"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3412.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3412"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3430.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2012-3430"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3447.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3447"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3458.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3458"
     },
     {
       "path": "vuln/2012/CVE-2012-3468.json",
@@ -2181,25 +1649,11 @@
       "vuln_id": "CVE-2012-3476"
     },
     {
-      "path": "vuln/2012/CVE-2012-3501.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3501"
-    },
-    {
       "path": "vuln/2012/CVE-2012-3503.json",
       "reason": [
         "updated"
       ],
       "vuln_id": "CVE-2012-3503"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3508.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2012-3508"
     },
     {
       "path": "vuln/2012/CVE-2012-3510.json",
@@ -2209,25 +1663,11 @@
       "vuln_id": "CVE-2012-3510"
     },
     {
-      "path": "vuln/2012/CVE-2012-3511.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3511"
-    },
-    {
       "path": "vuln/2012/CVE-2012-3520.json",
       "reason": [
         "updated"
       ],
       "vuln_id": "CVE-2012-3520"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3525.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3525"
     },
     {
       "path": "vuln/2012/CVE-2012-3537.json",
@@ -2237,88 +1677,11 @@
       "vuln_id": "CVE-2012-3537"
     },
     {
-      "path": "vuln/2012/CVE-2012-3540.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3540"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3542.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3542"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3551.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2012-3551"
-    },
-    {
       "path": "vuln/2012/CVE-2012-3552.json",
       "reason": [
         "updated"
       ],
       "vuln_id": "CVE-2012-3552"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3830.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3830"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3831.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3831"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3832.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3832"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3864.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3864"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3865.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3865"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3866.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3866"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-3867.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-3867"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4219.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4219"
     },
     {
       "path": "vuln/2012/CVE-2012-4267.json",
@@ -2328,109 +1691,11 @@
       "vuln_id": "CVE-2012-4267"
     },
     {
-      "path": "vuln/2012/CVE-2012-4389.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4389"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4390.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4390"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4391.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4391"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4392.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4392"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4393.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4393"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4394.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4394"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4395.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4395"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4396.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4396"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4397.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4397"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4406.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4406"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4444.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4444"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4456.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4456"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4457.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4457"
-    },
-    {
       "path": "vuln/2012/CVE-2012-4467.json",
       "reason": [
         "updated"
       ],
       "vuln_id": "CVE-2012-4467"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4506.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4506"
     },
     {
       "path": "vuln/2012/CVE-2012-4508.json",
@@ -2440,39 +1705,11 @@
       "vuln_id": "CVE-2012-4508"
     },
     {
-      "path": "vuln/2012/CVE-2012-4520.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4520"
-    },
-    {
       "path": "vuln/2012/CVE-2012-4530.json",
       "reason": [
         "updated"
       ],
       "vuln_id": "CVE-2012-4530"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4565.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4565"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4573.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2012-4573"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4668.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2012-4668"
     },
     {
       "path": "vuln/2012/CVE-2012-4673.json",
@@ -2482,74 +1719,11 @@
       "vuln_id": "CVE-2012-4673"
     },
     {
-      "path": "vuln/2012/CVE-2012-4752.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4752"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-4968.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-4968"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5162.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5162"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5163.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5163"
-    },
-    {
       "path": "vuln/2012/CVE-2012-5164.json",
       "reason": [
         "updated"
       ],
       "vuln_id": "CVE-2012-5164"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5339.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5339"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5368.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5368"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5374.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5374"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5375.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5375"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5482.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5482"
     },
     {
       "path": "vuln/2012/CVE-2012-5485.json",
@@ -2713,13 +1887,6 @@
       "vuln_id": "CVE-2012-5508"
     },
     {
-      "path": "vuln/2012/CVE-2012-5517.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5517"
-    },
-    {
       "path": "vuln/2012/CVE-2012-5526.json",
       "reason": [
         "updated"
@@ -2727,32 +1894,11 @@
       "vuln_id": "CVE-2012-5526"
     },
     {
-      "path": "vuln/2012/CVE-2012-5532.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5532"
-    },
-    {
       "path": "vuln/2012/CVE-2012-5561.json",
       "reason": [
         "updated"
       ],
       "vuln_id": "CVE-2012-5561"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5563.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5563"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5565.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5565"
     },
     {
       "path": "vuln/2012/CVE-2012-5566.json",
@@ -2776,41 +1922,6 @@
       "vuln_id": "CVE-2012-5572"
     },
     {
-      "path": "vuln/2012/CVE-2012-5606.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5606"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5607.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5607"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5608.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5608"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5609.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5609"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5610.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5610"
-    },
-    {
       "path": "vuln/2012/CVE-2012-5618.json",
       "reason": [
         "updated"
@@ -2832,13 +1943,6 @@
       "vuln_id": "CVE-2012-5641"
     },
     {
-      "path": "vuln/2012/CVE-2012-5642.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5642"
-    },
-    {
       "path": "vuln/2012/CVE-2012-5646.json",
       "reason": [
         "updated"
@@ -2853,81 +1957,11 @@
       "vuln_id": "CVE-2012-5647"
     },
     {
-      "path": "vuln/2012/CVE-2012-5648.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5648"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5665.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5665"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5666.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5666"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5787.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5787"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-5967.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-5967"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6084.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6084"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6109.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6109"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6112.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6112"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6116.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6116"
-    },
-    {
       "path": "vuln/2012/CVE-2012-6119.json",
       "reason": [
         "updated"
       ],
       "vuln_id": "CVE-2012-6119"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6121.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6121"
     },
     {
       "path": "vuln/2012/CVE-2012-6134.json",
@@ -2951,48 +1985,6 @@
       "vuln_id": "CVE-2012-6537"
     },
     {
-      "path": "vuln/2012/CVE-2012-6538.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6538"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6539.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6539"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6540.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6540"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6541.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6541"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6542.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6542"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6543.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6543"
-    },
-    {
       "path": "vuln/2012/CVE-2012-6544.json",
       "reason": [
         "updated"
@@ -3014,53 +2006,11 @@
       "vuln_id": "CVE-2012-6546"
     },
     {
-      "path": "vuln/2012/CVE-2012-6547.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6547"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6548.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6548"
-    },
-    {
       "path": "vuln/2012/CVE-2012-6549.json",
       "reason": [
         "updated"
       ],
       "vuln_id": "CVE-2012-6549"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6550.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2012-6550"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6552.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6552"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6607.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6607"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6620.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6620"
     },
     {
       "path": "vuln/2012/CVE-2012-6638.json",
@@ -3070,39 +2020,11 @@
       "vuln_id": "CVE-2012-6638"
     },
     {
-      "path": "vuln/2012/CVE-2012-6640.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6640"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6647.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6647"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6657.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6657"
-    },
-    {
       "path": "vuln/2012/CVE-2012-6661.json",
       "reason": [
         "updated"
       ],
       "vuln_id": "CVE-2012-6661"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6662.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6662"
     },
     {
       "path": "vuln/2012/CVE-2012-6685.json",
@@ -3112,1798 +2034,172 @@
       "vuln_id": "CVE-2012-6685"
     },
     {
-      "path": "vuln/2012/CVE-2012-6689.json",
+      "path": "vuln/2013/CVE-2013-0641.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2012-6689"
+      "vuln_id": "CVE-2013-0641"
     },
     {
-      "path": "vuln/2012/CVE-2012-6696.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6696"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6697.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6697"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6701.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6701"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6703.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6703"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6704.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2012-6704"
-    },
-    {
-      "path": "vuln/2012/CVE-2012-6708.json",
+      "path": "vuln/2013/CVE-2013-1331.json",
       "reason": [
         "has_exploit"
       ],
-      "vuln_id": "CVE-2012-6708"
+      "vuln_id": "CVE-2013-1331"
     },
     {
-      "path": "vuln/2012/CVE-2012-6712.json",
+      "path": "vuln/2013/CVE-2013-5211.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2012-6712"
+      "vuln_id": "CVE-2013-5211"
     },
     {
-      "path": "vuln/2013/CVE-2013-0164.json",
+      "path": "vuln/2014/CVE-2014-0546.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2013-0164"
+      "vuln_id": "CVE-2014-0546"
     },
     {
-      "path": "vuln/2013/CVE-2013-0175.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-0175"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-0216.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-0216"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-0217.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-0217"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-0228.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-0228"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-0233.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-0233"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-0268.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-0268"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-0290.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-0290"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-0294.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-0294"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-0309.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-0309"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-0310.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-0310"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-0311.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-0311"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-0313.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-0313"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-0349.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-0349"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-0730.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-0730"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-0871.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-0871"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-0914.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-0914"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-10007.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-10007"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-10009.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-10009"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1430.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1430"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1629.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1629"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1630.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1630"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1641.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1641"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1642.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1642"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1763.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2013-1763"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1767.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1767"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1770.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1770"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1772.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1772"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1773.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1773"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1774.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1774"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1792.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1792"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1796.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1796"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1797.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1797"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1798.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2013-1798"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1808.json",
+      "path": "vuln/2014/CVE-2014-0780.json",
       "reason": [
         "has_detection"
       ],
-      "vuln_id": "CVE-2013-1808"
+      "vuln_id": "CVE-2014-0780"
     },
     {
-      "path": "vuln/2013/CVE-2013-1812.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1812"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1819.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1819"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1826.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1826"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1827.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1827"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1828.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1828"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1848.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1848"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1858.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1858"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1860.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1860"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1888.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1888"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1915.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1915"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1928.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1928"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1929.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1929"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1943.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1943"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1956.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1956"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1957.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1957"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1958.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-1958"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-1959.json",
+      "path": "vuln/2014/CVE-2014-3931.json",
       "reason": [
         "has_exploit"
       ],
-      "vuln_id": "CVE-2013-1959"
+      "vuln_id": "CVE-2014-3931"
     },
     {
-      "path": "vuln/2013/CVE-2013-1979.json",
+      "path": "vuln/2014/CVE-2014-4077.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2013-1979"
+      "vuln_id": "CVE-2014-4077"
     },
     {
-      "path": "vuln/2013/CVE-2013-20001.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-20001"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2012.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2012"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2015.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2015"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2017.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2017"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2020.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2020"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2021.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2021"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2023.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2023"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2025.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2025"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2035.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2035"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2058.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2058"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2094.json",
+      "path": "vuln/2014/CVE-2014-4123.json",
       "reason": [
         "has_exploit"
       ],
-      "vuln_id": "CVE-2013-2094"
+      "vuln_id": "CVE-2014-4123"
     },
     {
-      "path": "vuln/2013/CVE-2013-2128.json",
+      "path": "vuln/2014/CVE-2014-8439.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2013-2128"
+      "vuln_id": "CVE-2014-8439"
     },
     {
-      "path": "vuln/2013/CVE-2013-2130.json",
+      "path": "vuln/2014/CVE-2014-9163.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2013-2130"
+      "vuln_id": "CVE-2014-9163"
     },
     {
-      "path": "vuln/2013/CVE-2013-2131.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2013-2131"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2139.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2139"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2140.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2140"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2141.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2141"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2146.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2146"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2163.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2163"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2173.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2013-2173"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2182.json",
+      "path": "vuln/2015/CVE-2015-0071.json",
       "reason": [
         "has_exploit"
       ],
-      "vuln_id": "CVE-2013-2182"
+      "vuln_id": "CVE-2015-0071"
     },
     {
-      "path": "vuln/2013/CVE-2013-2206.json",
+      "path": "vuln/2015/CVE-2015-0310.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2013-2206"
+      "vuln_id": "CVE-2015-0310"
     },
     {
-      "path": "vuln/2013/CVE-2013-2208.json",
+      "path": "vuln/2015/CVE-2015-0666.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2013-2208"
+      "vuln_id": "CVE-2015-0666"
     },
     {
-      "path": "vuln/2013/CVE-2013-2221.json",
+      "path": "vuln/2015/CVE-2015-1671.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2013-2221"
+      "vuln_id": "CVE-2015-1671"
     },
     {
-      "path": "vuln/2013/CVE-2013-2222.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2222"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2223.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2223"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2232.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2232"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2233.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2233"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2234.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2234"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2237.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2237"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2506.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2506"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2513.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2513"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2546.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2546"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2547.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2547"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2548.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2548"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2559.json",
+      "path": "vuln/2015/CVE-2015-1770.json",
       "reason": [
         "has_exploit"
       ],
-      "vuln_id": "CVE-2013-2559"
+      "vuln_id": "CVE-2015-1770"
     },
     {
-      "path": "vuln/2013/CVE-2013-2596.json",
+      "path": "vuln/2015/CVE-2015-2387.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2013-2596"
+      "vuln_id": "CVE-2015-2387"
     },
     {
-      "path": "vuln/2013/CVE-2013-2634.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2634"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2635.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2635"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2636.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2636"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2765.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2765"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2850.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2850"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2929.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2929"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-2930.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-2930"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3076.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3076"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3222.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3222"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3223.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3223"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3224.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3224"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3225.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3225"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3226.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3226"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3227.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3227"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3228.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3228"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3229.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3229"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3230.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3230"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3231.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3231"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3232.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3232"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3233.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3233"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3234.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3234"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3235.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3235"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3236.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3236"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3237.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3237"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3301.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3301"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3302.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3302"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3484.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-3484"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-3527.json",
+      "path": "vuln/2015/CVE-2015-2424.json",
       "reason": [
         "has_exploit"
       ],
-      "vuln_id": "CVE-2013-3527"
+      "vuln_id": "CVE-2015-2424"
     },
     {
-      "path": "vuln/2013/CVE-2013-3528.json",
+      "path": "vuln/2015/CVE-2015-2545.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2015-2545"
+    },
+    {
+      "path": "vuln/2015/CVE-2015-2590.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2015-2590"
+    },
+    {
+      "path": "vuln/2015/CVE-2015-4068.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2015-4068"
+    },
+    {
+      "path": "vuln/2015/CVE-2015-4902.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2015-4902"
+    },
+    {
+      "path": "vuln/2015/CVE-2015-5123.json",
       "reason": [
         "has_exploit"
       ],
-      "vuln_id": "CVE-2013-3528"
+      "vuln_id": "CVE-2015-5123"
     },
     {
-      "path": "vuln/2013/CVE-2013-3843.json",
+      "path": "vuln/2015/CVE-2015-5317.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2013-3843"
+      "vuln_id": "CVE-2015-5317"
     },
     {
-      "path": "vuln/2013/CVE-2013-4111.json",
+      "path": "vuln/2016/CVE-2016-0034.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2013-4111"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4116.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4116"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4125.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4125"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4127.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4127"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4129.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4129"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4144.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4144"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4162.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4162"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4163.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4163"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4165.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4165"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4205.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4205"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4220.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4220"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4244.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4244"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4247.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4247"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4251.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4251"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4254.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4254"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4270.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4270"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4299.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4299"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4300.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4300"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4312.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4312"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4342.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4342"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4346.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4346"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4347.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4347"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4350.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4350"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4387.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4387"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4413.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4413"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4426.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4426"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4427.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4427"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4439.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4439"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4450.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4450"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4451.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4451"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4457.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4457"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4465.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4465"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4470.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4470"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4478.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4478"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4479.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4479"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4483.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4483"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4492.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4492"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4511.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4511"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4512.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4512"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4513.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4513"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4514.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4514"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4515.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4515"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4516.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4516"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4563.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4563"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4587.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4587"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4588.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4588"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4591.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4591"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4592.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4592"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-4600.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-4600"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-5036.json",
-      "reason": [
-        "has_weaponized",
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2013-5036"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-5634.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-5634"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-5705.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-5705"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-5957.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-5957"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-5960.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-5960"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-5966.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-5966"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6282.json",
-      "reason": [
-        "has_weaponized",
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2013-6282"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6367.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-6367"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6368.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-6368"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6376.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-6376"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6378.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-6378"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6380.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-6380"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6381.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-6381"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6383.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-6383"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6395.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-6395"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6412.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-6412"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6431.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-6431"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6432.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-6432"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6441.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-6441"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6447.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-6447"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6448.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-6448"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6480.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2013-6480"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6494.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-6494"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-6763.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-6763"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7026.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7026"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7027.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7027"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7069.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7069"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7086.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2013-7086"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7110.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7110"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7128.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7128"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7134.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7134"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7137.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7137"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7222.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7222"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7223.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7223"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7224.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7224"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7225.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7225"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7249.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7249"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7257.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2013-7257"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7262.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7262"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7263.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7263"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7264.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7264"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7265.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7265"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7266.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7266"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7267.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7267"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7268.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7268"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7269.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7269"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7270.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7270"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7271.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7271"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7281.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7281"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7329.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7329"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7339.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7339"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7341.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7341"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7342.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7342"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7343.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7343"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7348.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7348"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7351.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2013-7351"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7392.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2013-7392"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7397.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7397"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7398.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7398"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7416.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7416"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7421.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7421"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7423.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2013-7423"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7441.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7441"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7444.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7444"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7446.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7446"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7447.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7447"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7448.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7448"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7449.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7449"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7450.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7450"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7458.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7458"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7459.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7459"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7463.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7463"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7469.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7469"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7470.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7470"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7488.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7488"
-    },
-    {
-      "path": "vuln/2013/CVE-2013-7489.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2013-7489"
-    },
-    {
-      "path": "vuln/2014/CVE-2014-3206.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2014-3206"
-    },
-    {
-      "path": "vuln/2014/CVE-2014-9376.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2014-9376"
-    },
-    {
-      "path": "vuln/2015/CVE-2015-9480.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2015-9480"
+      "vuln_id": "CVE-2016-0034"
     },
     {
       "path": "vuln/2016/CVE-2016-1000282.json",
@@ -4914,152 +2210,322 @@
       "vuln_id": "CVE-2016-1000282"
     },
     {
-      "path": "vuln/2016/CVE-2016-5649.json",
-      "reason": [
-        "has_exploit",
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2016-5649"
-    },
-    {
-      "path": "vuln/2016/CVE-2016-5734.json",
-      "reason": [
-        "has_weaponized",
-        "has_exploit",
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2016-5734"
-    },
-    {
-      "path": "vuln/2018/CVE-2018-12031.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2018-12031"
-    },
-    {
-      "path": "vuln/2018/CVE-2018-15138.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2018-15138"
-    },
-    {
-      "path": "vuln/2018/CVE-2018-16159.json",
-      "reason": [
-        "has_exploit",
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2018-16159"
-    },
-    {
-      "path": "vuln/2018/CVE-2018-16668.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2018-16668"
-    },
-    {
-      "path": "vuln/2018/CVE-2018-8727.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2018-8727"
-    },
-    {
-      "path": "vuln/2019/CVE-2019-10692.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2019-10692"
-    },
-    {
-      "path": "vuln/2019/CVE-2019-10717.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2019-10717"
-    },
-    {
-      "path": "vuln/2019/CVE-2019-19908.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2019-19908"
-    },
-    {
-      "path": "vuln/2019/CVE-2019-20224.json",
-      "reason": [
-        "has_exploit",
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2019-20224"
-    },
-    {
-      "path": "vuln/2019/CVE-2019-8067.json",
+      "path": "vuln/2016/CVE-2016-1646.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2019-8067"
+      "vuln_id": "CVE-2016-1646"
     },
     {
-      "path": "vuln/2020/CVE-2020-1938.json",
-      "reason": [
-        "has_exploit",
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2020-1938"
-    },
-    {
-      "path": "vuln/2020/CVE-2020-23575.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2020-23575"
-    },
-    {
-      "path": "vuln/2020/CVE-2020-8641.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2020-8641"
-    },
-    {
-      "path": "vuln/2021/CVE-2021-24347.json",
+      "path": "vuln/2016/CVE-2016-20017.json",
       "reason": [
         "has_weaponized",
-        "has_exploit",
-        "has_detection"
+        "has_exploit"
       ],
-      "vuln_id": "CVE-2021-24347"
+      "vuln_id": "CVE-2016-20017"
     },
     {
-      "path": "vuln/2021/CVE-2021-31249.json",
+      "path": "vuln/2016/CVE-2016-3298.json",
       "reason": [
-        "has_detection"
+        "has_exploit"
       ],
-      "vuln_id": "CVE-2021-31249"
+      "vuln_id": "CVE-2016-3298"
     },
     {
-      "path": "vuln/2021/CVE-2021-40856.json",
+      "path": "vuln/2016/CVE-2016-3351.json",
       "reason": [
-        "has_detection"
+        "has_exploit"
       ],
-      "vuln_id": "CVE-2021-40856"
+      "vuln_id": "CVE-2016-3351"
     },
     {
-      "path": "vuln/2021/CVE-2021-42192.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2021-42192"
-    },
-    {
-      "path": "vuln/2021/CVE-2021-4483.json",
+      "path": "vuln/2016/CVE-2016-3393.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2021-4483"
+      "vuln_id": "CVE-2016-3393"
+    },
+    {
+      "path": "vuln/2016/CVE-2016-3715.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2016-3715"
+    },
+    {
+      "path": "vuln/2016/CVE-2016-4171.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2016-4171"
+    },
+    {
+      "path": "vuln/2016/CVE-2016-4523.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2016-4523"
+    },
+    {
+      "path": "vuln/2016/CVE-2016-7193.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2016-7193"
+    },
+    {
+      "path": "vuln/2016/CVE-2016-7256.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2016-7256"
+    },
+    {
+      "path": "vuln/2016/CVE-2016-7262.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2016-7262"
+    },
+    {
+      "path": "vuln/2016/CVE-2016-7836.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2016-7836"
+    },
+    {
+      "path": "vuln/2016/CVE-2016-9563.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2016-9563"
+    },
+    {
+      "path": "vuln/2017/CVE-2017-0022.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2017-0022"
+    },
+    {
+      "path": "vuln/2017/CVE-2017-0262.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2017-0262"
+    },
+    {
+      "path": "vuln/2017/CVE-2017-11292.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2017-11292"
+    },
+    {
+      "path": "vuln/2017/CVE-2017-12240.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2017-12240"
+    },
+    {
+      "path": "vuln/2017/CVE-2017-6862.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2017-6862"
+    },
+    {
+      "path": "vuln/2018/CVE-2018-0125.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2018-0125"
+    },
+    {
+      "path": "vuln/2018/CVE-2018-0151.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2018-0151"
+    },
+    {
+      "path": "vuln/2018/CVE-2018-12895.json",
+      "reason": [
+        "has_exploit",
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2018-12895"
+    },
+    {
+      "path": "vuln/2018/CVE-2018-14839.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2018-14839"
+    },
+    {
+      "path": "vuln/2018/CVE-2018-19949.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2018-19949"
+    },
+    {
+      "path": "vuln/2018/CVE-2018-20753.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2018-20753"
+    },
+    {
+      "path": "vuln/2018/CVE-2018-4990.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2018-4990"
+    },
+    {
+      "path": "vuln/2018/CVE-2018-5002.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2018-5002"
+    },
+    {
+      "path": "vuln/2018/CVE-2018-8373.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2018-8373"
+    },
+    {
+      "path": "vuln/2019/CVE-2019-16928.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2019-16928"
+    },
+    {
+      "path": "vuln/2019/CVE-2019-18187.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2019-18187"
+    },
+    {
+      "path": "vuln/2019/CVE-2019-19356.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2019-19356"
+    },
+    {
+      "path": "vuln/2019/CVE-2019-3568.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2019-3568"
+    },
+    {
+      "path": "vuln/2019/CVE-2019-7193.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2019-7193"
+    },
+    {
+      "path": "vuln/2019/CVE-2019-7917.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2019-7917"
+    },
+    {
+      "path": "vuln/2019/CVE-2019-9875.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2019-9875"
+    },
+    {
+      "path": "vuln/2020/CVE-2020-11732.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2020-11732"
+    },
+    {
+      "path": "vuln/2020/CVE-2020-11899.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2020-11899"
+    },
+    {
+      "path": "vuln/2020/CVE-2020-12641.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2020-12641"
+    },
+    {
+      "path": "vuln/2020/CVE-2020-12812.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2020-12812"
+    },
+    {
+      "path": "vuln/2020/CVE-2020-1464.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2020-1464"
+    },
+    {
+      "path": "vuln/2020/CVE-2020-15069.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2020-15069"
+    },
+    {
+      "path": "vuln/2020/CVE-2020-25042.json",
+      "reason": [
+        "has_weaponized",
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2020-25042"
+    },
+    {
+      "path": "vuln/2020/CVE-2020-25079.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2020-25079"
+    },
+    {
+      "path": "vuln/2021/CVE-2021-21327.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2021-21327"
+    },
+    {
+      "path": "vuln/2021/CVE-2021-34371.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2021-34371"
+    },
+    {
+      "path": "vuln/2022/CVE-2022-1292.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2022-1292"
     },
     {
       "path": "vuln/2022/CVE-2022-23221.json",
@@ -5069,46 +2535,12 @@
       "vuln_id": "CVE-2022-23221"
     },
     {
-      "path": "vuln/2022/CVE-2022-27927.json",
+      "path": "vuln/2023/CVE-2023-34048.json",
       "reason": [
+        "has_exploit",
         "has_detection"
       ],
-      "vuln_id": "CVE-2022-27927"
-    },
-    {
-      "path": "vuln/2022/CVE-2022-29006.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2022-29006"
-    },
-    {
-      "path": "vuln/2022/CVE-2022-29007.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2022-29007"
-    },
-    {
-      "path": "vuln/2022/CVE-2022-36642.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2022-36642"
-    },
-    {
-      "path": "vuln/2023/CVE-2023-2825.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2023-2825"
-    },
-    {
-      "path": "vuln/2023/CVE-2023-31719.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2023-31719"
+      "vuln_id": "CVE-2023-34048"
     },
     {
       "path": "vuln/2023/CVE-2023-37466.json",
@@ -5126,67 +2558,47 @@
       "vuln_id": "CVE-2023-37474"
     },
     {
-      "path": "vuln/2023/CVE-2023-4220.json",
-      "reason": [
-        "has_weaponized",
-        "has_exploit",
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2023-4220"
-    },
-    {
-      "path": "vuln/2023/CVE-2023-4596.json",
-      "reason": [
-        "has_exploit",
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2023-4596"
-    },
-    {
-      "path": "vuln/2023/CVE-2023-46818.json",
-      "reason": [
-        "has_weaponized",
-        "has_exploit",
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2023-46818"
-    },
-    {
-      "path": "vuln/2023/CVE-2023-50917.json",
-      "reason": [
-        "has_weaponized",
-        "has_exploit",
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2023-50917"
-    },
-    {
-      "path": "vuln/2023/CVE-2023-51385.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2023-51385"
-    },
-    {
-      "path": "vuln/2023/CVE-2023-6114.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2023-6114"
-    },
-    {
-      "path": "vuln/2024/CVE-2024-10697.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2024-10697"
-    },
-    {
-      "path": "vuln/2024/CVE-2024-2372.json",
+      "path": "vuln/2023/CVE-2023-49294.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2024-2372"
+      "vuln_id": "CVE-2023-49294"
+    },
+    {
+      "path": "vuln/2023/CVE-2023-5683.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2023-5683"
+    },
+    {
+      "path": "vuln/2024/CVE-2024-10441.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2024-10441"
+    },
+    {
+      "path": "vuln/2024/CVE-2024-20353.json",
+      "reason": [
+        "has_exploit",
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2024-20353"
+    },
+    {
+      "path": "vuln/2024/CVE-2024-21410.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2024-21410"
+    },
+    {
+      "path": "vuln/2024/CVE-2024-2398.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2024-2398"
     },
     {
       "path": "vuln/2024/CVE-2024-27983.json",
@@ -5196,25 +2608,39 @@
       "vuln_id": "CVE-2024-27983"
     },
     {
-      "path": "vuln/2024/CVE-2024-43917.json",
+      "path": "vuln/2024/CVE-2024-3156.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2024-3156"
+    },
+    {
+      "path": "vuln/2024/CVE-2024-3721.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2024-3721"
+    },
+    {
+      "path": "vuln/2024/CVE-2024-56337.json",
       "reason": [
         "has_detection"
       ],
-      "vuln_id": "CVE-2024-43917"
+      "vuln_id": "CVE-2024-56337"
     },
     {
-      "path": "vuln/2024/CVE-2024-5617.json",
+      "path": "vuln/2024/CVE-2024-7264.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2024-5617"
+      "vuln_id": "CVE-2024-7264"
     },
     {
-      "path": "vuln/2024/CVE-2024-7075.json",
+      "path": "vuln/2024/CVE-2024-7431.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2024-7075"
+      "vuln_id": "CVE-2024-7431"
     },
     {
       "path": "vuln/2024/CVE-2024-8275.json",
@@ -5224,12 +2650,11 @@
       "vuln_id": "CVE-2024-8275"
     },
     {
-      "path": "vuln/2024/CVE-2024-8522.json",
+      "path": "vuln/2025/CVE-2025-0043.json",
       "reason": [
-        "has_exploit",
-        "has_detection"
+        "updated"
       ],
-      "vuln_id": "CVE-2024-8522"
+      "vuln_id": "CVE-2025-0043"
     },
     {
       "path": "vuln/2025/CVE-2025-0102.json",
@@ -5239,11 +2664,26 @@
       "vuln_id": "CVE-2025-0102"
     },
     {
-      "path": "vuln/2025/CVE-2025-1397.json",
+      "path": "vuln/2025/CVE-2025-2235.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2025-1397"
+      "vuln_id": "CVE-2025-2235"
+    },
+    {
+      "path": "vuln/2025/CVE-2025-23200.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2025-23200"
+    },
+    {
+      "path": "vuln/2025/CVE-2025-34102.json",
+      "reason": [
+        "has_weaponized",
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2025-34102"
     },
     {
       "path": "vuln/2025/CVE-2025-34111.json",
@@ -5254,18 +2694,18 @@
       "vuln_id": "CVE-2025-34111"
     },
     {
-      "path": "vuln/2025/CVE-2025-3657.json",
+      "path": "vuln/2025/CVE-2025-34125.json",
       "reason": [
-        "updated"
+        "has_exploit"
       ],
-      "vuln_id": "CVE-2025-3657"
+      "vuln_id": "CVE-2025-34125"
     },
     {
-      "path": "vuln/2025/CVE-2025-3658.json",
+      "path": "vuln/2025/CVE-2025-43300.json",
       "reason": [
-        "updated"
+        "has_exploit"
       ],
-      "vuln_id": "CVE-2025-3658"
+      "vuln_id": "CVE-2025-43300"
     },
     {
       "path": "vuln/2025/CVE-2025-55296.json",
@@ -5275,18 +2715,46 @@
       "vuln_id": "CVE-2025-55296"
     },
     {
-      "path": "vuln/2025/CVE-2025-5809.json",
+      "path": "vuln/2025/CVE-2025-6622.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2025-5809"
+      "vuln_id": "CVE-2025-6622"
     },
     {
-      "path": "vuln/2026/CVE-2026-0340.json",
+      "path": "vuln/2025/CVE-2025-7377.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2026-0340"
+      "vuln_id": "CVE-2025-7377"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-0004.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-0004"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-0338.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-0338"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-0339.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-0339"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-0341.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-0341"
     },
     {
       "path": "vuln/2026/CVE-2026-0343.json",
@@ -5303,11 +2771,11 @@
       "vuln_id": "CVE-2026-0436"
     },
     {
-      "path": "vuln/2026/CVE-2026-105133.json",
+      "path": "vuln/2026/CVE-2026-102895.json",
       "reason": [
         "has_detection"
       ],
-      "vuln_id": "CVE-2026-105133"
+      "vuln_id": "CVE-2026-102895"
     },
     {
       "path": "vuln/2026/CVE-2026-1052.json",
@@ -5331,21 +2799,6 @@
       "vuln_id": "CVE-2026-1113"
     },
     {
-      "path": "vuln/2026/CVE-2026-111357.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2026-111357"
-    },
-    {
-      "path": "vuln/2026/CVE-2026-111560.json",
-      "reason": [
-        "has_exploit",
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2026-111560"
-    },
-    {
       "path": "vuln/2026/CVE-2026-115560.json",
       "reason": [
         "updated"
@@ -5353,12 +2806,11 @@
       "vuln_id": "CVE-2026-115560"
     },
     {
-      "path": "vuln/2026/CVE-2026-116606.json",
+      "path": "vuln/2026/CVE-2026-115731.json",
       "reason": [
-        "has_exploit",
-        "has_detection"
+        "has_exploit"
       ],
-      "vuln_id": "CVE-2026-116606"
+      "vuln_id": "CVE-2026-115731"
     },
     {
       "path": "vuln/2026/CVE-2026-118539.json",
@@ -5368,67 +2820,57 @@
       "vuln_id": "CVE-2026-118539"
     },
     {
-      "path": "vuln/2026/CVE-2026-123218.json",
+      "path": "vuln/2026/CVE-2026-120705.json",
+      "reason": [
+        "has_weaponized",
+        "has_exploit",
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2026-120705"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-1209.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2026-1209"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-1212.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2026-1212"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-1214.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2026-1214"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-126714.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2026-123218"
+      "vuln_id": "CVE-2026-126714"
     },
     {
-      "path": "vuln/2026/CVE-2026-125160.json",
+      "path": "vuln/2026/CVE-2026-129243.json",
       "reason": [
-        "has_exploit"
+        "has_weaponized",
+        "has_exploit",
+        "has_detection"
       ],
-      "vuln_id": "CVE-2026-125160"
+      "vuln_id": "CVE-2026-129243"
     },
     {
-      "path": "vuln/2026/CVE-2026-129474.json",
+      "path": "vuln/2026/CVE-2026-129448.json",
       "reason": [
-        "updated"
+        "has_detection"
       ],
-      "vuln_id": "CVE-2026-129474"
-    },
-    {
-      "path": "vuln/2026/CVE-2026-132224.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2026-132224"
-    },
-    {
-      "path": "vuln/2026/CVE-2026-133275.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2026-133275"
-    },
-    {
-      "path": "vuln/2026/CVE-2026-133303.json",
-      "reason": [
-        "has_exploit"
-      ],
-      "vuln_id": "CVE-2026-133303"
-    },
-    {
-      "path": "vuln/2026/CVE-2026-133311.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2026-133311"
-    },
-    {
-      "path": "vuln/2026/CVE-2026-133323.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2026-133323"
-    },
-    {
-      "path": "vuln/2026/CVE-2026-133324.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2026-133324"
+      "vuln_id": "CVE-2026-129448"
     },
     {
       "path": "vuln/2026/CVE-2026-133469.json",
@@ -5438,39 +2880,27 @@
       "vuln_id": "CVE-2026-133469"
     },
     {
-      "path": "vuln/2026/CVE-2026-134624.json",
+      "path": "vuln/2026/CVE-2026-1339.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2026-134624"
+      "vuln_id": "CVE-2026-1339"
     },
     {
-      "path": "vuln/2026/CVE-2026-136716.json",
+      "path": "vuln/2026/CVE-2026-133968.json",
       "reason": [
         "has_detection"
       ],
-      "vuln_id": "CVE-2026-136716"
+      "vuln_id": "CVE-2026-133968"
     },
     {
-      "path": "vuln/2026/CVE-2026-152577.json",
+      "path": "vuln/2026/CVE-2026-16232.json",
       "reason": [
-        "new_vuln"
+        "has_weaponized",
+        "has_exploit",
+        "has_detection"
       ],
-      "vuln_id": "CVE-2026-152577"
-    },
-    {
-      "path": "vuln/2026/CVE-2026-161180.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2026-161180"
-    },
-    {
-      "path": "vuln/2026/CVE-2026-1955.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2026-1955"
+      "vuln_id": "CVE-2026-16232"
     },
     {
       "path": "vuln/2026/CVE-2026-1956.json",
@@ -5480,46 +2910,53 @@
       "vuln_id": "CVE-2026-1956"
     },
     {
-      "path": "vuln/2026/CVE-2026-22679.json",
+      "path": "vuln/2026/CVE-2026-20320.json",
+      "reason": [
+        "has_exploit"
+      ],
+      "vuln_id": "CVE-2026-20320"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-2125.json",
       "reason": [
         "has_detection"
       ],
-      "vuln_id": "CVE-2026-22679"
+      "vuln_id": "CVE-2026-2125"
     },
     {
-      "path": "vuln/2026/CVE-2026-2353.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2026-2353"
-    },
-    {
-      "path": "vuln/2026/CVE-2026-25512.json",
+      "path": "vuln/2026/CVE-2026-23734.json",
       "reason": [
         "has_detection"
       ],
-      "vuln_id": "CVE-2026-25512"
+      "vuln_id": "CVE-2026-23734"
     },
     {
-      "path": "vuln/2026/CVE-2026-25874.json",
+      "path": "vuln/2026/CVE-2026-2574.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2026-25874"
+      "vuln_id": "CVE-2026-2574"
     },
     {
-      "path": "vuln/2026/CVE-2026-2613.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2026-2613"
-    },
-    {
-      "path": "vuln/2026/CVE-2026-27825.json",
+      "path": "vuln/2026/CVE-2026-25939.json",
       "reason": [
         "has_detection"
       ],
-      "vuln_id": "CVE-2026-27825"
+      "vuln_id": "CVE-2026-25939"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-26119.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-26119"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-2652.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2026-2652"
     },
     {
       "path": "vuln/2026/CVE-2026-27826.json",
@@ -5536,18 +2973,12 @@
       "vuln_id": "CVE-2026-27944"
     },
     {
-      "path": "vuln/2026/CVE-2026-28208.json",
+      "path": "vuln/2026/CVE-2026-28289.json",
       "reason": [
-        "updated"
+        "has_weaponized",
+        "has_exploit"
       ],
-      "vuln_id": "CVE-2026-28208"
-    },
-    {
-      "path": "vuln/2026/CVE-2026-2841.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2026-2841"
+      "vuln_id": "CVE-2026-28289"
     },
     {
       "path": "vuln/2026/CVE-2026-3064.json",
@@ -5564,18 +2995,74 @@
       "vuln_id": "CVE-2026-3065"
     },
     {
-      "path": "vuln/2026/CVE-2026-3123.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2026-3123"
-    },
-    {
-      "path": "vuln/2026/CVE-2026-33032.json",
+      "path": "vuln/2026/CVE-2026-3232.json",
       "reason": [
         "has_detection"
       ],
-      "vuln_id": "CVE-2026-33032"
+      "vuln_id": "CVE-2026-3232"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-33309.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2026-33309"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-33626.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2026-33626"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-3365.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2026-3365"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-3420.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2026-3420"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-34486.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2026-34486"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-34938.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-34938"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-35029.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2026-35029"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-3583.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-3583"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-36356.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-36356"
     },
     {
       "path": "vuln/2026/CVE-2026-3684.json",
@@ -5585,18 +3072,11 @@
       "vuln_id": "CVE-2026-3684"
     },
     {
-      "path": "vuln/2026/CVE-2026-3859.json",
+      "path": "vuln/2026/CVE-2026-3844.json",
       "reason": [
-        "updated"
+        "has_detection"
       ],
-      "vuln_id": "CVE-2026-3859"
-    },
-    {
-      "path": "vuln/2026/CVE-2026-3860.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2026-3860"
+      "vuln_id": "CVE-2026-3844"
     },
     {
       "path": "vuln/2026/CVE-2026-40217.json",
@@ -5606,13 +3086,6 @@
       "vuln_id": "CVE-2026-40217"
     },
     {
-      "path": "vuln/2026/CVE-2026-4052.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2026-4052"
-    },
-    {
       "path": "vuln/2026/CVE-2026-40933.json",
       "reason": [
         "updated"
@@ -5620,27 +3093,39 @@
       "vuln_id": "CVE-2026-40933"
     },
     {
-      "path": "vuln/2026/CVE-2026-41679.json",
+      "path": "vuln/2026/CVE-2026-41176.json",
       "reason": [
-        "has_weaponized",
-        "has_exploit",
         "has_detection"
       ],
-      "vuln_id": "CVE-2026-41679"
+      "vuln_id": "CVE-2026-41176"
     },
     {
-      "path": "vuln/2026/CVE-2026-41709.json",
+      "path": "vuln/2026/CVE-2026-41948.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2026-41948"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-4316.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2026-41709"
+      "vuln_id": "CVE-2026-4316"
     },
     {
-      "path": "vuln/2026/CVE-2026-44338.json",
+      "path": "vuln/2026/CVE-2026-43500.json",
       "reason": [
-        "has_detection"
+        "has_exploit"
       ],
-      "vuln_id": "CVE-2026-44338"
+      "vuln_id": "CVE-2026-43500"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-44492.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-44492"
     },
     {
       "path": "vuln/2026/CVE-2026-45829.json",
@@ -5650,18 +3135,29 @@
       "vuln_id": "CVE-2026-45829"
     },
     {
-      "path": "vuln/2026/CVE-2026-4941.json",
+      "path": "vuln/2026/CVE-2026-47323.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2026-4941"
+      "vuln_id": "CVE-2026-47323"
     },
     {
-      "path": "vuln/2026/CVE-2026-4981.json",
+      "path": "vuln/2026/CVE-2026-48558.json",
       "reason": [
-        "updated"
+        "has_weaponized",
+        "has_exploit",
+        "has_detection"
       ],
-      "vuln_id": "CVE-2026-4981"
+      "vuln_id": "CVE-2026-48558"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-48710.json",
+      "reason": [
+        "has_weaponized",
+        "has_exploit",
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2026-48710"
     },
     {
       "path": "vuln/2026/CVE-2026-49975.json",
@@ -5669,6 +3165,41 @@
         "has_exploit"
       ],
       "vuln_id": "CVE-2026-49975"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-50656.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-50656"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-5095.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2026-5095"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-5117.json",
+      "reason": [
+        "has_detection"
+      ],
+      "vuln_id": "CVE-2026-5117"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-53435.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-53435"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-5702.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-5702"
     },
     {
       "path": "vuln/2026/CVE-2026-5763.json",
@@ -5685,6 +3216,41 @@
       "vuln_id": "CVE-2026-5771"
     },
     {
+      "path": "vuln/2026/CVE-2026-5850.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-5850"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-5852.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-5852"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-5853.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-5853"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-6054.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-6054"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-6061.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-6061"
+    },
+    {
       "path": "vuln/2026/CVE-2026-61447.json",
       "reason": [
         "updated"
@@ -5692,61 +3258,67 @@
       "vuln_id": "CVE-2026-61447"
     },
     {
-      "path": "vuln/2026/CVE-2026-61500.json",
-      "reason": [
-        "has_exploit",
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2026-61500"
-    },
-    {
-      "path": "vuln/2026/CVE-2026-61511.json",
-      "reason": [
-        "has_detection"
-      ],
-      "vuln_id": "CVE-2026-61511"
-    },
-    {
-      "path": "vuln/2026/CVE-2026-64560.json",
+      "path": "vuln/2026/CVE-2026-6483.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2026-64560"
+      "vuln_id": "CVE-2026-6483"
     },
     {
-      "path": "vuln/2026/CVE-2026-65400.json",
+      "path": "vuln/2026/CVE-2026-6894.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2026-65400"
+      "vuln_id": "CVE-2026-6894"
     },
     {
-      "path": "vuln/2026/CVE-2026-75650.json",
+      "path": "vuln/2026/CVE-2026-7181.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-7181"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-72898.json",
       "reason": [
         "has_detection"
       ],
-      "vuln_id": "CVE-2026-75650"
+      "vuln_id": "CVE-2026-72898"
     },
     {
-      "path": "vuln/2026/CVE-2026-76460.json",
+      "path": "vuln/2026/CVE-2026-76418.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-76418"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-8037.json",
       "reason": [
         "has_detection"
       ],
-      "vuln_id": "CVE-2026-76460"
+      "vuln_id": "CVE-2026-8037"
     },
     {
-      "path": "vuln/2026/CVE-2026-76904.json",
+      "path": "vuln/2026/CVE-2026-8150.json",
       "reason": [
         "has_detection"
       ],
-      "vuln_id": "CVE-2026-76904"
+      "vuln_id": "CVE-2026-8150"
     },
     {
-      "path": "vuln/2026/CVE-2026-8294.json",
+      "path": "vuln/2026/CVE-2026-8181.json",
       "reason": [
         "has_detection"
       ],
-      "vuln_id": "CVE-2026-8294"
+      "vuln_id": "CVE-2026-8181"
+    },
+    {
+      "path": "vuln/2026/CVE-2026-8451.json",
+      "reason": [
+        "updated"
+      ],
+      "vuln_id": "CVE-2026-8451"
     },
     {
       "path": "vuln/2026/CVE-2026-8640.json",
@@ -5756,53 +3328,47 @@
       "vuln_id": "CVE-2026-8640"
     },
     {
-      "path": "vuln/2026/CVE-2026-8642.json",
+      "path": "vuln/2026/CVE-2026-8732.json",
       "reason": [
-        "updated"
+        "has_detection"
       ],
-      "vuln_id": "CVE-2026-8642"
+      "vuln_id": "CVE-2026-8732"
     },
     {
-      "path": "vuln/2026/CVE-2026-8860.json",
+      "path": "vuln/2026/CVE-2026-90817.json",
       "reason": [
-        "updated"
+        "has_detection"
       ],
-      "vuln_id": "CVE-2026-8860"
+      "vuln_id": "CVE-2026-90817"
     },
     {
-      "path": "vuln/2026/CVE-2026-90970.json",
+      "path": "vuln/2026/CVE-2026-9536.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2026-90970"
+      "vuln_id": "CVE-2026-9536"
     },
     {
-      "path": "vuln/2026/CVE-2026-9535.json",
+      "path": "vuln/2026/CVE-2026-97229.json",
       "reason": [
-        "updated"
+        "has_exploit",
+        "has_detection"
       ],
-      "vuln_id": "CVE-2026-9535"
+      "vuln_id": "CVE-2026-97229"
     },
     {
-      "path": "vuln/2026/CVE-2026-9764.json",
+      "path": "vuln/2026/CVE-2026-9797.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2026-9764"
+      "vuln_id": "CVE-2026-9797"
     },
     {
-      "path": "vuln/2026/CVE-2026-99999.json",
+      "path": "vuln/2027/CVE-2027-1066.json",
       "reason": [
         "updated"
       ],
-      "vuln_id": "CVE-2026-99999"
-    },
-    {
-      "path": "vuln/2027/CVE-2027-1972.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2027-1972"
+      "vuln_id": "CVE-2027-1066"
     },
     {
       "path": "vuln/2027/CVE-2027-1979.json",
@@ -5817,22 +3383,8 @@
         "updated"
       ],
       "vuln_id": "CVE-2027-1980"
-    },
-    {
-      "path": "vuln/2027/CVE-2027-1983.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2027-1983"
-    },
-    {
-      "path": "vuln/2027/CVE-2027-1984.json",
-      "reason": [
-        "updated"
-      ],
-      "vuln_id": "CVE-2027-1984"
     }
   ],
-  "generated_at": "2027-01-02T04:57:09.486523994Z",
+  "generated_at": "2027-01-02T05:19:49.458244104Z",
   "removed": []
 }

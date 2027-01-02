@@ -165,9 +165,6 @@
   {
     "cve": "CVE-2025-0043",
     "poc": [
-      "https://github.com/AlphaDroid-Project/vendor_alpha/commit/efd4700c8a76a49ebe2f67c7f4af5a909f00a050",
-      "https://github.com/AlphaDroidOnePlus15/vendor_alpha/commit/efd4700c8a76a49ebe2f67c7f4af5a909f00a050",
-      "https://github.com/AndroidOne-Experience/build_release/commit/3375916ec7f7b38e081c8c16cabf067695572fa2",
       "https://github.com/Charles-beta-he/matrimonial/commit/81000a0a646c97d7cbfbd22313151633f4c10d60",
       "https://github.com/CVEProject/cvelistV5/commit/20be49b12ddd55f0997e0c6c4c9b50386d06a276",
       "https://github.com/CVEProject/cvelistV5/commit/8fd15c59f1d9516e77cb9593a36175434c1bb384",
@@ -45637,7 +45634,6 @@
   {
     "cve": "CVE-2025-2235",
     "poc": [
-      "https://github.com/apereo/cas/commit/b0d8b5a360932ec4e57441de4fa81032037ff784",
       "https://github.com/CVEProject/cvelistV5/commit/8c73ab29601c789fa0a4a7d11d5d989f2f2a8dea",
       "https://github.com/CVEProject/cvelistV5/commit/a4f106153d37eb77b006bef6cfb383be310358be",
       "https://github.com/CVEProject/cvelistV5/commit/cce64d8cc62467aed516fa14732a32d78c52b1c7",
@@ -50641,14 +50637,6 @@
   {
     "cve": "CVE-2025-23200",
     "poc": [
-      "https://github.com/antondkg/raycast-extensions-archive/commit/2faa166a0ccfa8cbb25093e218e74cc80341f36c",
-      "https://github.com/antondkg/raycast-extensions-archive/commit/7a8be8a1837b396b2b854fb0125b369382dffd4f",
-      "https://github.com/antondkg/raycast-extensions-archive/commit/7ce69c7d465d13c5a1df1110fa4e32411f26e86d",
-      "https://github.com/antondkg/raycast-extensions-archive/commit/acee024ba17c2b4a5b40e090a469b7b330ed2cb4",
-      "https://github.com/antondkg/raycast-extensions-archive/commit/d824c70a486062695c05c7dc9798aaaca989611c",
-      "https://github.com/antondkg/raycast-extensions-archive/commit/e07fb61ca6c3558116ecac7e687aeb64d6406196",
-      "https://github.com/antondkg/raycast-extensions-archive/commit/e33e20c2139494d26ef4e1f3ec07472d678feb79",
-      "https://github.com/antondkg/raycast-extensions-archive/commit/f3a9dc1a37638a20e36fdc22355862502805b1c9",
       "https://github.com/CVEProject/cvelistV5/commit/33184f0ab9d2395a1b91ec9e3de37b0b7fb4f4cf",
       "https://github.com/CVEProject/cvelistV5/commit/452b4994c6c655dd9bf8423c930a3db8aecc98b7",
       "https://github.com/CVEProject/cvelistV5/commit/a77d8e0ca5209bd7854d62f2225fb85f58706458",
@@ -97291,7 +97279,6 @@
     "cve": "CVE-2025-34102",
     "desc": "This module exploits a SQL injection and command injection vulnerability in the PHP version of CryptoLog.\n          An unauthenticated user can execute a terminal command under the context of the web user. These vulnerabilities\n          are no longer present in the ASP.NET version CryptoLog, available since 2009.\n\n          CryptoLog's login.php endpoint is responsible for the login process. One of the user supplied parameters is\n          used by the application without input validation and parameter binding, which leads to SQL injection\n          vulnerability. Successfully exploiting this vulnerability gives a valid session.\n\n          CryptoLog's logshares_ajax.php endpoint is responsible for executing an operation system command. It's not\n          possible to access this endpoint without having a valid session. One user parameter is used by the\n          application while executing an operating system command, which causes a command injection issue.\n\n          Combining these vulnerabilities gives the opportunity execute operation system commands under the context\n          of the web user.",
     "poc": [
-      "https://github.com/ammadahmed9001/Zerovapentest/commit/6de8444cc3d6352f3dc21a58153e7e1c62f93764",
       "https://github.com/bugsyhewitt/hellhound/commit/b1716e9a6622e02247c95c69b981ae79b7cded60",
       "https://github.com/Byungju/cve-research-lab/commit/84fde217508b412d8e4b32b3a48e1077638ff223",
       "https://github.com/disrex-group/magento-security-patches/commit/e58a6866b78b3cf8dd5d53566778bf7b5858adc5",
@@ -97548,7 +97535,6 @@
     "cve": "CVE-2025-34111",
     "desc": "This module exploits a file upload vulnerability in Tiki Wiki \u003c= 15.1\n          which could be abused to allow unauthenticated users to execute arbitrary code\n          under the context of the web server user.\n\n          The issue comes with one of the 3rd party components. Name of that component is\n          ELFinder -version 2.0-. This component comes with default example page which\n          demonstrates file operations such as upload, remove, rename, create directory etc.\n          Default configuration does not force validations such as file extension, content-type etc.\n          Thus, unauthenticated user can upload PHP file.\n\n          The exploit has been tested on Debian 8.x 64-bit and Tiki Wiki 15.1.",
     "poc": [
-      "https://github.com/apache/texera/commit/42e09f57b9d2433fbfe5475149a75caed463a899",
       "https://github.com/ave8l/KADI_texera/commit/42e09f57b9d2433fbfe5475149a75caed463a899",
       "https://github.com/google/tsunami-security-scanner-plugins/commit/07c3ac3072b0984fa8ef3cf3e95f31ed0a85304b",
       "https://github.com/google/tsunami-security-scanner-plugins/commit/3acfde13a6d72b410262f1f276946992ab48a1a6",
@@ -97970,7 +97956,6 @@
     "cve": "CVE-2025-34125",
     "desc": "This module exploits an anonymous remote upload and code execution vulnerability on different\n          D-Link devices. The vulnerability is a command injection in the cookie handling process of the\n          lighttpd web server when handling specially crafted cookie values. This module has been\n          successfully tested on D-Link DSP-W110A1_FW105B01 in emulated environment.",
     "poc": [
-      "https://github.com/angry-tony/tuleap-17.4/commit/4ddf4cbae137a6d82ccc394544df1e1f33fb099b",
       "https://github.com/emberridge14/hkztc/commit/cc41af7be00b828de6a8285e01e4bcd39b608d93",
       "https://github.com/HORKimhab/poc-cve-collection/commit/bb704f7e83cc9735f7dbb6c2db93b16cdca75418",
       "https://github.com/langchain-ai/langchain-mcp-adapters/commit/ccdcfbedc3b4c2091ca7f3858eec4cf1509b7a32",
@@ -113853,10 +113838,6 @@
     "cve": "CVE-2025-43300",
     "desc": "iOS WhatsApp Zero-Click Forensic Scanner (CVE-2025-55177 \u0026 CVE-2025-43300)",
     "poc": [
-      "https://github.com/arcamone1/ntf-rules/commit/1cb67becaf0baa54bf97e8be2be9924970cf365e",
-      "https://github.com/arcamone1/ntf-rules/commit/30e407adaf4358f18b87a4a96905d6de917eac5b",
-      "https://github.com/arcamone1/ntf-rules/commit/4c22d358ca3fbaaf9009c831d3d0dd3e17ca187d",
-      "https://github.com/arcamone1/ntf-rules/commit/555452a3113b21e8780fb06e152e3e8d479e3892",
       "https://github.com/arcamone1/ntf-rules/commit/899e96c27896b9ad916eec26968db1e34153179b",
       "https://github.com/arcamone1/ntf-rules/commit/8c4b536cc18c5b894e44f1bc303a6bbcabfd6568",
       "https://github.com/arcamone1/ntf-rules/commit/b17aa8c02070428298e68c39dc16ff204b769bdb",
@@ -155102,7 +155083,6 @@
   {
     "cve": "CVE-2025-55296",
     "poc": [
-      "https://github.com/almokhtarbr/forgejo/commit/2570be93a60c6a413a002ac0b5f2149be336d0fe",
       "https://github.com/assimilat/forgejo-mirror/commit/2570be93a60c6a413a002ac0b5f2149be336d0fe",
       "https://github.com/Capivara-Cafe/forgecafe/commit/2570be93a60c6a413a002ac0b5f2149be336d0fe",
       "https://github.com/cherryout/forgejo/commit/2570be93a60c6a413a002ac0b5f2149be336d0fe",
@@ -192160,7 +192140,6 @@
   {
     "cve": "CVE-2025-6622",
     "poc": [
-      "https://github.com/apify/apify-actor-docker/commit/3971c0c09dc314a17b82486a7c1541f28e971f29",
       "https://github.com/civilosaibd/Civios-ai/commit/7b33876e833db628610c0e0630206aeaab445338",
       "https://github.com/CVEProject/cvelistV5/commit/122420dc96b818f0d21493dbbf8143c0f1d02b74",
       "https://github.com/dessertlab/knative-crd-scaled/commit/663bb6acbf0900787340f46691262254eef7f225",
@@ -210341,7 +210320,6 @@
   {
     "cve": "CVE-2025-7377",
     "poc": [
-      "https://github.com/alecthomas/chroma/commit/0ae5ef0205ec397339f6e555ff814075243f5bc8",
       "https://github.com/bryce-d-greybeard/chroma-templ-lexer/commit/0ae5ef0205ec397339f6e555ff814075243f5bc8",
       "https://github.com/CVEProject/cvelistV5/commit/4c52946194c3622657bd9caca1a078e7b4c547c6",
       "https://github.com/Darkflame72/home-ops/commit/af3a8d54a9eb428ad83ec69847f7cc99d09ec197",

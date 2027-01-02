@@ -8773,7 +8773,6 @@
     "cve": "CVE-2024-10441",
     "desc": "Synology DiskStation Manager improper output encoding in system plugin service leading to unauthenticated remote code execution",
     "poc": [
-      "https://github.com/annejan/crisus/commit/ec53775813aa75e1c84b965189b35473f7167a7e",
       "https://github.com/CVEProject/cvelistV5/commit/16d549bca3cc5ab73e43390ac719dac7aec176e1",
       "https://github.com/CVEProject/cvelistV5/commit/2fd3ea09ddd56eede60ccad0544f1e2a262879ae",
       "https://github.com/CVEProject/cvelistV5/commit/852e272dd21a4efdcdf479598adc17d0e06ba922",
@@ -40054,12 +40053,6 @@
     "cve": "CVE-2024-20353",
     "desc": "Cisco ASA and FTD Software management and VPN web servers contain a denial of service caused by incomplete error checking when parsing HTTP headers, letting unauthenticated remote attackers cause device reloads, exploit requires sending crafted HTTP requests.",
     "poc": [
-      "https://github.com/arcamone1/ntf-rules/commit/066893a933ba1e8cf9750f22374e07d176da626b",
-      "https://github.com/arcamone1/ntf-rules/commit/16a4c206d7159d31346a281b47e6c461cdc49379",
-      "https://github.com/arcamone1/ntf-rules/commit/18ae678e95a6415e39fff2897e15d0475d864a54",
-      "https://github.com/arcamone1/ntf-rules/commit/49248bd0fa4d5ccd8bc839bcc2fe4ecf049498a2",
-      "https://github.com/arcamone1/ntf-rules/commit/5f686d2554641d8d6bf386d319ded1c2dae57b19",
-      "https://github.com/arcamone1/ntf-rules/commit/6466b48c273c92566d97c217c66215c0cebdaf27",
       "https://github.com/arcamone1/ntf-rules/commit/71e0cb05111e649d16c6baa983d173e8425b6233",
       "https://github.com/arcamone1/ntf-rules/commit/823154ed7a8bd057e6da3871cb381b9ca1eb9d6f",
       "https://github.com/arcamone1/ntf-rules/commit/9cc826076bd410116bb262a1bff474b21f0c64e2",
@@ -45146,15 +45139,6 @@
     "cve": "CVE-2024-21410",
     "desc": "Microsoft Exchange Server is affected by an elevation-of-privilege vulnerability (CVE-2024-21410, CISA KEV) involving NTLM relay and Extended Protection for Authentication (EPA) gaps. There is no safe unauthenticated remote PoC that proves the relay condition without participating in an NTLM authentication flow, so this template is VERSION-BASED: it fingerprints Exchange via Outlook Web App (/owa/auth/logon.aspx), extracts the build (X-OWA-Version or /owa/auth/\u003cbuild\u003e/), and flags builds below the February 2024 security-update floor published by MSRC (Exchange 2016 CU23 \u003c 15.1.2507.37; Exchange 2019 \u003c 15.2.1544.4). Note: for some CU23 deployments, EPA must also be enabled; build alone is necessary but not always sufficient. A match means the host appears to be an unpatched Exchange build in the affected range.",
     "poc": [
-      "https://github.com/arcamone1/ntf-rules/commit/2a5dcee61c62935e6ad99c2d1296df1352337654",
-      "https://github.com/arcamone1/ntf-rules/commit/2efbe8e048287559386bdc378b7e41005a8bdd27",
-      "https://github.com/arcamone1/ntf-rules/commit/37428c6f140cfc8259e6348c527eec53b87dc1af",
-      "https://github.com/arcamone1/ntf-rules/commit/3b8f70f862a92f48d4b2763f08ebcf432f91484d",
-      "https://github.com/arcamone1/ntf-rules/commit/50bec135cabe40c7b1bc1335ff21f4dcb557aa6d",
-      "https://github.com/arcamone1/ntf-rules/commit/52af39a340b7777f02fac65eb2446952ecddfaec",
-      "https://github.com/arcamone1/ntf-rules/commit/562b44a3b9ac0fb17478859a773c10b89b20855f",
-      "https://github.com/arcamone1/ntf-rules/commit/574ccc06192307520c4a5e1725f0c12944fe792b",
-      "https://github.com/arcamone1/ntf-rules/commit/588782e1b27eb9e5b7f795a7294b20306e7b89c4",
       "https://github.com/arcamone1/ntf-rules/commit/6ed07d70477df3f4ceca92b710092d98ee04ebfb",
       "https://github.com/arcamone1/ntf-rules/commit/6edfde1e235b49b1dfd2e348834290d253b91ea2",
       "https://github.com/arcamone1/ntf-rules/commit/7f7260f593b694c8fc6afec1d8f3ae72c8bd148a",
@@ -57106,8 +57090,6 @@
   {
     "cve": "CVE-2024-2398",
     "poc": [
-      "https://github.com/alexandracool/tensorflow/commit/f05738b11ff2a6654ef5460d9dac8c6795c04ac6",
-      "https://github.com/andrewwhitecdw/xla_staging/commit/bf5761ceb1d077af4f4d908fad1ecd0f7797bf5d",
       "https://github.com/ctrliq/advisories/commit/39353501aae80bcb663a7e32ed5a00813e434cc5",
       "https://github.com/ctrliq/advisories/commit/e8c5241e9130fc04ea86e3979acfb0034c1ceff3",
       "https://github.com/ctrliq/advisories/commit/eebb1c2bd82ada38fff28e0d93d79604a5c43728",
@@ -75177,7 +75159,6 @@
     "cve": "CVE-2024-27983",
     "poc": [
       "https://github.com/adoslabsproject-gif/enterprise-security-shield/commit/67f87c028eef452edbd96e548ab8f7abb3eea7b0",
-      "https://github.com/antstanley/bun-scan/commit/80667dd4a333925762a6b18a447dde59fe169a7e",
       "https://github.com/c4punks/CWIST/commit/5339f25e3fa389c11a3fa38649fd3d4df3e7a525",
       "https://github.com/c4punks/CWIST/commit/f6920c6ca3f6a6eb4779e846a3a975d3ac5692d9",
       "https://github.com/c4punks/CWIST/commit/f89fb784c9b4f563cf9b19b5f1a5ec42214fa205",
@@ -92197,9 +92178,6 @@
   {
     "cve": "CVE-2024-3156",
     "poc": [
-      "https://github.com/amansakhuja/nixpkgs2/commit/05dd2c62ec955216958b4d190a3f37daab1a589e",
-      "https://github.com/amansakhuja/nixpkgs2/commit/fd50e9893a41a7b217315aec8781346eb096efc8",
-      "https://github.com/amansakhuja/nixpkgs3/commit/fd50e9893a41a7b217315aec8781346eb096efc8",
       "https://github.com/ardanov96/glitchicons/commit/ee221c06d861fc6be2ae1bc9df191c61266b2ed9",
       "https://github.com/AzureAD/microsoft-authentication-library-common-for-android/commit/439929e8dee17f818597df4b4f06a3efeb524f5a",
       "https://github.com/CVEProject/cvelistV5/commit/15bd44b4721ce5c64aa9ade04ed34476769b45a4",
@@ -117149,7 +117127,6 @@
   {
     "cve": "CVE-2024-3721",
     "poc": [
-      "https://github.com/amolsp777/apshellupdate/commit/40cc47946d1bd5bdb3b138a6a799d328a61d59da",
       "https://github.com/bugsyhewitt/hellhound/commit/b9ab6cecdd8c311b4cd6302e981fa95c8dce78c0",
       "https://github.com/chvp-miac/blacklists/commit/2016eef956be7548941d57d1970d7a79f456b89a",
       "https://github.com/chvp-miac/blacklists/commit/c3719a45d48a917e052024e81c6a92ea54866b89",
@@ -214029,7 +214006,6 @@
     "desc": "Apache Tomcat (9.0.0.M1-9.0.97, 10.1.0-M1-10.1.33, 11.0.0-M1-11.0.1, and EOL 8.5.x) is vulnerable to a TOCTOU race condition during JSP compilation (CVE-2024-56337, an incomplete fix for CVE-2024-50379). On a case-insensitive file system, a concurrent read and upload of the same file bypasses Tomcat's case-sensitivity check, causing an uploaded file to be treated as a JSP and leading to remote code execution. Exploitation requires the default servlet to be configured with write support enabled (readonly=false), which is not the default. This template actively confirms that necessary precondition - it uploads a benign file via PUT and reads it back to prove the default servlet is write-enabled - without performing the destructive race or uploading a JSP.",
     "poc": [
       "https://github.com/antigone-agency/E-commerce-vetement/commit/abca94c94bb4dea5985c150c6692dfdc472aa899",
-      "https://github.com/AQUILA04/eHealth/commit/54d97d57d8d7b4ca9fd3f5f1dbd8b33fd55a07f8",
       "https://github.com/Capybara666/pdf-conduit/commit/45b8c4d05ab80636cdfcd92ca5d5302447928878",
       "https://github.com/ctrliq/advisories/commit/357933d75f902b01d56f1f50be00fb8b99b6609e",
       "https://github.com/ctrliq/advisories/commit/413c80a4f022ea3e8190403676a5be49eea535f8",
@@ -231687,8 +231663,6 @@
   {
     "cve": "CVE-2024-7264",
     "poc": [
-      "https://github.com/alexandracool/tensorflow/commit/f05738b11ff2a6654ef5460d9dac8c6795c04ac6",
-      "https://github.com/andrewwhitecdw/xla_staging/commit/bf5761ceb1d077af4f4d908fad1ecd0f7797bf5d",
       "https://github.com/balabit-deps/balabit-os-8-curl/commit/29451caae9c24a370bd4bc02b9da7492f9d639b7",
       "https://github.com/balabit-deps/balabit-os-9-curl/commit/6d603dfa0930ea1831a1b170d84081fe24b91380",
       "https://github.com/ctrliq/advisories/commit/13bf3f2a61acc88d12d2c5a3249d9f6e1ab6fe90",
@@ -232961,7 +232935,6 @@
   {
     "cve": "CVE-2024-7431",
     "poc": [
-      "https://github.com/alexm-shpc/azimuth/commit/9c984f88612244921e19b659cce8b076dd3e97e9",
       "https://github.com/azimuth-cloud/azimuth/commit/9c984f88612244921e19b659cce8b076dd3e97e9",
       "https://github.com/BonBear/open-verisure/commit/c50a2a306fe83a7e7b245514205ab95ee8280ee7",
       "https://github.com/CVEProject/cvelistV5/commit/084be12c732fe085f128302eab7388d83406fe49",
@@ -238292,7 +238265,6 @@
     "cve": "CVE-2024-8275",
     "desc": "The Events Calendar plugin for WordPress through 6.6.4 is vulnerable to unauthenticated SQL injection via the `order` parameter. On a site whose theme or integration forwards the request `order` value into the events query (tribe_get_events()) with a non-past display, the value reaches the ORDER BY clause without being constrained to ASC/DESC, allowing an unauthenticated attacker to inject arbitrary SQL and read sensitive data from the database. This template confirms the flaw with a time-based payload that delays the response only when the injected SQL executes.",
     "poc": [
-      "https://github.com/anaghatestuser/Nettacker/commit/b0db4adb684537966c84e7227071078256b5dd78",
       "https://github.com/CVEProject/cvelistV5/commit/15a5da6f433253b7098bb23ee6f88c3be9d95e2a",
       "https://github.com/CVEProject/cvelistV5/commit/217e7d5189134a6a136e57d9ff45013896299307",
       "https://github.com/CVEProject/cvelistV5/commit/7db1d60ce774c52e8a050b9498f347d4ec1fd65f",
