@@ -11684,9 +11684,6 @@
     "cve": "CVE-2010-20121",
     "desc": "This module exploits a stack-based buffer overflow in EasyFTP Server 1.7.0.11\n          and earlier. EasyFTP fails to check input size when parsing 'CWD' commands, which\n          leads to a stack based buffer overflow.  EasyFTP allows anonymous access by\n          default; valid credentials are typically unnecessary to exploit this vulnerability.\n\n          After version 1.7.0.12, this package was renamed \"UplusFtp\".\n\n          This exploit utilizes a small piece of code that I\\'ve referred to as 'fixRet'.\n          This code allows us to inject of payload of ~500 bytes into a 264 byte buffer by\n          'fixing' the return address post-exploitation.  See references for more information.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/47e08c8870e9913c049b5d714c3f7dc129a6ca5d",
-      "https://github.com/CVEProject/cvelistV5/commit/564e3bf1833ac880d22b8e0759ed9faacc269808",
-      "https://github.com/CVEProject/cvelistV5/commit/771e4d27610006200757769157ddbe0adbe851fd",
       "https://github.com/CVEProject/cvelistV5/commit/9d06efc295783d90d30ba599bcc35c1dc5b2cc65",
       "https://github.com/CVEProject/cvelistV5/commit/a5445af85d366b8c9a7efbba64b9bb89fd1f6368",
       "https://github.com/CVEProject/cvelistV5/commit/b53faffaec4f3fd7973e9d6ec734cbfa8eed252a",
@@ -29718,7 +29715,6 @@
   {
     "cve": "CVE-2010-5326",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/1ae3197ccdebbaddc3a0dc903cab463244f24c87",
       "https://github.com/CVEProject/cvelistV5/commit/a1e76dcf2b140ac139c9a3003e280d86d92d4137",
       "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
       "https://github.com/fankh/vulnerability-poc/commit/1a35e0e3433a1b196e24e52ace2a162891ba31b9",
@@ -29847,7 +29843,6 @@
   {
     "cve": "CVE-2010-5330",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/1ae3197ccdebbaddc3a0dc903cab463244f24c87",
       "https://github.com/CVEProject/cvelistV5/commit/a1e76dcf2b140ac139c9a3003e280d86d92d4137",
       "https://github.com/fankh/vulnerability-poc/commit/194ac3d89a0d233a583f68d22421fc260960d575",
       "https://github.com/fankh/vulnerability-poc/commit/2861b5cce074356ecf8219ce20ddb097703656ce",
@@ -29943,7 +29938,6 @@
     "cve": "CVE-2010-5333",
     "desc": "This module exploits a stack buffer overflow in Race river's Integard Home/Pro\n          internet content filter HTTP Server. Versions prior to 2.0.0.9037 and 2.2.0.9037 are\n          vulnerable.\n\n          The administration web page on port 18881 is vulnerable to a remote buffer overflow\n          attack. By sending a long character string in the password field, both the structured\n          exception handler and the saved extended instruction pointer are over written, allowing\n          an attacker to gain control of the application and the underlying operating system\n          remotely.\n\n          The administration website service runs with SYSTEM privileges, and automatically\n          restarts when it crashes.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/4e25c644bd7442d710b137222c3e405eed8e3988",
       "https://github.com/CVEProject/cvelistV5/commit/a1e76dcf2b140ac139c9a3003e280d86d92d4137",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/0c269b1ee5d08ab7966c7cbd415516c98d03ad08",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/98cd4ad1cf6eb4d6de89f05598102d19fd82bf3e",

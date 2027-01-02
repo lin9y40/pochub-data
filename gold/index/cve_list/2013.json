@@ -2225,8 +2225,6 @@
   {
     "cve": "CVE-2013-0631",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/392db664f6dc379e5f4f57a603892a74f8dd361e",
-      "https://github.com/CVEProject/cvelistV5/commit/4a1a61ba6ae9d013f12cfc0a7e917ec582f16f65",
       "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
       "https://github.com/CVEProject/cvelistV5/commit/b424cda6f5c1a8b6d533c36e7f7d03d83112e433",
       "https://github.com/CVEProject/cvelistV5/commit/ca53244dbe2ce968d09fd903fec6cd1509120d7c",
@@ -3693,9 +3691,6 @@
     "cve": "CVE-2013-10037",
     "desc": "This module exploits a command execution vulnerability in WebTester\n          version 5.x. The 'install2.php' file allows unauthenticated users to\n          execute arbitrary commands in the 'cpusername', 'cppassword' and\n          'cpdomain' parameters.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/1773a7df1817c68892ccb4b318b2261bc5ba5401",
-      "https://github.com/CVEProject/cvelistV5/commit/55cc201baca65eabe869207d45b397ea02c828f2",
-      "https://github.com/CVEProject/cvelistV5/commit/6e3c067742de14f93ea45e3a0cfde34c0b942c3f",
       "https://github.com/CVEProject/cvelistV5/commit/90953d1433552be7406cc092759766205273d7af",
       "https://github.com/CVEProject/cvelistV5/commit/9d06efc295783d90d30ba599bcc35c1dc5b2cc65",
       "https://github.com/darshan1205/yu_kernel/commit/9ed1b65e19ac426404caf6decab4763afe780727",
@@ -3914,9 +3909,6 @@
     "cve": "CVE-2013-10048",
     "desc": "Various D-Link Routers are vulnerable to OS command injection via the web\n          interface. The vulnerability exists in command.php, which is accessible without\n          authentication. This module has been tested with the versions DIR-600 2.14b01,\n          DIR-300 rev B 2.13.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/47e08c8870e9913c049b5d714c3f7dc129a6ca5d",
-      "https://github.com/CVEProject/cvelistV5/commit/652a824f3438c45649f829f9f5ca0aeec58d5bae",
-      "https://github.com/CVEProject/cvelistV5/commit/6e3c067742de14f93ea45e3a0cfde34c0b942c3f",
       "https://github.com/CVEProject/cvelistV5/commit/92567b18995770b1afca8edd1f736c10873afbcf",
       "https://github.com/CVEProject/cvelistV5/commit/94d13ba233bccf29d6a19ca1a220ee8826af2a22",
       "https://github.com/CVEProject/cvelistV5/commit/9c9bf557326fcd8168bfdbbadf5caf74ddd2a196",
@@ -4237,11 +4229,6 @@
     "cve": "CVE-2013-10060",
     "desc": "Some Netgear Routers are vulnerable to an authenticated OS command injection\n          on their web interface. Default credentials for the web interface are admin/admin\n          or admin/password. Since it is a blind os command injection vulnerability, there\n          is no output for the executed command when using the cmd generic payload. A ping\n          command against a controlled system could be used for testing purposes. This module\n          overwrites parts of the PPOE configuration, while the module tries to restore it\n          after exploitation configuration backup is recommended.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/47e08c8870e9913c049b5d714c3f7dc129a6ca5d",
-      "https://github.com/CVEProject/cvelistV5/commit/497f36e3fcaa1c5652a3a8d2fb07e17dc345ba9c",
-      "https://github.com/CVEProject/cvelistV5/commit/4d2e831cc74043ffa9c1025082087c18a1d5eb7b",
-      "https://github.com/CVEProject/cvelistV5/commit/652a824f3438c45649f829f9f5ca0aeec58d5bae",
-      "https://github.com/CVEProject/cvelistV5/commit/6e3c067742de14f93ea45e3a0cfde34c0b942c3f",
       "https://github.com/CVEProject/cvelistV5/commit/9d06efc295783d90d30ba599bcc35c1dc5b2cc65",
       "https://github.com/CVEProject/cvelistV5/commit/a3b0beeb5f167728cfbb8f21a23f91806719a5f8",
       "https://github.com/CVEProject/cvelistV5/commit/a5445af85d366b8c9a7efbba64b9bb89fd1f6368",
@@ -4340,9 +4327,6 @@
     "cve": "CVE-2013-10061",
     "desc": "Some Netgear Routers are vulnerable to authenticated OS Command injection. The\n          vulnerability exists in the web interface, specifically in the setup.cgi component,\n          when handling the TimeToLive parameter. Default credentials are always a good\n          starting point, admin/admin or admin/password could be a first try. Since it is a\n          blind os command injection vulnerability, there is no output for the executed\n          command when using the cmd generic payload. A ping command against a controlled\n          system could be used for testing purposes.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/47e08c8870e9913c049b5d714c3f7dc129a6ca5d",
-      "https://github.com/CVEProject/cvelistV5/commit/49a8f62ae4a8456b56eb6a2502a9e83bbedd4124",
-      "https://github.com/CVEProject/cvelistV5/commit/652a824f3438c45649f829f9f5ca0aeec58d5bae",
       "https://github.com/CVEProject/cvelistV5/commit/9d06efc295783d90d30ba599bcc35c1dc5b2cc65",
       "https://github.com/CVEProject/cvelistV5/commit/a3b0beeb5f167728cfbb8f21a23f91806719a5f8",
       "https://github.com/CVEProject/cvelistV5/commit/a5445af85d366b8c9a7efbba64b9bb89fd1f6368",
@@ -4538,11 +4522,6 @@
     "cve": "CVE-2013-10069",
     "desc": "This module exploits an OS Command Injection vulnerability in some D-Link\n          Routers like the DIR-600 rev B and the DIR-300 rev B. The vulnerability exists in\n          command.php, which is accessible without authentication. This module has been\n          tested with the versions DIR-600 2.14b01 and below, DIR-300 rev B 2.13 and below.\n          In order to get a remote shell the telnetd could be started without any\n          authentication.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/47e08c8870e9913c049b5d714c3f7dc129a6ca5d",
-      "https://github.com/CVEProject/cvelistV5/commit/4e36dbabd76367814e6fcbab657375627a2de5e8",
-      "https://github.com/CVEProject/cvelistV5/commit/6e3c067742de14f93ea45e3a0cfde34c0b942c3f",
-      "https://github.com/CVEProject/cvelistV5/commit/6f3d02651d54a6e89aa7847cf6d504422f1a8944",
-      "https://github.com/CVEProject/cvelistV5/commit/81f109622e7af3c07f90f3eabadbc9c1dc2129cf",
       "https://github.com/CVEProject/cvelistV5/commit/9d06efc295783d90d30ba599bcc35c1dc5b2cc65",
       "https://github.com/CVEProject/cvelistV5/commit/a5445af85d366b8c9a7efbba64b9bb89fd1f6368",
       "https://github.com/CVEProject/cvelistV5/commit/b53faffaec4f3fd7973e9d6ec734cbfa8eed252a",
@@ -18482,7 +18461,6 @@
     "cve": "CVE-2013-4786",
     "desc": "This module identifies IPMI 2.0-compatible systems and attempts to retrieve the\n        HMAC-SHA1 password hashes of default usernames. The hashes can be stored in a\n        file using the OUTPUT_FILE option and then cracked using hmac_sha1_crack.rb\n        in the tools subdirectory as well hashcat (cpu) 0.46 or newer using type 7300.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/3bed0b17a50134e5cd20ec46ba680b88d71a0d1e",
       "https://github.com/CVEProject/cvelistV5/commit/ed2bcc4f30c3bc03f50b441447e735c0c3a60961",
       "https://github.com/E1P0TR0/CVE-Machines_htb/commit/31493cc7d3d7528b4a949b9875bf8a76dfaaec97",
       "https://github.com/geeknik/the-nuclei-templates/commit/4b74d0be82ce475ecb204a37114955f38667a8e5",
@@ -18669,7 +18647,6 @@
     "cve": "CVE-2013-4810",
     "desc": "Chanjet (Changjetong) T+ ERP through 16.x exposes the AjaxPro handler GetStoreWarehouseByStore on the _PriorityLevel App_Code endpoint, which accepts attacker-controlled .NET type metadata and deserializes it, leading to unauthenticated remote code execution (VulnCheck, multiple public PoCs). This template is detection-only, matching the style of the CVE-2013-4810 invoker check: it probes whether the dangerous AjaxPro endpoint is exposed and responds to its method handler. It does NOT send a deserialization gadget chain and does not attempt code execution; it only confirms the exploitable surface is reachable.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/5b8d0f4b7f35054d5ee08baaded938661a5ceb5b",
       "https://github.com/CVEProject/cvelistV5/commit/df8e2bc6ecc002cc112450b2de7efe4f31bf2cff",
       "https://github.com/CVEProject/cvelistV5/commit/ea45a5456a6b8d376affbee4937f87c2bac6cc7e",
       "https://github.com/CVEProject/cvelistV5/commit/ed2bcc4f30c3bc03f50b441447e735c0c3a60961",
