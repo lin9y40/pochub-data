@@ -922,7 +922,6 @@
   {
     "cve": "CVE-2025-0258",
     "poc": [
-      "https://github.com/sleep-walker-matrix-bridges/matrix-mautrix-signal/commit/4bfa4dc7eaff1e1dbff868de1af5adb05d7c63fe",
       "https://github.com/TtTRz/graphify-rs/commit/100243d2520d3ca356152812c2ea76f12b75b9fc",
       "https://github.com/confighubai/confighub-patterns/blob/19c98b6f158e8d3b84f33a582aa21702cf526db1/patterns/CCVE-2025-0258.yaml",
       "https://github.com/CVEProject/cvelistV5/blob/827b5d42bf1f6dcf938024bfad7724362491f3f1/cves/2025/0xxx/CVE-2025-0258.json",
@@ -9542,7 +9541,6 @@
       "https://github.com/DK26/strict-path-rs/commit/3ab1a955770e66829e4e55feea59f2793149011d",
       "https://github.com/EON-Extensible-Open-Network/eon-zip-core/commit/3a923fbab7f7a04211b64278dd7821238d5fd127",
       "https://github.com/HORKimhab/poc-cve-collection/commit/8f55efdf3f338e6c27bdf4fa5cab47bba1ec9df9",
-      "https://github.com/supercomputingmadeeasy-bot/7z-wrapper/commit/1867d396ab2138659c91297bb21016742626e46b",
       "https://github.com/SysAdminDoc/EXTRACTORX/commit/64ad2ebf49549f5b176a127d599fd8d6213f00d9",
       "https://github.com/ymnao/dotfiles/commit/f5f6392ad01fc3e6284616814f071c13a3d5705c",
       "https://github.com/Zwerd/zwerdcve/commit/3534ecae7fbf2b7e4194af5b097499dfa64c968b",
@@ -34571,7 +34569,6 @@
     "cve": "CVE-2025-1837",
     "poc": [
       "https://github.com/CodeLinaro-mirror/qrdk_code.rdkcentral.com_rdk_components_opensource_oe_meta-openembedded/commit/eea3a141938a8614b20f9c1cd7a24035a1371583",
-      "https://github.com/suchipi/palemoon-platform/commit/905c7e878571fe6c093a49c843985a153d83856f",
       "https://github.com/swissQprint/meta-openembedded/commit/bd41441bf39c338ba43e143691932f893bdbda62",
       "https://github.com/under-view/meta-openembedded/commit/eea3a141938a8614b20f9c1cd7a24035a1371583",
       "https://github.com/WindRiverLinux26/meta-openembedded/commit/eea3a141938a8614b20f9c1cd7a24035a1371583",
@@ -63349,8 +63346,6 @@
       "https://github.com/HORKimhab/poc-cve-collection/commit/995c4038d3072b322ed16679f357ee4a3e671050",
       "https://github.com/projectdiscovery/nuclei-templates/commit/1b6cc2b4534fabc3efd9d6b32f90d9e51d4405c0",
       "https://github.com/projectdiscovery/nuclei-templates/commit/4054b1333b3102c0b04b7838ff973c9bea439113",
-      "https://github.com/ShashankD210/nuclei-template/commit/1b6cc2b4534fabc3efd9d6b32f90d9e51d4405c0",
-      "https://github.com/ShashankD210/nuclei-templates/commit/1b6cc2b4534fabc3efd9d6b32f90d9e51d4405c0",
       "https://github.com/x-X-A-X-x/ProjectDiscover-NucleiTemplates/commit/1b6cc2b4534fabc3efd9d6b32f90d9e51d4405c0",
       "https://github.com/0xMarcio/pocindex/blob/7c9e43c87bb7504732b6976eccc18b2cfd34e6a0/cves/2025/CVE-2025-25291.md",
       "https://github.com/adampielak/nuclei-templates/blob/92694ed5a740dd06033e5936424530ac75e667c8/code/cves/CVE-2025-25291.yaml",
@@ -96944,8 +96939,6 @@
     "desc": "This module exploits a SQL injection and command injection vulnerability in the PHP version of CryptoLog.\n          An unauthenticated user can execute a terminal command under the context of the web user. These vulnerabilities\n          are no longer present in the ASP.NET version CryptoLog, available since 2009.\n\n          CryptoLog's login.php endpoint is responsible for the login process. One of the user supplied parameters is\n          used by the application without input validation and parameter binding, which leads to SQL injection\n          vulnerability. Successfully exploiting this vulnerability gives a valid session.\n\n          CryptoLog's logshares_ajax.php endpoint is responsible for executing an operation system command. It's not\n          possible to access this endpoint without having a valid session. One user parameter is used by the\n          application while executing an operating system command, which causes a command injection issue.\n\n          Combining these vulnerabilities gives the opportunity execute operation system commands under the context\n          of the web user.",
     "poc": [
       "https://github.com/HORKimhab/poc-cve-collection/commit/bb704f7e83cc9735f7dbb6c2db93b16cdca75418",
-      "https://github.com/shriepi/vlhz/commit/5deecd5b0835504477c706ed1443653f77fda4ec",
-      "https://github.com/shuaiZend/magescan/commit/a4a6cb9995c9f5a8d9f893783528daccaec22734",
       "https://github.com/zarguell/kevrichment/commit/768cb605ee2df951256f8c922a7bb7f07631e992",
       "https://github.com/zarguell/tia-n-list/commit/768cb605ee2df951256f8c922a7bb7f07631e992",
       "https://github.com/0d000721999/cve-daily-brief/issues/10",
@@ -100806,7 +100799,6 @@
   {
     "cve": "CVE-2025-3657",
     "poc": [
-      "https://github.com/spiceratops/k8s-gitops/commit/71d15d4e50834a451f2ed1a1d03d1f67e94be71b",
       "https://github.com/aghdetngf/cybervault-cve-intel/blob/b537896d6cc2cff6328d676833ff238da8e7aee6/cve/2026/CVE-2025-3657.md",
       "https://github.com/cisagov/vulnrichment/blob/56e4eb04eda32d7615dc5c434a5650e7e59560d6/2025/36xxx/CVE-2025-36572.json",
       "https://github.com/cisagov/vulnrichment/blob/56e4eb04eda32d7615dc5c434a5650e7e59560d6/2025/36xxx/CVE-2025-36573.json",
@@ -113737,7 +113729,6 @@
       "https://github.com/fankh/vulnerability-poc/commit/e483a99cb74b60626551db71faceceafae218bd2",
       "https://github.com/fankh/vulnerability-poc/commit/f597e25d483a55308236acafbf882978eddf72a4",
       "https://github.com/HORKimhab/poc-cve-collection/commit/a293b8bcb9aeb935e73bac9fa3fc2f8ec02ea7e0",
-      "https://github.com/sensibleclown/sensibleclown.github.io/commit/aa0f1290dc45e92c1052fc736bae9c6536433307",
       "https://github.com/zarguell/kevrichment/commit/129b9841699ab06cfdd9e46e8cc58c025e5506a5",
       "https://github.com/zarguell/tia-n-list/commit/129b9841699ab06cfdd9e46e8cc58c025e5506a5",
       "https://github.com/deepin-community/sig-deepin-security/issues/196",
@@ -154577,8 +154568,6 @@
       "https://github.com/HORKimhab/poc-cve-collection/commit/d9d7c61ffcb8eff69401dd0f231ea0a908e39c9d",
       "https://github.com/kunalnagarco/action-cve/commit/fc3d09822e9f8b988db8ba84c709024586d07ca8",
       "https://github.com/librenms/librenms/commit/8ade3d827d317f5ac4b336617aafff865f825958",
-      "https://github.com/shadichy/forgejo/commit/2570be93a60c6a413a002ac0b5f2149be336d0fe",
-      "https://github.com/sirodoht/forgejo/commit/2570be93a60c6a413a002ac0b5f2149be336d0fe",
       "https://github.com/treehut/treehut/commit/2570be93a60c6a413a002ac0b5f2149be336d0fe",
       "https://github.com/unraid/docs/commit/3c1042ecb315ded2d8bbaaf2fd84788beeb187e8",
       "https://github.com/vixenware/forgejo/commit/2570be93a60c6a413a002ac0b5f2149be336d0fe",
