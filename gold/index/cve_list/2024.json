@@ -40053,7 +40053,6 @@
     "cve": "CVE-2024-20353",
     "desc": "Cisco ASA and FTD Software management and VPN web servers contain a denial of service caused by incomplete error checking when parsing HTTP headers, letting unauthenticated remote attackers cause device reloads, exploit requires sending crafted HTTP requests.",
     "poc": [
-      "https://github.com/Byungju/cve-research-lab/commit/b57fc8f118147bcf84d2571bda4bed57b96d78e4",
       "https://github.com/CVEProject/cvelistV5/commit/79b84c886fddf7a6a50e11bd27c8ef639869d67d",
       "https://github.com/historiantech-eng/cybercves/commit/7352cc07e30c5acf7491da15e2ad40d6aa2b14cb",
       "https://github.com/HORKimhab/poc-cve-collection/commit/bb0b778a472033b212942de6dcf732408c7e5125",
@@ -45125,7 +45124,6 @@
     "cve": "CVE-2024-21410",
     "desc": "Microsoft Exchange Server is affected by an elevation-of-privilege vulnerability (CVE-2024-21410, CISA KEV) involving NTLM relay and Extended Protection for Authentication (EPA) gaps. There is no safe unauthenticated remote PoC that proves the relay condition without participating in an NTLM authentication flow, so this template is VERSION-BASED: it fingerprints Exchange via Outlook Web App (/owa/auth/logon.aspx), extracts the build (X-OWA-Version or /owa/auth/\u003cbuild\u003e/), and flags builds below the February 2024 security-update floor published by MSRC (Exchange 2016 CU23 \u003c 15.1.2507.37; Exchange 2019 \u003c 15.2.1544.4). Note: for some CU23 deployments, EPA must also be enabled; build alone is necessary but not always sufficient. A match means the host appears to be an unpatched Exchange build in the affected range.",
     "poc": [
-      "https://github.com/Byungju/cve-research-lab/commit/b57fc8f118147bcf84d2571bda4bed57b96d78e4",
       "https://github.com/CVEProject/cvelistV5/commit/e96ef705c3d55f88d7368389e5883c78ccfe85d7",
       "https://github.com/HORKimhab/poc-cve-collection/commit/98f0818d6db642f6c800134d5ee57a8e39e61984",
       "https://github.com/HORKimhab/poc-cve-collection/commit/9d4924919c9cde871c91e0eb404933fefff83606",
@@ -67427,7 +67425,6 @@
   {
     "cve": "CVE-2024-2625",
     "poc": [
-      "https://github.com/avocado-linux/vendor-openembedded-core/commit/a9f3492086e9a698ebf5d8e6e067534f594091f1",
       "https://github.com/CodeLinaro-mirror/qrdk_code.rdkcentral.com_rdk_components_opensource_oe_openembedded-core/commit/a9f3492086e9a698ebf5d8e6e067534f594091f1",
       "https://github.com/CVEProject/cvelistV5/commit/105fda2ec51b617780d93027d3221d90768d539c",
       "https://github.com/CVEProject/cvelistV5/commit/213247e5660f8c1e8c7a54a9893bde666dc3894f",
@@ -75130,10 +75127,6 @@
     "cve": "CVE-2024-27983",
     "poc": [
       "https://github.com/adoslabsproject-gif/enterprise-security-shield/commit/67f87c028eef452edbd96e548ab8f7abb3eea7b0",
-      "https://github.com/c4punks/CWIST/commit/5339f25e3fa389c11a3fa38649fd3d4df3e7a525",
-      "https://github.com/c4punks/CWIST/commit/f6920c6ca3f6a6eb4779e846a3a975d3ac5692d9",
-      "https://github.com/c4punks/CWIST/commit/f89fb784c9b4f563cf9b19b5f1a5ec42214fa205",
-      "https://github.com/c4punks/CWIST/commit/fd78d5cce4e9eea9f470849bf83b82c4f2c074e4",
       "https://github.com/CodeLinaro-mirror/yocto-mirrors_meta-openembedded/commit/8e69851e6d745a8a51630428f8d72df6b42b5040",
       "https://github.com/ctrliq/advisories/commit/2e26b7d2fbbc0f7adbd12541d1c02420bd4a2573",
       "https://github.com/ctrliq/advisories/commit/6f46d8fc6341ab31f83c03c16c112f8b21451f7a",
@@ -83791,11 +83784,6 @@
   {
     "cve": "CVE-2024-2991",
     "poc": [
-      "https://github.com/beafn28/binoracle/commit/1a3ec83d200d9d404694f1f7f9d81ea5e72e1131",
-      "https://github.com/beafn28/binoracle/commit/711c1e86669defba34bd489c7c5a042ae3b246a9",
-      "https://github.com/beafn28/binoracle/commit/b25355d9a51bad38676d1915a310b8d34bbd8d8c",
-      "https://github.com/beafn28/binoracle/commit/b398ad4a13ee21769cd5e662d7ba3c2dd1557f24",
-      "https://github.com/BootLoopLover/packages/commit/49eb8e86b9ac36639c4742f41cc2635fd9acdd30",
       "https://github.com/HORKimhab/poc-cve-collection/commit/adc726624f4705cb67a452baed5cb3ac204aed59",
       "https://github.com/jack-flores/cvelistTest/commit/5047d2355759effdb28c1d04a4debd0a25368087",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/056a5d035bfa2a3baabf88667ed56782d9b8e9f6",
@@ -84942,7 +84930,6 @@
   {
     "cve": "CVE-2024-3009",
     "poc": [
-      "https://github.com/aws/eks-distro/commit/8dcd92bad39e156d06ef0c88ef3b10be1fc6c24a",
       "https://github.com/HORKimhab/poc-cve-collection/commit/4cd926434d68a461687c1ba4d300915f41c19798",
       "https://github.com/jack-flores/cvelistTest/commit/ac7de70b976aa6e6dae30763efa858c57c78502d",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/2285d6f584fd26e4e27daa7f9f9cecf554a64ffb",
@@ -92149,8 +92136,6 @@
   {
     "cve": "CVE-2024-3156",
     "poc": [
-      "https://github.com/ardanov96/glitchicons/commit/ee221c06d861fc6be2ae1bc9df191c61266b2ed9",
-      "https://github.com/AzureAD/microsoft-authentication-library-common-for-android/commit/439929e8dee17f818597df4b4f06a3efeb524f5a",
       "https://github.com/CVEProject/cvelistV5/commit/15bd44b4721ce5c64aa9ade04ed34476769b45a4",
       "https://github.com/CVEProject/cvelistV5/commit/2f6ab10de32c1eb62964ce0a813886d6434888d1",
       "https://github.com/CVEProject/cvelistV5/commit/42f15ac030f3ede4f7cc1d844092f40445d2c1b6",
@@ -113597,7 +113582,6 @@
     "desc": "GeoServer 属性名表达式前台代码执行漏洞 CVE-2024-36401",
     "poc": [
       "https://github.com/basesixtythree/B63-POC-CVE-2024-36401/commit/069390c571bca151e6aedf018024f6fdbb006da9",
-      "https://github.com/C0rk1-AI/VulPentestBench/commit/e88a4770cf46777ecfab80a1c6e861535ebdca81",
       "https://github.com/Delt-A/CVE-2024-36401-poc/commit/7758899fa6fe77c3161191b19dba6673e7ddda47",
       "https://github.com/Delt-A/CVE-2024-36401-poc/commit/a137f13162ba0b083f68f467db413451d4bdf0b2",
       "https://github.com/fDarkShadow/noctis/commit/cdbaeae64354ff8e4922156c528ffd7acc58e8bf",
@@ -117098,7 +117082,6 @@
   {
     "cve": "CVE-2024-3721",
     "poc": [
-      "https://github.com/bugsyhewitt/hellhound/commit/b9ab6cecdd8c311b4cd6302e981fa95c8dce78c0",
       "https://github.com/chvp-miac/blacklists/commit/2016eef956be7548941d57d1970d7a79f456b89a",
       "https://github.com/chvp-miac/blacklists/commit/c3719a45d48a917e052024e81c6a92ea54866b89",
       "https://github.com/duggytuxy/Data-Shield_IPv4_Blocklist/commit/20e8e360ce8de149115c2e74299cee6b798687cf",
@@ -126018,7 +126001,6 @@
   {
     "cve": "CVE-2024-39123",
     "poc": [
-      "https://github.com/benkard/mulkcms2/commit/e5f61e244fee3d8558f206f863f57d7c79819823",
       "https://github.com/CVEProject/cvelistV5/commit/3fa32bac06f2ff6822a70ebe571871e126fc672f",
       "https://github.com/CVEProject/cvelistV5/commit/96a8b0d8796b02a05c7347d406774af9e9d83b2c",
       "https://github.com/CVEProject/cvelistV5/commit/b2c8eccf6d165036739e8cd768b449bfc2b0ef69",
@@ -163691,7 +163673,6 @@
     "desc": "The TI WooCommerce Wishlist plugin \u003c= 2.8.2 is vulnerable to an unauthenticated SQL injection, allowing attackers to retrieve sensitive information.",
     "poc": [
       "https://github.com/abh2technology/abh2-custom-templates-nucleiengine/commit/3e69febcea40a78d02aca84cb1e6ad2637a9642e",
-      "https://github.com/chessredoffsec/nuclei-templates/commit/3e69febcea40a78d02aca84cb1e6ad2637a9642e",
       "https://github.com/fankh/vulnerability-poc/commit/a289482670090b0d0da0b2beba7c7a0306d13bda",
       "https://github.com/HORKimhab/poc-cve-collection/commit/4d9fdc564a03d6abfde971141d91668366ba4f3d",
       "https://github.com/lbnotmt/CVE/commit/3e69febcea40a78d02aca84cb1e6ad2637a9642e",
@@ -189926,8 +189907,6 @@
     "cve": "CVE-2024-50379",
     "desc": "Apache Tomcat (9.0.0.M1-9.0.97, 10.1.0-M1-10.1.33, 11.0.0-M1-11.0.1, and EOL 8.5.x) is vulnerable to a TOCTOU race condition during JSP compilation (CVE-2024-56337, an incomplete fix for CVE-2024-50379). On a case-insensitive file system, a concurrent read and upload of the same file bypasses Tomcat's case-sensitivity check, causing an uploaded file to be treated as a JSP and leading to remote code execution. Exploitation requires the default servlet to be configured with write support enabled (readonly=false), which is not the default. This template actively confirms that necessary precondition - it uploads a benign file via PUT and reads it back to prove the default servlet is write-enabled - without performing the destructive race or uploading a JSP.",
     "poc": [
-      "https://github.com/BoNsA-svg/tryhackme-notes/commit/c035d36614d6b0c00e4ade6e7073fc38f2081d79",
-      "https://github.com/Capybara666/pdf-conduit/commit/45b8c4d05ab80636cdfcd92ca5d5302447928878",
       "https://github.com/ctrliq/advisories/commit/1f2eeb8f307fef3edbc96ffe69a7c92c6070932a",
       "https://github.com/ctrliq/advisories/commit/2924effd9e34fed89a2805ff4890cfc16f6c130c",
       "https://github.com/ctrliq/advisories/commit/a3bf4ae12ae57d559931d425c84f33407947f0d7",
@@ -212554,7 +212533,6 @@
   {
     "cve": "CVE-2024-5617",
     "poc": [
-      "https://github.com/AyanDevopsIT/keda/commit/55075a7d6caf6d2d084dda0d94b33115b555d61c",
       "https://github.com/CVEProject/cvelistV5/commit/0ebac2221517600c63e20618f7b86c615d42e8b0",
       "https://github.com/CVEProject/cvelistV5/commit/17e4b8275d0b03dd66f3c5587e268a8d9fef1343",
       "https://github.com/CVEProject/cvelistV5/commit/1e4c950061a37c435fa40a320ee838342618d428",
@@ -213977,7 +213955,6 @@
     "desc": "Apache Tomcat (9.0.0.M1-9.0.97, 10.1.0-M1-10.1.33, 11.0.0-M1-11.0.1, and EOL 8.5.x) is vulnerable to a TOCTOU race condition during JSP compilation (CVE-2024-56337, an incomplete fix for CVE-2024-50379). On a case-insensitive file system, a concurrent read and upload of the same file bypasses Tomcat's case-sensitivity check, causing an uploaded file to be treated as a JSP and leading to remote code execution. Exploitation requires the default servlet to be configured with write support enabled (readonly=false), which is not the default. This template actively confirms that necessary precondition - it uploads a benign file via PUT and reads it back to prove the default servlet is write-enabled - without performing the destructive race or uploading a JSP.",
     "poc": [
       "https://github.com/antigone-agency/E-commerce-vetement/commit/abca94c94bb4dea5985c150c6692dfdc472aa899",
-      "https://github.com/Capybara666/pdf-conduit/commit/45b8c4d05ab80636cdfcd92ca5d5302447928878",
       "https://github.com/ctrliq/advisories/commit/357933d75f902b01d56f1f50be00fb8b99b6609e",
       "https://github.com/ctrliq/advisories/commit/413c80a4f022ea3e8190403676a5be49eea535f8",
       "https://github.com/ctrliq/advisories/commit/45bdba466d04cd3be7c16ab4dfc633f8d3eec69b",
@@ -229152,9 +229129,6 @@
     "cve": "CVE-2024-6886",
     "desc": "Gitea 1.22.0 is vulnerable to a Stored Cross-Site Scripting (XSS) vulnerability. This vulnerability allows an attacker to inject malicious scripts that get stored on the server and executed in the context of another user's session.",
     "poc": [
-      "https://github.com/bugsyhewitt/hellhound/commit/84f2fbb2e2bb241e1a598614ef6c419c4e4e42d3",
-      "https://github.com/chessredoffsec/nuclei-templates/commit/37d8a207b68b823f5f689364608e792ce01f5b40",
-      "https://github.com/chessredoffsec/nuclei-templates/commit/b05b572bb358a43f0e7eda26964eee1cc7537f43",
       "https://github.com/CVEProject/cvelistV5/commit/50e15fca98efa484dfb922706c82bd1adb1ccf80",
       "https://github.com/HORKimhab/poc-cve-collection/commit/072fa10241062d64f0c23e9d0985749bb6e526a9",
       "https://github.com/HORKimhab/poc-cve-collection/commit/6de2ada912ee3cf8c578830a655effa8d6e5a72d",
@@ -231634,8 +231608,6 @@
   {
     "cve": "CVE-2024-7264",
     "poc": [
-      "https://github.com/balabit-deps/balabit-os-8-curl/commit/29451caae9c24a370bd4bc02b9da7492f9d639b7",
-      "https://github.com/balabit-deps/balabit-os-9-curl/commit/6d603dfa0930ea1831a1b170d84081fe24b91380",
       "https://github.com/ctrliq/advisories/commit/13bf3f2a61acc88d12d2c5a3249d9f6e1ab6fe90",
       "https://github.com/ctrliq/advisories/commit/16e15b30a63495b2ac7c05c8a6337d800d045dda",
       "https://github.com/ctrliq/advisories/commit/412b757804f96ae9c97eb71339302d3c0357c623",
@@ -232906,8 +232878,6 @@
   {
     "cve": "CVE-2024-7431",
     "poc": [
-      "https://github.com/azimuth-cloud/azimuth/commit/9c984f88612244921e19b659cce8b076dd3e97e9",
-      "https://github.com/BonBear/open-verisure/commit/c50a2a306fe83a7e7b245514205ab95ee8280ee7",
       "https://github.com/CVEProject/cvelistV5/commit/084be12c732fe085f128302eab7388d83406fe49",
       "https://github.com/CVEProject/cvelistV5/commit/205a917d9582a4de89d49ae4fe444ad81c3b2996",
       "https://github.com/CVEProject/cvelistV5/commit/321deee0a1e74d5324dd33b88225b6633843de3d",
@@ -240035,8 +240005,6 @@
     "desc": "The LearnPress WordPress LMS Plugin up to version 4.2.7 is vulnerable to SQL injection via\n          the 'c_only_fields' and 'c_fields' parameters. This allows unauthenticated attackers to exploit blind SQL injections\n          and extract sensitive information.",
     "poc": [
       "https://github.com/abh2technology/abh2-custom-templates-nucleiengine/commit/27a53c0f979e53efd7c3d9424b75b60eb3a8c073",
-      "https://github.com/beafn28/binoracle/commit/b398ad4a13ee21769cd5e662d7ba3c2dd1557f24",
-      "https://github.com/chessredoffsec/nuclei-templates/commit/27a53c0f979e53efd7c3d9424b75b60eb3a8c073",
       "https://github.com/HORKimhab/poc-cve-collection/commit/332e3b785a00aac089088827fe375776d44702c1",
       "https://github.com/KiLLbILLeveryDm/Metasploit-hacking/commit/145a23625d8ee6652403d9e3b88e73408744e351",
       "https://github.com/KiLLbILLeveryDm/Metasploit-hacking/commit/e85ee0271d20e5ffdb185f13c0db2c5f73e00d02",
@@ -240167,10 +240135,6 @@
     "cve": "CVE-2024-8529",
     "desc": "The LearnPress WordPress LMS Plugin up to version 4.2.7 is vulnerable to SQL injection via\n          the 'c_only_fields' and 'c_fields' parameters. This allows unauthenticated attackers to exploit blind SQL injections\n          and extract sensitive information.",
     "poc": [
-      "https://github.com/beafn28/binoracle/commit/1a3ec83d200d9d404694f1f7f9d81ea5e72e1131",
-      "https://github.com/beafn28/binoracle/commit/1f7f4bc547e9bd5c2fdafdd6b1bf7a08d04f6782",
-      "https://github.com/beafn28/binoracle/commit/a81c5b55775bdb291d5623beb44bf90eaba70b0c",
-      "https://github.com/beafn28/binoracle/commit/ab595695a17dfdc127be0e29c82e8b079142df8e",
       "https://github.com/HORKimhab/poc-cve-collection/commit/332e3b785a00aac089088827fe375776d44702c1",
       "https://github.com/Maximand/artemis-nuclei-rewrites/commit/353036058b4134b78f7ebaae2da42c5e0d2f6180",
       "https://github.com/Maximand/artemis-nuclei-rewrites/commit/5ca8ba69a6c6329de03e7e6a1278cf4e31c7b51a",
@@ -246853,8 +246817,6 @@
   {
     "cve": "CVE-2024-9517",
     "poc": [
-      "https://github.com/boyeon-snuailab/cvat/commit/2fbabba746b5ffeab25abd1dad2e41a3281b59e0",
-      "https://github.com/carlosgars/dromia-cvat/commit/2fbabba746b5ffeab25abd1dad2e41a3281b59e0",
       "https://github.com/CVEProject/cvelistV5/commit/36e20cc52a3560694ef6c66ed48e40d14fe52011",
       "https://github.com/CVEProject/cvelistV5/commit/4e657c78e963933f3a48e7e161df51a665677a3b",
       "https://github.com/CVEProject/cvelistV5/commit/59bfb67a424f3996ebaa4a689c9715244ceed231",
