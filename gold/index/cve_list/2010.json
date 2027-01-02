@@ -15190,8 +15190,6 @@
     "cve": "CVE-2010-2572",
     "poc": [
       "https://github.com/abh2technology/abh2-custom-templates-nucleiengine/commit/5a8f2e16b50911ea9672ac17ea1f5d6b3134c704",
-      "https://github.com/CVEProject/cvelistV5/commit/0004765fef4b01bb0e49b06b42ee41057f4ca5b8",
-      "https://github.com/CVEProject/cvelistV5/commit/0b7e15da54ea0a194d5a71b87a6477f177a2053b",
       "https://github.com/CVEProject/cvelistV5/commit/92c04f0ffce3e5049261ca557a06fff4c2c2ed72",
       "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
       "https://github.com/CVEProject/cvelistV5/commit/df8e2bc6ecc002cc112450b2de7efe4f31bf2cff",
@@ -29945,7 +29943,6 @@
     "cve": "CVE-2010-5333",
     "desc": "This module exploits a stack buffer overflow in Race river's Integard Home/Pro\n          internet content filter HTTP Server. Versions prior to 2.0.0.9037 and 2.2.0.9037 are\n          vulnerable.\n\n          The administration web page on port 18881 is vulnerable to a remote buffer overflow\n          attack. By sending a long character string in the password field, both the structured\n          exception handler and the saved extended instruction pointer are over written, allowing\n          an attacker to gain control of the application and the underlying operating system\n          remotely.\n\n          The administration website service runs with SYSTEM privileges, and automatically\n          restarts when it crashes.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/1134124851b74f878c7a2492d06f9ee6a141fcec",
       "https://github.com/CVEProject/cvelistV5/commit/4e25c644bd7442d710b137222c3e405eed8e3988",
       "https://github.com/CVEProject/cvelistV5/commit/a1e76dcf2b140ac139c9a3003e280d86d92d4137",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/0c269b1ee5d08ab7966c7cbd415516c98d03ad08",

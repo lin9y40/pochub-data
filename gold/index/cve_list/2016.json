@@ -706,7 +706,6 @@
   {
     "cve": "CVE-2016-0162",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/15e82d55e42cccf5cb84687e42c5490862ba2976",
       "https://github.com/CVEProject/cvelistV5/commit/3463ca04c9449854c3877805a9f7009d1e05af2e",
       "https://github.com/CVEProject/cvelistV5/commit/4a1a61ba6ae9d013f12cfc0a7e917ec582f16f65",
       "https://github.com/CVEProject/cvelistV5/commit/854d9a2529184529af9280f5a68cc54db404f90e",
@@ -2597,7 +2596,6 @@
       "https://github.com/BabyTeam1024/CVE-2017-3248/commit/b27e03be5b5cc9c9f54e679719cf2aa61ba7f290",
       "https://github.com/BabyTeam1024/cve-2018-2628/commit/b27e03be5b5cc9c9f54e679719cf2aa61ba7f290",
       "https://github.com/cckuailong/JNDI-Injection-Exploit-Plus/commit/7823a4a84164794481908be64a91dccb80c20c49",
-      "https://github.com/CVEProject/cvelistV5/commit/0684ca786878f0c339066777d029e3db16050cd7",
       "https://github.com/Heptagrams/Heptagram/commit/ff516b7932e62a9207008f4e18abf16be6edc8d0",
       "https://github.com/jkana/Note/commit/ced4f5d555186c76708dcad84436eb6375a6e766",
       "https://github.com/JYanger/Weblogic_Scan/commit/23d12771b2e5d8dfd904d4b420bf584ebe48cdfc",
@@ -18817,8 +18815,6 @@
     "cve": "CVE-2016-2388",
     "desc": "The Universal Worklist / Java Workflow test WebDynpro applications in SAP NetWeaver AS Java 7.1 through 7.5 allow an unauthenticated attacker to obtain SAP user information via a crafted HTTP request (SAP Security Note 2256846). The ERPScan advisory (ERPSCAN-16-010) reproduces the issue by opening the JWFTestAddAssignees WebDynpro and using its Choose/Search user picker to list SAP users. The full application path, from the same researcher's anonymous WebDynpro URL list, is /webdynpro/dispatcher/sap.com/tc~eu~jwf~wdgp/com.sap.workflow.wdgp.general.test.JWFTestAddAssignees (short form /webdynpro/resources/sap.com/tc~eu~jwf~wdgp/JWFTestAddAssignees, matching the advisory's /sap.com/XXX/JWFTestAddAssignees placeholder). The researcher later also documented unauthenticated user enumeration via the Collaboration Chat/Messages WebDynpro apps under tc~rtc~coll.appl.rtc~wd_chat. CVE-2016-2388 is in the CISA Known Exploited Vulnerabilities catalog. This template only checks that those apps are reachable unauthenticated (WebDynpro body, not a logon page) and does not submit Choose/Search or extract the user list.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/0b9e575e6ab88f0aa8a6bd489a75e2522d410b2d",
-      "https://github.com/CVEProject/cvelistV5/commit/15e82d55e42cccf5cb84687e42c5490862ba2976",
       "https://github.com/CVEProject/cvelistV5/commit/4a1a61ba6ae9d013f12cfc0a7e917ec582f16f65",
       "https://github.com/CVEProject/cvelistV5/commit/4d70a1de60c3c3ef89c0565044107b5c1d434cd8",
       "https://github.com/CVEProject/cvelistV5/commit/5a63d10d31602a3d3225fa2b1b845ba70a5ec004",
@@ -22138,7 +22134,6 @@
     "cve": "CVE-2016-3427",
     "desc": "Apache Tomcat versions before 6.0.48, 7.x before 7.0.73, 8.x before 8.0.39, 8.5.x before 8.5.7, and 9.x before 9.0.0.M12 are vulnerable to remote code execution if JmxRemoteLifecycleListener is used and the JMX ports are exposed to attackers. The vulnerability exists due to inconsistent credential type handling, which was not aligned with the CVE-2016-3427 Oracle patch. Attackers with access to JMX ports can exploit this issue to execute arbitrary code remotely.",
     "poc": [
-      "https://github.com/cordalace/aports/commit/1fe1ed24b9f96d4a9727275fc34e875688d65669",
       "https://github.com/CVEProject/cvelistV5/commit/854d9a2529184529af9280f5a68cc54db404f90e",
       "https://github.com/fankh/vulnerability-poc/commit/01f03f6163cbb9a5deb4063289ad2f3c7eccac86",
       "https://github.com/fankh/vulnerability-poc/commit/29a62c7958bd149a1e34e052e646e7160579bb91",
@@ -24194,7 +24189,6 @@
   {
     "cve": "CVE-2016-3715",
     "poc": [
-      "https://github.com/Cortys/nix-pkgs/commit/22c141619242d6d86b924723ea91e1c0fc3bf0bf",
       "https://github.com/ditsuke/nixpkgs-compat/commit/22c141619242d6d86b924723ea91e1c0fc3bf0bf",
       "https://github.com/DotSlashNatalie/nixpkgs-custom/commit/22c141619242d6d86b924723ea91e1c0fc3bf0bf",
       "https://github.com/johnalotoski/nixpkgs-terraform/commit/22c141619242d6d86b924723ea91e1c0fc3bf0bf",
@@ -34067,7 +34061,6 @@
     "desc": "NETGEAR DGN2200 / DGND3700 is susceptible to a vulnerability within the page 'BSW_cxttongr.htm' which can allow a remote attacker to access this page without any authentication. The attacker can then use this password to gain administrator access of the targeted router's web interface.",
     "poc": [
       "https://github.com/abh2technology/abh2-custom-templates-nucleiengine/commit/b9e6167aca5adb2c7d85e8e246cb3b578d5433bc",
-      "https://github.com/CriticalMatterial/NucleiTemplates/commit/deab6ba62cd5dc5a85bc0288cff6cec90bde3b4d",
       "https://github.com/CVEProject/cvelistV5/commit/5645c7219840bdea721260dee8ecbf34c98b0489",
       "https://github.com/danielcunn123/Security/commit/ea270df8a2f1daa37d0181b857df48e124e27900",
       "https://github.com/Esonhugh/Nuclei-Template-Backup/commit/b9e6167aca5adb2c7d85e8e246cb3b578d5433bc",
@@ -40121,7 +40114,6 @@
   {
     "cve": "CVE-2016-7262",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/1583dbff4d88f7abfadf78fc38a28333e19bd6d0",
       "https://github.com/CVEProject/cvelistV5/commit/289a5ebdb7ba2033663c53a6c0a7a5017b3adbd6",
       "https://github.com/CVEProject/cvelistV5/commit/2e2ae739a27190f3feac24ed1882f3e6441c0111",
       "https://github.com/CVEProject/cvelistV5/commit/392db664f6dc379e5f4f57a603892a74f8dd361e",

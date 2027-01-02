@@ -36416,7 +36416,6 @@
     "cve": "CVE-2017-17733",
     "desc": "Maccms 8.x is vulnerable to unauthenticated remote code execution via the 'wd' (search keyword) parameter of index.php?m=vod-search (CVE-2017-17733). The MacCMS template parser compiles the {if-A:\u003cexpr\u003e}...{endif-A} tag into PHP that evaluates \u003cexpr\u003e, so a crafted wd value runs arbitrary PHP (and OS commands via system/exec). This template injects print(md5(\u003cnonce\u003e)) and confirms code execution when the nonce's md5 is reflected in the response. The payload is PHP-native (no shell command), so it fires on both Windows and Linux hosts.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/1400d84b02fec9a0c9d9737fcdc1092a9a321af4",
       "https://github.com/CVEProject/cvelistV5/commit/6e6d4c4bf63ccdf2569186149f043758c28db092",
       "https://github.com/CVEProject/cvelistV5/commit/c174bde5f46af276ad0aab8ca0a214ca36b127e3",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/718639a05063679c01f69d37722d40a78c96d88d",
@@ -38164,7 +38163,6 @@
     "cve": "CVE-2017-18047",
     "desc": "This module exploits a buffer overflow in the LabF nfsAxe 3.7 FTP Client allowing remote\n          code execution.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/1400d84b02fec9a0c9d9737fcdc1092a9a321af4",
       "https://github.com/CVEProject/cvelistV5/commit/599db8ed97ce27f28f374cf28819e98e4775c729",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/718639a05063679c01f69d37722d40a78c96d88d",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/f9b566c2054254d1cf65128189272e70be7ad030",
@@ -39884,7 +39882,6 @@
   {
     "cve": "CVE-2017-18486",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/1400d84b02fec9a0c9d9737fcdc1092a9a321af4",
       "https://github.com/CVEProject/cvelistV5/commit/efcb427a91de57ab5254b6b9a27a0cf19abc90da",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/06a2820552cea4348cb0c5195fbe4bfbeef0214b",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/0c1cc350c160c5eafd55b5c2aaebe5a90d724d8c",
@@ -52192,7 +52189,6 @@
   {
     "cve": "CVE-2017-5070",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/00a25069968b21a62141abf3c236017a6c002286",
       "https://github.com/CVEProject/cvelistV5/commit/7a0f116f292803b922e638632dece2047467edfb",
       "https://github.com/CVEProject/cvelistV5/commit/854d9a2529184529af9280f5a68cc54db404f90e",
       "https://github.com/elfpipe/qtwebengine-amiga/commit/1eed5a436c4e9754d922f5ff6e4e4791a3fec27c",
@@ -60171,7 +60167,6 @@
   {
     "cve": "CVE-2017-6743",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/064962e1cf990d92f4d1720bfbce7c870dc29eaf",
       "https://github.com/CVEProject/cvelistV5/commit/2dcf817f78c25db8981c6ddd373ba9fdcdbf4162",
       "https://github.com/CVEProject/cvelistV5/commit/84b0b30f8ae7bef11839217c5942dc807eb2bf45",
       "https://github.com/CVEProject/cvelistV5/commit/854d9a2529184529af9280f5a68cc54db404f90e",

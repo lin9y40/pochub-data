@@ -9627,11 +9627,6 @@
     "cve": "CVE-2020-10884",
     "desc": "This module exploits a command injection vulnerability in the tdpServer daemon (/usr/bin/tdpServer), running on\n          the router TP-Link Archer A7/C7 (AC1750), hardware version 5, MIPS Architecture, firmware version 190726.\n          The vulnerability can only be exploited by an attacker on the LAN side of the router, but the attacker does\n          not need any authentication to abuse it. After exploitation, an attacker will be able to execute any command\n          as root, including downloading and executing a binary from another host.\n          This vulnerability was discovered and exploited at Pwn2Own Tokyo 2019 by the Flashback team (Pedro Ribeiro +\n          Radek Domanski).\n          This module was updated in November 2020, after a bypass was discovered for the patch TP-Link issued. The new\n          injection technique works on older firmware too. All firmware versions up to (but excluding) releases 201029 and\n          201030 are exploitable.",
     "poc": [
-      "https://github.com/CVEProject/cvelist/commit/18ddd11540c0bb9254b38848c0c322c831f7dd43",
-      "https://github.com/CVEProject/cvelist/commit/1c0a7d8669cd7b3eb22d792016a267bb5b0a0141",
-      "https://github.com/CVEProject/cvelist/commit/666d2e2f3816f194c25dd2f54196fce85aec024b",
-      "https://github.com/CVEProject/cvelist/commit/bfee383b36b620dfdab4d3ddf3447d45d28a94df",
-      "https://github.com/CVEProject/cvelistV5/commit/020409c12d652a6eb4495bd5752e7ade6166f9ec",
       "https://github.com/CVEProject/cvelistV5/commit/3188114d75c0832ed9a38ccd0aa50a7441ff4126",
       "https://github.com/CVEProject/cvelistV5/commit/4da06234b4fc19978e90cf9aeeb6a0e1c0e24e5f",
       "https://github.com/dims/cvelist-public/commit/18ddd11540c0bb9254b38848c0c322c831f7dd43",
@@ -13743,7 +13738,6 @@
   {
     "cve": "CVE-2020-11552",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/020409c12d652a6eb4495bd5752e7ade6166f9ec",
       "https://github.com/CVEProject/cvelistV5/commit/422024db0f01ffe2c444380a9ef05a14afd65235",
       "https://github.com/CVEProject/cvelistV5/commit/9c404e0a9e85fd70118ecffd3c6fdb298ce94d09",
       "https://github.com/CVEProject/cvelistV5/commit/b962b98d8ee5a17e3c01adb90450e7b1f0c0e3f9",
@@ -15044,7 +15038,6 @@
     "cve": "CVE-2020-11732",
     "desc": "Media Library Assistant plugin for WordPress before 2.82 contains a local file inclusion caused by unsanitized mla_gallery link parameter, letting attackers include arbitrary local files, exploit requires access to the vulnerable link.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/020409c12d652a6eb4495bd5752e7ade6166f9ec",
       "https://github.com/CVEProject/cvelistV5/commit/4fd9319b42e7db21a37ab1a200b68100241cb741",
       "https://github.com/CVEProject/cvelistV5/commit/de2a0bb4cac77c9fa0ce5088157f4a5d4fc02e58",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/e71d2718b700053660287108414715ed5dc9a771",
@@ -17771,8 +17764,6 @@
   {
     "cve": "CVE-2020-12271",
     "poc": [
-      "https://github.com/COVID-19-CTI-LEAGUE/PRIVATE_FEEDS/commit/cdab7a60423bf3b1dae424538fbbf446b4c6f116",
-      "https://github.com/CVEProject/cvelistV5/commit/020409c12d652a6eb4495bd5752e7ade6166f9ec",
       "https://github.com/CVEProject/cvelistV5/commit/2fb9c6e5c904f18665ee9a2d3ddc3200309cd1e0",
       "https://github.com/CVEProject/cvelistV5/commit/f09ac19c750e6bb144582817c7959f737ac0ac7d",
       "https://github.com/dohq/Fray/commit/8b5a168b1c644f8b8b1430e2bc32501387905e60",
@@ -27023,7 +27014,6 @@
     "cve": "CVE-2020-14321",
     "desc": "Moodle version 3.9, 3.8 to 3.8.3, 3.7 to 3.7.6, 3.5 to 3.5.12 and earlier unsupported versions\n          allow for a teacher to exploit chain to RCE.  A bug in the privileges system allows a teacher\n          to add themselves as a manager to their own class. They can then add any other users, and thus\n          look to add someone with manager privileges on the system (not just the class).  After\n          adding a system manager, a 'loginas' feature is used to access their account.  Next the system\n          is reconfigured to allow for all users to install an addon/plugin.  Then a malicious theme\n          is uploaded and creates an RCE.\n\n          If all of that is a success, we revert permissions for managers to system default and\n          remove our malicoius theme.  Manual cleanup to remove students from the class is required.\n\n          This module was tested against Moodle version 3.9",
     "poc": [
-      "https://github.com/CVEProject/cvelist/commit/0975c41d71e0d396201dcb4988991bd3aab06f23",
       "https://github.com/CVEProject/cvelistV5/commit/92467c8768150e975bd5dbbf28d35220a385d611",
       "https://github.com/CVEProject/cvelistV5/commit/c3bd3b1b29397322b77d0d580829e582fcf600e9",
       "https://github.com/dims/cvelist-public/commit/0975c41d71e0d396201dcb4988991bd3aab06f23",
@@ -32439,7 +32429,6 @@
   {
     "cve": "CVE-2020-15069",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/15e088aefcd8516e345eab3872427ceeb35f2d89",
       "https://github.com/CVEProject/cvelistV5/commit/7bb27f2e62f49e982990a4ffd4b396c4464dd3e2",
       "https://github.com/CVEProject/cvelistV5/commit/edf18a5f7deefb2bcb7e875add6ec21fec5fb84d",
       "https://github.com/fankh/vulnerability-poc/commit/0221050d175730e79933f4184485e675203789c3",
@@ -51633,7 +51622,6 @@
     "poc": [
       "https://github.com/abh2technology/abh2-custom-templates-nucleiengine/commit/d2872afcb6f03324268807b88cff91fb5f7eec5d",
       "https://github.com/abh2technology/abh2-custom-templates-nucleiengine/commit/f8013457b6ef79ef442117c2f50b8b85f86258e7",
-      "https://github.com/chessredoffsec/nuclei-templates/commit/f8013457b6ef79ef442117c2f50b8b85f86258e7",
       "https://github.com/Esonhugh/Nuclei-Template-Backup/commit/d2872afcb6f03324268807b88cff91fb5f7eec5d",
       "https://github.com/Esonhugh/Nuclei-Template-Backup/commit/f8013457b6ef79ef442117c2f50b8b85f86258e7",
       "https://github.com/HORKimhab/poc-cve-collection/commit/51f6fba7502c99e53cd6539ea35b455d38571d04",
@@ -56107,7 +56095,6 @@
     "cve": "CVE-2020-25042",
     "desc": "This module exploits an arbitrary file upload vulnerability in\n          MaraCMS 7.5 and prior in order to execute arbitrary commands.\n\n          The module first attempts to authenticate to MaraCMS. It then tries\n          to upload a malicious PHP file to the web root via an HTTP POST\n          request to `codebase/handler.php.` If the `php` target is selected,\n          the payload is embedded in the uploaded file and the module attempts\n          to execute the payload via an HTTP GET request to this file. For the\n          `linux` and `windows` targets, the module uploads a simple PHP web\n          shell similar to `\u003c?php system($_GET[\"cmd\"]); ?\u003e`. Subsequently, it\n          leverages the CmdStager mixin to deliver the final payload via a\n          series of HTTP GET requests to the PHP web shell.\n\n          Valid credentials for a MaraCMS `admin` or `manager` account are\n          required. This module has been successfully tested against MaraCMS\n          7.5 running on Windows Server 2012 (XAMPP server).",
     "poc": [
-      "https://github.com/CnSPkali/metasploit/commit/7bfc47f08a6575d9af03fbeee659a12a502f8de3",
       "https://github.com/fairy1t/Fix-Git-Error/commit/7bfc47f08a6575d9af03fbeee659a12a502f8de3",
       "https://github.com/gysf666/RP7/commit/7bfc47f08a6575d9af03fbeee659a12a502f8de3",
       "https://github.com/HORKimhab/poc-cve-collection/commit/2f7190261484c498ed85cf02dd55d4b530f22da9",
@@ -64011,7 +63998,6 @@
   {
     "cve": "CVE-2020-26878",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/15d5d05e7428b6209b68d1244363e01b18db246b",
       "https://github.com/CVEProject/cvelistV5/commit/2838cd7411f79aed977400b6bf46d2beb2c1e3ee",
       "https://github.com/CVEProject/cvelistV5/commit/2e7608316af4fbcd188aabc840f3e41c20236bca",
       "https://github.com/CVEProject/cvelistV5/commit/79de09ddb57d93615381e3b6a5e3e063bddccd72",
@@ -84897,10 +84883,6 @@
     "cve": "CVE-2020-36847",
     "desc": "Simple File List (simple-file-list) plugin before 4.2.3 for WordPress allows remote unauthenticated attackers\n          to upload files within a controlled list of extensions.  However, the rename function does not conform to\n          the file extension restrictions, thus allowing arbitrary PHP code to be uploaded first as a png then renamed\n          to php and executed.",
     "poc": [
-      "https://github.com/chrismfz/cfm/commit/0fbc6017cc433eb3f0f9b828b94baeb49506d767",
-      "https://github.com/chrismfz/cfm/commit/fe56777d32e403703d5a0e8ac1b15d6171b63c1a",
-      "https://github.com/CVEProject/cvelistV5/commit/00243083a74eefab49f13abc114bc1bdf1cf991f",
-      "https://github.com/CVEProject/cvelistV5/commit/15e82d55e42cccf5cb84687e42c5490862ba2976",
       "https://github.com/CVEProject/cvelistV5/commit/4a1a61ba6ae9d013f12cfc0a7e917ec582f16f65",
       "https://github.com/CVEProject/cvelistV5/commit/4e657c78e963933f3a48e7e161df51a665677a3b",
       "https://github.com/CVEProject/cvelistV5/commit/6a9e7a54fb175596e06cce056eb2740188ae75a8",
@@ -90715,8 +90697,6 @@
     "cve": "CVE-2020-4450",
     "desc": "IBM WebSphere Application Server 8.5 and 9.0 traditional could allow a remote attacker to execute arbitrary code on the system with a specially-crafted sequence of serialized objects. IBM X-Force ID: 181231.",
     "poc": [
-      "https://github.com/ctrliq/advisories/commit/8eb9a96bda76e74cf8066f6c1c90a295daeb1036",
-      "https://github.com/CVEProject/cvelist/commit/4da68171c9f69406fcea6b110ac84afebb9d6c23",
       "https://github.com/CVEProject/cvelistV5/commit/6adc69ca9ca13f58d8706f15758ad399c39f776c",
       "https://github.com/CVEProject/cvelistV5/commit/8cd64a4f7354bd5d1c63048567dc22728f917e41",
       "https://github.com/CVEProject/cvelistV5/commit/8e4dcb903c0b0a7080300827a5a94af6a0145fe8",
@@ -103200,7 +103180,6 @@
   {
     "cve": "CVE-2020-8196",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/08dd263b2d3c376e3d1a1dd376771ac5c05bea9e",
       "https://github.com/CVEProject/cvelistV5/commit/30d82729ff3d87af494ed78a3602a5ad3ef83f40",
       "https://github.com/CVEProject/cvelistV5/commit/392db664f6dc379e5f4f57a603892a74f8dd361e",
       "https://github.com/CVEProject/cvelistV5/commit/89892dc2b2505f17f6d5b12aee7f459982233015",
@@ -106260,7 +106239,6 @@
   {
     "cve": "CVE-2020-8818",
     "poc": [
-      "https://github.com/curl/curl-www/commit/5c6e327ad4f0d0ea3cdb55fe6c5dacd18cfc4279",
       "https://github.com/CVEProject/cvelistV5/commit/3831bdc544e73e85839359021e72600159ca3818",
       "https://github.com/CVEProject/cvelistV5/commit/4397aeabeac042150bf1a4f9c1ccb5d9edd5c99e",
       "https://github.com/cyberwarfare-com/pkgsrc/commit/4e6b9edee51fb352fbcd52f90c0b367f970c5e92",
