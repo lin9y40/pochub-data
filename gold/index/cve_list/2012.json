@@ -4457,8 +4457,6 @@
     "desc": "This module exploits a command execution vulnerability in WAN Emulator\n          version 2.3 which can be abused to allow unauthenticated users to execute\n          arbitrary commands under the context of the 'www-data' user.\n          The 'result.php' script calls shell_exec() with user controlled data\n          from the 'pc' parameter. This module also exploits a command execution\n          vulnerability to gain root privileges. The 'dosu' binary is suid 'root'\n          and vulnerable to command execution in argument one.",
     "poc": [
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2012/CVE-2012-10041.md",
-      "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2012/10/CVE-2012-10041.json",
-      "https://github.com/anchore/dataset-security-cve5-upstream-snapshot/blob/3ce43f1cb5ec5515b5684a63e3547bc79f4bc627/data/2012/10/CVE-2012-10041.json",
       "https://github.com/aquasecurity/vuln-list-nvd/blob/f9154dd301725558128f6ec25480789b3ee3168f/api/2012/CVE-2012-10041.json",
       "https://github.com/ARPSyndicate/vedas-signatures/blob/00f9efc12b8cc98c0700532c42571f05f5c873d2/nuclei/2012/CVE-2012-10041.yaml",
       "https://github.com/ARPSyndicate/vedas-signatures/blob/00f9efc12b8cc98c0700532c42571f05f5c873d2/suricata/2012/CVE-2012-10041.rules",
@@ -4613,8 +4611,6 @@
     "desc": "This module exploits a command injection vulnerability found in E-Mail Security\n          Virtual Appliance. This module abuses the learn-msg.cgi file to execute arbitrary\n          OS commands without authentication. This module has been successfully tested on the\n          ESVA_2057 appliance.",
     "poc": [
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2012/CVE-2012-10046.md",
-      "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2012/10/CVE-2012-10046.json",
-      "https://github.com/anchore/dataset-security-cve5-upstream-snapshot/blob/3ce43f1cb5ec5515b5684a63e3547bc79f4bc627/data/2012/10/CVE-2012-10046.json",
       "https://github.com/aquasecurity/vuln-list-nvd/blob/f9154dd301725558128f6ec25480789b3ee3168f/api/2012/CVE-2012-10046.json",
       "https://github.com/ARPSyndicate/vedas-signatures/blob/00f9efc12b8cc98c0700532c42571f05f5c873d2/nuclei/2012/CVE-2012-10046.yaml",
       "https://github.com/ARPSyndicate/vedas-signatures/blob/00f9efc12b8cc98c0700532c42571f05f5c873d2/suricata/2012/CVE-2012-10046.rules",
@@ -4691,8 +4687,6 @@
     "desc": "This module exploits a command execution vulnerability in Zenoss 3.x\n          which could be abused to allow authenticated users to execute arbitrary\n          code under the context of the 'zenoss' user. The show_daemon_xml_configs()\n          function in the 'ZenossInfo.py' script calls Popen() with user\n          controlled data from the 'daemon' parameter.",
     "poc": [
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2012/CVE-2012-10048.md",
-      "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2012/10/CVE-2012-10048.json",
-      "https://github.com/anchore/dataset-security-cve5-upstream-snapshot/blob/3ce43f1cb5ec5515b5684a63e3547bc79f4bc627/data/2012/10/CVE-2012-10048.json",
       "https://github.com/aquasecurity/vuln-list-debian/blob/305468f5f898ac208f719fb4c7f5c7764dae9015/tracker/CVE/2012/CVE-2012-10048.json",
       "https://github.com/aquasecurity/vuln-list-nvd/blob/f9154dd301725558128f6ec25480789b3ee3168f/api/2012/CVE-2012-10048.json",
       "https://github.com/ARPSyndicate/vedas-signatures/blob/00f9efc12b8cc98c0700532c42571f05f5c873d2/nuclei/2012/CVE-2012-10048.yaml",
@@ -4874,8 +4868,6 @@
     "desc": "This module can be used to execute a payload on Umbraco CMS 4.7.0.378.\n        The payload is uploaded as an ASPX script by sending a specially crafted\n        SOAP request to codeEditorSave.asmx, which permits unauthorized file upload\n        via the SaveDLRScript operation. SaveDLRScript is also subject to a path\n        traversal vulnerability, allowing code to be placed into the web-accessible\n        /umbraco/ directory.\n\n        The module writes, executes and then overwrites an ASPX script; note that\n        though the script content is removed, the file remains on the target. Automatic\n        cleanup of the file is intended if a meterpreter payload is used.\n\n        This module has been tested successfully on Umbraco CMS 4.7.0.378 on a Windows\n        7 32-bit SP1. In this scenario, the \"IIS APPPOOL\\ASP.NET v4.0\" user must have\n        write permissions on the Windows Temp folder.",
     "poc": [
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2012/CVE-2012-10054.md",
-      "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2012/10/CVE-2012-10054.json",
-      "https://github.com/anchore/dataset-security-cve5-upstream-snapshot/blob/3ce43f1cb5ec5515b5684a63e3547bc79f4bc627/data/2012/10/CVE-2012-10054.json",
       "https://github.com/aquasecurity/vuln-list-nvd/blob/f9154dd301725558128f6ec25480789b3ee3168f/api/2012/CVE-2012-10054.json",
       "https://github.com/ARPSyndicate/vedas-signatures/blob/00f9efc12b8cc98c0700532c42571f05f5c873d2/suricata/2012/CVE-2012-10054.rules",
       "https://github.com/cisagov/vulnrichment/blob/72945affda40b6095800d1996c2fc7182581335c/2012/10xxx/CVE-2012-10054.json",
@@ -4952,8 +4944,6 @@
     "desc": "This module exploits the ComSndFTP FTP Server version 1.3.7 beta by sending a specially\n          crafted format string specifier as a username. The crafted username is sent to the server to\n          overwrite the hardcoded function pointer from Ws2_32.dll!WSACleanup. Once this function pointer\n          is triggered, the code bypasses dep and then repairs the pointer to execute arbitrary code.\n          The SEH exit function is preferred so that the administrators are not left with an unhandled\n          exception message. When using the meterpreter payload, the process will never die, allowing\n          for continuous exploitation.",
     "poc": [
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2012/CVE-2012-10055.md",
-      "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2012/10/CVE-2012-10055.json",
-      "https://github.com/anchore/dataset-security-cve5-upstream-snapshot/blob/3ce43f1cb5ec5515b5684a63e3547bc79f4bc627/data/2012/10/CVE-2012-10055.json",
       "https://github.com/aquasecurity/vuln-list-nvd/blob/f9154dd301725558128f6ec25480789b3ee3168f/api/2012/CVE-2012-10055.json",
       "https://github.com/cisagov/vulnrichment/blob/72945affda40b6095800d1996c2fc7182581335c/2012/10xxx/CVE-2012-10055.json",
       "https://github.com/CVEProject/cvelistV5/blob/79c0dce3ed7c00991ac332da895d80744bed3d00/cves/2012/10xxx/CVE-2012-10055.json",
@@ -5067,7 +5057,6 @@
     "desc": "This module exploits a vulnerability found in Dolibarr ERP/CRM 3's\n          backup feature.  This software is used to manage a company's business\n          information such as contacts, invoices, orders, stocks, agenda, etc.\n          When processing a database backup request, the export.php function\n          does not check the input given to the sql_compat parameter, which allows\n          a remote authenticated attacker to inject system commands into it,\n          and then gain arbitrary code execution.",
     "poc": [
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2012/CVE-2012-10059.md",
-      "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2012/10/CVE-2012-10059.json",
       "https://github.com/aquasecurity/vuln-list-debian/blob/305468f5f898ac208f719fb4c7f5c7764dae9015/tracker/CVE/2012/CVE-2012-10059.json",
       "https://github.com/aquasecurity/vuln-list-nvd/blob/f9154dd301725558128f6ec25480789b3ee3168f/api/2012/CVE-2012-10059.json",
       "https://github.com/ARPSyndicate/vedas-signatures/blob/00f9efc12b8cc98c0700532c42571f05f5c873d2/nuclei/2012/CVE-2012-10059.yaml",
@@ -5133,8 +5122,6 @@
     "desc": "This module exploits a vulnerability found in Sysax's SSH service.  By\n          supplying a long username, the SSH server will copy that data on the stack\n          without proper bounds checking, therefore allowing remote code execution\n          under the context of the user.  Please note that previous versions\n          (before 5.53) are also affected by this bug.",
     "poc": [
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2012/CVE-2012-10060.md",
-      "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2012/10/CVE-2012-10060.json",
-      "https://github.com/anchore/dataset-security-cve5-upstream-snapshot/blob/3ce43f1cb5ec5515b5684a63e3547bc79f4bc627/data/2012/10/CVE-2012-10060.json",
       "https://github.com/aquasecurity/vuln-list-nvd/blob/f9154dd301725558128f6ec25480789b3ee3168f/api/2012/CVE-2012-10060.json",
       "https://github.com/cisagov/vulnrichment/blob/72945affda40b6095800d1996c2fc7182581335c/2012/10xxx/CVE-2012-10060.json",
       "https://github.com/CVEProject/cvelistV5/blob/79c0dce3ed7c00991ac332da895d80744bed3d00/cves/2012/10xxx/CVE-2012-10060.json",

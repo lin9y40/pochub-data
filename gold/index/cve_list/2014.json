@@ -6436,8 +6436,6 @@
     "desc": "This module exploits a PHP code execution vulnerability in\n          HybridAuth versions 2.0.9 to 2.2.2. The install file 'install.php'\n          is not removed after installation allowing unauthenticated users to\n          write PHP code to the application configuration file 'config.php'.\n\n          Note: This exploit will overwrite the application configuration file\n          rendering the application unusable.",
     "poc": [
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2014/CVE-2014-125116.md",
-      "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2014/125/CVE-2014-125116.json",
-      "https://github.com/anchore/dataset-security-cve5-upstream-snapshot/blob/3ce43f1cb5ec5515b5684a63e3547bc79f4bc627/data/2014/125/CVE-2014-125116.json",
       "https://github.com/aquasecurity/vuln-list-nvd/blob/f9154dd301725558128f6ec25480789b3ee3168f/api/2014/CVE-2014-125116.json",
       "https://github.com/ARPSyndicate/vedas-signatures/blob/00f9efc12b8cc98c0700532c42571f05f5c873d2/suricata/2014/CVE-2014-125116.rules",
       "https://github.com/cisagov/vulnrichment/blob/72945affda40b6095800d1996c2fc7182581335c/2014/125xxx/CVE-2014-125116.json",
@@ -6491,8 +6489,6 @@
     "desc": "This module exploits an anonymous remote code execution vulnerability on different D-Link\n          devices. The vulnerability is a stack based buffer overflow in the my_cgi.cgi component,\n          when handling specially crafted POST HTTP requests addresses to the /common/info.cgi\n          handler. This module has been successfully tested on D-Link DSP-W215 in an emulated\n          environment.",
     "poc": [
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2014/CVE-2014-125117.md",
-      "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2014/125/CVE-2014-125117.json",
-      "https://github.com/anchore/dataset-security-cve5-upstream-snapshot/blob/3ce43f1cb5ec5515b5684a63e3547bc79f4bc627/data/2014/125/CVE-2014-125117.json",
       "https://github.com/aquasecurity/vuln-list-nvd/blob/f9154dd301725558128f6ec25480789b3ee3168f/api/2014/CVE-2014-125117.json",
       "https://github.com/cisagov/vulnrichment/blob/72945affda40b6095800d1996c2fc7182581335c/2014/125xxx/CVE-2014-125117.json",
       "https://github.com/CVEProject/cvelistV5/blob/2e35dff6cccd7c9fb266689eed619b588b357bb9/cves/2014/125xxx/CVE-2014-125117.json",
@@ -6541,8 +6537,6 @@
     "desc": "This module exploits a command injection vulnerability found in the eScan Web Management\n          Console. The vulnerability exists while processing CheckPass login requests. An attacker\n          with a valid username can use a malformed password to execute arbitrary commands. With\n          mwconf privileges, the runasroot utility can be abused to get root privileges. This module\n          has been tested successfully on eScan 5.5-2 on Ubuntu 12.04.",
     "poc": [
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2014/CVE-2014-125118.md",
-      "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2014/125/CVE-2014-125118.json",
-      "https://github.com/anchore/dataset-security-cve5-upstream-snapshot/blob/3ce43f1cb5ec5515b5684a63e3547bc79f4bc627/data/2014/125/CVE-2014-125118.json",
       "https://github.com/aquasecurity/vuln-list-nvd/blob/f9154dd301725558128f6ec25480789b3ee3168f/api/2014/CVE-2014-125118.json",
       "https://github.com/cisagov/vulnrichment/blob/72945affda40b6095800d1996c2fc7182581335c/2014/125xxx/CVE-2014-125118.json",
       "https://github.com/CVEProject/cvelistV5/blob/2e35dff6cccd7c9fb266689eed619b588b357bb9/cves/2014/125xxx/CVE-2014-125118.json",
@@ -18012,7 +18006,6 @@
       "https://github.com/KaweGG/vulnerability_tracker/commit/e55c616c23200b23065ce56256c8589cb599915c",
       "https://github.com/psecio/versionscan/commit/4e1fcb9236fa238357e3ac1355eecdc8e03140bd",
       "https://github.com/0xMarcio/pocindex/blob/094662657a0f2efac8ecfd2bc7349b4daf000361/cves/2014/CVE-2014-4148.md",
-      "https://github.com/alvin-tosh/Malware-Exhibit/blob/7c9d66b1beab6c3ccd0ef8149537ff13102e40d0/Advanced Malware/Duqu/README.md",
       "https://github.com/aw-junaid/Hacking-Tools/blob/2a1b4f37eba5c9304e1efd3531820f0d2091e371/Malwares/Advanced Malware/Duqu/README.md",
       "https://github.com/Byungju/cve-research-lab/blob/6dd510061240ad709657588ad16bc3ac32e79310/2014/CVE-2014-4148.md",
       "https://github.com/carlsullivan11/umbra-wiki/blob/c446a71ea220a1148ccaa27654194c2e4f4de83a/imports/cisa-kev/2014/CVE-2014-4148.md",

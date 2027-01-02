@@ -3715,8 +3715,6 @@
     "desc": "This module exploits a vulnerability found in QuickShare File Server's FTP\n          service.  By supplying \"../\" in the file path, it is possible to trigger a\n          directory traversal flaw, allowing the attacker to read a file outside the\n          virtual directory.  By default, the \"Writable\" option is enabled during account\n          creation, therefore this makes it possible to create a file at an arbitrary\n          location, which leads to remote code execution.",
     "poc": [
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2011/CVE-2011-10010.md",
-      "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2011/10/CVE-2011-10010.json",
-      "https://github.com/anchore/dataset-security-cve5-upstream-snapshot/blob/3ce43f1cb5ec5515b5684a63e3547bc79f4bc627/data/2011/10/CVE-2011-10010.json",
       "https://github.com/aquasecurity/vuln-list-nvd/blob/f9154dd301725558128f6ec25480789b3ee3168f/api/2011/CVE-2011-10010.json",
       "https://github.com/cisagov/vulnrichment/blob/72945affda40b6095800d1996c2fc7182581335c/2011/10xxx/CVE-2011-10010.json",
       "https://github.com/CVEProject/cvelistV5/blob/2e35dff6cccd7c9fb266689eed619b588b357bb9/cves/2011/10xxx/CVE-2011-10010.json",
@@ -3771,8 +3769,6 @@
     "desc": "This module exploits a vulnerability found in WeBid version 1.0.2.\n          By abusing the converter.php file, a malicious user can inject PHP code\n          in the includes/currencies.php script without any authentication, which\n          results in arbitrary code execution.",
     "poc": [
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2011/CVE-2011-10011.md",
-      "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2011/10/CVE-2011-10011.json",
-      "https://github.com/anchore/dataset-security-cve5-upstream-snapshot/blob/3ce43f1cb5ec5515b5684a63e3547bc79f4bc627/data/2011/10/CVE-2011-10011.json",
       "https://github.com/aquasecurity/vuln-list-nvd/blob/f9154dd301725558128f6ec25480789b3ee3168f/api/2011/CVE-2011-10011.json",
       "https://github.com/ARPSyndicate/vedas-signatures/blob/00f9efc12b8cc98c0700532c42571f05f5c873d2/suricata/2011/CVE-2011-10011.rules",
       "https://github.com/cisagov/vulnrichment/blob/72945affda40b6095800d1996c2fc7182581335c/2011/10xxx/CVE-2011-10011.json",
@@ -3841,8 +3837,6 @@
     "desc": "This module exploits an arbitrary command execution vulnerability in\n          Traq 2.0 to 2.3. It's in the admincp/common.php script.\n\n          This function is called in each script located in the /admicp/ directory to\n          make sure the user has admin rights. This is a broken authorization schema\n          because the header() function doesn't stop the execution flow.\n          This can be exploited by malicious users to execute admin functionality,\n          e.g. execution of arbitrary PHP code leveraging of plugins.php functionality.",
     "poc": [
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2011/CVE-2011-10013.md",
-      "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2011/10/CVE-2011-10013.json",
-      "https://github.com/anchore/dataset-security-cve5-upstream-snapshot/blob/3ce43f1cb5ec5515b5684a63e3547bc79f4bc627/data/2011/10/CVE-2011-10013.json",
       "https://github.com/aquasecurity/vuln-list-nvd/blob/f9154dd301725558128f6ec25480789b3ee3168f/api/2011/CVE-2011-10013.json",
       "https://github.com/ARPSyndicate/vedas-signatures/blob/00f9efc12b8cc98c0700532c42571f05f5c873d2/suricata/2011/CVE-2011-10013.rules",
       "https://github.com/cisagov/vulnrichment/blob/72945affda40b6095800d1996c2fc7182581335c/2011/10xxx/CVE-2011-10013.json",
@@ -3987,7 +3981,6 @@
     "desc": "This module exploits an arbitrary command execution vulnerability in the\n          Spreecommerce search. Unvalidated input is called via the\n          Ruby send method allowing command execution.",
     "poc": [
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2011/CVE-2011-10019.md",
-      "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2011/10/CVE-2011-10019.json",
       "https://github.com/aquasecurity/vuln-list-nvd/blob/f9154dd301725558128f6ec25480789b3ee3168f/api/2011/CVE-2011-10019.json",
       "https://github.com/ARPSyndicate/vedas-signatures/blob/00f9efc12b8cc98c0700532c42571f05f5c873d2/nuclei/2011/CVE-2011-10019.yaml",
       "https://github.com/ARPSyndicate/vedas-signatures/blob/00f9efc12b8cc98c0700532c42571f05f5c873d2/suricata/2011/CVE-2011-10019.rules",
