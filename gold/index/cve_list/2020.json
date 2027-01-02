@@ -15845,7 +15845,6 @@
     "poc": [
       "https://github.com/HORKimhab/poc-cve-collection/commit/0ada1369cb8a2b1dff3a44651ca6b5da95e75967",
       "https://github.com/KaweGG/vulnerability_tracker/commit/65372072264d94918d2aee6ec3e88c088dc75565",
-      "https://github.com/PierreGode/Ragnar/commit/ba3bdcdfd8b9c335599928665c8ab483862103f8",
       "https://github.com/SneezeGUI/Heimdall/commit/ba3bdcdfd8b9c335599928665c8ab483862103f8",
       "https://github.com/SuryaVamsiKrishna/CVEList/commit/d3e4aaf4947873666e4780a5b2077846dd0def5b",
       "https://github.com/yohanan-collab/cvelistV5/commit/d3e4aaf4947873666e4780a5b2077846dd0def5b",
@@ -55873,7 +55872,6 @@
     "desc": "This module exploits an arbitrary file upload vulnerability in\n          MaraCMS 7.5 and prior in order to execute arbitrary commands.\n\n          The module first attempts to authenticate to MaraCMS. It then tries\n          to upload a malicious PHP file to the web root via an HTTP POST\n          request to `codebase/handler.php.` If the `php` target is selected,\n          the payload is embedded in the uploaded file and the module attempts\n          to execute the payload via an HTTP GET request to this file. For the\n          `linux` and `windows` targets, the module uploads a simple PHP web\n          shell similar to `\u003c?php system($_GET[\"cmd\"]); ?\u003e`. Subsequently, it\n          leverages the CmdStager mixin to deliver the final payload via a\n          series of HTTP GET requests to the PHP web shell.\n\n          Valid credentials for a MaraCMS `admin` or `manager` account are\n          required. This module has been successfully tested against MaraCMS\n          7.5 running on Windows Server 2012 (XAMPP server).",
     "poc": [
       "https://github.com/HORKimhab/poc-cve-collection/commit/2f7190261484c498ed85cf02dd55d4b530f22da9",
-      "https://github.com/pixelpro-20/Metasploit-/commit/7bfc47f08a6575d9af03fbeee659a12a502f8de3",
       "https://github.com/Surajitchanda22/msf2/commit/7bfc47f08a6575d9af03fbeee659a12a502f8de3",
       "https://github.com/thenoormahomed/Slavik_metasploiter/commit/7bfc47f08a6575d9af03fbeee659a12a502f8de3",
       "https://github.com/vivekpal25/metasploit/commit/7bfc47f08a6575d9af03fbeee659a12a502f8de3",
@@ -105061,7 +105059,6 @@
       "https://github.com/HORKimhab/poc-cve-collection/commit/4c0f8e53aaedf749a8f57153b661f4b87278a8c9",
       "https://github.com/projectdiscovery/nuclei-templates/commit/91e43bd13fd74cc9208cb52aa94b3bb9a4c53a99",
       "https://github.com/projectdiscovery/nuclei-templates/commit/ae63b2095c91b0c71966e61945584540399bc70a",
-      "https://github.com/qafdevsec/nuclei-templates/commit/ae63b2095c91b0c71966e61945584540399bc70a",
       "https://github.com/runZeroInc/nuclei-templates/commit/ae63b2095c91b0c71966e61945584540399bc70a",
       "https://github.com/SANARP98/nucleitemplates/commit/ae63b2095c91b0c71966e61945584540399bc70a",
       "https://github.com/ShashankD210/nuclei-template/commit/ae63b2095c91b0c71966e61945584540399bc70a",
@@ -110067,7 +110064,6 @@
   {
     "cve": "CVE-2020-9619",
     "poc": [
-      "https://github.com/pkgsrc-ci/pkgsrc/commit/0d035c0f4ca6c104a4e29086fbc0f62c6ed1cc02",
       "https://github.com/riastradh/pkgsrc-test20250901.draft/commit/9b036a4f9250fce655ae5848c54fe1b24ceaf680",
       "https://github.com/riastradh/pkgsrc-test20250901/commit/9b036a4f9250fce655ae5848c54fe1b24ceaf680",
       "https://github.com/yohanan-collab/cvelistV5/commit/3db982dbbc3c97e5e498a5f4489b7f77d34f7592",
