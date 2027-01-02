@@ -866,8 +866,6 @@
     "cve": "CVE-2012-0151",
     "poc": [
       "https://github.com/KaweGG/vulnerability_tracker/commit/5f4dc741c38446c9a1239baff76041b4ca126b68",
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/f4b894a7fe6e6cabbd2c1dc61c7b48975a2f68a9",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/e2db9984ae2d45bba905c123b90facd62072eb38",
       "https://github.com/SuryaVamsiKrishna/CVEList/commit/3df016874e47e0c346aee1ec6c6d07404657b9a8",
       "https://github.com/yohanan-collab/cvelistV5/commit/3df016874e47e0c346aee1ec6c6d07404657b9a8",
       "https://github.com/zarguell/kevrichment/commit/366a6b43ab76d021f98a6c921197a2ad020e6b7c",
@@ -4620,8 +4618,6 @@
     "cve": "CVE-2012-10046",
     "desc": "This module exploits a command injection vulnerability found in E-Mail Security\n          Virtual Appliance. This module abuses the learn-msg.cgi file to execute arbitrary\n          OS commands without authentication. This module has been successfully tested on the\n          ESVA_2057 appliance.",
     "poc": [
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/f36a58670452bad812760888b3ae301927bc4f02",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/01c961432fe341790a7b13020ce6f402bcd3c0df",
       "https://github.com/yohanan-collab/cvelistV5/commit/f36a58670452bad812760888b3ae301927bc4f02",
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2012/CVE-2012-10046.md",
       "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2012/10/CVE-2012-10046.json",
@@ -4701,9 +4697,6 @@
     "cve": "CVE-2012-10048",
     "desc": "This module exploits a command execution vulnerability in Zenoss 3.x\n          which could be abused to allow authenticated users to execute arbitrary\n          code under the context of the 'zenoss' user. The show_daemon_xml_configs()\n          function in the 'ZenossInfo.py' script calls Popen() with user\n          controlled data from the 'daemon' parameter.",
     "poc": [
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/f1ca989bc713f67a7aca6b1d179e8ee905e43b59",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/6d0311334c681c266ac7beca01318ea70c467f22",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/ec428f2d9e7dc0faf2dd0de61c44a2dd197fb422",
       "https://github.com/yohanan-collab/cvelistV5/commit/11938d3be12eea970f5cd3892aa398e1cb36d32b",
       "https://github.com/yohanan-collab/cvelistV5/commit/94d13ba233bccf29d6a19ca1a220ee8826af2a22",
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2012/CVE-2012-10048.md",
@@ -4889,9 +4882,6 @@
     "cve": "CVE-2012-10054",
     "desc": "This module can be used to execute a payload on Umbraco CMS 4.7.0.378.\n        The payload is uploaded as an ASPX script by sending a specially crafted\n        SOAP request to codeEditorSave.asmx, which permits unauthorized file upload\n        via the SaveDLRScript operation. SaveDLRScript is also subject to a path\n        traversal vulnerability, allowing code to be placed into the web-accessible\n        /umbraco/ directory.\n\n        The module writes, executes and then overwrites an ASPX script; note that\n        though the script content is removed, the file remains on the target. Automatic\n        cleanup of the file is intended if a meterpreter payload is used.\n\n        This module has been tested successfully on Umbraco CMS 4.7.0.378 on a Windows\n        7 32-bit SP1. In this scenario, the \"IIS APPPOOL\\ASP.NET v4.0\" user must have\n        write permissions on the Windows Temp folder.",
     "poc": [
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/e347e39b78eebf795cbcdf4dfe1fa09a4bc5cd1e",
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/f60bf75a5aafdb865ee1c52e052a8501c59798ee",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/3422da412f19593fa49198f8cd7669deb1430cf4",
       "https://github.com/yohanan-collab/cvelistV5/commit/e347e39b78eebf795cbcdf4dfe1fa09a4bc5cd1e",
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2012/CVE-2012-10054.md",
       "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2012/10/CVE-2012-10054.json",
@@ -4971,9 +4961,6 @@
     "cve": "CVE-2012-10055",
     "desc": "This module exploits the ComSndFTP FTP Server version 1.3.7 beta by sending a specially\n          crafted format string specifier as a username. The crafted username is sent to the server to\n          overwrite the hardcoded function pointer from Ws2_32.dll!WSACleanup. Once this function pointer\n          is triggered, the code bypasses dep and then repairs the pointer to execute arbitrary code.\n          The SEH exit function is preferred so that the administrators are not left with an unhandled\n          exception message. When using the meterpreter payload, the process will never die, allowing\n          for continuous exploitation.",
     "poc": [
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/eea65f9ac4b6d2d3c5e6a5ecf691291bea236b01",
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/f1ca989bc713f67a7aca6b1d179e8ee905e43b59",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/fc2eb6382afea0cdb3fec9bcfe3072fdcec4a8fd",
       "https://github.com/yohanan-collab/cvelistV5/commit/37d5b60c2660b1984d054fe84598c8c2e6ae4e5c",
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2012/CVE-2012-10055.md",
       "https://github.com/4W4I5/chromiumPatchDiff/blob/29d1c5ec53e4d22fbf6d066a4787ab613b6c78b2/cves/2012/10xxx/CVE-2012-10055.json",
@@ -5091,10 +5078,6 @@
     "cve": "CVE-2012-10059",
     "desc": "This module exploits a vulnerability found in Dolibarr ERP/CRM 3's\n          backup feature.  This software is used to manage a company's business\n          information such as contacts, invoices, orders, stocks, agenda, etc.\n          When processing a database backup request, the export.php function\n          does not check the input given to the sql_compat parameter, which allows\n          a remote authenticated attacker to inject system commands into it,\n          and then gain arbitrary code execution.",
     "poc": [
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/e48a72a3cecd281d7cbd20e696efb0137d21c058",
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/eea65f9ac4b6d2d3c5e6a5ecf691291bea236b01",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/90b20285dd7d8350146c776ff7420f318b703ab7",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/aa94c07629372477db087b550b3bbce5030e14e1",
       "https://github.com/yohanan-collab/cvelistV5/commit/29e8153110064b3a4c38a08b53f6a85d8cbcc014",
       "https://github.com/yohanan-collab/cvelistV5/commit/97350148ee8207aba47c2c29bcc5e9f3ec21d503",
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2012/CVE-2012-10059.md",
@@ -5163,7 +5146,6 @@
     "cve": "CVE-2012-10060",
     "desc": "This module exploits a vulnerability found in Sysax's SSH service.  By\n          supplying a long username, the SSH server will copy that data on the stack\n          without proper bounds checking, therefore allowing remote code execution\n          under the context of the user.  Please note that previous versions\n          (before 5.53) are also affected by this bug.",
     "poc": [
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/60b0b927f3e36d50122a1ec00751075257b4315a",
       "https://github.com/yohanan-collab/cvelistV5/commit/497f36e3fcaa1c5652a3a8d2fb07e17dc345ba9c",
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2012/CVE-2012-10060.md",
       "https://github.com/4W4I5/chromiumPatchDiff/blob/29d1c5ec53e4d22fbf6d066a4787ab613b6c78b2/cves/2012/10xxx/CVE-2012-10060.json",
@@ -10923,8 +10905,6 @@
     "cve": "CVE-2012-2539",
     "poc": [
       "https://github.com/KaweGG/vulnerability_tracker/commit/9c4b841942040c95fb967668c9200511c752ccc6",
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/f1ca989bc713f67a7aca6b1d179e8ee905e43b59",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/b890572461c8c38b613f0f9a187e6b34be37741f",
       "https://github.com/securezeron/cve_reports/commit/3c65b64cf1c7564b6b230df4f6c17db1345516ef",
       "https://github.com/SuryaVamsiKrishna/CVEList/commit/520dccbfbad00c2470308f3754240827e4e7cf96",
       "https://github.com/yohanan-collab/cvelistV5/commit/520dccbfbad00c2470308f3754240827e4e7cf96",
@@ -19328,8 +19308,6 @@
       "https://github.com/fankh/vulnerability-poc/commit/eb18bf5002474822fe3be470645768d2f4e2bb95",
       "https://github.com/fankh/vulnerability-poc/commit/f540477c651c54a39fada98b4610ca4b6d930f76",
       "https://github.com/KaweGG/vulnerability_tracker/commit/8868953d088a9b309ecb92ba6f599b8c9e9e8f8f",
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/e5d12f61eab054b15c890dec687f46bb46ad96a8",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/22c541d16e70cd3f5106c93215b43301b9efca4b",
       "https://github.com/yohanan-collab/cvelistV5/commit/587d81782d27495508e9c53793480846986f11ed",
       "https://github.com/zarguell/kevrichment/commit/e9b433763be8d4ef67c36f5f3ccdfb01f9e2da3e",
       "https://github.com/zarguell/kevrichment/commit/f8a6959690915fe0ecdb9cfa1546a327011651c5",

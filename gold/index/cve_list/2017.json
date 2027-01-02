@@ -143,10 +143,6 @@
     "cve": "CVE-2017-0022",
     "poc": [
       "https://github.com/KaweGG/vulnerability_tracker/commit/23888d68913fb53741485884e373b8faadef1a02",
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/e45502e4a26f77a974c2b81c8fdce37e6a380bf8",
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/fe0306337b8edba7206346efe98cddc0cb4d3987",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/19fd43498d498ebe5ca5e5489331a33794bc0412",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/747e2620a1d1317b083ecd2b29c750b844ff75c9",
       "https://github.com/openembedded/meta-openembedded/commit/078cfe871b31d202a8bafd43a0401f0419f56a8f",
       "https://github.com/ProjectZeroDays/SpyTV/commit/9f0f79231d4695e9dfd547b8064ac3df728bde25",
       "https://github.com/WTCYJ/WTCYJ.github.io/commit/3ec5c6dda7f3efc38a95d6b7aed62f2f84342509",
@@ -2526,7 +2522,6 @@
       "https://github.com/fankh/vulnerability-poc/commit/f8812674823c49199c06befc01a81ebea5c673b6",
       "https://github.com/fankh/vulnerability-poc/commit/faa1e5bfd280cf33f62b49353f89e294ada0dcaf",
       "https://github.com/KaweGG/vulnerability_tracker/commit/d83d7aed96e9edbe538cebaac9d865738312d1ce",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/867bf4ddab83daa6acc23d6acb2958a2d754b3b0",
       "https://github.com/yohanan-collab/cvelistV5/commit/8e0821247384af47096716ac31d99b0a4f8b5a03",
       "https://github.com/yohanan-collab/cvelistV5/commit/9776183abf13da0ead29ada09a52f603a78f37bd",
       "https://github.com/yohanan-collab/cvelistV5/commit/d6bedbb722e3eb16c41ea6362b73e42a9d501667",
@@ -2848,8 +2843,6 @@
       "https://github.com/fankh/vulnerability-poc/commit/df2dd1f4eb586aabd15f69e64cd34041820a51b4",
       "https://github.com/fankh/vulnerability-poc/commit/fd307a80cddda96d041c4bd3146d6d0951ba7ce1",
       "https://github.com/KaweGG/vulnerability_tracker/commit/40a47f2aa33d5828ad8ad090bd80fb10586377c5",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/095357b90d491df0a1f6b68068bcfc469f98b432",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/9b2e370f05c4b6977f604259bb423863d64598db",
       "https://github.com/SuryaVamsiKrishna/CVEList/commit/9776183abf13da0ead29ada09a52f603a78f37bd",
       "https://github.com/yohanan-collab/cvelistV5/commit/9776183abf13da0ead29ada09a52f603a78f37bd",
       "https://github.com/yohanan-collab/cvelistV5/commit/a0de19ca8fef59e43b276d89adade80f608f144f",
@@ -3102,7 +3095,6 @@
     "cve": "CVE-2017-0262",
     "poc": [
       "https://github.com/KaweGG/vulnerability_tracker/commit/1403f6122f22a0cc0cbbe4f4ec5d3c2234d11a5c",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/fd4786ab86cafb6ae2a4d1af08eb0b5a23783084",
       "https://github.com/a-dhaou-tekup/VRA/blob/3e4f21c329250c5eca327489d3fd5be9b398ce7b/data/rag_corpus/cisa_kev_notes/CVE-2017-0262.txt",
       "https://github.com/aquasecurity/vuln-list-nvd/blob/6be684cb376fbdba8afb9a23aba8c48d75b8d1ad/api/2017/CVE-2017-0262.json",
       "https://github.com/Byungju/cve-research-lab/blob/6dd510061240ad709657588ad16bc3ac32e79310/2017/CVE-2017-0262.md",
@@ -36358,7 +36350,6 @@
     "cve": "CVE-2017-17733",
     "desc": "Maccms 8.x is vulnerable to unauthenticated remote code execution via the 'wd' (search keyword) parameter of index.php?m=vod-search (CVE-2017-17733). The MacCMS template parser compiles the {if-A:\u003cexpr\u003e}...{endif-A} tag into PHP that evaluates \u003cexpr\u003e, so a crafted wd value runs arbitrary PHP (and OS commands via system/exec). This template injects print(md5(\u003cnonce\u003e)) and confirms code execution when the nonce's md5 is reflected in the response. The payload is PHP-native (no shell command), so it fires on both Windows and Linux hosts.",
     "poc": [
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/eefba87f2a35f8fcc79579ca39dca95a2db05611",
       "https://github.com/projectdiscovery/nuclei-templates/commit/ba1efc12c56cd8a8ac42b1ff0bb5529944c7bb54",
       "https://github.com/projectdiscovery/nuclei-templates/commit/e10c3dcc8b9d0639f86300e7e7af47c0a696efad",
       "https://github.com/SuryaVamsiKrishna/CVEList/commit/6e6d4c4bf63ccdf2569186149f043758c28db092",
@@ -39805,7 +39796,6 @@
   {
     "cve": "CVE-2017-18486",
     "poc": [
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/efcb427a91de57ab5254b6b9a27a0cf19abc90da",
       "https://github.com/SuryaVamsiKrishna/CVEList/commit/efcb427a91de57ab5254b6b9a27a0cf19abc90da",
       "https://github.com/yohanan-collab/cvelistV5/commit/efcb427a91de57ab5254b6b9a27a0cf19abc90da",
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2017/CVE-2017-18486.md",
@@ -51939,8 +51929,6 @@
       "https://github.com/fankh/vulnerability-poc/commit/ef9e81b68e5045716e1e224c8b5c014ff3ddff9c",
       "https://github.com/fankh/vulnerability-poc/commit/fdf4d0ef495cbbba64df3fd141e2bb8a74f14072",
       "https://github.com/KaweGG/vulnerability_tracker/commit/4eac3373927a2935884807d6349220ee2ae302ce",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/669dd8ba705b08689e1be8f5205cd6c88f75c5b6",
-      "https://github.com/M-nj/cvelistv5-sample-data-small/commit/b8cb5261a856ebb398e0fd3a511f51d24e783c13",
       "https://github.com/qazbnm456/awesome-cve-poc/commit/341cd09a2b8095bf4ed2a69eb22de52cc9fd9b30",
       "https://github.com/xbl3/awesome-cve-poc_qazbnm456/commit/341cd09a2b8095bf4ed2a69eb22de52cc9fd9b30",
       "https://github.com/yohanan-collab/cvelistV5/commit/94a526aa200ad9745792183c096cc3fc51a02f39",
