@@ -2226,8 +2226,6 @@
     "cve": "CVE-2013-0631",
     "poc": [
       "https://github.com/KaweGG/vulnerability_tracker/commit/be895a93d7d536f878ba2f0c977876dba329aeb7",
-      "https://github.com/yohanan-collab/cvelistV5/commit/ca53244dbe2ce968d09fd903fec6cd1509120d7c",
-      "https://github.com/zarguell/kevrichment/commit/9d77861f8b7a98d20064531871eefb1d667c896b",
       "https://github.com/zarguell/tia-n-list/commit/9d77861f8b7a98d20064531871eefb1d667c896b",
       "https://github.com/a-dhaou-tekup/VRA/blob/3e4f21c329250c5eca327489d3fd5be9b398ce7b/data/rag_corpus/cisa_kev_notes/CVE-2013-0631.txt",
       "https://github.com/anchore/dataset-security-cve5-control/blob/c0bd868d00bc65492f9692f2d3596843c3f55fdc/data/2013/0/CVE-2013-0631.json",
@@ -3856,8 +3854,6 @@
     "cve": "CVE-2013-10048",
     "desc": "Various D-Link Routers are vulnerable to OS command injection via the web\n          interface. The vulnerability exists in command.php, which is accessible without\n          authentication. This module has been tested with the versions DIR-600 2.14b01,\n          DIR-300 rev B 2.13.",
     "poc": [
-      "https://github.com/yohanan-collab/cvelistV5/commit/11938d3be12eea970f5cd3892aa398e1cb36d32b",
-      "https://github.com/yohanan-collab/cvelistV5/commit/94d13ba233bccf29d6a19ca1a220ee8826af2a22",
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2013/CVE-2013-10048.md",
       "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2013/10/CVE-2013-10048.json",
       "https://github.com/anchore/dataset-security-cve5-upstream-snapshot/blob/3ce43f1cb5ec5515b5684a63e3547bc79f4bc627/data/2013/10/CVE-2013-10048.json",
@@ -4152,7 +4148,6 @@
     "cve": "CVE-2013-10060",
     "desc": "Some Netgear Routers are vulnerable to an authenticated OS command injection\n          on their web interface. Default credentials for the web interface are admin/admin\n          or admin/password. Since it is a blind os command injection vulnerability, there\n          is no output for the executed command when using the cmd generic payload. A ping\n          command against a controlled system could be used for testing purposes. This module\n          overwrites parts of the PPOE configuration, while the module tries to restore it\n          after exploitation configuration backup is recommended.",
     "poc": [
-      "https://github.com/yohanan-collab/cvelistV5/commit/497f36e3fcaa1c5652a3a8d2fb07e17dc345ba9c",
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2013/CVE-2013-10060.md",
       "https://github.com/4W4I5/chromiumPatchDiff/blob/29d1c5ec53e4d22fbf6d066a4787ab613b6c78b2/cves/2013/10xxx/CVE-2013-10060.json",
       "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2013/10/CVE-2013-10060.json",
@@ -4232,7 +4227,6 @@
     "cve": "CVE-2013-10061",
     "desc": "Some Netgear Routers are vulnerable to authenticated OS Command injection. The\n          vulnerability exists in the web interface, specifically in the setup.cgi component,\n          when handling the TimeToLive parameter. Default credentials are always a good\n          starting point, admin/admin or admin/password could be a first try. Since it is a\n          blind os command injection vulnerability, there is no output for the executed\n          command when using the cmd generic payload. A ping command against a controlled\n          system could be used for testing purposes.",
     "poc": [
-      "https://github.com/yohanan-collab/cvelistV5/commit/49a8f62ae4a8456b56eb6a2502a9e83bbedd4124",
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2013/CVE-2013-10061.md",
       "https://github.com/4W4I5/chromiumPatchDiff/blob/29d1c5ec53e4d22fbf6d066a4787ab613b6c78b2/cves/2013/10xxx/CVE-2013-10061.json",
       "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2013/10/CVE-2013-10061.json",
@@ -4412,9 +4406,6 @@
     "cve": "CVE-2013-10069",
     "desc": "This module exploits an OS Command Injection vulnerability in some D-Link\n          Routers like the DIR-600 rev B and the DIR-300 rev B. The vulnerability exists in\n          command.php, which is accessible without authentication. This module has been\n          tested with the versions DIR-600 2.14b01 and below, DIR-300 rev B 2.13 and below.\n          In order to get a remote shell the telnetd could be started without any\n          authentication.",
     "poc": [
-      "https://github.com/yohanan-collab/cvelistV5/commit/6f3d02651d54a6e89aa7847cf6d504422f1a8944",
-      "https://github.com/yohanan-collab/cvelistV5/commit/81f109622e7af3c07f90f3eabadbc9c1dc2129cf",
-      "https://github.com/yohanan-collab/cvelistV5/commit/c876502f9a5baf7b5f0bee5ae26d725192963b9b",
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2013/CVE-2013-10069.md",
       "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2013/10/CVE-2013-10069.json",
       "https://github.com/anchore/dataset-security-cve5-upstream-snapshot/blob/3ce43f1cb5ec5515b5684a63e3547bc79f4bc627/data/2013/10/CVE-2013-10069.json",
@@ -4812,7 +4803,6 @@
     "cve": "CVE-2013-1331",
     "poc": [
       "https://github.com/KaweGG/vulnerability_tracker/commit/5968f40a296c3cd0fd35cc54bd1aa06d533a8c30",
-      "https://github.com/yohanan-collab/cvelistV5/commit/aa4e5ee4903ba245e05a4f6f7276121e6bf09fd0",
       "https://github.com/a-dhaou-tekup/VRA/blob/3e4f21c329250c5eca327489d3fd5be9b398ce7b/data/rag_corpus/cisa_kev_notes/CVE-2013-1331.txt",
       "https://github.com/aquasecurity/vuln-list-nvd/blob/6be684cb376fbdba8afb9a23aba8c48d75b8d1ad/api/2013/CVE-2013-1331.json",
       "https://github.com/Byungju/cve-research-lab/blob/6dd510061240ad709657588ad16bc3ac32e79310/2013/CVE-2013-1331.md",
@@ -18320,7 +18310,6 @@
     "poc": [
       "https://github.com/E1P0TR0/CVE-Machines_htb/commit/31493cc7d3d7528b4a949b9875bf8a76dfaaec97",
       "https://github.com/geeknik/the-nuclei-templates/commit/4b74d0be82ce475ecb204a37114955f38667a8e5",
-      "https://github.com/yohanan-collab/cvelistV5/commit/f6bc485998ae1cd20cbee3cae5b502b297c5ff59",
       "https://github.com/zenfish/ipmi-scan-tmp/commit/0a91ea0de17bf4c260d64b21d5ff7d13911021b9",
       "https://github.com/0xMarcio/pocindex/blob/f8231fa8da903478940cd9031d6b9b101a391721/cves/2013/CVE-2013-4786.md",
       "https://github.com/adampielak/nuclei-templates/blob/ee9f20d0baa3c8223b1374dfc923890250e867a3/network/cves/CVE-2013-4786.yaml",
@@ -18500,8 +18489,6 @@
       "https://github.com/Ostorlab/KEV/commit/221df0ce83deb9042454fbdd663f86944bc7b261",
       "https://github.com/Ostorlab/KEV/commit/53fd07fdb1c72b05ac5bf3be656837d831de8617",
       "https://github.com/Ostorlab/KEV/commit/6ce6ec2074f6ccbc0660cfec0da78d02d1cd5b3b",
-      "https://github.com/zarguell/kevrichment/commit/166ae234514cdb9d579797d25033878a70d91f67",
-      "https://github.com/zarguell/tia-n-list/commit/166ae234514cdb9d579797d25033878a70d91f67",
       "https://github.com/Apibug/SecPost/blob/2f7df9980cab025c48cce9b14b2d48eeb37328ef/（CVE-2013-4810）JBoss EJBInvokerServle 反序列化漏洞.md",
       "https://github.com/Ares-X/VulWiki/blob/cad67c2dfd4e2fa5740e45b7ec9620847f48f4f8/Web安全/中间件/JBoss/（CVE-2013-4810）JBoss EJBInvokerServle 反序列化漏洞.md",
       "https://github.com/ARPSyndicate/vedas-signatures/blob/00f9efc12b8cc98c0700532c42571f05f5c873d2/nuclei/2013/CVE-2013-4810.yaml",

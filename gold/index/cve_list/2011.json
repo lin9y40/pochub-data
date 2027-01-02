@@ -3714,8 +3714,6 @@
     "cve": "CVE-2011-10010",
     "desc": "This module exploits a vulnerability found in QuickShare File Server's FTP\n          service.  By supplying \"../\" in the file path, it is possible to trigger a\n          directory traversal flaw, allowing the attacker to read a file outside the\n          virtual directory.  By default, the \"Writable\" option is enabled during account\n          creation, therefore this makes it possible to create a file at an arbitrary\n          location, which leads to remote code execution.",
     "poc": [
-      "https://github.com/yohanan-collab/cvelistV5/commit/01014f9c822f9c0b5887739449c7c76d350b9dcc",
-      "https://github.com/yohanan-collab/cvelistV5/commit/3f593d98818881548d09ef24c9e68ec2a9dd99ad",
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2011/CVE-2011-10010.md",
       "https://github.com/4W4I5/chromiumPatchDiff/blob/29d1c5ec53e4d22fbf6d066a4787ab613b6c78b2/cves/2011/10xxx/CVE-2011-10010.json",
       "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2011/10/CVE-2011-10010.json",
@@ -6725,7 +6723,6 @@
       "https://github.com/HORKimhab/poc-cve-collection/commit/b5c83f416bb35bc53a987ba73d074f96a8fc3dad",
       "https://github.com/HORKimhab/poc-cve-collection/commit/f30d04102114fb8ba2b893f10339caba58f4ced3",
       "https://github.com/KaweGG/vulnerability_tracker/commit/56044fcf9c5e59574f1c4d91eaa2552f06c127c7",
-      "https://github.com/zarguell/kevrichment/commit/ca4de50f33b0a2f03a6a1bc087db60a50fa3445a",
       "https://github.com/zarguell/tia-n-list/commit/ca4de50f33b0a2f03a6a1bc087db60a50fa3445a",
       "https://github.com/0xMarcio/pocindex/blob/094662657a0f2efac8ecfd2bc7349b4daf000361/cves/2011/CVE-2011-1823.md",
       "https://github.com/a-dhaou-tekup/VRA/blob/3e4f21c329250c5eca327489d3fd5be9b398ce7b/data/rag_corpus/cisa_kev_notes/CVE-2011-1823.txt",

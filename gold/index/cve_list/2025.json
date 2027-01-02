@@ -9539,7 +9539,6 @@
       "https://github.com/DK26/strict-path-rs/commit/3ab1a955770e66829e4e55feea59f2793149011d",
       "https://github.com/EON-Extensible-Open-Network/eon-zip-core/commit/3a923fbab7f7a04211b64278dd7821238d5fd127",
       "https://github.com/HORKimhab/poc-cve-collection/commit/8f55efdf3f338e6c27bdf4fa5cab47bba1ec9df9",
-      "https://github.com/ymnao/dotfiles/commit/f5f6392ad01fc3e6284616814f071c13a3d5705c",
       "https://github.com/Zwerd/zwerdcve/commit/3534ecae7fbf2b7e4194af5b097499dfa64c968b",
       "https://github.com/0xMarcio/pocindex/blob/953b4d145a1d827c6829458b6ee9f3963e114160/cves/2025/CVE-2025-11001.md",
       "https://github.com/arschlochnop/VulnWatchdog/blob/7ae5493d6f3e5d3cc24444c0583a20b80405f5d2/data/2025/CVE-2025-11001-B1ack4sh_Blackash-CVE-2025-11001.md",
@@ -96921,7 +96920,6 @@
     "desc": "This module exploits a SQL injection and command injection vulnerability in the PHP version of CryptoLog.\n          An unauthenticated user can execute a terminal command under the context of the web user. These vulnerabilities\n          are no longer present in the ASP.NET version CryptoLog, available since 2009.\n\n          CryptoLog's login.php endpoint is responsible for the login process. One of the user supplied parameters is\n          used by the application without input validation and parameter binding, which leads to SQL injection\n          vulnerability. Successfully exploiting this vulnerability gives a valid session.\n\n          CryptoLog's logshares_ajax.php endpoint is responsible for executing an operation system command. It's not\n          possible to access this endpoint without having a valid session. One user parameter is used by the\n          application while executing an operating system command, which causes a command injection issue.\n\n          Combining these vulnerabilities gives the opportunity execute operation system commands under the context\n          of the web user.",
     "poc": [
       "https://github.com/HORKimhab/poc-cve-collection/commit/bb704f7e83cc9735f7dbb6c2db93b16cdca75418",
-      "https://github.com/zarguell/kevrichment/commit/768cb605ee2df951256f8c922a7bb7f07631e992",
       "https://github.com/zarguell/tia-n-list/commit/768cb605ee2df951256f8c922a7bb7f07631e992",
       "https://github.com/0d000721999/cve-daily-brief/issues/10",
       "https://github.com/crowdsecurity/crowdsec/issues/3562",
@@ -97179,7 +97177,6 @@
       "https://github.com/google/tsunami-security-scanner-plugins/commit/e6695789d7e55faf2538ad8c690dfeca867d9342",
       "https://github.com/google/tsunami-security-scanner-plugins/commit/fb4596b8a591b34a09839a0cc27af90972d45474",
       "https://github.com/HORKimhab/poc-cve-collection/commit/bb704f7e83cc9735f7dbb6c2db93b16cdca75418",
-      "https://github.com/yohanan-collab/cvelistV5/commit/033baf80c3b8145f6c888b860fff158d106fc04d",
       "https://github.com/0xMarcio/pocindex/blob/f057410d64b57170a5f5de1b5b897e055360d16b/cves/2025/CVE-2025-34111.md",
       "https://github.com/anchore/dataset-security-cve5-control/blob/2a5753f649b12fd681ded35f2423e1222b8aac26/data/2025/34/CVE-2025-34111.json",
       "https://github.com/anchore/dataset-security-cve5-upstream-snapshot/blob/7a296f950fd2bf5327fe34940dabf7176db75027/data/2025/34/CVE-2025-34111.json",
@@ -100837,7 +100834,6 @@
   {
     "cve": "CVE-2025-3658",
     "poc": [
-      "https://github.com/YoeDistro/yoe-distro/commit/2d513a603419485d909bde1e11f11bd7c7a93771",
       "https://github.com/0xMarcio/pocindex/blob/36d90eec6ebcc5a44c3adae26ccad91e44e22101/cves/2025/CVE-2025-36581.md",
       "https://github.com/aghdetngf/cybervault-cve-intel/blob/b537896d6cc2cff6328d676833ff238da8e7aee6/cve/2026/CVE-2025-3658.md",
       "https://github.com/cisagov/vulnrichment/blob/56e4eb04eda32d7615dc5c434a5650e7e59560d6/2025/36xxx/CVE-2025-36580.json",
@@ -113705,8 +113701,6 @@
       "https://github.com/fankh/vulnerability-poc/commit/e483a99cb74b60626551db71faceceafae218bd2",
       "https://github.com/fankh/vulnerability-poc/commit/f597e25d483a55308236acafbf882978eddf72a4",
       "https://github.com/HORKimhab/poc-cve-collection/commit/a293b8bcb9aeb935e73bac9fa3fc2f8ec02ea7e0",
-      "https://github.com/zarguell/kevrichment/commit/129b9841699ab06cfdd9e46e8cc58c025e5506a5",
-      "https://github.com/zarguell/tia-n-list/commit/129b9841699ab06cfdd9e46e8cc58c025e5506a5",
       "https://github.com/deepin-community/sig-deepin-security/issues/196",
       "https://github.com/endoflife-date/endoflife.date/issues/9852",
       "https://github.com/Lyhack27/marketing-solidiaai/issues/5",
@@ -186326,7 +186320,6 @@
     "cve": "CVE-2025-64459",
     "poc": [
       "https://github.com/HORKimhab/poc-cve-collection/commit/96f8da80d83c275ceca0563a2da514a1357e40f5",
-      "https://github.com/Yeeoy/tourism-ecosystem-api/commit/30dee3cd77b701c8e552bab1985bd7a8bffb7d8a",
       "https://github.com/0xMarcio/pocindex/blob/9a971c0075154dca6d6af1dee5c9e7af8d67aa88/cves/2025/CVE-2025-64459.md",
       "https://github.com/arschlochnop/VulnWatchdog/blob/7820bf84af75d3fe186444e7cc7753fd1e8aa5b3/data/2025/CVE-2025-64459-Ashwesker_Blackash-CVE-2025-64459.md",
       "https://github.com/arschlochnop/VulnWatchdog/blob/7820bf84af75d3fe186444e7cc7753fd1e8aa5b3/data/2025/CVE-2025-64459-B1ack4sh_Blackash-CVE-2025-64459.md",
