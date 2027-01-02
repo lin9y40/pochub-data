@@ -8773,8 +8773,6 @@
     "cve": "CVE-2024-10441",
     "desc": "Synology DiskStation Manager improper output encoding in system plugin service leading to unauthenticated remote code execution",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/d3c12b882e733b3f17313d25e15b8d07448d51ea",
-      "https://github.com/CVEProject/cvelistV5/commit/ef557e43a38956234b8bbf8343839479be54df34",
       "https://github.com/DuyVu2511/IT-Support-Runbook/commit/96e6bb6f1e0e8d6cde0a9a85d6470955effb30e5",
       "https://github.com/HORKimhab/poc-cve-collection/commit/08b455cb954e1a3135857f1af8e16529be201579",
       "https://github.com/HORKimhab/poc-cve-collection/commit/291f77d7d8bbdecf41bb050af26854b8e67ddc92",
@@ -26089,8 +26087,6 @@
     "cve": "CVE-2024-12847",
     "desc": "This module exploits an unauthenticated OS command execution vulneralbility\n          in the setup.cgi file in Netgear DGN1000 firmware versions up to 1.1.00.48, and\n          DGN2000v1 models.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/a7e7e36df5822983c4893f273a419db77d5cefd9",
-      "https://github.com/CVEProject/cvelistV5/commit/d873af2ac67fd1e344383ec2d57cd735a6cdaf5d",
       "https://github.com/duggytuxy/Data-Shield_IPv4_Blocklist/commit/01fca14c982f08639eb4df03b9a2b85ef9dd08ea",
       "https://github.com/duggytuxy/Data-Shield_IPv4_Blocklist/commit/26abe5078e6692f6f0710e400ba5087c6aa1ef0d",
       "https://github.com/duggytuxy/Data-Shield_IPv4_Blocklist/commit/307d17fc2f3466a9f34642383f37c6536068b568",
@@ -45113,7 +45109,6 @@
     "cve": "CVE-2024-21410",
     "desc": "Microsoft Exchange Server is affected by an elevation-of-privilege vulnerability (CVE-2024-21410, CISA KEV) involving NTLM relay and Extended Protection for Authentication (EPA) gaps. There is no safe unauthenticated remote PoC that proves the relay condition without participating in an NTLM authentication flow, so this template is VERSION-BASED: it fingerprints Exchange via Outlook Web App (/owa/auth/logon.aspx), extracts the build (X-OWA-Version or /owa/auth/\u003cbuild\u003e/), and flags builds below the February 2024 security-update floor published by MSRC (Exchange 2016 CU23 \u003c 15.1.2507.37; Exchange 2019 \u003c 15.2.1544.4). Note: for some CU23 deployments, EPA must also be enabled; build alone is necessary but not always sufficient. A match means the host appears to be an unpatched Exchange build in the affected range.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/e96ef705c3d55f88d7368389e5883c78ccfe85d7",
       "https://github.com/HORKimhab/poc-cve-collection/commit/98f0818d6db642f6c800134d5ee57a8e39e61984",
       "https://github.com/HORKimhab/poc-cve-collection/commit/9d4924919c9cde871c91e0eb404933fefff83606",
       "https://github.com/projectdiscovery/nuclei-templates/commit/7d2a9a022888c202a87efc29e02e6268c34d95ac",
@@ -55386,8 +55381,6 @@
   {
     "cve": "CVE-2024-2372",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/8f277cb851bcb04151fb7ce61fb05ec0687d8600",
-      "https://github.com/CVEProject/cvelistV5/commit/cce64d8cc62467aed516fa14732a32d78c52b1c7",
       "https://github.com/CVEProject/cvelistV5/commit/f8bbadf60d23675ac294129c7a7421908e4ce0c3",
       "https://github.com/hansssklosss/ompi-artifacts/commit/b5fef958f3bb7cbcbeb34d0b71a9c9c92decd94e",
       "https://github.com/hmcts/am-role-assignment-service/commit/701529afa4586622a1f6874849f3b93f1c30eb52",
@@ -67404,7 +67397,6 @@
     "cve": "CVE-2024-2625",
     "poc": [
       "https://github.com/CodeLinaro-mirror/qrdk_code.rdkcentral.com_rdk_components_opensource_oe_openembedded-core/commit/a9f3492086e9a698ebf5d8e6e067534f594091f1",
-      "https://github.com/CVEProject/cvelistV5/commit/e0b77a7ab92f8b78d2d6d4bfd25bab88932517c5",
       "https://github.com/hexagon-geo-surv/openembedded-core/commit/a9f3492086e9a698ebf5d8e6e067534f594091f1",
       "https://github.com/HORKimhab/poc-cve-collection/commit/0255a873c13b244867f4472f00a82555249723b3",
       "https://github.com/husqvarnagroup/smart-garden-gateway-yocto-openembedded-core/commit/a9f3492086e9a698ebf5d8e6e067534f594091f1",
@@ -74177,11 +74169,6 @@
   {
     "cve": "CVE-2024-27834",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/8852f3f618c56870860b3ac1af36b36abb7f633e",
-      "https://github.com/CVEProject/cvelistV5/commit/a0d6002a54169e1d7a5f511f0470837fb01bccf8",
-      "https://github.com/CVEProject/cvelistV5/commit/ae0291a732780b323923dca0a1d02986f2708098",
-      "https://github.com/CVEProject/cvelistV5/commit/c4f0f4251d46ed690120b4a72652ac76ec59c84a",
-      "https://github.com/CVEProject/cvelistV5/commit/d944b1e093bf37c8957323ce6616a8795c13b2df",
       "https://github.com/fankh/vulnerability-poc/commit/ae18c85c0e9fd86205cb337a1bd9383c7d2b69b1",
       "https://github.com/HORKimhab/poc-cve-collection/commit/0031e3d526a439b27db83c79a386df121eb95840",
       "https://github.com/isotope13-dev/traits-dev/commit/2a68bed32e5694fd94caf8abfff9d9f71ed9da9f",
@@ -92101,7 +92088,6 @@
   {
     "cve": "CVE-2024-3156",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/e4f23a6a340ba82fe534d182b2ce6b403e1d31e8",
       "https://github.com/distro-core-curated-mirrors/meta-clang/commit/8cbb4ae395d31c7ad178302126a497f7a1477b5b",
       "https://github.com/fl0wizy/hack-tree/commit/8f9ffc6ce565874618fa65b6ed8414f47d30eeff",
       "https://github.com/Fl3xX/nixos/commit/fd50e9893a41a7b217315aec8781346eb096efc8",
@@ -122185,10 +122171,6 @@
   {
     "cve": "CVE-2024-3833",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/cfa5fc32f5addd509c621813da0b8709f1446ac5",
-      "https://github.com/CVEProject/cvelistV5/commit/d0f838d81384de6d0159ab55404dffde919a3fd0",
-      "https://github.com/CVEProject/cvelistV5/commit/db4132759a66bf89dfe2591bd8d70af9004f58e8",
-      "https://github.com/CVEProject/cvelistV5/commit/e483f74ebd1ec9d54c8de510307f9a9644bd8b3b",
       "https://github.com/docker-library/official-images/commit/ab6447456c4c2b92c01c509169ead00e97c37d1e",
       "https://github.com/HORKimhab/poc-cve-collection/commit/554f7f70835cc646270d695185f058b8fd881871",
       "https://github.com/jack-flores/cvelistTest/commit/c0e3d550523a4a7c72ffbee36d33baa458449c8c",
@@ -125954,10 +125936,6 @@
   {
     "cve": "CVE-2024-39123",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/96a8b0d8796b02a05c7347d406774af9e9d83b2c",
-      "https://github.com/CVEProject/cvelistV5/commit/b2c8eccf6d165036739e8cd768b449bfc2b0ef69",
-      "https://github.com/CVEProject/cvelistV5/commit/c14fe156ae107b67ab46cf234f87add60a50a9e3",
-      "https://github.com/CVEProject/cvelistV5/commit/ec2e66fb3ee616ee5cec036294da8db602548524",
       "https://github.com/HORKimhab/poc-cve-collection/commit/5a1984133b03ad5d0a4b26ea62a34fc95c004b6b",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/96a8b0d8796b02a05c7347d406774af9e9d83b2c",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/b2c8eccf6d165036739e8cd768b449bfc2b0ef69",
@@ -189859,7 +189837,6 @@
     "cve": "CVE-2024-50379",
     "desc": "Apache Tomcat (9.0.0.M1-9.0.97, 10.1.0-M1-10.1.33, 11.0.0-M1-11.0.1, and EOL 8.5.x) is vulnerable to a TOCTOU race condition during JSP compilation (CVE-2024-56337, an incomplete fix for CVE-2024-50379). On a case-insensitive file system, a concurrent read and upload of the same file bypasses Tomcat's case-sensitivity check, causing an uploaded file to be treated as a JSP and leading to remote code execution. Exploitation requires the default servlet to be configured with write support enabled (readonly=false), which is not the default. This template actively confirms that necessary precondition - it uploads a benign file via PUT and reads it back to prove the default servlet is write-enabled - without performing the destructive race or uploading a JSP.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/a48121fac27ac991b202656c2091110e93962b95",
       "https://github.com/elonma-china/secai-prod/commit/08ac3fd8accfe45679d97d06d25c06f1a5797bc7",
       "https://github.com/Ghost-Bx1/TomcatRace-CVE-2024-50379/commit/4105ed831e0f7838be13ad1aa9ad7ce008f475bb",
       "https://github.com/HORKimhab/poc-cve-collection/commit/4f554bc290d913b6371caa4138175dbf09327af5",
@@ -212478,7 +212455,6 @@
   {
     "cve": "CVE-2024-5617",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/f5f08dacb6bd59ce44e76b6817806c5498a8045f",
       "https://github.com/gautam-truefan/keda2/commit/55075a7d6caf6d2d084dda0d94b33115b555d61c",
       "https://github.com/kedacore/keda/commit/55075a7d6caf6d2d084dda0d94b33115b555d61c",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/0ebac2221517600c63e20618f7b86c615d42e8b0",
@@ -213895,7 +213871,6 @@
     "desc": "Apache Tomcat (9.0.0.M1-9.0.97, 10.1.0-M1-10.1.33, 11.0.0-M1-11.0.1, and EOL 8.5.x) is vulnerable to a TOCTOU race condition during JSP compilation (CVE-2024-56337, an incomplete fix for CVE-2024-50379). On a case-insensitive file system, a concurrent read and upload of the same file bypasses Tomcat's case-sensitivity check, causing an uploaded file to be treated as a JSP and leading to remote code execution. Exploitation requires the default servlet to be configured with write support enabled (readonly=false), which is not the default. This template actively confirms that necessary precondition - it uploads a benign file via PUT and reads it back to prove the default servlet is write-enabled - without performing the destructive race or uploading a JSP.",
     "poc": [
       "https://github.com/antigone-agency/E-commerce-vetement/commit/abca94c94bb4dea5985c150c6692dfdc472aa899",
-      "https://github.com/CVEProject/cvelistV5/commit/d80e11f7592d171bea2135b9846d16902fe51a94",
       "https://github.com/HORKimhab/poc-cve-collection/commit/a35e6fe6f1631cdf3dec6647818f39545bdf6424",
       "https://github.com/Karimarouchi/E-commerce-coussin/commit/aa533ea79ce2c4bc0eb1b4304b59e5d0adb9bff9",
       "https://github.com/Keitudimps/StudySync/commit/d7c8752a9acef0137b5fd5fd377185dea4434f9e",
@@ -230396,7 +230371,6 @@
   {
     "cve": "CVE-2024-7075",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/9d447768f6008727ad3006ad8bc6150b8967d048",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/0495ca8b65e794833624d15443130f27ef62eaa1",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/31497e1438aae04ffe05f9387b5dd7e51683817c",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/7097a1584724e32f03baeead6e29e57d7d6e5ec1",
@@ -232730,8 +232704,6 @@
   {
     "cve": "CVE-2024-7430",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/c63c3cbfc1d294a5d05755b86aa6973ca0815f3e",
-      "https://github.com/CVEProject/cvelistV5/commit/e1530cd10ecf438c2135974565a86252635ec01e",
       "https://github.com/cyberwarfare-com/pkgsrc/commit/98b7ff53be4bd5750939bb50fad5abafd47a8b08",
       "https://github.com/ecbrown/pkgsrc/commit/e851d4b577e1941dabe41d6d198b9ce7cdf4ffd0",
       "https://github.com/ghostbsd/ghostbsd-ports/commit/496fc69ac5059a4c24d6bf0b9fa5e87f7ef94a50",
@@ -232794,8 +232766,6 @@
   {
     "cve": "CVE-2024-7431",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/c63c3cbfc1d294a5d05755b86aa6973ca0815f3e",
-      "https://github.com/CVEProject/cvelistV5/commit/de2a0bb4cac77c9fa0ce5088157f4a5d4fc02e58",
       "https://github.com/jabassou/free-mail/commit/f4e33264d3c0231407c502b331ee803e9a4f599d",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/084be12c732fe085f128302eab7388d83406fe49",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/205a917d9582a4de89d49ae4fe444ad81c3b2996",
@@ -238117,8 +238087,6 @@
     "cve": "CVE-2024-8275",
     "desc": "The Events Calendar plugin for WordPress through 6.6.4 is vulnerable to unauthenticated SQL injection via the `order` parameter. On a site whose theme or integration forwards the request `order` value into the events query (tribe_get_events()) with a non-past display, the value reaches the ORDER BY clause without being constrained to ASC/DESC, allowing an unauthenticated attacker to inject arbitrary SQL and read sensitive data from the database. This template confirms the flaw with a time-based payload that delays the response only when the injected SQL executes.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/cd915389a8d0fd68c3838d0dd09569c6fd40bd0a",
-      "https://github.com/CVEProject/cvelistV5/commit/de2a0bb4cac77c9fa0ce5088157f4a5d4fc02e58",
       "https://github.com/cybertron-ian/cymunio-scanning-tool/commit/b0db4adb684537966c84e7227071078256b5dd78",
       "https://github.com/HORKimhab/poc-cve-collection/commit/81c98e38cef1a6fedddf14f51852d55ef4be1670",
       "https://github.com/krishnachandak-2004/MyNettacker/commit/b0db4adb684537966c84e7227071078256b5dd78",
@@ -246725,7 +246693,6 @@
   {
     "cve": "CVE-2024-9517",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/d506a63cfb808e68bd9db5c58c83770b43c6bf55",
       "https://github.com/googleapis/google-cloud-python/commit/1838c3584bc5d87e35b0e7a51569c033f66809e8",
       "https://github.com/hachiro-boat/boat-race-analysis/commit/2fbabba746b5ffeab25abd1dad2e41a3281b59e0",
       "https://github.com/hepeiguang/cvat/commit/2fbabba746b5ffeab25abd1dad2e41a3281b59e0",

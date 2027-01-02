@@ -107,7 +107,6 @@
   {
     "cve": "CVE-2016-0034",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ad6d2bf49fda768e6fd73689a065b7c30a7e2c24",
       "https://github.com/fankh/vulnerability-poc/commit/0d11b8a3dc4a9a025b060d765906ce7e2954e811",
       "https://github.com/fankh/vulnerability-poc/commit/11d0e86c10cf0aa3a48466a6d1e607c278a130c2",
       "https://github.com/fankh/vulnerability-poc/commit/15e15d5d0900e08b47db4c4359e9647859ebd35d",
@@ -706,11 +705,6 @@
   {
     "cve": "CVE-2016-0162",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/8f6b0fff7fcfef3e298aad4cfe7930be282f4167",
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/db84e91d11faa65e17c14cc82d07a23722a0755a",
-      "https://github.com/CVEProject/cvelistV5/commit/eee561c0d329660762c2912f9aff9cd626ee4f01",
-      "https://github.com/CVEProject/cvelistV5/commit/f5d76968d6b537d9b026116db8e5a8dd11b99021",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/4310c414d7f34fe425425825381d24b01a129e01",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/d0ff5029ef50783a04c7ccca96d38a08e17e5b15",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/d4750902c7efe4c28e768fbc973575f2615630f1",
@@ -9627,8 +9621,6 @@
     "cve": "CVE-2016-10709",
     "desc": "pfSense, a free BSD based open source firewall distribution,\n          version \u003c= 2.2.6 contains a remote command execution\n          vulnerability post authentication in the _rrd_graph_img.php page.\n          The vulnerability occurs via the graph GET parameter. A non-administrative\n          authenticated attacker can inject arbitrary operating system commands\n          and execute them as the root user. Verified against 2.2.6, 2.2.5, and 2.1.3.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/b447014772d61089b0d950aed1e35a2a1786b555",
-      "https://github.com/CVEProject/cvelistV5/commit/f5d76968d6b537d9b026116db8e5a8dd11b99021",
       "https://github.com/geople/lab-writeups/commit/12c337161af32c74fe8365abeb62806b24d28622",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/2d603a4ae7f832f4879627b31c44f0986ba1f019",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/468006dfcd1eb14b56b9f76ee8c7c6999ba4a0f1",
@@ -13860,9 +13852,6 @@
   {
     "cve": "CVE-2016-1646",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/eee561c0d329660762c2912f9aff9cd626ee4f01",
-      "https://github.com/CVEProject/cvelistV5/commit/f6f07ca0f89e9191e86fb1f3615e99b79de11b2f",
       "https://github.com/fankh/vulnerability-poc/commit/0ffbd3791d9b584a16371ca242accff2d8df0b91",
       "https://github.com/fankh/vulnerability-poc/commit/1620d828ef12090fc9dba65e9dcaa97cdbab187e",
       "https://github.com/fankh/vulnerability-poc/commit/2ef46995368fe171234fa19854408f88115af1cc",
@@ -18805,9 +18794,6 @@
     "cve": "CVE-2016-2388",
     "desc": "The Universal Worklist / Java Workflow test WebDynpro applications in SAP NetWeaver AS Java 7.1 through 7.5 allow an unauthenticated attacker to obtain SAP user information via a crafted HTTP request (SAP Security Note 2256846). The ERPScan advisory (ERPSCAN-16-010) reproduces the issue by opening the JWFTestAddAssignees WebDynpro and using its Choose/Search user picker to list SAP users. The full application path, from the same researcher's anonymous WebDynpro URL list, is /webdynpro/dispatcher/sap.com/tc~eu~jwf~wdgp/com.sap.workflow.wdgp.general.test.JWFTestAddAssignees (short form /webdynpro/resources/sap.com/tc~eu~jwf~wdgp/JWFTestAddAssignees, matching the advisory's /sap.com/XXX/JWFTestAddAssignees placeholder). The researcher later also documented unauthenticated user enumeration via the Collaboration Chat/Messages WebDynpro apps under tc~rtc~coll.appl.rtc~wd_chat. CVE-2016-2388 is in the CISA Known Exploited Vulnerabilities catalog. This template only checks that those apps are reachable unauthenticated (WebDynpro body, not a logon page) and does not submit Choose/Search or extract the user list.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/b1819e7ccbbe6ada9435c4d2bfb77bd33f694194",
-      "https://github.com/CVEProject/cvelistV5/commit/eee561c0d329660762c2912f9aff9cd626ee4f01",
       "https://github.com/KaweGG/vulnerability_tracker/commit/4e410751cab6bc6c87c9a55ce832836695d431d8",
       "https://github.com/lnick2023/nicenice/commit/21df3c48e0c1eba788f6ef751ce954358c98b696",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/31ab133dac21691901e00b654376bf44cc513cd6",
@@ -21406,9 +21392,6 @@
   {
     "cve": "CVE-2016-3298",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/bd679123e873492463fc6d5ecea5a8c96bc97619",
-      "https://github.com/CVEProject/cvelistV5/commit/eee561c0d329660762c2912f9aff9cd626ee4f01",
       "https://github.com/CVEProject/cvelistV5/commit/fa39ee4322ed7f7e7bd6f728fc69a117814d001d",
       "https://github.com/KaweGG/vulnerability_tracker/commit/1da690bfc1c27a334714f1a4ab33605f3c93200b",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/58e6662acd92de809e96708416783522bf60686c",
@@ -21747,8 +21730,6 @@
   {
     "cve": "CVE-2016-3351",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ad6d2bf49fda768e6fd73689a065b7c30a7e2c24",
-      "https://github.com/CVEProject/cvelistV5/commit/bd679123e873492463fc6d5ecea5a8c96bc97619",
       "https://github.com/KaweGG/vulnerability_tracker/commit/ba928c6296d02b704fb1ff8bac6a29aa4233c69c",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/eb90038f16d9eeea6538924bc120b828804bc14b",
       "https://github.com/securezeron/cve_reports/commit/85745bd7667d000465888136150a93495b49d8f3",
@@ -21942,9 +21923,6 @@
   {
     "cve": "CVE-2016-3393",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/993cbd5e77b675dd49945a91b98a8141ddcd204d",
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/bd679123e873492463fc6d5ecea5a8c96bc97619",
       "https://github.com/KaweGG/vulnerability_tracker/commit/d2152cbd7611a1857daa218c1335671cd8a75b87",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/993cbd5e77b675dd49945a91b98a8141ddcd204d",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/9a87f7a556decd93662e9dbe846caed1b13cf447",
@@ -24899,9 +24877,6 @@
     "desc": "A directory traversal vulnerability in SAP NetWeaver AS Java 7.10 through 7.50 (SAP Security Note 2234971, ERPScan ERPSCAN-16-012) allows a remote attacker to read arbitrary files via a ..\\ (dot-dot-backslash) sequence in the fileName parameter of CrashFileDownloadServlet (EDB 39996). CVE-2016-3976 is in the CISA Known Exploited Vulnerabilities catalog. This template performs a safe read-only traversal to Windows win.ini and /etc/passwd and matches well-known file markers. The original ERPScan advisory redacted the servlet's deployment prefix (shown as /XXX/); this template probes the servlet at the common application root, so operators of non-root deployments may need to adjust the path.",
     "poc": [
       "https://github.com/blamejs/exceptd-skills/commit/53aab52970822331473a89431b54b1c58fa4c099",
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/b1819e7ccbbe6ada9435c4d2bfb77bd33f694194",
-      "https://github.com/CVEProject/cvelistV5/commit/eee561c0d329660762c2912f9aff9cd626ee4f01",
       "https://github.com/CVEProject/cvelistV5/commit/fa39ee4322ed7f7e7bd6f728fc69a117814d001d",
       "https://github.com/fabric8-analytics/cvedb/commit/d597e27da7fd87a20ebe4e5a617a31f39f07747c",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/2da9a48ec50cee505eeb0e9a48b40beb78b50869",
@@ -25980,9 +25955,6 @@
   {
     "cve": "CVE-2016-4171",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/b73598ac5af032c13b7e9348567a018e0fd792d7",
-      "https://github.com/CVEProject/cvelistV5/commit/d04475dfe842b68bfe735f1bb12ae26e7098c158",
       "https://github.com/ecbrown/pkgsrc/commit/cf186fe01e5acf612361085d349b0fdf65a22913",
       "https://github.com/fankh/vulnerability-poc/commit/0cdd17791514a7ec6534e9e7424ab8eff77712ec",
       "https://github.com/fankh/vulnerability-poc/commit/32597507e586e37e499845905ddd6e9a634e5b9b",
@@ -28583,8 +28555,6 @@
   {
     "cve": "CVE-2016-4523",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/eee561c0d329660762c2912f9aff9cd626ee4f01",
       "https://github.com/CVEProject/cvelistV5/commit/fa39ee4322ed7f7e7bd6f728fc69a117814d001d",
       "https://github.com/KaweGG/vulnerability_tracker/commit/c8b7df53653021eb484c2e17849e7fd268f61225",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/5c4fc7b2a7a5324430dc181ff9d4ce4dc0300391",
@@ -39502,8 +39472,6 @@
   {
     "cve": "CVE-2016-7193",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/eee561c0d329660762c2912f9aff9cd626ee4f01",
       "https://github.com/KaweGG/vulnerability_tracker/commit/d7c18adc5026ee20e02e48ff41fa2597e67dc270",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/2b878a5eb43fcc343c3195269aae07b98561d919",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/9a87f7a556decd93662e9dbe846caed1b13cf447",
@@ -40083,8 +40051,6 @@
   {
     "cve": "CVE-2016-7262",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/eee561c0d329660762c2912f9aff9cd626ee4f01",
       "https://github.com/KaweGG/vulnerability_tracker/commit/00c9f5db7fa37c9f27b2ea329a7992b002f01d1b",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/1583dbff4d88f7abfadf78fc38a28333e19bd6d0",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/1583dbff4d88f7abfadf78fc38a28333e19bd6d0",
@@ -47069,10 +47035,6 @@
   {
     "cve": "CVE-2016-9563",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/b1b5e44f967eb8f63894692d4779525e5a6e26e6",
-      "https://github.com/CVEProject/cvelistV5/commit/bd90d3b2fd5d7e817fc580e5acc967a5de5aaf1e",
-      "https://github.com/CVEProject/cvelistV5/commit/eee561c0d329660762c2912f9aff9cd626ee4f01",
       "https://github.com/Fr4ncky/android_build/commit/80520bb3b2f2337af8f7bc24c094c5bcc11ff78b",
       "https://github.com/KaweGG/vulnerability_tracker/commit/009782d567fb8dcc034bd3a36472a6c9aeb10264",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/7d82c8f6a0a25996dd3c87110bc0dfe379f3a960",

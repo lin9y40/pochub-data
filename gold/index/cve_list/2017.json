@@ -142,10 +142,6 @@
   {
     "cve": "CVE-2017-0022",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/e45502e4a26f77a974c2b81c8fdce37e6a380bf8",
-      "https://github.com/CVEProject/cvelistV5/commit/eee561c0d329660762c2912f9aff9cd626ee4f01",
-      "https://github.com/CVEProject/cvelistV5/commit/f3388f28fd38d611732c8af3bca6975f79f61e4a",
       "https://github.com/GitClinton/meta-openembedded-scarthgap/commit/078cfe871b31d202a8bafd43a0401f0419f56a8f",
       "https://github.com/KaweGG/vulnerability_tracker/commit/23888d68913fb53741485884e373b8faadef1a02",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/8ee68637ff5f2c36c5dd865adce6b69621b13d77",
@@ -2070,7 +2066,6 @@
   {
     "cve": "CVE-2017-0149",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/eee561c0d329660762c2912f9aff9cd626ee4f01",
       "https://github.com/fankh/vulnerability-poc/commit/059faafd6371a0edc317141a1bb3ad3757b9d3df",
       "https://github.com/fankh/vulnerability-poc/commit/08d15e0ddd82215336109ba9780a98713d51a64c",
       "https://github.com/fankh/vulnerability-poc/commit/17cee8857cb7d23db115fdca64a6756d1cbf929f",
@@ -2524,7 +2519,6 @@
   {
     "cve": "CVE-2017-0210",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/8e0821247384af47096716ac31d99b0a4f8b5a03",
       "https://github.com/fankh/vulnerability-poc/commit/062404eeeac53820c90860ba5f6e65230aadd9bf",
       "https://github.com/fankh/vulnerability-poc/commit/10905d12b662de8fdf65be8f40d66ed6cfa03865",
       "https://github.com/fankh/vulnerability-poc/commit/1e75956ff1d4cb8449babbf3adf8da64404078d3",
@@ -2851,8 +2845,6 @@
   {
     "cve": "CVE-2017-0222",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/a0de19ca8fef59e43b276d89adade80f608f144f",
-      "https://github.com/CVEProject/cvelistV5/commit/bdceb884d482082639847684eb14c8f8be472f02",
       "https://github.com/fankh/vulnerability-poc/commit/09df05eb5c74a26a5fecf02713712f9dd8cc43fd",
       "https://github.com/fankh/vulnerability-poc/commit/211a4f6c2b3786ca3aa3822a489940c2348b5dce",
       "https://github.com/fankh/vulnerability-poc/commit/3ba705a1862442230c96bf284726282dd8906084",
@@ -3126,7 +3118,6 @@
   {
     "cve": "CVE-2017-0262",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/a3a8f7b17eafb5039b4701c07af85d9cf522e8f4",
       "https://github.com/KaweGG/vulnerability_tracker/commit/1403f6122f22a0cc0cbbe4f4ec5d3c2234d11a5c",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/34cd237859c00bfcccb42fe8b8c22071d55ef264",
       "https://github.com/M-nj/cvelistv5-sample-data-small/commit/fd4786ab86cafb6ae2a4d1af08eb0b5a23783084",
@@ -31683,7 +31674,6 @@
     "cve": "CVE-2017-16562",
     "desc": "The UserPro plugin before 4.9.17.1 for WordPress, when used on a site that has the default \"admin\" username, allows unauthenticated remote attackers to bypass authentication and obtain administrative access by supplying up_auto_log=true in the query string of the default URI. The plugin's auto-login routine logs the request in as the \"admin\" account without any credential check, establishing an authenticated administrator session.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/98653b698079caf34bc1343f1ab5da59ed0cd7d0",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/58c0349ec38bd0e98a6d15dc96e3ffc5258727ac",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/8fb26ca88b12a2cd2ada397fb2b303d1db733563",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/98653b698079caf34bc1343f1ab5da59ed0cd7d0",
@@ -36399,7 +36389,6 @@
     "cve": "CVE-2017-17733",
     "desc": "Maccms 8.x is vulnerable to unauthenticated remote code execution via the 'wd' (search keyword) parameter of index.php?m=vod-search (CVE-2017-17733). The MacCMS template parser compiles the {if-A:\u003cexpr\u003e}...{endif-A} tag into PHP that evaluates \u003cexpr\u003e, so a crafted wd value runs arbitrary PHP (and OS commands via system/exec). This template injects print(md5(\u003cnonce\u003e)) and confirms code execution when the nonce's md5 is reflected in the response. The payload is PHP-native (no shell command), so it fires on both Windows and Linux hosts.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/c174bde5f46af276ad0aab8ca0a214ca36b127e3",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/718639a05063679c01f69d37722d40a78c96d88d",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/f9b566c2054254d1cf65128189272e70be7ad030",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/6e6d4c4bf63ccdf2569186149f043758c28db092",
@@ -39863,7 +39852,6 @@
   {
     "cve": "CVE-2017-18486",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/efcb427a91de57ab5254b6b9a27a0cf19abc90da",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/06a2820552cea4348cb0c5195fbe4bfbeef0214b",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/0c1cc350c160c5eafd55b5c2aaebe5a90d724d8c",
       "https://github.com/leoambrus/GitSec/commit/16574c655d8786008c4052c03859fc08324a4752",
@@ -51988,8 +51976,6 @@
   {
     "cve": "CVE-2017-5030",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/abdd723dc7ac45a6dccb592aa1fb7f84f2ba56d6",
-      "https://github.com/CVEProject/cvelistV5/commit/f6f07ca0f89e9191e86fb1f3615e99b79de11b2f",
       "https://github.com/fankh/vulnerability-poc/commit/0451b99ccc9a8d572d75f4329ab6def2a17bd333",
       "https://github.com/fankh/vulnerability-poc/commit/13ff10e8d9926f07b316b729198ecc92feb0557b",
       "https://github.com/fankh/vulnerability-poc/commit/254ed1af522af1932476ea1c00f1a45a005e2551",
@@ -59757,7 +59743,6 @@
   {
     "cve": "CVE-2017-6737",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/eee561c0d329660762c2912f9aff9cd626ee4f01",
       "https://github.com/fankh/vulnerability-poc/commit/12fdd50d9fa4010f53d40d503aeaaea1e9cf5ba2",
       "https://github.com/fankh/vulnerability-poc/commit/33712c41b10e7dd9e700fb2abc48ef5e352a08ea",
       "https://github.com/fankh/vulnerability-poc/commit/3f49eda236778614f3b7c800b1661e35f4a18a51",
@@ -60023,7 +60008,6 @@
   {
     "cve": "CVE-2017-6740",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/eee561c0d329660762c2912f9aff9cd626ee4f01",
       "https://github.com/fankh/vulnerability-poc/commit/362be363766f23e17a73334f76e5656fa15b0759",
       "https://github.com/fankh/vulnerability-poc/commit/440d938380a8b4d13155bb53d508bb70712b4e28",
       "https://github.com/fankh/vulnerability-poc/commit/5c3423b81dce93ddad3128316c10306acb5cc089",
@@ -60128,7 +60112,6 @@
   {
     "cve": "CVE-2017-6743",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/d476f4659068df7bca6b539f22c16ddcb333c70c",
       "https://github.com/fankh/vulnerability-poc/commit/011c746273ef27ed3448a03b532d05ede3cf36b5",
       "https://github.com/fankh/vulnerability-poc/commit/0f42c97a0ef185643de22117272298214e3b146a",
       "https://github.com/fankh/vulnerability-poc/commit/29d6a3562a3eace8d42f7e76ba5080bbf85f089f",

@@ -3371,10 +3371,6 @@
   {
     "cve": "CVE-2014-0496",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/bf590f757cb2ee51058b9404fa6bb60c62924bb8",
-      "https://github.com/CVEProject/cvelistV5/commit/df8e2bc6ecc002cc112450b2de7efe4f31bf2cff",
-      "https://github.com/CVEProject/cvelistV5/commit/ea45a5456a6b8d376affbee4937f87c2bac6cc7e",
       "https://github.com/fankh/vulnerability-poc/commit/1d603a2aef96a2f375155cc8a3b404cb9f348b59",
       "https://github.com/fankh/vulnerability-poc/commit/2ec97b99d6596a84796f091f3267be1ece91867d",
       "https://github.com/fankh/vulnerability-poc/commit/2ef3a09af52dbd447f7a7dee3b01c3638ee12166",
@@ -6453,8 +6449,6 @@
     "cve": "CVE-2014-125116",
     "desc": "This module exploits a PHP code execution vulnerability in\n          HybridAuth versions 2.0.9 to 2.2.2. The install file 'install.php'\n          is not removed after installation allowing unauthenticated users to\n          write PHP code to the application configuration file 'config.php'.\n\n          Note: This exploit will overwrite the application configuration file\n          rendering the application unusable.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/9d06efc295783d90d30ba599bcc35c1dc5b2cc65",
-      "https://github.com/CVEProject/cvelistV5/commit/b43dbe29f97d6d3c930101203fc244eb464a5de0",
       "https://github.com/CVEProject/cvelistV5/commit/fb46851b5b0703494826755e673a1e622bcb5ed5",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/1c6e7ef0799820d893ad9318eff82c737aa9dee3",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/1f193542d706211df811fa3a2c2be18d88c39a8e",
@@ -6516,9 +6510,6 @@
     "cve": "CVE-2014-125117",
     "desc": "This module exploits an anonymous remote code execution vulnerability on different D-Link\n          devices. The vulnerability is a stack based buffer overflow in the my_cgi.cgi component,\n          when handling specially crafted POST HTTP requests addresses to the /common/info.cgi\n          handler. This module has been successfully tested on D-Link DSP-W215 in an emulated\n          environment.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/9d06efc295783d90d30ba599bcc35c1dc5b2cc65",
-      "https://github.com/CVEProject/cvelistV5/commit/b43dbe29f97d6d3c930101203fc244eb464a5de0",
-      "https://github.com/CVEProject/cvelistV5/commit/db36119546faae42f780d70f8cc5ed4658eb45f2",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/1f193542d706211df811fa3a2c2be18d88c39a8e",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/223d51383a7233feb2ee4002b3d9733c7332e605",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/ab5dff8ba3605ec2637cfffdaeca7cd94b478a47",
@@ -6576,8 +6567,6 @@
     "cve": "CVE-2014-125118",
     "desc": "This module exploits a command injection vulnerability found in the eScan Web Management\n          Console. The vulnerability exists while processing CheckPass login requests. An attacker\n          with a valid username can use a malformed password to execute arbitrary commands. With\n          mwconf privileges, the runasroot utility can be abused to get root privileges. This module\n          has been tested successfully on eScan 5.5-2 on Ubuntu 12.04.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/9d06efc295783d90d30ba599bcc35c1dc5b2cc65",
-      "https://github.com/CVEProject/cvelistV5/commit/db36119546faae42f780d70f8cc5ed4658eb45f2",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/1c6e7ef0799820d893ad9318eff82c737aa9dee3",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/1f193542d706211df811fa3a2c2be18d88c39a8e",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/b58506267bb1ef5272ef4dfc6ec8c652b76b29ed",
@@ -8714,12 +8703,6 @@
   {
     "cve": "CVE-2014-1776",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/a3a8f7b17eafb5039b4701c07af85d9cf522e8f4",
-      "https://github.com/CVEProject/cvelistV5/commit/a5445af85d366b8c9a7efbba64b9bb89fd1f6368",
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/c9ba8fb2ba7b78641d4d936ab49736b830d3f1be",
-      "https://github.com/CVEProject/cvelistV5/commit/e680a54d4dc47bf301541c2b7782d4d061bb79c1",
-      "https://github.com/CVEProject/cvelistV5/commit/ea45a5456a6b8d376affbee4937f87c2bac6cc7e",
       "https://github.com/fankh/vulnerability-poc/commit/01d7f2ad6208f494e7f655a3ddecbac1642dfb14",
       "https://github.com/fankh/vulnerability-poc/commit/1528efd25e45bf7f7bdd4cda2788b88fc1cd3981",
       "https://github.com/fankh/vulnerability-poc/commit/28e93725a559ad320b44f0be5970a5e3febedde1",
@@ -10206,10 +10189,6 @@
   {
     "cve": "CVE-2014-2120",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/c5008ff20e3765ae3a7ed7c99a1d6be8263d980e",
-      "https://github.com/CVEProject/cvelistV5/commit/ce03b74105ba09c3b6c35b1fe7245440c3fee385",
-      "https://github.com/CVEProject/cvelistV5/commit/ea45a5456a6b8d376affbee4937f87c2bac6cc7e",
       "https://github.com/HORKimhab/poc-cve-collection/commit/0414292fc1d85758935fe179c5afcbe9993fe880",
       "https://github.com/HORKimhab/poc-cve-collection/commit/e1a268dc0e02b73f248a444c603b18f9e2934718",
       "https://github.com/HORKimhab/poc-cve-collection/commit/e5a79b3fca47beb218bf7e57be4fcd859aa6aa96",
@@ -12771,9 +12750,6 @@
   {
     "cve": "CVE-2014-2817",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/bd036772bb653ac394e690d5d89c944122a820df",
-      "https://github.com/CVEProject/cvelistV5/commit/ea45a5456a6b8d376affbee4937f87c2bac6cc7e",
       "https://github.com/fankh/vulnerability-poc/commit/09d4b21c3f5a32a897f3f9a50218b345cacce34c",
       "https://github.com/fankh/vulnerability-poc/commit/16826dec42ff7b236b900f83100c82bd3d6f5d34",
       "https://github.com/fankh/vulnerability-poc/commit/4a68bbdd42a8f1c267656b7aa20e9ba327e4c2f7",
@@ -17069,7 +17045,6 @@
   {
     "cve": "CVE-2014-3931",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/8e314aa17d191e2d0ec7ea91df3b000f00f0acce",
       "https://github.com/fankh/vulnerability-poc/commit/0a9297979488f4f59be7666392778d0e4b1c6b46",
       "https://github.com/fankh/vulnerability-poc/commit/1fc9b677111b314f0b1f16786b564c254c677aff",
       "https://github.com/fankh/vulnerability-poc/commit/2a1bd2faa8089639c15a719d5d9ec78601c3dfb3",
@@ -17758,12 +17733,6 @@
   {
     "cve": "CVE-2014-4077",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/8b163d2380d38e1f5f60888262ec268b1205d8a1",
-      "https://github.com/CVEProject/cvelistV5/commit/9d5c18ae8907f5cb0d9ae688cf0798fc007d2624",
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/bd036772bb653ac394e690d5d89c944122a820df",
-      "https://github.com/CVEProject/cvelistV5/commit/ea45a5456a6b8d376affbee4937f87c2bac6cc7e",
-      "https://github.com/CVEProject/cvelistV5/commit/eee561c0d329660762c2912f9aff9cd626ee4f01",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/666210399fe35ac8a0795a702ab9238564d44633",
       "https://github.com/KaweGG/vulnerability_tracker/commit/9ffcb601a7ad577080825a5170b320aa6a8b2cd9",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/8b163d2380d38e1f5f60888262ec268b1205d8a1",
@@ -18014,9 +17983,6 @@
   {
     "cve": "CVE-2014-4123",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/bd036772bb653ac394e690d5d89c944122a820df",
-      "https://github.com/CVEProject/cvelistV5/commit/ea45a5456a6b8d376affbee4937f87c2bac6cc7e",
       "https://github.com/fankh/vulnerability-poc/commit/000fd6a7a0a582895d2d2da2fb000d48b93b4ff3",
       "https://github.com/fankh/vulnerability-poc/commit/01eb7a42025a09c27c9d9d940745089e08bdae39",
       "https://github.com/fankh/vulnerability-poc/commit/02a22dda2728e4f976b69787a8c5bcc985282ed4",
@@ -18139,9 +18105,6 @@
   {
     "cve": "CVE-2014-4148",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/bd036772bb653ac394e690d5d89c944122a820df",
-      "https://github.com/CVEProject/cvelistV5/commit/ea45a5456a6b8d376affbee4937f87c2bac6cc7e",
       "https://github.com/fankh/vulnerability-poc/commit/13f016fe27f342ebfd82d1211360c168ef01d8ff",
       "https://github.com/fankh/vulnerability-poc/commit/15fd62c5eba5cc19231c9b4b35e46a8dda21abb1",
       "https://github.com/fankh/vulnerability-poc/commit/4d110ba709708305c4b7e5a3af88407e5cb71f1a",
@@ -41167,7 +41130,6 @@
   {
     "cve": "CVE-2014-8439",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ea45a5456a6b8d376affbee4937f87c2bac6cc7e",
       "https://github.com/fankh/vulnerability-poc/commit/2e38aca0d9ed9396b69559e4f5987eb321e296bc",
       "https://github.com/fankh/vulnerability-poc/commit/3992288bbd6430bac5780c0ef0f66cbc33c0774c",
       "https://github.com/fankh/vulnerability-poc/commit/3ad954a05b26f7bae8bb55c71f48977a524849c0",
@@ -44168,11 +44130,6 @@
   {
     "cve": "CVE-2014-9163",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/a35030993265009ae585f7516ba6765f8efdfb85",
-      "https://github.com/CVEProject/cvelistV5/commit/ac3c54e443e1fdd061e6f8ce98b85271d36e6368",
-      "https://github.com/CVEProject/cvelistV5/commit/bf6fc2b67b5b6c5e04867d7c771c5934114c772d",
-      "https://github.com/CVEProject/cvelistV5/commit/ea45a5456a6b8d376affbee4937f87c2bac6cc7e",
-      "https://github.com/CVEProject/cvelistV5/commit/eee561c0d329660762c2912f9aff9cd626ee4f01",
       "https://github.com/KaweGG/vulnerability_tracker/commit/354b2967ef249b10cb51ab0d36968e9ebdebcad5",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/310f685c601b04294847b8d04d62b5cfda5388e2",
       "https://github.com/M-nj/cvelistV5-2024-09-10-corrector/commit/3cd93cd04afdbc8ce5fcb3f40e382faf6127800a",

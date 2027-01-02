@@ -165,9 +165,6 @@
   {
     "cve": "CVE-2025-0043",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/8fd15c59f1d9516e77cb9593a36175434c1bb384",
-      "https://github.com/CVEProject/cvelistV5/commit/9cccd2408d89926e74fb2d1bbef5952977e7633a",
-      "https://github.com/CVEProject/cvelistV5/commit/d53a1fde02daa1af73e0552450578064a96ff0bf",
       "https://github.com/CVEProject/cvelistV5/commit/fcc724049938bced732d50f6e91ac9bf3ab8d608",
       "https://github.com/Evolution-X/build_release/commit/3bd706f9c44d92e89f9da2f0fd36228fb7ff1fa4",
       "https://github.com/frosty-aosp/vendor_frosty/commit/0f736ac7733b35cb57760ea5d988559df3967157",
@@ -351,7 +348,6 @@
     "cve": "CVE-2025-0102",
     "poc": [
       "https://github.com/appsec-cz/php-eol-patch/commit/1a6cdf8f4a0a466c3b9babaa8a0bb5c9fabf5129",
-      "https://github.com/CVEProject/cvelistV5/commit/a028069d637df431e78ad2f87b58187fb24dfdcc",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/01a966c6ca7f46e6f91c99eab97a899ff0939f97",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/0f1dfc57b512b91540b311c70d07dcb4fff16340",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/171d547b9ae54f9228e9b5b595fe497b3df21a09",
@@ -566,12 +562,6 @@
   {
     "cve": "CVE-2025-0166",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/96e17d1c72fe6d5f4d6edf2e12518ddf4a0a6a4d",
-      "https://github.com/CVEProject/cvelistV5/commit/c63c3cbfc1d294a5d05755b86aa6973ca0815f3e",
-      "https://github.com/CVEProject/cvelistV5/commit/cb6515a06eb65e15c0038aff983a71c0014eee44",
-      "https://github.com/CVEProject/cvelistV5/commit/db4031aa488d2e1f5398a073d2c2929e07010678",
-      "https://github.com/CVEProject/cvelistV5/commit/e1530cd10ecf438c2135974565a86252635ec01e",
-      "https://github.com/CVEProject/cvelistV5/commit/e38d952fec555c1dc255e17daded240e4cd73c45",
       "https://github.com/FM-256/hexworth-prime/commit/9eff6e00925f3b5b0950622eac90c02fb426ef50",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/0f1dfc57b512b91540b311c70d07dcb4fff16340",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/117307351582fe0cbc774b905599f051eabe0f15",
@@ -10819,10 +10809,6 @@
     "desc": "MLflow Tracking Server is vulnerable to an unauthenticated path traversal in the model-version creation API. The server validates the `source` parameter and rejects relative/local paths, but skips that validation entirely when the request carries the `mlflow.prompt.is_prompt` tag (the request is then treated as a prompt). An unauthenticated attacker can supply an arbitrary traversal path as the model version `source`, writing attacker-controlled files to arbitrary locations on the server filesystem and achieving remote code execution under the service account. The fix adds an opt-in MLFLOW_CREATE_MODEL_VERSION_SOURCE_VALIDATION_REGEX allowlist; with the default (unset) configuration the bypass remains exploitable even on 2.22.4.",
     "poc": [
       "https://github.com/B-Step62/mlflow/commit/2e02bc7bb70df243e6eb792689d9b8eba0013161",
-      "https://github.com/CVEProject/cvelistV5/commit/a300fff3184ceca09c0660fbf632057bca9aea07",
-      "https://github.com/CVEProject/cvelistV5/commit/b619c54db67331908605765c627adae2d5c7fb08",
-      "https://github.com/CVEProject/cvelistV5/commit/d0d886a8d90c51c48840d0192a8bb540f89882c5",
-      "https://github.com/CVEProject/cvelistV5/commit/e1530cd10ecf438c2135974565a86252635ec01e",
       "https://github.com/daggerstuff/pixelated/commit/64a4e38ba5c68e26f0ecb9618cd6b20bcce1d2ba",
       "https://github.com/funscoietyxboyz/0xboyz/commit/1a3f24ff02bf67879d1cb74089338450c07ff970",
       "https://github.com/HORKimhab/poc-cve-collection/commit/42d6fe0c810ef8c205a393482887a35537979530",
@@ -24787,11 +24773,6 @@
     "cve": "CVE-2025-1397",
     "poc": [
       "https://github.com/7h3rAm/cisa-kev-history/commit/acdee722ca4f5d6822946279b855a224eac6b1e4",
-      "https://github.com/CVEProject/cvelistV5/commit/96e17d1c72fe6d5f4d6edf2e12518ddf4a0a6a4d",
-      "https://github.com/CVEProject/cvelistV5/commit/cce64d8cc62467aed516fa14732a32d78c52b1c7",
-      "https://github.com/CVEProject/cvelistV5/commit/de2a0bb4cac77c9fa0ce5088157f4a5d4fc02e58",
-      "https://github.com/CVEProject/cvelistV5/commit/ec6c9b2a67885e31673f51aaaef83eb331faafa3",
-      "https://github.com/CVEProject/cvelistV5/commit/f2e317ecdafe89b04f310feb0b409d9fcc40b986",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/0f1dfc57b512b91540b311c70d07dcb4fff16340",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/3135f9603f627422eaa08ba08f32136fbfce4e6d",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/4084cdcb7cde964657a10c9d269a4d8590ba53ed",
@@ -25936,7 +25917,6 @@
     "cve": "CVE-2025-14174",
     "desc": "Analysis of CVE-2025-43529 (WebKit UAF) + CVE-2025-14174 (ANGLE OOB) exploit chain - iOS Safari",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/aa05f92fc2b93943fd68ac64e130684c443083f8",
       "https://github.com/fankh/vulnerability-poc/commit/0517b62fa55037d616dfabb5198d2a9c50335ae0",
       "https://github.com/fankh/vulnerability-poc/commit/1ca5b1babbfb43353ed64c4949acd144f262bb8a",
       "https://github.com/fankh/vulnerability-poc/commit/22a678872aedef8a0f89c4d4ad6c26e0ea98fd96",
@@ -45588,11 +45568,6 @@
   {
     "cve": "CVE-2025-2235",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/8c73ab29601c789fa0a4a7d11d5d989f2f2a8dea",
-      "https://github.com/CVEProject/cvelistV5/commit/a4f106153d37eb77b006bef6cfb383be310358be",
-      "https://github.com/CVEProject/cvelistV5/commit/cce64d8cc62467aed516fa14732a32d78c52b1c7",
-      "https://github.com/CVEProject/cvelistV5/commit/cf547d401e79608afa68fc548f2d4ff2cd8bba35",
-      "https://github.com/CVEProject/cvelistV5/commit/ec649467203c9ae01625a8b422cea1c88f83f372",
       "https://github.com/fankh/vulnerability-poc/commit/01f7040028c06467f30e8db15ac2d781df9fa3ba",
       "https://github.com/fankh/vulnerability-poc/commit/0949d250b4938d5cf8c263f8a1651b60a23ce30f",
       "https://github.com/fankh/vulnerability-poc/commit/0fa38f7dbe18af4816c60093bd9de5c4a4f37ae0",
@@ -50591,9 +50566,6 @@
   {
     "cve": "CVE-2025-23200",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/a77d8e0ca5209bd7854d62f2225fb85f58706458",
-      "https://github.com/CVEProject/cvelistV5/commit/c16002e73111e1c6bdda0da695b31c38fa7cfd01",
-      "https://github.com/CVEProject/cvelistV5/commit/ec09e49379e3ae4a9b42a71b3c7edf0a8fdc2d16",
       "https://github.com/HORKimhab/poc-cve-collection/commit/6bd54d2f53fff902e4d1ec999563dd31dc5c05f8",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/2e2cf55ff7536e3bc2f7d0605f41f5c21e7f4453",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/5a8b84844edf848221b3849fc4e9bdbec3902761",
@@ -83192,7 +83164,6 @@
   {
     "cve": "CVE-2025-3088",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/97d7e987b380cb8aea567c98b5b6fc8c7c927b5c",
       "https://github.com/grafana/gcx/commit/459a74d1747e4ae32839b293e4ef8ff0e6ae07cd",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/060f3badac57714768be0ebd618113ef5e56ab86",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/0b3d32717bc9d2862b4990f726148fa20dc2bc32",
@@ -97700,9 +97671,6 @@
     "cve": "CVE-2025-34117",
     "desc": "Routers manufactured by Netcore, a popular brand for networking\n          equipment in China, have a wide-open backdoor that can be fairly\n          easily exploited by attackers. These products are also sold under\n          the Netis brand name outside of China. This backdoor allows\n          cyber criminals to easily run arbitrary code on these routers,\n          rendering it vulnerable as a security device.\n          Some models include a non-standard echo command which doesn't\n          honor -e, and are therefore not currently exploitable with\n          Metasploit.  See URLs or module markdown for additional options.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/9d06efc295783d90d30ba599bcc35c1dc5b2cc65",
-      "https://github.com/CVEProject/cvelistV5/commit/c20f26181f586139a8964e217ddea01729bc5da3",
-      "https://github.com/CVEProject/cvelistV5/commit/e812cc0ff43f72e06cb52ad63e38784e46eec5c1",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/cce83977fc0f31ba582b8b26112b69c717ff947e",
       "https://github.com/HORKimhab/poc-cve-collection/commit/bb704f7e83cc9735f7dbb6c2db93b16cdca75418",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/026e37c4e1811795e67243c97d8f203f0e2d3276",
@@ -101101,7 +101069,6 @@
   {
     "cve": "CVE-2025-3657",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/b8cf85ff047e8332f0101e2e1e1b192852ed6727",
       "https://github.com/ecbrown/pkgsrc/commit/88a20e5e39b1db44d1024a8757166e1c512aeb7f",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/165e7e09ceb78898611c9f9d2a65462628dc44d7",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/280ccf79483f57ef7c36ed7f39f168f5ac2397e4",
@@ -101186,7 +101153,6 @@
   {
     "cve": "CVE-2025-3658",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/b8cf85ff047e8332f0101e2e1e1b192852ed6727",
       "https://github.com/hawaiigal/test-cve-linking/commit/325aebf585371892cee536ff742413f856a27504",
       "https://github.com/hawaiigal/test-cve-linking/commit/fa901ec425d8757c17e3c0a44986c37b3c88cff5",
       "https://github.com/hkong-mitre/cvelistV5-adp-test/commit/f33c7999772799d18e836e493f6f4777bc2ce6ad",
@@ -110283,10 +110249,6 @@
     "cve": "CVE-2025-40553",
     "desc": "SolarWinds Web Help Desk contains an authentication bypass vulnerability caused by improper access control, letting attackers execute protected actions without authentication, exploit requires no special conditions.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/914a72c1bc92293f1c2779d378b84b43b5a40c59",
-      "https://github.com/CVEProject/cvelistV5/commit/c14fe156ae107b67ab46cf234f87add60a50a9e3",
-      "https://github.com/CVEProject/cvelistV5/commit/c21bd69790e1fc69781ce6f89be5e5cc5c683dc7",
-      "https://github.com/CVEProject/cvelistV5/commit/cf8b566727373a00deec66b48a6020b32823d911",
       "https://github.com/CVEProject/cvelistV5/commit/f89147427b8afcc1742310f0e7791eeba9fae05f",
       "https://github.com/HORKimhab/poc-cve-collection/commit/0cad164bbed3ef3eaf7f7901eeb0c3dfa09f2cba",
       "https://github.com/husqvarnagroup/smart-garden-gateway-public/commit/3691b7a7cbbf6374b1e57a0771159db268cd1d3f",
@@ -113085,8 +113047,6 @@
     "cve": "CVE-2025-42884",
     "desc": "SAP NetWeaver AS Java Enterprise Portal unauthenticated JNDI injection allowing SSRF and internal network pivot",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/b7a4d3acef34368ae7dddd3bf5b2a533e8f9fa84",
-      "https://github.com/CVEProject/cvelistV5/commit/ca23c6a19ca054f9c1d214639c29895712bd07de",
       "https://github.com/HORKimhab/poc-cve-collection/commit/7f39ea1324e8fef262c2ba4cbba1a6bcd84f9d01",
       "https://github.com/lemonjahon/duqu/commit/9463767e9fa709f6f99f44fcef9cf2c822205a14",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/3dc590ac49992c921aa6a2a3b3f7832e663f5266",
@@ -113757,7 +113717,6 @@
     "cve": "CVE-2025-43300",
     "desc": "iOS WhatsApp Zero-Click Forensic Scanner (CVE-2025-55177 \u0026 CVE-2025-43300)",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/e21f7acdd061dcb17cbbb707ab03021ba8b8b37a",
       "https://github.com/fankh/vulnerability-poc/commit/0fe5176ab9ca21c5bba498d9ae723f18ee7dbded",
       "https://github.com/fankh/vulnerability-poc/commit/11af3c8933486d6dfa2ab241bc53c3ea707e79c6",
       "https://github.com/fankh/vulnerability-poc/commit/160faf80e3789854d61695726c4188c6c57f6f38",
@@ -114106,7 +114065,6 @@
     "cve": "CVE-2025-43529",
     "desc": "Analysis of CVE-2025-43529 (WebKit UAF) + CVE-2025-14174 (ANGLE OOB) exploit chain - iOS Safari",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/ec6d778e3536970081f3b562c637cb4ecace6ec7",
       "https://github.com/fankh/vulnerability-poc/commit/1835955a2926397fd6b2bb66a284042716ace3d1",
       "https://github.com/fankh/vulnerability-poc/commit/57dd8d5e249079a276930f5c49c2faeb913c6122",
       "https://github.com/fankh/vulnerability-poc/commit/7299fa55395c223c586152cb1c575efbe3bb0693",
@@ -122863,10 +122821,6 @@
     "cve": "CVE-2025-47269",
     "poc": [
       "https://github.com/coder/code-server/commit/47d6d3ada5aadef6d221f3d612401eb3dad9299e",
-      "https://github.com/CVEProject/cvelistV5/commit/89b052e45f428ed15e71997405232370ec56ec3d",
-      "https://github.com/CVEProject/cvelistV5/commit/9973ee55b6bfaed7e514058db8882c3aed312f58",
-      "https://github.com/CVEProject/cvelistV5/commit/9a86c0dee1337758e12f4a7af6d56aebbd0c6340",
-      "https://github.com/CVEProject/cvelistV5/commit/b09590bed284d9e3f8c15eb61a365f7fa4ed2519",
       "https://github.com/emberion81/womcr/commit/316fb782df46964b5b5b08a18b6a323f196d44e5",
       "https://github.com/HORKimhab/poc-cve-collection/commit/1d1d6de1fb362928174773b619e79635c1adde06",
       "https://github.com/HORKimhab/poc-cve-collection/commit/e9f9a2fc19e59575767736cdffeb9ec26f6643a2",
@@ -154988,7 +154942,6 @@
   {
     "cve": "CVE-2025-55296",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/c510dbf726537f8d02d1a005835cb034d09d0963",
       "https://github.com/DennisRasey/forgejo/commit/2570be93a60c6a413a002ac0b5f2149be336d0fe",
       "https://github.com/HORKimhab/poc-cve-collection/commit/d9d7c61ffcb8eff69401dd0f231ea0a908e39c9d",
       "https://github.com/Jercik/forgejo/commit/2570be93a60c6a413a002ac0b5f2149be336d0fe",
@@ -161339,8 +161292,6 @@
     "cve": "CVE-2025-57790",
     "desc": "This module exploits an unauthenticated remote code execution exploit chain for Commvault,\n          tracked as CVE-2025-57790 and CVE-2025-57791. A command-line injection permits unauthenticated\n          access to the 'localadmin' account, which then facilitates code execution via expression\n          language injection. CVE-2025-57788 is also leveraged to leak the target host name, which is\n          necessary knowledge to exploit the remote code execution chain. This module executes in\n          the context of 'NETWORK SERVICE' on Windows.",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/a7b35c1ab4328be6b28a560279e020bcdd73c283",
-      "https://github.com/CVEProject/cvelistV5/commit/d9a0d4e929ec803ca5a5520f8959bf19c0a18df9",
       "https://github.com/hawaiianbrian/ThreatHunt/commit/1bf5e714675828952b831d831c87c65ccde1d88a",
       "https://github.com/HORKimhab/poc-cve-collection/commit/3a1fcf5e336182ef2837259abc61f917d90758f6",
       "https://github.com/jlceronbarba-oss/Jlmetasploid/commit/58dfd4d0ca474b841ab8b368e3f2565371ba6179",
@@ -163148,9 +163099,6 @@
   {
     "cve": "CVE-2025-5809",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/867fb17bc2c00cbc78d0d3cefde3700b8271be9f",
-      "https://github.com/CVEProject/cvelistV5/commit/c210b3893e9005e6ed50dfe391a2bc39a13a13e3",
-      "https://github.com/CVEProject/cvelistV5/commit/ed2bcc4f30c3bc03f50b441447e735c0c3a60961",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/03bcc4975a922a5292c126650a61582549b6369d",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/059596809ef6e4979142a80df4531c4f6cf6ff7e",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/0dfbe3fcaa6af23165b3e2ab000c531bd71b90f9",
@@ -164538,7 +164486,6 @@
       "https://github.com/AzureADTrent/CVE-2025-58434-59528/commit/3eb0fe231ead86788bfc2603d70051162c00c50f",
       "https://github.com/BeagleByte/PentestDojo/commit/5b0d94977fb474eba2e8fa37f66a951d971ceb8f",
       "https://github.com/BeagleByte/PentestDojo/commit/a0c01dab84d8a57d166836e37ba9f489c1f90224",
-      "https://github.com/CVEProject/cvelistV5/commit/e4738cb7c76ae12dc50b6823e4434a4210c48d5e",
       "https://github.com/danhle5402/HTB---Silentium/commit/9517974738d7ed5a8f54e9027a657f5c4488dfd6",
       "https://github.com/FlowiseAI/Flowise/commit/9e178d68873eb876073846433a596590d3d9c863",
       "https://github.com/HORKimhab/poc-cve-collection/commit/4021ef6d9afb9d6d8714ae065ee9a273fdd20554",
@@ -171523,8 +171470,6 @@
     "cve": "CVE-2025-60021",
     "desc": "Apache bRPC versions before 1.15.0 contain a remote command injection vulnerability in the heap profiler built-in service (/pprof/heap). The extra_options query parameter is concatenated directly into a shell command string passed to popen() without any validation or sanitization, allowing unauthenticated attackers to execute arbitrary OS commands on the server. The display parameter must be set to text, svg, or flamegraph to reach the vulnerable code path, and jemalloc profiling must be active (MALLOC_CONF=prof:true).",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/d2dfd97c12a8c0205584049d9e8e2289a3db3f2b",
-      "https://github.com/CVEProject/cvelistV5/commit/d7f0991b7ed892f9ea7aabf3a9e2d2daf3a558da",
       "https://github.com/HORKimhab/poc-cve-collection/commit/0e55c70987d772f2de667d84e89872c23a46c9d0",
       "https://github.com/joemalcolm/oss-security-inbox/commit/78a27e20d257c8ae094d3050cf3050a7ad2af8db",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/15cec5df531db04c09aff9e852bf9e4a1d81125a",
@@ -218986,8 +218931,6 @@
   {
     "cve": "CVE-2025-8574",
     "poc": [
-      "https://github.com/CVEProject/cvelistV5/commit/cfaa3b54961a7b653343fef7ae31c3384514dbee",
-      "https://github.com/CVEProject/cvelistV5/commit/e8328137ecf4069b095dab9de0403e0e5a96b5ec",
       "https://github.com/fankh/vulnerability-poc/commit/0ae0284f9c68ef61b00553fb3a03152362f31603",
       "https://github.com/fankh/vulnerability-poc/commit/0d5343f4054b7d568be3f63fc0817aa2d6a744ce",
       "https://github.com/fankh/vulnerability-poc/commit/107fe83d9443050170b6f3fec5c3591a73b670ff",
