@@ -51411,7 +51411,6 @@
       "https://github.com/abh2technology/abh2-custom-templates-nucleiengine/commit/d2872afcb6f03324268807b88cff91fb5f7eec5d",
       "https://github.com/abh2technology/abh2-custom-templates-nucleiengine/commit/f8013457b6ef79ef442117c2f50b8b85f86258e7",
       "https://github.com/HORKimhab/poc-cve-collection/commit/51f6fba7502c99e53cd6539ea35b455d38571d04",
-      "https://github.com/orgTestCodacy11KRepos110MB/repo-3169-nuclei-templates/commit/f8013457b6ef79ef442117c2f50b8b85f86258e7",
       "https://github.com/projectdiscovery/nuclei-templates/commit/45e4f7b8decaf1d3abb52022bfcf27600f575016",
       "https://github.com/projectdiscovery/nuclei-templates/commit/f8013457b6ef79ef442117c2f50b8b85f86258e7",
       "https://github.com/qafdevsec/nuclei-templates/commit/f8013457b6ef79ef442117c2f50b8b85f86258e7",
@@ -55874,8 +55873,6 @@
     "desc": "This module exploits an arbitrary file upload vulnerability in\n          MaraCMS 7.5 and prior in order to execute arbitrary commands.\n\n          The module first attempts to authenticate to MaraCMS. It then tries\n          to upload a malicious PHP file to the web root via an HTTP POST\n          request to `codebase/handler.php.` If the `php` target is selected,\n          the payload is embedded in the uploaded file and the module attempts\n          to execute the payload via an HTTP GET request to this file. For the\n          `linux` and `windows` targets, the module uploads a simple PHP web\n          shell similar to `\u003c?php system($_GET[\"cmd\"]); ?\u003e`. Subsequently, it\n          leverages the CmdStager mixin to deliver the final payload via a\n          series of HTTP GET requests to the PHP web shell.\n\n          Valid credentials for a MaraCMS `admin` or `manager` account are\n          required. This module has been successfully tested against MaraCMS\n          7.5 running on Windows Server 2012 (XAMPP server).",
     "poc": [
       "https://github.com/HORKimhab/poc-cve-collection/commit/2f7190261484c498ed85cf02dd55d4b530f22da9",
-      "https://github.com/NoobPeng97/git/commit/7bfc47f08a6575d9af03fbeee659a12a502f8de3",
-      "https://github.com/NorX87/AndroidReverse1/commit/7bfc47f08a6575d9af03fbeee659a12a502f8de3",
       "https://github.com/pixelpro-20/Metasploit-/commit/7bfc47f08a6575d9af03fbeee659a12a502f8de3",
       "https://github.com/Surajitchanda22/msf2/commit/7bfc47f08a6575d9af03fbeee659a12a502f8de3",
       "https://github.com/thenoormahomed/Slavik_metasploiter/commit/7bfc47f08a6575d9af03fbeee659a12a502f8de3",
@@ -105062,7 +105059,6 @@
       "https://github.com/abh2technology/abh2-custom-templates-nucleiengine/commit/91e43bd13fd74cc9208cb52aa94b3bb9a4c53a99",
       "https://github.com/abh2technology/abh2-custom-templates-nucleiengine/commit/ae63b2095c91b0c71966e61945584540399bc70a",
       "https://github.com/HORKimhab/poc-cve-collection/commit/4c0f8e53aaedf749a8f57153b661f4b87278a8c9",
-      "https://github.com/orgTestCodacy11KRepos110MB/repo-3169-nuclei-templates/commit/ae63b2095c91b0c71966e61945584540399bc70a",
       "https://github.com/projectdiscovery/nuclei-templates/commit/91e43bd13fd74cc9208cb52aa94b3bb9a4c53a99",
       "https://github.com/projectdiscovery/nuclei-templates/commit/ae63b2095c91b0c71966e61945584540399bc70a",
       "https://github.com/qafdevsec/nuclei-templates/commit/ae63b2095c91b0c71966e61945584540399bc70a",
@@ -105873,9 +105869,6 @@
     "cve": "CVE-2020-8818",
     "poc": [
       "https://github.com/HORKimhab/poc-cve-collection/commit/261aa278ee58ce06ea2191659250db41ace09288",
-      "https://github.com/NetBSD/pkgsrc/commit/e67a2cba187bf6a5b2af095e8a779ebca2df4362",
-      "https://github.com/obache/neatsrc/commit/72f5fd34c85374f848b33e1d69db7d3236cc0ac5",
-      "https://github.com/pexip/os-curl/commit/d16f58aa414a16329f9c1713595d075163c12834",
       "https://github.com/riastradh/pkgsrc-test20250901.draft/commit/3abed3743e7bd4393136fe28e20a52a2181b7f73",
       "https://github.com/riastradh/pkgsrc-test20250901/commit/3abed3743e7bd4393136fe28e20a52a2181b7f73",
       "https://github.com/SuryaVamsiKrishna/CVEList/commit/4397aeabeac042150bf1a4f9c1ccb5d9edd5c99e",
@@ -110074,9 +110067,6 @@
   {
     "cve": "CVE-2020-9619",
     "poc": [
-      "https://github.com/NetBSD/pkgsrc/commit/72d7ce945e8740600bacf8a7b5550180fae41812",
-      "https://github.com/nusixx/gfkz/commit/cf21ab95fc44f5888808f12beed534fdc4f3fb90",
-      "https://github.com/obache/neatsrc/commit/083c1189dff6046ccc7e83f94223478b1935d152",
       "https://github.com/pkgsrc-ci/pkgsrc/commit/0d035c0f4ca6c104a4e29086fbc0f62c6ed1cc02",
       "https://github.com/riastradh/pkgsrc-test20250901.draft/commit/9b036a4f9250fce655ae5848c54fe1b24ceaf680",
       "https://github.com/riastradh/pkgsrc-test20250901/commit/9b036a4f9250fce655ae5848c54fe1b24ceaf680",

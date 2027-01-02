@@ -4461,7 +4461,6 @@
     "cve": "CVE-2012-10041",
     "desc": "This module exploits a command execution vulnerability in WAN Emulator\n          version 2.3 which can be abused to allow unauthenticated users to execute\n          arbitrary commands under the context of the 'www-data' user.\n          The 'result.php' script calls shell_exec() with user controlled data\n          from the 'pc' parameter. This module also exploits a command execution\n          vulnerability to gain root privileges. The 'dosu' binary is suid 'root'\n          and vulnerable to command execution in argument one.",
     "poc": [
-      "https://github.com/pantavisor/meta-pantavisor/commit/9ad871e74593e3a1b99f01eb742dba756066c92a",
       "https://github.com/0xMarcio/pocindex/blob/40fa336b7e35fb5d6f79cb80cc63bbf6697b6938/cves/2012/CVE-2012-10041.md",
       "https://github.com/anchore/dataset-security-cve5-control/blob/01e3ecf2b1bd3f6e01f0949dd5e36fb961f0e2c0/data/2012/10/CVE-2012-10041.json",
       "https://github.com/anchore/dataset-security-cve5-upstream-snapshot/blob/3ce43f1cb5ec5515b5684a63e3547bc79f4bc627/data/2012/10/CVE-2012-10041.json",
