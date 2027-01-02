@@ -3714,10 +3714,6 @@
     "cve": "CVE-2011-10010",
     "desc": "This module exploits a vulnerability found in QuickShare File Server's FTP\n          service.  By supplying \"../\" in the file path, it is possible to trigger a\n          directory traversal flaw, allowing the attacker to read a file outside the\n          virtual directory.  By default, the \"Writable\" option is enabled during account\n          creation, therefore this makes it possible to create a file at an arbitrary\n          location, which leads to remote code execution.",
     "poc": [
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/01014f9c822f9c0b5887739449c7c76d350b9dcc",
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/060f3badac57714768be0ebd618113ef5e56ab86",
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/1f193542d706211df811fa3a2c2be18d88c39a8e",
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/3f593d98818881548d09ef24c9e68ec2a9dd99ad",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/87f3fa0507224576c90a603090b96a0d5737454f",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/951881f60912d8f10703c7e621ceb6b1d05a7f98",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/c29edaa0e7ac3badbab8ea9bed249a248f91a8ea",
@@ -6952,7 +6948,6 @@
       "https://github.com/fankh/vulnerability-poc/commit/d19c978f51bea88bb63482ad1db93a6f885b903a",
       "https://github.com/fankh/vulnerability-poc/commit/fbe5dfd5ebe724d38aae4d656f2c7861e79ec93d",
       "https://github.com/KaweGG/vulnerability_tracker/commit/6f3fff8b1ca454067ff65a1878c2a7221f72c384",
-      "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/34cd237859c00bfcccb42fe8b8c22071d55ef264",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/54a296ceb69fe407141b06da38195e3e52ec06cc",
       "https://github.com/M-nj/cvelistv5-cveServicesAdapterTest/commit/bb1c0dca6ac47007bb017048c7847b6edea387e1",
       "https://github.com/M-nj/cvelistv5-sample-data-small/commit/e462230eb2bc4181d0a38ad26303f367bfed8944",
